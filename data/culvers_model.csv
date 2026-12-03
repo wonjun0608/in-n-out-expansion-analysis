@@ -1,0 +1,1570 @@
+city_state,state_fips,place_geoid,population,median_household_income,competitor_count,has_brand
+"Addison village, Illinois",17,1700243,35489.0,90431.0,2,1
+"Algonquin village, Illinois",17,1700685,30067.0,134525.0,2,0
+"Alsip village, Illinois",17,1701010,18583.0,66585.0,1,0
+"Alton city, Illinois",17,1701114,25279.0,54568.0,3,0
+"Antioch village, Illinois",17,1701595,14859.0,108899.0,1,1
+"Arlington Heights village, Illinois",17,1702154,76005.0,116723.0,3,1
+"Aurora city, Illinois",17,1703012,179898.0,93633.0,11,1
+"Barrington village, Illinois",17,1703844,11077.0,147989.0,1,0
+"Bartlett village, Illinois",17,1704013,40501.0,133240.0,1,1
+"Bartonville village, Illinois",17,1704039,5841.0,72821.0,2,0
+"Batavia city, Illinois",17,1704078,27151.0,120056.0,2,1
+"Beach Park village, Illinois",17,1704303,14115.0,85664.0,1,0
+"Beardstown city, Illinois",17,1704351,6169.0,60587.0,1,0
+"Belleville city, Illinois",17,1704845,41370.0,63535.0,4,0
+"Bellwood village, Illinois",17,1704975,18256.0,79513.0,1,0
+"Belvidere city, Illinois",17,1705092,24752.0,64528.0,3,1
+"Bensenville village, Illinois",17,1705248,18603.0,79515.0,2,0
+"Benton city, Illinois",17,1705300,6863.0,54123.0,0,0
+"Berkeley village, Illinois",17,1705404,5199.0,85823.0,1,0
+"Berwyn city, Illinois",17,1705573,55595.0,78408.0,5,1
+"Bethalto village, Illinois",17,1705599,9239.0,64775.0,1,0
+"Bloomingdale village, Illinois",17,1706587,22457.0,102928.0,3,1
+"Bloomington city, Illinois",17,1706613,78907.0,77384.0,7,1
+"Blue Island city, Illinois",17,1706704,21741.0,59489.0,1,0
+"Bolingbrook village, Illinois",17,1707133,74096.0,108400.0,4,1
+"Boulder Hill CDP, Illinois",17,1707419,8989.0,80377.0,0,0
+"Bourbonnais village, Illinois",17,1707471,18078.0,81708.0,1,1
+"Bradley village, Illinois",17,1707744,15325.0,67420.0,3,0
+"Braidwood city, Illinois",17,1707770,6062.0,82202.0,1,0
+"Bridgeview village, Illinois",17,1708225,16849.0,66655.0,3,1
+"Broadview village, Illinois",17,1708446,7896.0,64697.0,1,0
+"Brookfield village, Illinois",17,1708576,19331.0,110295.0,0,0
+"Buffalo Grove village, Illinois",17,1709447,42891.0,129395.0,1,1
+"Burbank city, Illinois",17,1709642,28739.0,80116.0,1,0
+"Burr Ridge village, Illinois",17,1709980,11141.0,156829.0,1,0
+"Cahokia Heights city, Illinois",17,1710373,17106.0,33792.0,1,0
+"Calumet City city, Illinois",17,1710487,35100.0,55369.0,2,0
+"Calumet Park village, Illinois",17,1710513,6855.0,53556.0,1,0
+"Campton Hills village, Illinois",17,1710906,10877.0,209134.0,1,0
+"Candlewick Lake CDP, Illinois",17,1710936,5448.0,86146.0,0,0
+"Canton city, Illinois",17,1711007,13144.0,53254.0,1,0
+"Carbondale city, Illinois",17,1711163,22158.0,32128.0,3,1
+"Carlinville city, Illinois",17,1711202,5480.0,57708.0,1,0
+"Carol Stream village, Illinois",17,1711332,39460.0,102309.0,2,1
+"Carpentersville village, Illinois",17,1711358,37346.0,86917.0,2,1
+"Carterville city, Illinois",17,1711514,5818.0,62337.0,1,0
+"Cary village, Illinois",17,1711592,17923.0,113026.0,1,0
+"Centralia city, Illinois",17,1712164,11856.0,47807.0,2,0
+"Champaign city, Illinois",17,1712385,89996.0,56118.0,10,1
+"Channahon village, Illinois",17,1712476,13927.0,119494.0,2,0
+"Charleston city, Illinois",17,1712567,17062.0,49300.0,1,0
+"Chatham village, Illinois",17,1712684,14639.0,106773.0,1,0
+"Chester city, Illinois",17,1713139,6797.0,80625.0,1,0
+"Chicago city, Illinois",17,1714000,2711226.0,77902.0,112,1
+"Chicago Heights city, Illinois",17,1714026,26736.0,54798.0,1,0
+"Chicago Ridge village, Illinois",17,1714065,14099.0,68964.0,0,0
+"Chillicothe city, Illinois",17,1714117,5900.0,66132.0,1,0
+"Cicero town, Illinois",17,1714351,82797.0,70842.0,3,0
+"Clarendon Hills village, Illinois",17,1714572,8659.0,130388.0,0,0
+"Clinton city, Illinois",17,1715001,6985.0,62323.0,1,0
+"Coal City village, Illinois",17,1715170,5317.0,72857.0,1,0
+"Collinsville city, Illinois",17,1715599,24031.0,67612.0,4,1
+"Colona city, Illinois",17,1715664,5139.0,79700.0,0,0
+"Columbia city, Illinois",17,1715833,11127.0,107606.0,1,0
+"Country Club Hills city, Illinois",17,1716691,16324.0,75197.0,1,0
+"Countryside city, Illinois",17,1716873,6267.0,80968.0,1,0
+"Crest Hill city, Illinois",17,1717458,20628.0,73033.0,1,0
+"Crestwood village, Illinois",17,1717497,10579.0,75752.0,1,1
+"Crete village, Illinois",17,1717523,8386.0,97147.0,1,1
+"Crystal Lake city, Illinois",17,1717887,40579.0,108418.0,3,1
+"Danville city, Illinois",17,1718563,28595.0,45957.0,5,1
+"Darien city, Illinois",17,1718628,21879.0,111215.0,1,1
+"Decatur city, Illinois",17,1718823,69815.0,51592.0,8,1
+"Deerfield village, Illinois",17,1718992,19518.0,181660.0,2,0
+"DeKalb city, Illinois",17,1719161,40443.0,46481.0,5,1
+"Des Plaines city, Illinois",17,1719642,59156.0,97875.0,5,0
+"Dixon city, Illinois",17,1720162,14910.0,59406.0,1,1
+"Dolton village, Illinois",17,1720292,20825.0,57887.0,1,0
+"Downers Grove village, Illinois",17,1720591,50054.0,115114.0,5,1
+"Du Quoin city, Illinois",17,1721267,5726.0,54409.0,1,0
+"East Alton village, Illinois",17,1721553,5689.0,48815.0,1,0
+"East Moline city, Illinois",17,1722073,20904.0,61779.0,1,0
+"East Peoria city, Illinois",17,1722164,22324.0,71833.0,4,1
+"East St. Louis city, Illinois",17,1722255,17999.0,35700.0,1,0
+"Edwardsville city, Illinois",17,1722697,26474.0,86721.0,5,1
+"Effingham city, Illinois",17,1722736,12342.0,72377.0,4,1
+"Elburn village, Illinois",17,1722931,6354.0,127731.0,1,0
+"Elgin city, Illinois",17,1723074,114934.0,90282.0,6,1
+"Elk Grove Village village, Illinois",17,1723256,31987.0,94175.0,5,0
+"Elmhurst city, Illinois",17,1723620,45671.0,149644.0,2,1
+"Elmwood Park village, Illinois",17,1723724,23868.0,91955.0,1,1
+"Eureka city, Illinois",17,1724543,5007.0,56048.0,0,0
+"Evanston city, Illinois",17,1724582,76340.0,96434.0,3,0
+"Evergreen Park village, Illinois",17,1724634,19420.0,95719.0,3,1
+"Fairview Heights city, Illinois",17,1725141,16745.0,80930.0,2,0
+"Flossmoor village, Illinois",17,1726571,9391.0,133663.0,0,0
+"Forest Park village, Illinois",17,1726935,13943.0,77221.0,1,0
+"Fox Lake village, Illinois",17,1727442,11131.0,70819.0,1,1
+"Frankfort village, Illinois",17,1727624,20651.0,154375.0,2,1
+"Frankfort Square CDP, Illinois",17,1727644,9560.0,126897.0,0,0
+"Franklin Park village, Illinois",17,1727702,18197.0,76519.0,0,1
+"Freeport city, Illinois",17,1727884,23505.0,51723.0,2,1
+"Gages Lake CDP, Illinois",17,1728248,10819.0,103318.0,0,0
+"Galesburg city, Illinois",17,1728326,29481.0,48297.0,3,1
+"Geneseo city, Illinois",17,1728846,6673.0,70147.0,1,1
+"Geneva city, Illinois",17,1728872,21258.0,144341.0,3,0
+"Genoa city, Illinois",17,1728898,5492.0,82128.0,1,0
+"Gilberts village, Illinois",17,1729171,8606.0,146333.0,0,0
+"Glen Carbon village, Illinois",17,1729639,13977.0,97168.0,0,0
+"Glencoe village, Illinois",17,1729652,8701.0,248933.0,0,0
+"Glendale Heights village, Illinois",17,1729730,32808.0,86545.0,3,0
+"Glen Ellyn village, Illinois",17,1729756,28390.0,140938.0,1,0
+"Glenview village, Illinois",17,1729938,47752.0,143056.0,4,1
+"Glenwood village, Illinois",17,1730029,8603.0,77391.0,0,0
+"Godfrey village, Illinois",17,1730094,17712.0,94543.0,1,0
+"Grandwood Park CDP, Illinois",17,1730900,5262.0,126736.0,0,0
+"Granite City city, Illinois",17,1730926,26549.0,59205.0,2,0
+"Grayslake village, Illinois",17,1731121,20929.0,113972.0,2,1
+"Greenville city, Illinois",17,1731589,7235.0,62089.0,1,0
+"Gurnee village, Illinois",17,1732018,30510.0,119628.0,5,1
+"Hampshire village, Illinois",17,1732525,8524.0,94773.0,1,0
+"Hanover Park village, Illinois",17,1732746,36732.0,91763.0,2,0
+"Harrisburg city, Illinois",17,1733136,8372.0,43415.0,1,0
+"Harvard city, Illinois",17,1733331,9598.0,67617.0,1,1
+"Harvey city, Illinois",17,1733383,20230.0,42429.0,1,0
+"Harwood Heights village, Illinois",17,1733435,8821.0,81086.0,2,1
+"Hawthorn Woods village, Illinois",17,1733630,9143.0,219631.0,0,0
+"Hazel Crest village, Illinois",17,1733695,13792.0,68393.0,0,0
+"Herrin city, Illinois",17,1734358,12226.0,59975.0,1,0
+"Hickory Hills city, Illinois",17,1734514,14526.0,77262.0,1,0
+"Highland city, Illinois",17,1734670,10262.0,82551.0,1,0
+"Highland Park city, Illinois",17,1734722,30398.0,168094.0,1,0
+"Highwood city, Illinois",17,1734865,5301.0,107875.0,1,0
+"Hillsboro city, Illinois",17,1735047,5803.0,50158.0,1,0
+"Hillside village, Illinois",17,1735086,8084.0,72320.0,1,0
+"Hinsdale village, Illinois",17,1735307,17175.0,250001.0,1,0
+"Hoffman Estates village, Illinois",17,1735411,51175.0,106806.0,4,1
+"Homer Glen village, Illinois",17,1735835,24529.0,136678.0,1,1
+"Homewood village, Illinois",17,1735879,19294.0,100139.0,4,1
+"Hoopeston city, Illinois",17,1736061,5034.0,60861.0,1,0
+"Huntley village, Illinois",17,1736750,28005.0,88536.0,2,1
+"Inverness village, Illinois",17,1737608,7275.0,207434.0,0,0
+"Island Lake village, Illinois",17,1737894,8014.0,103156.0,1,1
+"Itasca village, Illinois",17,1737907,9355.0,114294.0,1,0
+"Jacksonville city, Illinois",17,1738115,18014.0,65432.0,2,0
+"Jerseyville city, Illinois",17,1738414,7445.0,73529.0,1,0
+"Johnsburg village, Illinois",17,1738479,6386.0,121023.0,0,0
+"Joliet city, Illinois",17,1738570,150445.0,92201.0,10,1
+"Justice village, Illinois",17,1738830,12324.0,57170.0,0,0
+"Kankakee city, Illinois",17,1738934,23996.0,47514.0,2,0
+"Kewanee city, Illinois",17,1739727,11913.0,50886.0,1,0
+"La Grange village, Illinois",17,1740767,15998.0,159929.0,1,0
+"La Grange Park village, Illinois",17,1740793,13447.0,120408.0,0,0
+"Lake Barrington village, Illinois",17,1740884,5442.0,141958.0,0,0
+"Lake Bluff village, Illinois",17,1740910,6041.0,204000.0,0,0
+"Lake Forest city, Illinois",17,1741105,19416.0,235081.0,0,0
+"Lake Holiday CDP, Illinois",17,1741157,5641.0,107875.0,0,0
+"Lake in the Hills village, Illinois",17,1741183,28800.0,117151.0,1,1
+"Lakemoor village, Illinois",17,1741326,6467.0,100414.0,1,0
+"Lake Villa village, Illinois",17,1741586,8683.0,118750.0,1,0
+"Lake Zurich village, Illinois",17,1741742,19832.0,135968.0,2,1
+"Lansing village, Illinois",17,1742028,28284.0,75569.0,1,1
+"LaSalle city, Illinois",17,1742184,9498.0,57732.0,0,0
+"Lemont village, Illinois",17,1742795,17820.0,123370.0,1,0
+"Libertyville village, Illinois",17,1743250,20525.0,165667.0,2,1
+"Lincoln city, Illinois",17,1743536,13281.0,57340.0,1,1
+"Lincolnshire village, Illinois",17,1743666,7980.0,185580.0,1,1
+"Lincolnwood village, Illinois",17,1743744,13112.0,109731.0,1,0
+"Lindenhurst village, Illinois",17,1743770,14417.0,131474.0,1,0
+"Lisle village, Illinois",17,1743939,23407.0,107479.0,1,0
+"Litchfield city, Illinois",17,1743965,6834.0,53958.0,2,0
+"Lockport city, Illinois",17,1744225,26409.0,111981.0,2,1
+"Lombard village, Illinois",17,1744407,43619.0,100362.0,3,1
+"Long Grove village, Illinois",17,1744524,8305.0,250001.0,0,0
+"Loves Park city, Illinois",17,1745031,23502.0,61868.0,1,0
+"Lynwood village, Illinois",17,1745421,9083.0,85237.0,0,0
+"Lyons village, Illinois",17,1745434,10339.0,70993.0,1,1
+"McHenry city, Illinois",17,1745694,28074.0,86315.0,4,1
+"Machesney Park village, Illinois",17,1745726,22630.0,75489.0,3,0
+"Macomb city, Illinois",17,1745889,14894.0,44411.0,2,0
+"Mahomet village, Illinois",17,1746136,10049.0,118586.0,1,1
+"Manhattan village, Illinois",17,1746357,11026.0,128522.0,1,0
+"Manteno village, Illinois",17,1746500,9030.0,97634.0,1,0
+"Marengo city, Illinois",17,1746786,7040.0,73523.0,1,0
+"Marion city, Illinois",17,1746916,16836.0,56912.0,3,1
+"Markham city, Illinois",17,1747007,11355.0,57302.0,1,0
+"Maryville village, Illinois",17,1747397,8316.0,100670.0,0,0
+"Mascoutah city, Illinois",17,1747423,8816.0,97375.0,1,0
+"Matteson village, Illinois",17,1747540,18645.0,95457.0,2,1
+"Mattoon city, Illinois",17,1747553,16586.0,51597.0,4,0
+"Maywood village, Illinois",17,1747774,23201.0,68815.0,2,0
+"Melrose Park village, Illinois",17,1748242,24549.0,66189.0,1,0
+"Mendota city, Illinois",17,1748333,6994.0,51632.0,3,0
+"Metropolis city, Illinois",17,1748645,5864.0,50399.0,1,0
+"Midlothian village, Illinois",17,1748892,13948.0,70000.0,1,0
+"Milan village, Illinois",17,1749009,5034.0,62597.0,1,0
+"Minooka village, Illinois",17,1749607,12891.0,115445.0,1,1
+"Mokena village, Illinois",17,1749854,20021.0,123889.0,0,0
+"Moline city, Illinois",17,1749867,42197.0,67701.0,5,1
+"Monee village, Illinois",17,1749945,5108.0,91969.0,1,1
+"Monmouth city, Illinois",17,1750010,8581.0,61138.0,1,0
+"Montgomery village, Illinois",17,1750218,21515.0,103734.0,1,0
+"Monticello city, Illinois",17,1750244,6304.0,99449.0,1,0
+"Morris city, Illinois",17,1750491,14898.0,76711.0,1,1
+"Morton village, Illinois",17,1750621,16595.0,94402.0,2,1
+"Morton Grove village, Illinois",17,1750647,24619.0,111116.0,1,1
+"Mount Carmel city, Illinois",17,1750868,6854.0,47009.0,1,0
+"Mount Prospect village, Illinois",17,1751089,55472.0,101720.0,3,1
+"Mount Vernon city, Illinois",17,1751180,14090.0,55357.0,3,1
+"Mount Zion village, Illinois",17,1751206,5660.0,103365.0,0,0
+"Mundelein village, Illinois",17,1751349,31915.0,108340.0,3,1
+"Murphysboro city, Illinois",17,1751453,6735.0,44154.0,1,0
+"Naperville city, Illinois",17,1751622,150692.0,155105.0,9,1
+"New Lenox village, Illinois",17,1752584,28006.0,140865.0,2,1
+"Niles village, Illinois",17,1753000,30064.0,75274.0,2,0
+"Normal town, Illinois",17,1753234,53569.0,64785.0,6,0
+"Norridge village, Illinois",17,1753377,15439.0,87807.0,1,0
+"North Aurora village, Illinois",17,1753442,18696.0,114305.0,1,1
+"Northbrook village, Illinois",17,1753481,34585.0,157782.0,1,1
+"North Chicago city, Illinois",17,1753559,30643.0,60172.0,3,0
+"Northfield village, Illinois",17,1753663,5487.0,161500.0,0,0
+"Northlake city, Illinois",17,1753871,12513.0,83892.0,1,0
+"North Riverside village, Illinois",17,1754144,7249.0,77170.0,0,0
+"Oak Brook village, Illinois",17,1754534,8056.0,175870.0,1,0
+"Oak Forest city, Illinois",17,1754638,26805.0,91990.0,1,1
+"Oak Lawn village, Illinois",17,1754820,56861.0,83911.0,4,1
+"Oak Park village, Illinois",17,1754885,53292.0,110820.0,1,0
+"O'Fallon city, Illinois",17,1755249,32262.0,105982.0,4,1
+"Olney city, Illinois",17,1755912,8577.0,59980.0,1,0
+"Orland Hills village, Illinois",17,1756627,6719.0,122039.0,0,0
+"Orland Park village, Illinois",17,1756640,57916.0,98910.0,4,1
+"Oswego village, Illinois",17,1756887,36375.0,123792.0,5,1
+"Ottawa city, Illinois",17,1756926,18447.0,71413.0,1,1
+"Palatine village, Illinois",17,1757225,66293.0,97819.0,3,1
+"Palos Heights city, Illinois",17,1757381,12152.0,108740.0,1,0
+"Palos Hills city, Illinois",17,1757394,18081.0,83533.0,1,0
+"Pana city, Illinois",17,1757472,5217.0,46168.0,1,0
+"Paris city, Illinois",17,1757628,8276.0,53927.0,1,0
+"Park City city, Illinois",17,1757654,7827.0,60171.0,1,0
+"Park Forest village, Illinois",17,1757732,21156.0,61072.0,0,0
+"Park Ridge city, Illinois",17,1757875,38667.0,142986.0,1,0
+"Pekin city, Illinois",17,1758447,31781.0,60790.0,3,1
+"Peoria city, Illinois",17,1759000,112169.0,59410.0,9,1
+"Peoria Heights village, Illinois",17,1759026,5825.0,60099.0,1,0
+"Peru city, Illinois",17,1759234,9775.0,74808.0,3,1
+"Pinckneyville city, Illinois",17,1759884,5018.0,69583.0,1,0
+"Pingree Grove village, Illinois",17,1759988,10914.0,114294.0,0,0
+"Plainfield village, Illinois",17,1760287,46708.0,144000.0,3,1
+"Plano city, Illinois",17,1760352,12203.0,86271.0,1,1
+"Pontiac city, Illinois",17,1761015,11294.0,61279.0,1,0
+"Pontoon Beach village, Illinois",17,1761067,6025.0,62861.0,1,0
+"Posen village, Illinois",17,1761314,5292.0,73051.0,0,0
+"Princeton city, Illinois",17,1761899,7975.0,61946.0,1,1
+"Prospect Heights city, Illinois",17,1762016,15618.0,85008.0,1,0
+"Quincy city, Illinois",17,1762367,39109.0,56480.0,3,1
+"Rantoul village, Illinois",17,1762783,12421.0,48691.0,1,1
+"Richton Park village, Illinois",17,1763706,12521.0,64554.0,1,0
+"Riverdale village, Illinois",17,1764278,10340.0,39833.0,0,0
+"River Forest village, Illinois",17,1764304,11992.0,146786.0,1,0
+"River Grove village, Illinois",17,1764343,10451.0,69858.0,1,0
+"Riverside village, Illinois",17,1764421,9039.0,153686.0,0,0
+"Robinson city, Illinois",17,1764707,7084.0,73993.0,1,0
+"Rochelle city, Illinois",17,1764746,9529.0,66307.0,2,1
+"Rock Falls city, Illinois",17,1764928,8587.0,49600.0,1,1
+"Rockford city, Illinois",17,1765000,147521.0,54752.0,15,1
+"Rock Island city, Illinois",17,1765078,36151.0,59041.0,2,0
+"Rockton village, Illinois",17,1765156,7974.0,119058.0,1,0
+"Rolling Meadows city, Illinois",17,1765338,24027.0,98514.0,2,0
+"Romeoville village, Illinois",17,1765442,41152.0,106325.0,4,1
+"Roscoe village, Illinois",17,1765611,10706.0,93036.0,1,1
+"Roselle village, Illinois",17,1765806,22752.0,111318.0,1,0
+"Round Lake village, Illinois",17,1766027,18628.0,111977.0,0,0
+"Round Lake Beach village, Illinois",17,1766040,27079.0,86059.0,1,0
+"Round Lake Park village, Illinois",17,1766066,7919.0,55813.0,0,0
+"St. Charles city, Illinois",17,1766703,32854.0,114300.0,2,1
+"Salem city, Illinois",17,1767236,7236.0,59728.0,1,0
+"Sandwich city, Illinois",17,1767548,7219.0,80768.0,1,0
+"Sauk Village village, Illinois",17,1767769,9678.0,69973.0,1,0
+"Savoy village, Illinois",17,1767860,8968.0,91966.0,1,0
+"Schaumburg village, Illinois",17,1768003,76868.0,97514.0,6,1
+"Schiller Park village, Illinois",17,1768081,11393.0,69696.0,1,0
+"Shiloh village, Illinois",17,1769524,14572.0,99573.0,2,0
+"Shorewood village, Illinois",17,1769758,18343.0,122105.0,1,0
+"Silvis city, Illinois",17,1769979,7955.0,62375.0,0,1
+"Skokie village, Illinois",17,1770122,66219.0,95337.0,3,1
+"South Barrington village, Illinois",17,1770564,5021.0,221575.0,0,0
+"South Beloit city, Illinois",17,1770590,7946.0,78616.0,1,0
+"South Elgin village, Illinois",17,1770720,24217.0,127203.0,2,1
+"South Holland village, Illinois",17,1770850,20911.0,85280.0,2,0
+"Springfield city, Illinois",17,1772000,113330.0,66064.0,15,1
+"Spring Grove village, Illinois",17,1772052,5917.0,134210.0,1,0
+"Spring Valley city, Illinois",17,1772156,5476.0,70598.0,1,0
+"Steger village, Illinois",17,1772520,9418.0,66575.0,0,0
+"Sterling city, Illinois",17,1772546,14717.0,57350.0,1,0
+"Stickney village, Illinois",17,1772676,6952.0,66942.0,0,0
+"Streamwood village, Illinois",17,1773157,39001.0,101218.0,1,0
+"Streator city, Illinois",17,1773170,12330.0,57609.0,1,0
+"Sugar Grove village, Illinois",17,1773391,9240.0,121207.0,1,1
+"Summit village, Illinois",17,1773638,10846.0,61863.0,0,0
+"Swansea village, Illinois",17,1774119,14710.0,91587.0,1,0
+"Sycamore city, Illinois",17,1774223,18559.0,84120.0,1,1
+"Taylorville city, Illinois",17,1774574,10646.0,57552.0,1,0
+"Tinley Park village, Illinois",17,1775484,54842.0,105189.0,3,1
+"Troy city, Illinois",17,1776199,11647.0,112434.0,1,0
+"University Park village, Illinois",17,1776935,7306.0,73844.0,0,0
+"Urbana city, Illinois",17,1777005,39341.0,45346.0,3,1
+"Vandalia city, Illinois",17,1777317,5796.0,45469.0,1,0
+"Vernon Hills village, Illinois",17,1777694,26876.0,121943.0,2,0
+"Villa Park village, Illinois",17,1777993,22345.0,95015.0,1,0
+"Volo village, Illinois",17,1778227,6706.0,160792.0,0,0
+"Warrenville city, Illinois",17,1778929,14718.0,100321.0,1,1
+"Washington city, Illinois",17,1779033,15919.0,95179.0,1,1
+"Waterloo city, Illinois",17,1779150,11129.0,98711.0,2,0
+"Wauconda village, Illinois",17,1779267,14027.0,111239.0,1,0
+"Waukegan city, Illinois",17,1779293,89076.0,71919.0,4,1
+"Westchester village, Illinois",17,1780047,16436.0,98954.0,1,0
+"West Chicago city, Illinois",17,1780060,25395.0,99927.0,2,0
+"West Dundee village, Illinois",17,1780125,7906.0,105368.0,1,0
+"Western Springs village, Illinois",17,1780242,13446.0,230255.0,0,0
+"West Frankfort city, Illinois",17,1780333,7118.0,47898.0,1,0
+"Westmont village, Illinois",17,1780645,23724.0,88090.0,1,0
+"Wheaton city, Illinois",17,1781048,53557.0,120008.0,2,1
+"Wheeling village, Illinois",17,1781087,38433.0,85205.0,2,0
+"Willowbrook village, Illinois",17,1781919,9131.0,99239.0,0,0
+"Willow Springs village, Illinois",17,1782049,5868.0,103583.0,0,0
+"Wilmette village, Illinois",17,1782075,27503.0,190662.0,1,0
+"Wilmington city, Illinois",17,1782101,5494.0,66154.0,1,0
+"Winfield village, Illinois",17,1782400,10095.0,135795.0,0,0
+"Winnetka village, Illinois",17,1782530,12484.0,250001.0,1,0
+"Winthrop Harbor village, Illinois",17,1782686,6559.0,95690.0,0,0
+"Wood Dale city, Illinois",17,1782985,13933.0,91382.0,0,0
+"Woodridge village, Illinois",17,1783245,33941.0,101000.0,3,0
+"Wood River city, Illinois",17,1783271,10279.0,62703.0,2,0
+"Woodstock city, Illinois",17,1783349,26147.0,82758.0,1,1
+"Worth village, Illinois",17,1783518,10700.0,56288.0,0,0
+"Yorkville city, Illinois",17,1784038,23617.0,108513.0,2,1
+"Zion city, Illinois",17,1784220,24600.0,63104.0,1,1
+"Alexandria city, Indiana",18,1800910,5155.0,64317.0,1,0
+"Anderson city, Indiana",18,1801468,55367.0,46909.0,5,1
+"Angola city, Indiana",18,1801666,9408.0,64540.0,2,1
+"Auburn city, Indiana",18,1802674,13565.0,68750.0,2,1
+"Avon town, Indiana",18,1802908,23437.0,98486.0,3,1
+"Bargersville town, Indiana",18,1803394,10752.0,114231.0,0,0
+"Batesville city, Indiana",18,1803664,7282.0,62292.0,1,0
+"Bedford city, Indiana",18,1804114,13837.0,49553.0,2,1
+"Beech Grove city, Indiana",18,1804204,14913.0,49973.0,0,0
+"Bloomington city, Indiana",18,1805860,80049.0,50465.0,8,1
+"Bluffton city, Indiana",18,1806220,10529.0,57539.0,1,0
+"Boonville city, Indiana",18,1806616,6702.0,63580.0,1,0
+"Brazil city, Indiana",18,1807174,7831.0,52055.0,2,0
+"Bright CDP, Indiana",18,1807624,5540.0,108974.0,1,0
+"Brownsburg town, Indiana",18,1808416,31215.0,102235.0,4,1
+"Carmel city, Indiana",18,1810342,101651.0,141505.0,3,1
+"Cedar Lake town, Indiana",18,1811062,15295.0,83381.0,1,1
+"Charlestown city, Indiana",18,1812124,8294.0,77288.0,1,0
+"Chesterton town, Indiana",18,1812412,14446.0,91060.0,1,1
+"Cicero town, Indiana",18,1812628,5509.0,66934.0,1,0
+"Clarksville town, Indiana",18,1812934,22016.0,60467.0,2,0
+"Columbia City city, Indiana",18,1814716,9897.0,68089.0,1,0
+"Columbus city, Indiana",18,1814734,51824.0,77456.0,6,1
+"Connersville city, Indiana",18,1814932,13109.0,48854.0,1,0
+"Crawfordsville city, Indiana",18,1815742,16491.0,55033.0,3,1
+"Crown Point city, Indiana",18,1816138,34393.0,101686.0,2,1
+"Cumberland town, Indiana",18,1816336,6267.0,87364.0,0,1
+"Danville town, Indiana",18,1816804,11714.0,97083.0,1,1
+"Decatur city, Indiana",18,1817074,9811.0,58646.0,1,0
+"Dunlap CDP, Indiana",18,1819072,6109.0,87039.0,0,0
+"Dyer town, Indiana",18,1819270,16400.0,107159.0,1,0
+"East Chicago city, Indiana",18,1819486,26022.0,42125.0,2,0
+"Elkhart city, Indiana",18,1820728,53733.0,51028.0,7,1
+"Ellettsville town, Indiana",18,1820800,6698.0,90213.0,0,0
+"Elwood city, Indiana",18,1821070,8356.0,53280.0,1,0
+"Evansville city, Indiana",18,1822000,116116.0,53387.0,12,1
+"Fishers city, Indiana",18,1823278,102337.0,130203.0,8,1
+"Fort Wayne city, Indiana",18,1825000,268589.0,61422.0,19,1
+"Frankfort city, Indiana",18,1825324,15917.0,57412.0,1,1
+"Franklin city, Indiana",18,1825450,26168.0,82380.0,4,1
+"Garrett city, Indiana",18,1826386,6642.0,64179.0,0,0
+"Gary city, Indiana",18,1827000,68113.0,38731.0,3,0
+"Gas City city, Indiana",18,1827054,6076.0,55982.0,2,0
+"Goshen city, Indiana",18,1828386,34420.0,59184.0,3,1
+"Granger CDP, Indiana",18,1828800,30321.0,123318.0,1,1
+"Greencastle city, Indiana",18,1829358,9864.0,55565.0,1,0
+"Greenfield city, Indiana",18,1829520,24940.0,76127.0,2,1
+"Greensburg city, Indiana",18,1829718,12229.0,62655.0,1,1
+"Greenwood city, Indiana",18,1829898,66029.0,83608.0,6,1
+"Griffith town, Indiana",18,1830042,16273.0,76636.0,0,0
+"Hammond city, Indiana",18,1831000,76768.0,55504.0,5,1
+"Hartford City city, Indiana",18,1832242,5794.0,41752.0,1,0
+"Hidden Valley CDP, Indiana",18,1833392,5706.0,121208.0,0,0
+"Highland town, Indiana",18,1833466,23680.0,78062.0,3,1
+"Highland CDP, Indiana",18,1833484,5114.0,98002.0,0,0
+"Hobart city, Indiana",18,1834114,29558.0,75160.0,2,0
+"Huntertown town, Indiana",18,1835266,11379.0,109432.0,0,0
+"Huntingburg city, Indiana",18,1835284,6396.0,54421.0,1,0
+"Huntington city, Indiana",18,1835302,17030.0,56520.0,1,0
+"Indianapolis city (balance), Indiana",18,1836003,885860.0,66219.0,65,1
+"Jasper city, Indiana",18,1837782,15991.0,68817.0,2,1
+"Jeffersonville city, Indiana",18,1838358,51043.0,70930.0,5,1
+"Kendallville city, Indiana",18,1839402,10556.0,58939.0,1,0
+"Kokomo city, Indiana",18,1840392,59122.0,55360.0,6,1
+"Lafayette city, Indiana",18,1840788,71159.0,53716.0,9,1
+"Lakes of the Four Seasons CDP, Indiana",18,1841530,7402.0,121750.0,0,0
+"Lake Station city, Indiana",18,1841535,13185.0,59591.0,0,0
+"La Porte city, Indiana",18,1842246,22449.0,59307.0,2,1
+"Lawrence city, Indiana",18,1842426,49517.0,74022.0,4,1
+"Lawrenceburg city, Indiana",18,1842462,5179.0,51250.0,2,0
+"Lebanon city, Indiana",18,1842624,17812.0,65154.0,2,1
+"Linton city, Indiana",18,1844190,5260.0,45440.0,1,0
+"Logansport city, Indiana",18,1844658,17790.0,47291.0,2,1
+"Lowell town, Indiana",18,1845144,11073.0,84024.0,1,0
+"McCordsville town, Indiana",18,1845648,10329.0,110692.0,0,1
+"Madison city, Indiana",18,1845990,12223.0,61183.0,1,1
+"Marion city, Indiana",18,1846908,27531.0,43343.0,3,1
+"Martinsville city, Indiana",18,1847448,11933.0,60177.0,1,1
+"Merrillville town, Indiana",18,1848528,36476.0,67587.0,4,1
+"Michigan City city, Indiana",18,1848798,31814.0,53089.0,4,0
+"Mishawaka city, Indiana",18,1849932,51021.0,54291.0,6,1
+"Monticello city, Indiana",18,1850760,5496.0,52798.0,1,0
+"Mooresville town, Indiana",18,1850976,9751.0,68983.0,3,0
+"Mount Vernon city, Indiana",18,1851732,6400.0,62263.0,1,0
+"Muncie city, Indiana",18,1851876,64751.0,44471.0,6,1
+"Munster town, Indiana",18,1851912,23733.0,110187.0,2,0
+"Nappanee city, Indiana",18,1852020,6815.0,68892.0,1,0
+"New Albany city, Indiana",18,1852326,37581.0,54710.0,4,0
+"New Castle city, Indiana",18,1852740,17367.0,51606.0,2,1
+"New Haven city, Indiana",18,1852992,15698.0,70970.0,1,1
+"New Whiteland town, Indiana",18,1853874,5704.0,89918.0,0,0
+"Noblesville city, Indiana",18,1854180,73362.0,104047.0,6,1
+"North Vernon city, Indiana",18,1855116,7078.0,51429.0,1,0
+"Notre Dame CDP, Indiana",18,1855386,6890.0,19886.0,0,0
+"Pendleton town, Indiana",18,1858662,5321.0,86806.0,1,1
+"Peru city, Indiana",18,1859328,10901.0,46159.0,2,0
+"Plainfield town, Indiana",18,1860246,36369.0,87272.0,4,1
+"Plymouth city, Indiana",18,1860822,10664.0,58623.0,1,1
+"Portage city, Indiana",18,1861092,38082.0,76276.0,4,1
+"Porter town, Indiana",18,1861164,5217.0,74542.0,0,0
+"Portland city, Indiana",18,1861236,6416.0,51513.0,1,0
+"Princeton city, Indiana",18,1862046,8372.0,57618.0,1,0
+"Rensselaer city, Indiana",18,1863792,5573.0,60331.0,2,0
+"Richmond city, Indiana",18,1864260,35581.0,45399.0,4,1
+"Rochester city, Indiana",18,1865214,6215.0,57008.0,1,0
+"Ross CDP, Indiana",18,1866085,6751.0,54563.0,0,0
+"Rushville city, Indiana",18,1866438,6036.0,53434.0,1,0
+"St. John town, Indiana",18,1866852,22567.0,131467.0,1,1
+"Salem city, Indiana",18,1867464,6489.0,56538.0,1,0
+"Schererville town, Indiana",18,1868220,29701.0,89466.0,3,1
+"Scottsburg city, Indiana",18,1868526,7362.0,38578.0,1,0
+"Sellersburg town, Indiana",18,1868670,10137.0,72179.0,1,0
+"Seymour city, Indiana",18,1868832,22371.0,64426.0,4,1
+"Shelbyville city, Indiana",18,1869318,20296.0,55602.0,3,1
+"South Bend city, Indiana",18,1871000,103085.0,55786.0,9,1
+"South Haven CDP, Indiana",18,1871288,7241.0,76003.0,1,0
+"Speedway town, Indiana",18,1871828,13968.0,60147.0,2,0
+"Tell City city, Indiana",18,1875248,7505.0,52949.0,1,0
+"Terre Haute city, Indiana",18,1875428,58427.0,43126.0,6,1
+"Tipton city, Indiana",18,1875986,5280.0,59828.0,1,0
+"Valparaiso city, Indiana",18,1878326,34733.0,69872.0,5,1
+"Vincennes city, Indiana",18,1879208,16586.0,53637.0,2,1
+"Wabash city, Indiana",18,1879370,10358.0,53410.0,1,1
+"Warsaw city, Indiana",18,1880306,16768.0,61035.0,3,1
+"Washington city, Indiana",18,1880504,12367.0,50331.0,1,0
+"Westfield city, Indiana",18,1882700,54677.0,122789.0,4,1
+"West Lafayette city, Indiana",18,1882862,45159.0,34891.0,4,1
+"Westville town, Indiana",18,1883420,5279.0,60794.0,0,0
+"Whiteland town, Indiana",18,1883816,5173.0,96944.0,1,0
+"Whitestown town, Indiana",18,1884014,12466.0,123643.0,2,1
+"Winchester city, Indiana",18,1884752,5284.0,52439.0,1,0
+"Winfield town, Indiana",18,1884878,7816.0,135870.0,1,0
+"Winona Lake town, Indiana",18,1884950,5080.0,82188.0,0,0
+"Yorktown town, Indiana",18,1886084,11699.0,81674.0,1,0
+"Zionsville town, Indiana",18,1886372,32095.0,172024.0,2,1
+"Adel city, Iowa",19,1900505,6430.0,95250.0,0,0
+"Algona city, Iowa",19,1901135,5377.0,56040.0,1,0
+"Altoona city, Iowa",19,1901630,21495.0,86114.0,2,1
+"Ames city, Iowa",19,1901855,67669.0,60991.0,4,1
+"Anamosa city, Iowa",19,1901990,5629.0,60650.0,1,0
+"Ankeny city, Iowa",19,1902305,72615.0,108198.0,4,1
+"Asbury city, Iowa",19,1903160,5989.0,124957.0,0,0
+"Atlantic city, Iowa",19,1903520,6763.0,61141.0,1,0
+"Bettendorf city, Iowa",19,1906355,39647.0,100495.0,3,1
+"Bondurant city, Iowa",19,1907390,8560.0,135674.0,0,0
+"Boone city, Iowa",19,1907480,12424.0,69222.0,1,0
+"Burlington city, Iowa",19,1909550,23728.0,59000.0,2,1
+"Carroll city, Iowa",19,1911080,10208.0,69706.0,1,1
+"Cedar Falls city, Iowa",19,1911755,40888.0,76987.0,4,1
+"Cedar Rapids city, Iowa",19,1912000,137264.0,70424.0,10,1
+"Centerville city, Iowa",19,1912315,5372.0,46563.0,1,0
+"Charles City city, Iowa",19,1912765,7232.0,59180.0,1,0
+"Cherokee city, Iowa",19,1913080,5154.0,61750.0,1,0
+"Clarinda city, Iowa",19,1913575,5353.0,46348.0,1,0
+"Clear Lake city, Iowa",19,1914025,7607.0,79415.0,1,1
+"Clinton city, Iowa",19,1914430,24322.0,60230.0,2,1
+"Clive city, Iowa",19,1914520,19012.0,132121.0,1,0
+"Coralville city, Iowa",19,1916230,23234.0,69144.0,4,1
+"Council Bluffs city, Iowa",19,1916860,62586.0,64578.0,4,1
+"Creston city, Iowa",19,1917265,7435.0,52633.0,1,0
+"Davenport city, Iowa",19,1919000,100913.0,66200.0,8,1
+"Decorah city, Iowa",19,1919405,7535.0,64366.0,1,1
+"Denison city, Iowa",19,1919945,8260.0,65684.0,1,0
+"Des Moines city, Iowa",19,1921000,212421.0,65932.0,12,1
+"DeWitt city, Iowa",19,1921180,5546.0,92587.0,1,0
+"Dubuque city, Iowa",19,1922395,59174.0,65845.0,5,1
+"Eldridge city, Iowa",19,1924600,6818.0,106316.0,1,0
+"Estherville city, Iowa",19,1925860,5839.0,54124.0,1,0
+"Fairfield city, Iowa",19,1926445,9456.0,51311.0,1,0
+"Fort Dodge city, Iowa",19,1928515,24827.0,60649.0,2,1
+"Fort Madison city, Iowa",19,1928605,10133.0,50705.0,1,0
+"Glenwood city, Iowa",19,1931350,5144.0,71790.0,1,0
+"Grimes city, Iowa",19,1933060,16366.0,120037.0,0,1
+"Grinnell city, Iowa",19,1933105,9505.0,65320.0,1,0
+"Hiawatha city, Iowa",19,1935940,7206.0,66270.0,0,1
+"Independence city, Iowa",19,1938100,6164.0,73806.0,1,0
+"Indianola city, Iowa",19,1938280,16044.0,75453.0,1,0
+"Iowa City city, Iowa",19,1938595,75752.0,58546.0,3,0
+"Iowa Falls city, Iowa",19,1938640,5038.0,50417.0,1,0
+"Johnston city, Iowa",19,1939765,24384.0,106551.0,1,0
+"Keokuk city, Iowa",19,1940845,9662.0,52711.0,1,0
+"Knoxville city, Iowa",19,1942015,7473.0,61599.0,1,0
+"Le Mars city, Iowa",19,1944400,10640.0,74701.0,1,0
+"Manchester city, Iowa",19,1948810,5191.0,61191.0,0,0
+"Maquoketa city, Iowa",19,1949215,6075.0,60240.0,1,0
+"Marion city, Iowa",19,1949485,41896.0,86743.0,2,1
+"Marshalltown city, Iowa",19,1949755,27626.0,69068.0,1,1
+"Mason City city, Iowa",19,1950160,27050.0,64804.0,2,1
+"Mount Pleasant city, Iowa",19,1954705,8951.0,61042.0,1,0
+"Muscatine city, Iowa",19,1955110,23489.0,58117.0,1,1
+"Nevada city, Iowa",19,1955695,6983.0,75094.0,1,0
+"Newton city, Iowa",19,1956505,15700.0,57771.0,2,1
+"North Liberty city, Iowa",19,1957360,21125.0,102102.0,1,0
+"Norwalk city, Iowa",19,1957675,14183.0,102722.0,1,1
+"Oelwein city, Iowa",19,1958620,5834.0,46653.0,1,0
+"Orange City city, Iowa",19,1959475,6426.0,82122.0,0,0
+"Osceola city, Iowa",19,1959835,5523.0,68284.0,1,0
+"Oskaloosa city, Iowa",19,1959925,11504.0,64004.0,1,0
+"Ottumwa city, Iowa",19,1960465,25430.0,61103.0,2,1
+"Pella city, Iowa",19,1962040,10720.0,84111.0,1,1
+"Perry city, Iowa",19,1962355,7985.0,68910.0,1,0
+"Pleasant Hill city, Iowa",19,1963525,11136.0,90508.0,1,0
+"Polk City city, Iowa",19,1964020,6037.0,164389.0,0,0
+"Red Oak city, Iowa",19,1966135,5510.0,50109.0,1,0
+"Sergeant Bluff city, Iowa",19,1971625,5171.0,123481.0,0,0
+"Sheldon city, Iowa",19,1972390,5474.0,62159.0,1,0
+"Sioux Center city, Iowa",19,1973290,8454.0,92983.0,1,1
+"Sioux City city, Iowa",19,1973335,86101.0,68906.0,9,1
+"Spencer city, Iowa",19,1974280,11400.0,59667.0,1,0
+"Spirit Lake city, Iowa",19,1974415,5518.0,65720.0,0,0
+"Storm Lake city, Iowa",19,1975630,11428.0,62765.0,1,0
+"Tiffin city, Iowa",19,1978060,5737.0,100952.0,0,0
+"Urbandale city, Iowa",19,1979950,46595.0,112795.0,1,1
+"Washington city, Iowa",19,1982335,7290.0,55373.0,1,0
+"Waterloo city, Iowa",19,1982425,67008.0,57480.0,6,1
+"Waukee city, Iowa",19,1982695,29236.0,101029.0,2,1
+"Waverly city, Iowa",19,1982875,10494.0,80284.0,1,0
+"Webster City city, Iowa",19,1983145,7769.0,63430.0,1,0
+"West Des Moines city, Iowa",19,1983910,71083.0,86594.0,5,1
+"Windsor Heights city, Iowa",19,1986250,5143.0,91707.0,0,0
+"Winterset city, Iowa",19,1986520,5416.0,67708.0,1,0
+"Alexandria city, Kentucky",21,2100802,10562.0,102239.0,1,0
+"Ashland city, Kentucky",21,2102368,21295.0,52715.0,2,0
+"Bardstown city, Kentucky",21,2103628,13804.0,51381.0,2,0
+"Bellevue city, Kentucky",21,2105446,5636.0,71166.0,1,0
+"Berea city, Kentucky",21,2105842,15786.0,59495.0,2,0
+"Bowling Green city, Kentucky",21,2108902,75388.0,48873.0,7,1
+"Burlington CDP, Kentucky",21,2111170,18008.0,109308.0,0,0
+"Campbellsville city, Kentucky",21,2112160,11622.0,49644.0,1,0
+"Central City city, Kentucky",21,2113978,5707.0,50885.0,1,0
+"Cold Spring city, Kentucky",21,2116372,6341.0,75000.0,1,0
+"Corbin city, Kentucky",21,2117362,8246.0,51065.0,2,0
+"Covington city, Kentucky",21,2117848,41110.0,61166.0,2,0
+"Crestwood city, Kentucky",21,2118496,6356.0,108046.0,1,0
+"Cynthiana city, Kentucky",21,2119432,6458.0,54647.0,1,0
+"Danville city, Kentucky",21,2119882,17327.0,52646.0,2,0
+"Dayton city, Kentucky",21,2120350,5743.0,65992.0,0,0
+"Douglass Hills city, Kentucky",21,2122204,5474.0,78482.0,0,0
+"Edgewood city, Kentucky",21,2123932,8447.0,119028.0,1,0
+"Elizabethtown city, Kentucky",21,2124274,32576.0,60760.0,7,1
+"Elsmere city, Kentucky",21,2124778,9205.0,60503.0,0,0
+"Erlanger city, Kentucky",21,2125300,19875.0,75840.0,1,0
+"Flatwoods city, Kentucky",21,2127802,7269.0,59972.0,1,0
+"Florence city, Kentucky",21,2127982,32803.0,71003.0,5,1
+"Fort Campbell North CDP, Kentucky",21,2128486,11356.0,58933.0,0,0
+"Fort Knox CDP, Kentucky",21,2128540,8836.0,82663.0,0,0
+"Fort Mitchell city, Kentucky",21,2128558,8713.0,86310.0,0,0
+"Fort Thomas city, Kentucky",21,2128594,17169.0,104350.0,0,0
+"Fort Wright city, Kentucky",21,2128612,5887.0,105024.0,0,0
+"Francisville CDP, Kentucky",21,2128882,10565.0,159371.0,0,0
+"Frankfort city, Kentucky",21,2128900,28503.0,53073.0,3,0
+"Franklin city, Kentucky",21,2128918,10360.0,59052.0,2,0
+"Georgetown city, Kentucky",21,2130700,39117.0,80088.0,4,1
+"Glasgow city, Kentucky",21,2131114,15197.0,43074.0,2,0
+"Harrodsburg city, Kentucky",21,2134966,9313.0,48381.0,1,0
+"Hazard city, Kentucky",21,2135362,5008.0,51016.0,2,0
+"Hebron CDP, Kentucky",21,2135542,6407.0,106719.0,1,0
+"Henderson city, Kentucky",21,2135866,27852.0,48186.0,2,0
+"Highland Heights city, Kentucky",21,2136604,6444.0,53275.0,1,0
+"Hillview city, Kentucky",21,2136982,8797.0,68111.0,2,0
+"Hopkinsville city, Kentucky",21,2137918,30906.0,49139.0,3,0
+"Independence city, Kentucky",21,2139142,29392.0,102361.0,1,0
+"Jeffersontown city, Kentucky",21,2140222,29199.0,81506.0,4,0
+"La Grange city, Kentucky",21,2143480,10311.0,88464.0,2,0
+"Lawrenceburg city, Kentucky",21,2144146,11943.0,66486.0,1,0
+"Lebanon city, Kentucky",21,2144344,6430.0,45479.0,1,0
+"Leitchfield city, Kentucky",21,2144686,6819.0,44347.0,1,0
+"Lexington-Fayette urban county, Kentucky",21,2146027,323725.0,69479.0,23,1
+"London city, Kentucky",21,2147476,7561.0,47591.0,3,0
+"Louisville/Jefferson County metro government (balance), Kentucky",21,2148006,631818.0,66849.0,23,1
+"Lyndon city, Kentucky",21,2148558,11030.0,65679.0,1,0
+"Madisonville city, Kentucky",21,2149368,19515.0,53860.0,2,0
+"Mayfield city, Kentucky",21,2150898,9868.0,40965.0,1,0
+"Maysville city, Kentucky",21,2151024,8737.0,39013.0,1,0
+"Middlesborough city, Kentucky",21,2151924,9123.0,31106.0,2,0
+"Middletown city, Kentucky",21,2151978,9763.0,82537.0,2,0
+"Monticello city, Kentucky",21,2153130,5753.0,44952.0,1,0
+"Morehead city, Kentucky",21,2153418,6870.0,36741.0,2,0
+"Mount Sterling city, Kentucky",21,2154084,7551.0,55827.0,1,0
+"Mount Washington city, Kentucky",21,2154228,18480.0,96239.0,1,0
+"Murray city, Kentucky",21,2154642,18080.0,44091.0,1,1
+"Newport city, Kentucky",21,2155884,13967.0,60853.0,2,0
+"Nicholasville city, Kentucky",21,2156136,32197.0,68503.0,4,1
+"Oakbrook CDP, Kentucky",21,2157030,10211.0,94652.0,0,0
+"Oak Grove city, Kentucky",21,2157090,7962.0,49354.0,3,0
+"Owensboro city, Kentucky",21,2158620,60302.0,56357.0,5,1
+"Paducah city, Kentucky",21,2158836,26845.0,49915.0,7,0
+"Paris city, Kentucky",21,2159196,10160.0,55839.0,1,0
+"Pikeville city, Kentucky",21,2160852,7490.0,39955.0,2,0
+"Princeton city, Kentucky",21,2163138,6241.0,47411.0,1,0
+"Radcliff city, Kentucky",21,2163912,22864.0,58559.0,3,0
+"Reidland CDP, Kentucky",21,2164632,5277.0,99423.0,0,0
+"Richmond city, Kentucky",21,2165226,37111.0,50870.0,5,1
+"Russellville city, Kentucky",21,2167512,7316.0,45484.0,1,0
+"St. Matthews city, Kentucky",21,2167944,17577.0,82412.0,4,0
+"Shelbyville city, Kentucky",21,2170050,17668.0,75610.0,1,0
+"Shepherdsville city, Kentucky",21,2170086,14533.0,71476.0,2,0
+"Shively city, Kentucky",21,2170284,15638.0,50221.0,2,0
+"Somerset city, Kentucky",21,2171688,12216.0,34704.0,2,1
+"Taylor Mill city, Kentucky",21,2175738,6937.0,88546.0,1,0
+"Union city, Kentucky",21,2178384,7642.0,136712.0,0,0
+"Versailles city, Kentucky",21,2179482,10492.0,62368.0,1,0
+"Villa Hills city, Kentucky",21,2179698,7480.0,107859.0,0,0
+"Vine Grove city, Kentucky",21,2179734,6830.0,72560.0,0,0
+"Walton city, Kentucky",21,2180490,5730.0,77917.0,1,0
+"Williamsburg city, Kentucky",21,2183334,5270.0,38147.0,1,0
+"Wilmore city, Kentucky",21,2183550,6057.0,77665.0,0,0
+"Winchester city, Kentucky",21,2183676,19213.0,54378.0,1,0
+"Adrian city, Michigan",26,2600440,20395.0,50209.0,2,1
+"Albion city, Michigan",26,2600980,7560.0,39885.0,1,0
+"Allegan city, Michigan",26,2601260,5172.0,52925.0,1,0
+"Allendale CDP, Michigan",26,2601340,26679.0,70150.0,1,1
+"Allen Park city, Michigan",26,2601380,27925.0,81655.0,3,1
+"Alma city, Michigan",26,2601540,9396.0,53307.0,1,0
+"Alpena city, Michigan",26,2601740,10154.0,47545.0,1,0
+"Ann Arbor city, Michigan",26,2603000,122036.0,82212.0,5,0
+"Auburn Hills city, Michigan",26,2604105,25105.0,84375.0,5,0
+"Battle Creek city, Michigan",26,2605920,52374.0,55693.0,4,1
+"Bay City city, Michigan",26,2606020,32320.0,49420.0,4,0
+"Beecher CDP, Michigan",26,2606820,8412.0,37515.0,0,0
+"Belding city, Michigan",26,2606900,5960.0,60373.0,1,0
+"Benton Harbor city, Michigan",26,2607520,8953.0,31117.0,0,0
+"Berkley city, Michigan",26,2607660,15149.0,116239.0,0,0
+"Beverly Hills village, Michigan",26,2608160,10524.0,177412.0,0,0
+"Big Rapids city, Michigan",26,2608300,8477.0,43858.0,1,0
+"Birmingham city, Michigan",26,2608640,21763.0,153510.0,0,0
+"Bridgeport CDP, Michigan",26,2610440,6884.0,51071.0,1,0
+"Brighton city, Michigan",26,2610620,7688.0,80682.0,1,0
+"Buena Vista CDP, Michigan",26,2611555,5798.0,41999.0,2,0
+"Burton city, Michigan",26,2612060,29500.0,60052.0,3,0
+"Byron Center CDP, Michigan",26,2612280,7403.0,122553.0,1,0
+"Cadillac city, Michigan",26,2612320,10445.0,51773.0,1,0
+"Center Line city, Michigan",26,2614320,8463.0,54703.0,0,0
+"Charlotte city, Michigan",26,2614820,9277.0,62681.0,1,1
+"Chelsea city, Michigan",26,2615020,5426.0,72098.0,1,1
+"Clawson city, Michigan",26,2616160,11374.0,88636.0,0,1
+"Coldwater city, Michigan",26,2617020,13671.0,50781.0,1,1
+"Comstock Northwest CDP, Michigan",26,2617690,5391.0,73475.0,1,1
+"Comstock Park CDP, Michigan",26,2617700,10577.0,59984.0,3,1
+"Cutlerville CDP, Michigan",26,2619500,18780.0,67327.0,1,0
+"Davison city, Michigan",26,2619880,5076.0,48814.0,0,0
+"Dearborn city, Michigan",26,2621000,107423.0,65324.0,4,0
+"Dearborn Heights city, Michigan",26,2621020,61771.0,60391.0,4,0
+"Detroit city, Michigan",26,2622000,638530.0,39938.0,27,1
+"Dowagiac city, Michigan",26,2622880,5732.0,48166.0,1,0
+"Dundee village, Michigan",26,2623380,5744.0,78837.0,1,1
+"East Grand Rapids city, Michigan",26,2623980,11445.0,166610.0,0,0
+"East Lansing city, Michigan",26,2624120,45758.0,45687.0,2,0
+"Eastpointe city, Michigan",26,2624290,33982.0,62325.0,2,0
+"Eastwood CDP, Michigan",26,2624500,6669.0,53977.0,0,0
+"Eaton Rapids city, Michigan",26,2624540,5183.0,63875.0,0,0
+"Ecorse city, Michigan",26,2624740,9064.0,40241.0,0,0
+"Escanaba city, Michigan",26,2626360,12354.0,45369.0,2,1
+"Fair Plain CDP, Michigan",26,2627160,7330.0,52817.0,0,0
+"Farmington city, Michigan",26,2627380,11504.0,97750.0,0,0
+"Farmington Hills city, Michigan",26,2627440,83515.0,104836.0,5,0
+"Fenton city, Michigan",26,2627760,11906.0,80000.0,1,1
+"Ferndale city, Michigan",26,2627880,19190.0,94640.0,1,0
+"Flat Rock city, Michigan",26,2628360,10340.0,81585.0,1,0
+"Flint city, Michigan",26,2629000,80175.0,37646.0,5,0
+"Flushing city, Michigan",26,2629200,8284.0,80025.0,0,0
+"Forest Hills CDP, Michigan",26,2629580,28695.0,158005.0,1,0
+"Frankenmuth city, Michigan",26,2630200,5157.0,85433.0,1,0
+"Fraser city, Michigan",26,2630420,14583.0,64354.0,0,0
+"Freeland CDP, Michigan",26,2630540,7557.0,110547.0,1,0
+"Garden City city, Michigan",26,2631420,26739.0,67294.0,1,0
+"Gladstone city, Michigan",26,2632300,5253.0,54970.0,1,0
+"Grand Blanc city, Michigan",26,2633280,7987.0,68052.0,1,0
+"Grand Haven city, Michigan",26,2633340,10996.0,60669.0,1,1
+"Grand Ledge city, Michigan",26,2633420,7804.0,68980.0,1,0
+"Grand Rapids city, Michigan",26,2634000,198535.0,69108.0,8,1
+"Grandville city, Michigan",26,2634160,16356.0,78442.0,3,0
+"Greenville city, Michigan",26,2635100,8995.0,63285.0,2,1
+"Grosse Pointe city, Michigan",26,2635480,5541.0,158853.0,0,0
+"Grosse Pointe Farms city, Michigan",26,2635520,9904.0,161208.0,0,0
+"Grosse Pointe Park city, Michigan",26,2635540,11319.0,124111.0,0,0
+"Grosse Pointe Woods city, Michigan",26,2635580,16094.0,126395.0,0,0
+"Hamtramck city, Michigan",26,2636280,27743.0,39293.0,0,0
+"Harper Woods city, Michigan",26,2636700,15116.0,65022.0,1,0
+"Haslett CDP, Michigan",26,2637100,18559.0,74031.0,0,0
+"Hastings city, Michigan",26,2637120,7520.0,58286.0,1,0
+"Hazel Park city, Michigan",26,2637420,14963.0,67073.0,1,0
+"Highland Park city, Michigan",26,2638180,8628.0,29309.0,0,0
+"Hillsdale city, Michigan",26,2638460,8002.0,51038.0,1,0
+"Holland city, Michigan",26,2638640,34423.0,75865.0,2,0
+"Holly village, Michigan",26,2638700,5964.0,64305.0,1,0
+"Holt CDP, Michigan",26,2638780,25316.0,86472.0,1,0
+"Houghton city, Michigan",26,2639360,8474.0,43456.0,1,1
+"Houghton Lake CDP, Michigan",26,2639400,5769.0,50305.0,1,0
+"Howell city, Michigan",26,2639540,10021.0,60449.0,1,0
+"Hudsonville city, Michigan",26,2639800,7769.0,91280.0,1,0
+"Huntington Woods city, Michigan",26,2640000,6328.0,190150.0,0,0
+"Inkster city, Michigan",26,2640680,25428.0,39252.0,0,0
+"Ionia city, Michigan",26,2640860,12753.0,63978.0,0,0
+"Iron Mountain city, Michigan",26,2640960,7518.0,59405.0,1,1
+"Ishpeming city, Michigan",26,2641220,6181.0,52754.0,1,0
+"Jackson city, Michigan",26,2641420,31058.0,44558.0,2,0
+"Jenison CDP, Michigan",26,2641680,17582.0,89593.0,1,1
+"Kalamazoo city, Michigan",26,2642160,73076.0,52272.0,3,0
+"Kentwood city, Michigan",26,2642820,54296.0,74373.0,2,0
+"Kingsford city, Michigan",26,2643300,5124.0,61635.0,0,0
+"Lake Fenton CDP, Michigan",26,2644520,6417.0,116352.0,0,0
+"Lambertville CDP, Michigan",26,2645420,9955.0,102521.0,1,0
+"Lansing city, Michigan",26,2646000,113023.0,54382.0,7,1
+"Lapeer city, Michigan",26,2646040,9082.0,52716.0,2,1
+"Lincoln Park city, Michigan",26,2647800,39257.0,58616.0,3,0
+"Livonia city, Michigan",26,2649000,93851.0,98460.0,6,1
+"Ludington city, Michigan",26,2649640,7676.0,46411.0,0,0
+"Madison Heights city, Michigan",26,2650560,28419.0,69503.0,3,1
+"Manistee city, Michigan",26,2650720,6275.0,60541.0,0,0
+"Marquette city, Michigan",26,2651900,21325.0,55613.0,1,0
+"Marshall city, Michigan",26,2651940,6804.0,76050.0,1,0
+"Marysville city, Michigan",26,2652080,9925.0,66901.0,1,0
+"Mason city, Michigan",26,2652180,8249.0,79117.0,2,0
+"Melvindale city, Michigan",26,2652940,12554.0,42185.0,1,0
+"Menominee city, Michigan",26,2653020,8326.0,49432.0,1,0
+"Midland city, Michigan",26,2653780,42724.0,73325.0,3,1
+"Milan city, Michigan",26,2653920,5987.0,96949.0,1,0
+"Milford village, Michigan",26,2653960,6487.0,105713.0,1,0
+"Monroe city, Michigan",26,2655020,20320.0,59813.0,1,0
+"Mount Clemens city, Michigan",26,2655820,15511.0,52310.0,2,0
+"Mount Pleasant city, Michigan",26,2656020,21236.0,44706.0,2,1
+"Muskegon city, Michigan",26,2656320,37226.0,44735.0,0,0
+"Muskegon Heights city, Michigan",26,2656360,9841.0,35239.0,0,0
+"New Baltimore city, Michigan",26,2657100,12072.0,106033.0,1,0
+"New Haven village, Michigan",26,2657380,6475.0,66125.0,1,0
+"Niles city, Michigan",26,2657760,11803.0,51376.0,1,0
+"Northview CDP, Michigan",26,2658945,15268.0,85403.0,3,0
+"Northville city, Michigan",26,2658980,6069.0,145530.0,0,0
+"Norton Shores city, Michigan",26,2659140,25041.0,76579.0,2,0
+"Novi city, Michigan",26,2659440,66717.0,110723.0,2,0
+"Oak Park city, Michigan",26,2659920,29318.0,71510.0,2,0
+"Okemos CDP, Michigan",26,2660340,26396.0,102612.0,2,1
+"Owosso city, Michigan",26,2661940,14632.0,54229.0,1,0
+"Petoskey city, Michigan",26,2663820,5856.0,74196.0,1,0
+"Plymouth city, Michigan",26,2665060,9214.0,112145.0,1,0
+"Pontiac city, Michigan",26,2665440,62104.0,44329.0,2,0
+"Portage city, Michigan",26,2665560,49259.0,83212.0,6,1
+"Port Huron city, Michigan",26,2665820,28620.0,50366.0,1,0
+"Richmond city, Michigan",26,2668380,5855.0,64719.0,1,0
+"River Rouge city, Michigan",26,2668760,7008.0,41053.0,1,0
+"Riverview city, Michigan",26,2668880,12186.0,73468.0,0,0
+"Rochester city, Michigan",26,2669020,12934.0,111750.0,0,0
+"Rochester Hills city, Michigan",26,2669035,77089.0,120694.0,6,1
+"Rockford city, Michigan",26,2669080,6218.0,107121.0,1,0
+"Romulus city, Michigan",26,2669420,24831.0,69151.0,5,0
+"Roseville city, Michigan",26,2669800,47123.0,62182.0,4,1
+"Royal Oak city, Michigan",26,2670040,57950.0,101109.0,4,0
+"Saginaw city, Michigan",26,2670520,43536.0,38579.0,2,0
+"St. Clair city, Michigan",26,2670680,5585.0,69688.0,1,0
+"St. Clair Shores city, Michigan",26,2670760,58140.0,73500.0,2,0
+"St. Johns city, Michigan",26,2670940,7715.0,68728.0,1,0
+"St. Joseph city, Michigan",26,2670960,7986.0,84057.0,1,0
+"St. Louis city, Michigan",26,2671000,7367.0,51167.0,1,0
+"Saline city, Michigan",26,2671140,9006.0,88346.0,1,0
+"Sault Ste. Marie city, Michigan",26,2671740,13335.0,55328.0,1,1
+"Shields CDP, Michigan",26,2673560,7402.0,82125.0,1,1
+"Southfield city, Michigan",26,2674900,76236.0,68166.0,5,1
+"Southgate city, Michigan",26,2674960,29366.0,66118.0,3,0
+"South Lyon city, Michigan",26,2675100,11950.0,92467.0,1,0
+"South Monroe CDP, Michigan",26,2675140,6960.0,61982.0,0,0
+"Springfield city, Michigan",26,2675700,5269.0,44808.0,0,0
+"Sterling Heights city, Michigan",26,2676460,133573.0,79909.0,6,1
+"Sturgis city, Michigan",26,2676960,11054.0,62710.0,1,1
+"Swartz Creek city, Michigan",26,2677700,5853.0,71571.0,1,0
+"Taylor city, Michigan",26,2679000,62081.0,61081.0,4,1
+"Tecumseh city, Michigan",26,2679120,8646.0,62835.0,1,0
+"Temperance CDP, Michigan",26,2679240,8914.0,81503.0,0,0
+"Three Rivers city, Michigan",26,2679760,7943.0,49503.0,1,1
+"Traverse City city, Michigan",26,2680340,15593.0,74087.0,1,0
+"Trenton city, Michigan",26,2680420,18125.0,82212.0,1,0
+"Troy city, Michigan",26,2680700,87898.0,120045.0,7,0
+"Utica city, Michigan",26,2681540,5180.0,58718.0,1,0
+"Walker city, Michigan",26,2682960,25386.0,76360.0,5,1
+"Walled Lake city, Michigan",26,2683060,7299.0,72055.0,1,0
+"Warren city, Michigan",26,2684000,137928.0,64016.0,10,0
+"Waverly CDP, Michigan",26,2684800,23575.0,75700.0,3,0
+"Wayne city, Michigan",26,2684940,17310.0,59038.0,1,0
+"Westland city, Michigan",26,2686000,83633.0,62076.0,5,1
+"Westwood CDP, Michigan",26,2686380,8867.0,58205.0,0,0
+"Whitmore Lake CDP, Michigan",26,2687060,7878.0,86779.0,0,0
+"Wixom city, Michigan",26,2688140,17295.0,65485.0,1,1
+"Woodhaven city, Michigan",26,2688380,12690.0,78648.0,3,0
+"Wyandotte city, Michigan",26,2688900,24489.0,71987.0,1,0
+"Wyoming city, Michigan",26,2688940,77353.0,73677.0,7,1
+"Ypsilanti city, Michigan",26,2689140,19857.0,46588.0,1,0
+"Zeeland city, Michigan",26,2689260,5665.0,52628.0,0,0
+"Albert Lea city, Minnesota",27,2700694,18330.0,64603.0,3,0
+"Albertville city, Minnesota",27,2700730,8207.0,132734.0,1,1
+"Alexandria city, Minnesota",27,2700928,14735.0,61374.0,2,1
+"Andover city, Minnesota",27,2701486,33035.0,137593.0,2,0
+"Anoka city, Minnesota",27,2701720,17970.0,75948.0,1,1
+"Apple Valley city, Minnesota",27,2701900,55679.0,97673.0,1,1
+"Arden Hills city, Minnesota",27,2702026,9658.0,134118.0,1,0
+"Austin city, Minnesota",27,2702908,26358.0,68057.0,2,1
+"Baxter city, Minnesota",27,2704042,8966.0,70688.0,0,1
+"Becker city, Minnesota",27,2704618,5034.0,86094.0,1,0
+"Belle Plaine city, Minnesota",27,2704834,7423.0,99315.0,0,0
+"Bemidji city, Minnesota",27,2705068,15569.0,55405.0,2,1
+"Big Lake city, Minnesota",27,2705752,12367.0,120549.0,1,0
+"Blaine city, Minnesota",27,2706382,72488.0,106801.0,3,1
+"Bloomington city, Minnesota",27,2706616,88665.0,93211.0,6,1
+"Brainerd city, Minnesota",27,2707300,14468.0,56111.0,2,0
+"Brooklyn Center city, Minnesota",27,2707948,32479.0,72535.0,1,1
+"Brooklyn Park city, Minnesota",27,2707966,83876.0,89891.0,5,0
+"Buffalo city, Minnesota",27,2708452,16499.0,88820.0,1,1
+"Burnsville city, Minnesota",27,2708794,64463.0,87024.0,3,0
+"Byron city, Minnesota",27,2709154,6646.0,124010.0,1,0
+"Cambridge city, Minnesota",27,2709370,10307.0,69154.0,1,1
+"Carver city, Minnesota",27,2710144,6239.0,147697.0,0,0
+"Champlin city, Minnesota",27,2710846,23294.0,116102.0,1,1
+"Chanhassen city, Minnesota",27,2710918,26006.0,143651.0,2,1
+"Chaska city, Minnesota",27,2710972,28706.0,110956.0,2,1
+"Chisago City city, Minnesota",27,2711350,5899.0,102197.0,1,0
+"Cloquet city, Minnesota",27,2712160,12537.0,61367.0,1,0
+"Columbia Heights city, Minnesota",27,2712700,22155.0,73691.0,1,0
+"Coon Rapids city, Minnesota",27,2713114,63468.0,88251.0,4,1
+"Corcoran city, Minnesota",27,2713168,7302.0,133423.0,0,0
+"Cottage Grove city, Minnesota",27,2713456,40992.0,120791.0,1,1
+"Credit River city, Minnesota",27,2713708,5551.0,143125.0,0,0
+"Crookston city, Minnesota",27,2713870,7344.0,57315.0,1,0
+"Crystal city, Minnesota",27,2714158,22476.0,92513.0,1,0
+"Dayton city, Minnesota",27,2715022,9095.0,148947.0,0,0
+"Delano city, Minnesota",27,2715454,6942.0,109946.0,1,1
+"Detroit Lakes city, Minnesota",27,2715832,10025.0,62958.0,1,0
+"Duluth city, Minnesota",27,2717000,87093.0,68807.0,3,1
+"Eagan city, Minnesota",27,2717288,68000.0,108690.0,4,1
+"East Bethel city, Minnesota",27,2717486,12115.0,110000.0,0,0
+"East Grand Forks city, Minnesota",27,2717612,9028.0,77549.0,1,0
+"Eden Prairie city, Minnesota",27,2718116,63051.0,130489.0,2,1
+"Edina city, Minnesota",27,2718188,53262.0,128767.0,3,0
+"Elko New Market city, Minnesota",27,2718662,5002.0,152150.0,0,0
+"Elk River city, Minnesota",27,2718674,26793.0,108741.0,1,1
+"Fairmont city, Minnesota",27,2720330,10296.0,53084.0,1,0
+"Falcon Heights city, Minnesota",27,2720420,5085.0,96528.0,0,0
+"Faribault city, Minnesota",27,2720546,24631.0,61449.0,1,0
+"Farmington city, Minnesota",27,2720618,23902.0,123673.0,1,0
+"Fergus Falls city, Minnesota",27,2720906,14181.0,56162.0,1,0
+"Forest Lake city, Minnesota",27,2721770,20729.0,92944.0,1,1
+"Fridley city, Minnesota",27,2722814,30241.0,77680.0,2,0
+"Glencoe city, Minnesota",27,2723948,5695.0,71356.0,0,0
+"Golden Valley city, Minnesota",27,2724308,21725.0,108772.0,2,1
+"Grand Rapids city, Minnesota",27,2725118,11207.0,61029.0,1,1
+"Ham Lake city, Minnesota",27,2726738,16702.0,120135.0,0,0
+"Hastings city, Minnesota",27,2727530,22117.0,93998.0,1,1
+"Hermantown city, Minnesota",27,2728682,10218.0,90849.0,1,0
+"Hibbing city, Minnesota",27,2728790,16057.0,55789.0,1,0
+"Hopkins city, Minnesota",27,2730140,18819.0,75234.0,1,0
+"Hugo city, Minnesota",27,2730392,16340.0,116228.0,0,0
+"Hutchinson city, Minnesota",27,2730644,14680.0,72836.0,1,1
+"International Falls city, Minnesota",27,2731040,5642.0,57662.0,1,0
+"Inver Grove Heights city, Minnesota",27,2731076,35906.0,101316.0,2,0
+"Isanti city, Minnesota",27,2731328,7210.0,87500.0,1,0
+"Jordan city, Minnesota",27,2732174,6771.0,110057.0,1,0
+"Kasson city, Minnesota",27,2732498,7050.0,93333.0,0,0
+"La Crescent city, Minnesota",27,2733866,5251.0,85368.0,0,0
+"Lake City city, Minnesota",27,2734172,5034.0,72244.0,0,0
+"Lake Elmo city, Minnesota",27,2734244,13140.0,153669.0,0,0
+"Lakeville city, Minnesota",27,2735180,74354.0,139041.0,5,1
+"Lino Lakes city, Minnesota",27,2737322,22113.0,127181.0,2,1
+"Litchfield city, Minnesota",27,2737448,6576.0,54875.0,1,0
+"Little Canada city, Minnesota",27,2737502,10514.0,77957.0,1,1
+"Little Falls city, Minnesota",27,2737556,9121.0,47863.0,1,0
+"Mahtomedi city, Minnesota",27,2739428,8133.0,123319.0,0,0
+"Mankato city, Minnesota",27,2739878,45473.0,66873.0,4,1
+"Maple Grove city, Minnesota",27,2740166,71173.0,132731.0,6,1
+"Maplewood city, Minnesota",27,2740382,40695.0,91394.0,3,0
+"Marshall city, Minnesota",27,2740688,13896.0,68566.0,1,1
+"Medina city, Minnesota",27,2741480,6968.0,230859.0,1,0
+"Mendota Heights city, Minnesota",27,2741696,11612.0,132768.0,1,0
+"Minneapolis city, Minnesota",27,2743000,427246.0,80846.0,12,0
+"Minnetonka city, Minnesota",27,2743252,53064.0,119517.0,1,1
+"Minnetrista city, Minnesota",27,2743306,8708.0,163051.0,0,0
+"Montevideo city, Minnesota",27,2743720,5315.0,68596.0,1,0
+"Monticello city, Minnesota",27,2743774,14858.0,79534.0,1,1
+"Moorhead city, Minnesota",27,2743864,45036.0,72761.0,2,0
+"Morris city, Minnesota",27,2744242,5128.0,67727.0,1,0
+"Mound city, Minnesota",27,2744476,9107.0,86675.0,0,0
+"Mounds View city, Minnesota",27,2744530,12926.0,90009.0,1,0
+"New Brighton city, Minnesota",27,2745430,22710.0,88521.0,2,0
+"New Hope city, Minnesota",27,2745628,21181.0,77662.0,1,0
+"New Prague city, Minnesota",27,2745808,8237.0,94539.0,1,0
+"New Ulm city, Minnesota",27,2746042,14056.0,64449.0,1,0
+"North Branch city, Minnesota",27,2746798,11565.0,90456.0,1,0
+"Northfield city, Minnesota",27,2746924,20742.0,84895.0,1,1
+"North Mankato city, Minnesota",27,2747068,14211.0,80791.0,0,1
+"North Oaks city, Minnesota",27,2747104,5179.0,231742.0,0,0
+"North St. Paul city, Minnesota",27,2747221,12570.0,84797.0,0,0
+"Oakdale city, Minnesota",27,2747680,28585.0,93772.0,2,0
+"Oak Grove city, Minnesota",27,2747690,9130.0,117696.0,0,0
+"Orono city, Minnesota",27,2748580,8195.0,173527.0,0,1
+"Otsego city, Minnesota",27,2749138,22245.0,119927.0,0,0
+"Owatonna city, Minnesota",27,2749300,26498.0,80750.0,1,1
+"Plymouth city, Minnesota",27,2751730,79220.0,136534.0,3,1
+"Princeton city, Minnesota",27,2752522,5274.0,62219.0,1,1
+"Prior Lake city, Minnesota",27,2752594,28016.0,134255.0,1,1
+"Ramsey city, Minnesota",27,2753026,28421.0,116415.0,0,0
+"Red Wing city, Minnesota",27,2753620,16758.0,67192.0,1,1
+"Redwood Falls city, Minnesota",27,2753656,5068.0,61750.0,1,0
+"Richfield city, Minnesota",27,2754214,36642.0,85132.0,2,0
+"Robbinsdale city, Minnesota",27,2754808,14234.0,88252.0,1,0
+"Rochester city, Minnesota",27,2754880,122330.0,89389.0,8,1
+"Rogers city, Minnesota",27,2755186,13685.0,158750.0,2,1
+"Rosemount city, Minnesota",27,2755726,27562.0,129625.0,1,1
+"Roseville city, Minnesota",27,2755852,35802.0,86930.0,2,0
+"St. Anthony city (Hennepin and Ramsey Counties), Minnesota",27,2756680,9671.0,97363.0,0,1
+"St. Cloud city, Minnesota",27,2756896,70629.0,61374.0,5,1
+"St. Francis city, Minnesota",27,2756950,8372.0,111198.0,1,0
+"St. Joseph city, Minnesota",27,2757130,7021.0,74946.0,1,0
+"St. Louis Park city, Minnesota",27,2757220,49594.0,101648.0,3,0
+"St. Michael city, Minnesota",27,2757346,20010.0,131274.0,1,0
+"St. Paul city, Minnesota",27,2758000,307284.0,73394.0,8,1
+"St. Paul Park city, Minnesota",27,2758018,5457.0,100642.0,0,0
+"St. Peter city, Minnesota",27,2758036,12185.0,65122.0,1,0
+"Sartell city, Minnesota",27,2758612,19758.0,84131.0,1,0
+"Sauk Rapids city, Minnesota",27,2758684,13852.0,71841.0,0,0
+"Savage city, Minnesota",27,2758738,32889.0,125513.0,2,1
+"Shakopee city, Minnesota",27,2759350,46012.0,107223.0,3,1
+"Shoreview city, Minnesota",27,2759998,26714.0,108370.0,1,0
+"Shorewood city, Minnesota",27,2760016,7647.0,171063.0,0,0
+"South St. Paul city, Minnesota",27,2761492,20611.0,87994.0,0,0
+"Spring Lake Park city, Minnesota",27,2761996,7032.0,90753.0,1,0
+"Stewartville city, Minnesota",27,2762806,6807.0,82632.0,0,0
+"Stillwater city, Minnesota",27,2762824,19355.0,105853.0,1,1
+"Thief River Falls city, Minnesota",27,2764570,8823.0,71144.0,1,0
+"Vadnais Heights city, Minnesota",27,2766460,12838.0,98685.0,0,1
+"Victoria city, Minnesota",27,2767036,11295.0,195639.0,0,0
+"Virginia city, Minnesota",27,2767288,8332.0,51720.0,1,0
+"Waconia city, Minnesota",27,2767432,13434.0,111031.0,1,1
+"Waite Park city, Minnesota",27,2767612,8399.0,59285.0,2,1
+"Waseca city, Minnesota",27,2768296,9164.0,64074.0,1,0
+"West St. Paul city, Minnesota",27,2769700,21382.0,68464.0,1,1
+"White Bear Lake city, Minnesota",27,2769970,23908.0,83554.0,3,1
+"Willmar city, Minnesota",27,2770420,21378.0,62280.0,1,1
+"Winona city, Minnesota",27,2771032,26009.0,56337.0,3,1
+"Woodbury city, Minnesota",27,2771428,78305.0,125310.0,3,1
+"Worthington city, Minnesota",27,2771734,13780.0,61797.0,1,0
+"Wyoming city, Minnesota",27,2772022,8087.0,107565.0,1,0
+"Zimmerman city, Minnesota",27,2772238,6546.0,85645.0,0,0
+"Affton CDP, Missouri",29,2900280,19052.0,79539.0,0,0
+"Arnold city, Missouri",29,2901972,20956.0,78370.0,3,1
+"Aurora city, Missouri",29,2902548,7397.0,49848.0,1,0
+"Ballwin city, Missouri",29,2903160,31279.0,124626.0,1,0
+"Barnhart CDP, Missouri",29,2903394,5785.0,95811.0,0,0
+"Battlefield city, Missouri",29,2903592,6165.0,94542.0,1,0
+"Bellefontaine Neighbors city, Missouri",29,2904222,10498.0,49170.0,0,0
+"Belton city, Missouri",29,2904384,25008.0,69226.0,3,0
+"Berkeley city, Missouri",29,2904906,8123.0,44265.0,1,0
+"Black Jack city, Missouri",29,2906004,6589.0,78331.0,0,0
+"Blue Springs city, Missouri",29,2906652,59965.0,88920.0,6,1
+"Bolivar city, Missouri",29,2906976,11170.0,49622.0,2,0
+"Bonne Terre city, Missouri",29,2907102,6683.0,46179.0,0,0
+"Boonville city, Missouri",29,2907318,7689.0,56429.0,1,0
+"Branson city, Missouri",29,2907966,12817.0,51978.0,8,1
+"Brentwood city, Missouri",29,2908236,8144.0,99719.0,1,0
+"Bridgeton city, Missouri",29,2908398,11369.0,72005.0,2,0
+"Cameron city, Missouri",29,2910828,8519.0,61791.0,1,0
+"Cape Girardeau city, Missouri",29,2911242,40344.0,55658.0,3,1
+"Carl Junction city, Missouri",29,2911368,8339.0,82879.0,0,0
+"Carthage city, Missouri",29,2911656,15574.0,51328.0,2,0
+"Caruthersville city, Missouri",29,2911692,5326.0,34652.0,0,0
+"Chesterfield city, Missouri",29,2913600,49574.0,133037.0,3,1
+"Chillicothe city, Missouri",29,2913690,8923.0,54493.0,1,0
+"Clayton city, Missouri",29,2914572,17380.0,123000.0,0,0
+"Clinton city, Missouri",29,2914986,9065.0,51250.0,1,0
+"Columbia city, Missouri",29,2915670,128548.0,66498.0,11,1
+"Concord CDP, Missouri",29,2916030,18368.0,89038.0,2,1
+"Cottleville city, Missouri",29,2916678,5937.0,131310.0,1,0
+"Crestwood city, Missouri",29,2917218,12295.0,107169.0,1,1
+"Creve Coeur city, Missouri",29,2917272,18643.0,127188.0,3,0
+"Dardenne Prairie city, Missouri",29,2918253,13503.0,152500.0,0,0
+"De Soto city, Missouri",29,2919252,6470.0,52500.0,1,0
+"Des Peres city, Missouri",29,2919270,9170.0,224327.0,1,0
+"Dexter city, Missouri",29,2919396,7891.0,51701.0,1,0
+"Ellisville city, Missouri",29,2921898,10002.0,113309.0,2,1
+"Eureka city, Missouri",29,2922834,13081.0,108394.0,3,1
+"Excelsior Springs city, Missouri",29,2923086,10484.0,72609.0,1,0
+"Farmington city, Missouri",29,2923752,18282.0,53729.0,2,1
+"Ferguson city, Missouri",29,2923986,18213.0,47524.0,3,0
+"Festus city, Missouri",29,2924094,13201.0,73532.0,3,0
+"Florissant city, Missouri",29,2924778,51773.0,65318.0,5,1
+"Fort Leonard Wood CDP, Missouri",29,2925264,15432.0,67772.0,0,0
+"Fulton city, Missouri",29,2926182,12617.0,51429.0,1,0
+"Gladstone city, Missouri",29,2927190,27207.0,79271.0,2,0
+"Glasgow Village CDP, Missouri",29,2927226,5504.0,29530.0,0,0
+"Glendale city, Missouri",29,2927334,6114.0,170700.0,0,0
+"Grain Valley city, Missouri",29,2928090,16271.0,89649.0,1,1
+"Grandview city, Missouri",29,2928324,26527.0,53447.0,1,0
+"Greenwood city, Missouri",29,2929494,6013.0,107250.0,0,0
+"Hannibal city, Missouri",29,2930214,16771.0,53721.0,1,0
+"Harrisonville city, Missouri",29,2930610,9970.0,62473.0,2,1
+"Hazelwood city, Missouri",29,2931276,25114.0,55908.0,3,0
+"Herculaneum city, Missouri",29,2931708,5071.0,93438.0,0,0
+"Imperial CDP, Missouri",29,2934354,5488.0,90028.0,0,0
+"Independence city, Missouri",29,2935000,121740.0,60339.0,11,1
+"Jackson city, Missouri",29,2935648,15659.0,77105.0,1,0
+"Jefferson City city, Missouri",29,2937000,42488.0,66371.0,6,1
+"Jennings city, Missouri",29,2937178,12918.0,38984.0,1,0
+"Joplin city, Missouri",29,2937592,52593.0,52097.0,8,0
+"Kansas City city, Missouri",29,2938000,510612.0,69166.0,39,1
+"Kearney city, Missouri",29,2938072,10885.0,103622.0,1,0
+"Kennett city, Missouri",29,2938306,10196.0,52500.0,1,0
+"Kirksville city, Missouri",29,2939026,17563.0,50071.0,2,0
+"Kirkwood city, Missouri",29,2939044,29363.0,121270.0,1,0
+"Ladue city, Missouri",29,2939656,8940.0,250001.0,1,0
+"Lake St. Louis city, Missouri",29,2940043,18066.0,125693.0,4,0
+"Lebanon city, Missouri",29,2941168,15270.0,48359.0,2,0
+"Lee's Summit city, Missouri",29,2941348,103656.0,102531.0,9,1
+"Lemay CDP, Missouri",29,2941438,16228.0,60399.0,2,0
+"Liberty city, Missouri",29,2942032,30689.0,88542.0,2,1
+"Macon city, Missouri",29,2945326,5466.0,61642.0,1,0
+"Manchester city, Missouri",29,2945668,18160.0,97801.0,0,1
+"Maplewood city, Missouri",29,2945830,8156.0,65125.0,0,0
+"Marshall city, Missouri",29,2946316,13739.0,54437.0,1,0
+"Marshfield city, Missouri",29,2946388,7696.0,67642.0,1,0
+"Maryland Heights city, Missouri",29,2946586,27880.0,86436.0,2,0
+"Maryville city, Missouri",29,2946640,10428.0,53352.0,1,0
+"Mehlville CDP, Missouri",29,2947180,29805.0,67071.0,2,0
+"Mexico city, Missouri",29,2947648,11477.0,50873.0,1,0
+"Moberly city, Missouri",29,2949034,13526.0,44145.0,1,0
+"Monett city, Missouri",29,2949196,9873.0,49390.0,1,0
+"Murphy CDP, Missouri",29,2950834,8285.0,72233.0,2,0
+"Neosho city, Missouri",29,2951572,13224.0,57891.0,2,0
+"Nevada city, Missouri",29,2951644,7925.0,42813.0,1,0
+"Nixa city, Missouri",29,2952616,24836.0,83385.0,1,0
+"Oak Grove city, Missouri",29,2953624,8538.0,75102.0,1,0
+"Oakville CDP, Missouri",29,2953876,35333.0,106362.0,1,0
+"Odessa city, Missouri",29,2954038,5620.0,100022.0,1,0
+"O'Fallon city, Missouri",29,2954074,93801.0,110443.0,5,1
+"Old Jamestown CDP, Missouri",29,2954352,20651.0,99521.0,0,0
+"Olivette city, Missouri",29,2954650,8645.0,111660.0,1,0
+"Overland city, Missouri",29,2955550,15695.0,61773.0,2,0
+"Ozark city, Missouri",29,2955766,22417.0,74182.0,3,1
+"Pacific city, Missouri",29,2955910,7475.0,62860.0,1,0
+"Park Hills city, Missouri",29,2956272,8678.0,52563.0,0,0
+"Parkville city, Missouri",29,2956288,8366.0,171271.0,0,0
+"Peculiar city, Missouri",29,2956756,5958.0,94519.0,0,0
+"Perryville city, Missouri",29,2957116,8536.0,51897.0,1,0
+"Pevely city, Missouri",29,2957278,6055.0,56000.0,1,0
+"Pleasant Hill city, Missouri",29,2958394,8847.0,95602.0,1,0
+"Poplar Bluff city, Missouri",29,2959096,16254.0,41941.0,3,0
+"Raymore city, Missouri",29,2960752,24526.0,104447.0,2,1
+"Raytown city, Missouri",29,2960788,29445.0,68840.0,3,0
+"Republic city, Missouri",29,2961238,19829.0,65729.0,1,1
+"Richmond city, Missouri",29,2961670,5959.0,59556.0,1,0
+"Richmond Heights city, Missouri",29,2961706,9153.0,94460.0,1,0
+"Rolla city, Missouri",29,2962912,20287.0,46204.0,3,0
+"St. Ann city, Missouri",29,2963956,12811.0,52323.0,1,0
+"St. Charles city, Missouri",29,2964082,71508.0,85937.0,3,1
+"Ste. Genevieve city, Missouri",29,2964180,5010.0,48097.0,1,0
+"St. John city, Missouri",29,2964478,6527.0,53755.0,1,0
+"St. Joseph city, Missouri",29,2964550,71236.0,57956.0,8,1
+"St. Louis city, Missouri",29,2965000,288512.0,56160.0,12,0
+"St. Peters city, Missouri",29,2965126,59092.0,91637.0,7,0
+"St. Robert city, Missouri",29,2965144,5356.0,62641.0,2,1
+"Sappington CDP, Missouri",29,2965954,7367.0,77650.0,0,0
+"Savannah city, Missouri",29,2966044,5053.0,62535.0,0,0
+"Sedalia city, Missouri",29,2966440,22003.0,50990.0,4,0
+"Shrewsbury city, Missouri",29,2967700,6316.0,80757.0,1,0
+"Sikeston city, Missouri",29,2967790,16320.0,58915.0,1,0
+"Smithville city, Missouri",29,2968420,10705.0,101165.0,1,0
+"Spanish Lake CDP, Missouri",29,2969266,17873.0,55920.0,2,0
+"Springfield city, Missouri",29,2970000,169954.0,49311.0,30,1
+"Sullivan city, Missouri",29,2971440,6310.0,63370.0,1,0
+"Sunset Hills city, Missouri",29,2971746,9112.0,138144.0,2,0
+"Town and Country city, Missouri",29,2973618,11607.0,232534.0,1,0
+"Trenton city, Missouri",29,2973816,5536.0,50015.0,1,0
+"Troy city, Missouri",29,2973942,13947.0,79012.0,1,0
+"Union city, Missouri",29,2974626,12781.0,73435.0,1,0
+"University City city, Missouri",29,2975220,34685.0,80694.0,1,0
+"Valley Park city, Missouri",29,2975472,6795.0,67898.0,1,0
+"Warrensburg city, Missouri",29,2977092,19582.0,57067.0,1,1
+"Warrenton city, Missouri",29,2977128,9066.0,61031.0,1,0
+"Washington city, Missouri",29,2977416,15130.0,79173.0,2,0
+"Waynesville city, Missouri",29,2977992,5442.0,56836.0,1,0
+"Webb City city, Missouri",29,2978118,13221.0,65469.0,1,1
+"Webster Groves city, Missouri",29,2978154,23712.0,115227.0,2,0
+"Weldon Spring city, Missouri",29,2978314,5310.0,158548.0,0,0
+"Wentzville city, Missouri",29,2978442,47061.0,112394.0,4,1
+"West Plains city, Missouri",29,2978928,12441.0,44002.0,3,0
+"Wildwood city, Missouri",29,2979820,35133.0,161060.0,0,0
+"Willard city, Missouri",29,2979882,6488.0,84600.0,1,0
+"Wright City city, Missouri",29,2981124,5240.0,80152.0,1,0
+"Akron city, Ohio",39,3901000,189247.0,48076.0,13,0
+"Alliance city, Ohio",39,3901420,21478.0,56106.0,2,0
+"Amelia CDP, Ohio",39,3901742,12871.0,70938.0,0,0
+"Amherst city, Ohio",39,3901798,12906.0,90725.0,1,0
+"Apple Valley CDP, Ohio",39,3902266,5548.0,100593.0,0,0
+"Ashland city, Ohio",39,3902568,18911.0,60029.0,2,0
+"Ashtabula city, Ohio",39,3902638,17856.0,44120.0,1,0
+"Athens city, Ohio",39,3902736,23396.0,38204.0,3,0
+"Aurora city, Ohio",39,3903086,17581.0,127886.0,1,0
+"Austintown CDP, Ohio",39,3903184,30164.0,52978.0,3,0
+"Avon city, Ohio",39,3903352,25317.0,135915.0,3,1
+"Avon Lake city, Ohio",39,3903464,25752.0,115567.0,1,0
+"Bainbridge CDP, Ohio",39,3903585,8623.0,144167.0,1,0
+"Barberton city, Ohio",39,3903828,24844.0,52267.0,1,0
+"Bay Village city, Ohio",39,3904416,15984.0,132254.0,0,0
+"Beachwood city, Ohio",39,3904500,13865.0,106748.0,0,0
+"Beavercreek city, Ohio",39,3904720,47126.0,110088.0,5,0
+"Beckett Ridge CDP, Ohio",39,3904840,9496.0,116425.0,0,0
+"Bedford city, Ohio",39,3904878,12931.0,57308.0,0,0
+"Bedford Heights city, Ohio",39,3904920,10847.0,50269.0,1,0
+"Bellbrook city, Ohio",39,3905102,7394.0,111513.0,0,0
+"Bellefontaine city, Ohio",39,3905130,13807.0,58806.0,2,0
+"Bellevue city, Ohio",39,3905228,8187.0,53875.0,1,0
+"Belpre city, Ohio",39,3905424,6654.0,54592.0,1,0
+"Berea city, Ohio",39,3905690,18218.0,74926.0,1,0
+"Bexley city, Ohio",39,3906278,13114.0,157841.0,0,0
+"Blacklick Estates CDP, Ohio",39,3906670,8389.0,69368.0,0,0
+"Blue Ash city, Ohio",39,3907300,13455.0,115313.0,2,0
+"Bowling Green city, Ohio",39,3907972,29983.0,45154.0,2,1
+"Brecksville city, Ohio",39,3908364,13692.0,135000.0,0,0
+"Bridgetown CDP, Ohio",39,3908602,13464.0,80564.0,1,0
+"Broadview Heights city, Ohio",39,3909064,19771.0,103125.0,1,0
+"Brooklyn city, Ohio",39,3909246,11158.0,69346.0,3,1
+"Brook Park city, Ohio",39,3909288,18284.0,71332.0,1,0
+"Brookville city, Ohio",39,3909358,5779.0,63598.0,2,0
+"Brunswick city, Ohio",39,3909680,35246.0,90663.0,3,1
+"Bryan city, Ohio",39,3909792,8631.0,52865.0,1,0
+"Bucyrus city, Ohio",39,3910030,11594.0,54349.0,1,0
+"Cambridge city, Ohio",39,3910996,10060.0,42946.0,2,0
+"Campbell city, Ohio",39,3911066,7784.0,42909.0,1,0
+"Canal Fulton city, Ohio",39,3911304,5337.0,62044.0,1,0
+"Canal Winchester city, Ohio",39,3911332,10170.0,131209.0,2,0
+"Canfield city, Ohio",39,3911360,7649.0,97439.0,1,0
+"Canton city, Ohio",39,3912000,69755.0,43188.0,6,0
+"Carlisle city, Ohio",39,3912168,5543.0,71136.0,1,0
+"Celina city, Ohio",39,3912868,10903.0,62849.0,1,0
+"Centerville city, Ohio",39,3913190,25205.0,85492.0,2,0
+"Champion Heights CDP, Ohio",39,3913484,6380.0,67940.0,1,0
+"Chardon city, Ohio",39,3913554,5249.0,86613.0,1,0
+"Chesterland CDP, Ohio",39,3914100,7086.0,107898.0,1,0
+"Cheviot city, Ohio",39,3914128,8660.0,53132.0,0,0
+"Chillicothe city, Ohio",39,3914184,21902.0,54086.0,6,0
+"Cincinnati city, Ohio",39,3915000,311224.0,52909.0,11,0
+"Circleville city, Ohio",39,3915070,14142.0,60296.0,1,0
+"Clayton city, Ohio",39,3915644,13277.0,92879.0,0,0
+"Cleveland city, Ohio",39,3916000,366097.0,40801.0,20,0
+"Cleveland Heights city, Ohio",39,3916014,44497.0,72826.0,0,0
+"Clyde city, Ohio",39,3916308,6331.0,50574.0,1,0
+"Columbiana city, Ohio",39,3917036,6903.0,54688.0,1,0
+"Columbus city, Ohio",39,3918000,914802.0,66082.0,58,1
+"Conneaut city, Ohio",39,3918350,12357.0,61741.0,2,0
+"Cortland city, Ohio",39,3918812,7080.0,71563.0,1,0
+"Coshocton city, Ohio",39,3918868,11068.0,48731.0,1,0
+"Covedale CDP, Ohio",39,3919008,6500.0,90694.0,0,0
+"Cuyahoga Falls city, Ohio",39,3919778,50909.0,72705.0,4,0
+"Dayton city, Ohio",39,3921000,136579.0,45247.0,7,0
+"Deer Park city, Ohio",39,3921266,5384.0,83371.0,0,0
+"Defiance city, Ohio",39,3921308,17276.0,61439.0,2,0
+"Delaware city, Ohio",39,3921434,44589.0,99786.0,4,0
+"Delhi Hills CDP, Ohio",39,3921518,5241.0,99049.0,0,0
+"Delphos city, Ohio",39,3921602,7143.0,61037.0,1,0
+"Dent CDP, Ohio",39,3921742,11973.0,86636.0,1,0
+"Dover city, Ohio",39,3922456,13053.0,64276.0,1,0
+"Dry Run CDP, Ohio",39,3922674,7687.0,200530.0,0,0
+"Dublin city, Ohio",39,3922694,49294.0,160296.0,4,0
+"East Cleveland city, Ohio",39,3923380,13534.0,22116.0,1,0
+"Eastlake city, Ohio",39,3923618,17493.0,62072.0,1,1
+"East Liverpool city, Ohio",39,3923730,9783.0,34009.0,0,0
+"Eaton city, Ohio",39,3924234,8339.0,51467.0,1,0
+"Elyria city, Ohio",39,3925256,53035.0,54945.0,3,0
+"Englewood city, Ohio",39,3925396,13356.0,80030.0,3,0
+"Euclid city, Ohio",39,3925704,48823.0,50285.0,1,0
+"Fairborn city, Ohio",39,3925914,34534.0,61751.0,3,0
+"Fairfield city, Ohio",39,3925970,44828.0,77937.0,3,0
+"Fairlawn city, Ohio",39,3926166,7711.0,97055.0,0,0
+"Fairview Park city, Ohio",39,3926446,17018.0,78865.0,2,0
+"Findlay city, Ohio",39,3927048,40287.0,61423.0,4,1
+"Finneytown CDP, Ohio",39,3927104,12506.0,83424.0,0,0
+"Forest Park city, Ohio",39,3927706,20025.0,75956.0,2,0
+"Forestville CDP, Ohio",39,3927776,10831.0,98115.0,1,0
+"Fort Shawnee CDP, Ohio",39,3927944,6209.0,90491.0,0,0
+"Fostoria city, Ohio",39,3928014,12344.0,54151.0,1,0
+"Franklin city, Ohio",39,3928476,11712.0,58587.0,2,0
+"Fremont city, Ohio",39,3928826,15835.0,47024.0,2,0
+"Gahanna city, Ohio",39,3929106,35486.0,109061.0,2,0
+"Galion city, Ohio",39,3929162,10339.0,52176.0,1,0
+"Garfield Heights city, Ohio",39,3929428,29269.0,54593.0,2,0
+"Geneva city, Ohio",39,3929610,5886.0,53557.0,0,0
+"Germantown city, Ohio",39,3929932,5825.0,90125.0,1,0
+"Girard city, Ohio",39,3930198,9505.0,52550.0,0,0
+"Grafton village, Ohio",39,3931150,5657.0,90724.0,1,0
+"Grandview Heights city, Ohio",39,3931304,8647.0,117672.0,0,0
+"Granville village, Ohio",39,3931402,5999.0,124408.0,0,0
+"Green city, Ohio",39,3931860,27393.0,95047.0,4,0
+"Greenville city, Ohio",39,3932340,12741.0,47237.0,2,0
+"Groesbeck CDP, Ohio",39,3932536,7824.0,61984.0,1,0
+"Grove City city, Ohio",39,3932592,42517.0,93161.0,6,0
+"Groveport city, Ohio",39,3932606,5900.0,93586.0,0,0
+"Hamilton city, Ohio",39,3933012,63468.0,55166.0,4,0
+"Harrison city, Ohio",39,3933838,13084.0,100000.0,3,0
+"Heath city, Ohio",39,3934748,10644.0,71917.0,2,0
+"Highland Heights city, Ohio",39,3935252,8623.0,122863.0,0,0
+"Hilliard city, Ohio",39,3935476,38033.0,128189.0,2,0
+"Hillsboro city, Ohio",39,3935560,6527.0,55521.0,1,0
+"Howland Center CDP, Ohio",39,3936557,6266.0,86135.0,0,0
+"Hubbard city, Ohio",39,3936582,7598.0,62593.0,0,0
+"Huber Heights city, Ohio",39,3936610,43455.0,79131.0,4,0
+"Hudson city, Ohio",39,3936651,23039.0,171427.0,1,0
+"Huron city, Ohio",39,3937016,6757.0,78333.0,0,0
+"Independence city, Ohio",39,3937240,7534.0,115733.0,1,0
+"Ironton city, Ohio",39,3937464,10768.0,47648.0,1,0
+"Jackson city, Ohio",39,3937842,6231.0,53538.0,1,0
+"Johnstown city, Ohio",39,3939340,5286.0,91713.0,1,0
+"Kent city, Ohio",39,3939872,27116.0,42964.0,2,0
+"Kenton city, Ohio",39,3939886,7663.0,56033.0,1,0
+"Kenwood CDP, Ohio",39,3939914,8326.0,110212.0,1,0
+"Kettering city, Ohio",39,3940040,57206.0,74681.0,2,0
+"Kirtland city, Ohio",39,3940642,6911.0,110455.0,0,0
+"Lakewood city, Ohio",39,3941664,50007.0,68954.0,2,0
+"Lancaster city, Ohio",39,3941720,41249.0,59133.0,2,1
+"Landen CDP, Ohio",39,3941755,7499.0,109434.0,1,0
+"Lebanon city, Ohio",39,3942364,21501.0,83685.0,1,0
+"Lima city, Ohio",39,3943554,35010.0,46240.0,3,0
+"Lincoln Village CDP, Ohio",39,3943792,8928.0,53797.0,1,0
+"Logan city, Ohio",39,3944632,6993.0,57882.0,1,0
+"London city, Ohio",39,3944674,10484.0,60231.0,1,0
+"Lorain city, Ohio",39,3944856,65395.0,48685.0,4,0
+"Louisville city, Ohio",39,3945094,9602.0,64375.0,1,0
+"Loveland city, Ohio",39,3945108,13197.0,94323.0,1,0
+"Lyndhurst city, Ohio",39,3945556,13801.0,91238.0,0,0
+"Macedonia city, Ohio",39,3945976,12152.0,101285.0,1,1
+"Mack CDP, Ohio",39,3946088,11516.0,121609.0,0,0
+"Madeira city, Ohio",39,3946312,9484.0,167653.0,0,0
+"Mansfield city, Ohio",39,3947138,47663.0,44540.0,4,0
+"Maple Heights city, Ohio",39,3947306,23258.0,53414.0,2,0
+"Marietta city, Ohio",39,3947628,13203.0,47873.0,3,0
+"Marion city, Ohio",39,3947754,35669.0,47951.0,1,0
+"Martins Ferry city, Ohio",39,3948104,6140.0,37467.0,1,0
+"Marysville city, Ohio",39,3948160,27518.0,92619.0,3,1
+"Mason city, Ohio",39,3948188,35509.0,125401.0,0,1
+"Massillon city, Ohio",39,3948244,32338.0,56446.0,3,0
+"Maumee city, Ohio",39,3948342,13715.0,80833.0,3,0
+"Mayfield Heights city, Ohio",39,3948482,20022.0,66524.0,2,0
+"Medina city, Ohio",39,3948790,25950.0,77385.0,1,0
+"Mentor city, Ohio",39,3949056,47171.0,88949.0,6,0
+"Mentor-on-the-Lake city, Ohio",39,3949098,7111.0,67188.0,1,0
+"Miami Heights CDP, Ohio",39,3949420,5269.0,118125.0,0,0
+"Miamisburg city, Ohio",39,3949434,19948.0,82900.0,1,0
+"Middleburg Heights city, Ohio",39,3949644,15786.0,78815.0,3,0
+"Middletown city, Ohio",39,3949840,51617.0,57102.0,4,0
+"Milford city, Ohio",39,3950176,6497.0,78057.0,1,0
+"Monfort Heights CDP, Ohio",39,3951212,12441.0,88457.0,1,0
+"Monroe city, Ohio",39,3951310,15401.0,105250.0,1,1
+"Montgomery city, Ohio",39,3951716,10855.0,150995.0,0,0
+"Montrose-Ghent CDP, Ohio",39,3951816,5903.0,180250.0,2,0
+"Moraine city, Ohio",39,3952010,6536.0,48788.0,2,0
+"Mount Healthy city, Ohio",39,3952752,6919.0,54565.0,0,0
+"Mount Vernon city, Ohio",39,3953102,17052.0,53845.0,3,0
+"Napoleon city, Ohio",39,3953550,8802.0,76639.0,1,0
+"New Albany city, Ohio",39,3953970,10896.0,238250.0,0,0
+"Newark city, Ohio",39,3954040,50783.0,61670.0,4,0
+"New Burlington CDP, Ohio",39,3954264,5426.0,72733.0,0,0
+"New Carlisle city, Ohio",39,3954334,5544.0,64443.0,1,0
+"New Franklin city, Ohio",39,3954562,13843.0,90244.0,1,0
+"New Philadelphia city, Ohio",39,3955216,17520.0,58547.0,1,0
+"Niles city, Ohio",39,3955916,18287.0,50953.0,2,0
+"Northbrook CDP, Ohio",39,3956280,10742.0,67426.0,0,0
+"North Canton city, Ohio",39,3956294,17727.0,72544.0,1,0
+"North College Hill city, Ohio",39,3956322,9555.0,64655.0,1,0
+"Northgate CDP, Ohio",39,3956553,6723.0,73672.0,2,0
+"North Madison CDP, Ohio",39,3956812,8594.0,67711.0,0,0
+"North Olmsted city, Ohio",39,3956882,31924.0,84363.0,2,0
+"Northridge CDP, Ohio",39,3956938,7817.0,84974.0,0,0
+"North Ridgeville city, Ohio",39,3956966,36627.0,96698.0,2,1
+"North Royalton city, Ohio",39,3957008,30972.0,83670.0,2,0
+"Northwood city, Ohio",39,3957190,5193.0,77268.0,1,0
+"Norton city, Ohio",39,3957260,11524.0,90464.0,1,0
+"Norwalk city, Ohio",39,3957302,17095.0,60844.0,2,0
+"Norwood city, Ohio",39,3957386,19114.0,71611.0,2,0
+"Oakwood city, Ohio",39,3957764,9458.0,156667.0,0,0
+"Oberlin city, Ohio",39,3957834,8329.0,81308.0,1,0
+"Obetz city, Ohio",39,3957862,7330.0,87304.0,1,0
+"Olmsted Falls city, Ohio",39,3958422,8639.0,96837.0,0,0
+"Ontario city, Ohio",39,3958520,6667.0,68539.0,2,1
+"Oregon city, Ohio",39,3958730,19799.0,82197.0,1,1
+"Orrville city, Ohio",39,3958828,8343.0,72569.0,1,0
+"Oxford city, Ohio",39,3959234,21753.0,40764.0,1,0
+"Painesville city, Ohio",39,3959416,20548.0,51516.0,1,0
+"Parma city, Ohio",39,3961000,79870.0,69295.0,7,0
+"Parma Heights city, Ohio",39,3961028,20581.0,61009.0,1,0
+"Pataskala city, Ohio",39,3961112,18223.0,92033.0,1,0
+"Pepper Pike city, Ohio",39,3961686,6840.0,227813.0,0,0
+"Perry Heights CDP, Ohio",39,3962134,8756.0,61601.0,0,0
+"Perrysburg city, Ohio",39,3962148,25181.0,111643.0,1,0
+"Pickerington city, Ohio",39,3962498,24477.0,111833.0,2,0
+"Piqua city, Ohio",39,3962848,20646.0,67796.0,2,0
+"Pleasant Run CDP, Ohio",39,3963604,5629.0,79537.0,0,0
+"Portage Lakes CDP, Ohio",39,3964136,5913.0,64375.0,1,0
+"Port Clinton city, Ohio",39,3964150,5970.0,60909.0,1,0
+"Portsmouth city, Ohio",39,3964304,17728.0,34713.0,1,0
+"Powell city, Ohio",39,3964486,14451.0,195495.0,0,0
+"Ravenna city, Ohio",39,3965592,11274.0,59971.0,1,0
+"Reading city, Ohio",39,3965732,10502.0,61866.0,1,0
+"Reminderville city, Ohio",39,3966152,5387.0,106905.0,0,0
+"Reynoldsburg city, Ohio",39,3966390,41224.0,72972.0,2,1
+"Richmond Heights city, Ohio",39,3966894,10626.0,60833.0,1,0
+"Rittman city, Ohio",39,3967356,6044.0,60154.0,0,0
+"Riverside city, Ohio",39,3967468,24435.0,61352.0,3,0
+"Rocky River city, Ohio",39,3968056,21490.0,94026.0,1,0
+"Rossford city, Ohio",39,3968686,6323.0,71199.0,2,0
+"St. Clairsville city, Ohio",39,3969526,5003.0,76480.0,0,0
+"St. Marys city, Ohio",39,3969680,8301.0,79516.0,1,0
+"Salem city, Ohio",39,3969834,11758.0,47073.0,1,0
+"Sandusky city, Ohio",39,3970380,24606.0,50139.0,1,0
+"Seven Hills city, Ohio",39,3971416,11603.0,97222.0,0,0
+"Shaker Heights city, Ohio",39,3971682,28922.0,104073.0,0,0
+"Sharonville city, Ohio",39,3971892,14030.0,74649.0,2,0
+"Sheffield Lake city, Ohio",39,3972088,8966.0,69632.0,0,0
+"Shelby city, Ohio",39,3972102,8865.0,58351.0,1,0
+"Shiloh CDP, Ohio",39,3972284,10526.0,45874.0,1,0
+"Sidney city, Ohio",39,3972424,20501.0,60668.0,2,1
+"Solon city, Ohio",39,3972928,23943.0,139089.0,0,0
+"South Euclid city, Ohio",39,3973264,21534.0,81297.0,2,0
+"South Lebanon village, Ohio",39,3973446,6712.0,104511.0,1,0
+"Springboro city, Ohio",39,3974076,19980.0,119659.0,1,0
+"Springdale city, Ohio",39,3974104,11033.0,67903.0,2,1
+"Springfield city, Ohio",39,3974118,58190.0,47143.0,4,0
+"Steubenville city, Ohio",39,3974608,18124.0,48172.0,1,0
+"Stow city, Ohio",39,3974944,34240.0,93727.0,3,0
+"Streetsboro city, Ohio",39,3975014,17661.0,90274.0,3,0
+"Strongsville city, Ohio",39,3975098,45983.0,103253.0,3,1
+"Struthers city, Ohio",39,3975126,9923.0,53447.0,0,0
+"Sunbury city, Ohio",39,3975602,8005.0,108787.0,1,0
+"Sylvania city, Ohio",39,3976022,19055.0,100189.0,1,0
+"Tallmadge city, Ohio",39,3976106,18335.0,89410.0,1,0
+"The Village of Indian Hill city, Ohio",39,3976582,6052.0,234821.0,0,0
+"Tiffin city, Ohio",39,3976778,17818.0,56198.0,1,0
+"Tipp City city, Ohio",39,3976876,10439.0,78098.0,1,0
+"Toledo city, Ohio",39,3977000,267463.0,49724.0,18,1
+"Toronto city, Ohio",39,3977112,5293.0,55972.0,1,0
+"Trenton city, Ohio",39,3977322,13583.0,80635.0,0,0
+"Trotwood city, Ohio",39,3977504,23041.0,50113.0,1,0
+"Troy city, Ohio",39,3977588,26842.0,68830.0,2,1
+"Twinsburg city, Ohio",39,3978050,19410.0,99144.0,1,0
+"Uhrichsville city, Ohio",39,3978176,5189.0,41846.0,1,0
+"Union city, Ohio",39,3978470,7037.0,73353.0,0,0
+"Uniontown CDP, Ohio",39,3978736,7920.0,93393.0,0,0
+"University Heights city, Ohio",39,3978932,13394.0,96971.0,1,0
+"Upper Arlington city, Ohio",39,3979002,36293.0,155167.0,2,0
+"Upper Sandusky city, Ohio",39,3979044,6558.0,67071.0,1,0
+"Urbana city, Ohio",39,3979072,11204.0,68003.0,1,0
+"Vandalia city, Ohio",39,3979492,15053.0,73275.0,1,1
+"Van Wert city, Ohio",39,3979562,10790.0,55113.0,2,0
+"Vermilion city, Ohio",39,3979716,10343.0,69701.0,1,0
+"Wadsworth city, Ohio",39,3980304,24492.0,79490.0,1,0
+"Wapakoneta city, Ohio",39,3980766,9894.0,65570.0,1,0
+"Warren city, Ohio",39,3980892,38912.0,37887.0,3,0
+"Warrensville Heights city, Ohio",39,3980990,13545.0,49669.0,1,0
+"Washington Court House city, Ohio",39,3981718,14439.0,55998.0,2,0
+"Waterville city, Ohio",39,3981858,6017.0,104114.0,1,0
+"Wauseon city, Ohio",39,3981928,7505.0,64477.0,1,0
+"Wellston city, Ohio",39,3982712,5452.0,56193.0,1,0
+"West Carrollton city, Ohio",39,3983090,12976.0,61619.0,1,1
+"Westerville city, Ohio",39,3983342,38645.0,109404.0,3,0
+"Westlake city, Ohio",39,3983622,34104.0,112200.0,4,0
+"Wheelersburg CDP, Ohio",39,3984588,6313.0,63132.0,1,0
+"Whitehall city, Ohio",39,3984742,20019.0,51759.0,1,0
+"White Oak CDP, Ohio",39,3984812,19216.0,70341.0,0,0
+"Wickliffe city, Ohio",39,3985036,12659.0,81750.0,0,0
+"Willard city, Ohio",39,3985232,6164.0,53542.0,1,0
+"Willoughby city, Ohio",39,3985484,24046.0,71309.0,2,0
+"Willoughby Hills city, Ohio",39,3985512,9975.0,67214.0,1,0
+"Willowick city, Ohio",39,3985638,14162.0,77228.0,1,0
+"Wilmington city, Ohio",39,3985792,12620.0,57199.0,1,0
+"Withamsville CDP, Ohio",39,3986254,7429.0,72300.0,0,0
+"Wooster city, Ohio",39,3986548,26971.0,66898.0,2,0
+"Worthington city, Ohio",39,3986604,14938.0,127382.0,1,0
+"Wyoming city, Ohio",39,3986730,8723.0,165188.0,0,0
+"Xenia city, Ohio",39,3986772,25689.0,56029.0,2,0
+"Youngstown city, Ohio",39,3988000,59331.0,34408.0,2,0
+"Zanesville city, Ohio",39,3988084,24740.0,43280.0,3,0
+"Allouez village, Wisconsin",55,5501150,13975.0,91250.0,1,0
+"Altoona city, Wisconsin",55,5501550,8878.0,84552.0,0,0
+"Antigo city, Wisconsin",55,5502250,8069.0,45520.0,2,1
+"Appleton city, Wisconsin",55,5502375,75023.0,80483.0,4,1
+"Ashland city, Wisconsin",55,5503225,7902.0,54529.0,1,1
+"Ashwaubenon village, Wisconsin",55,5503425,17314.0,69667.0,3,1
+"Baraboo city, Wisconsin",55,5504625,12769.0,69750.0,0,0
+"Beaver Dam city, Wisconsin",55,5505900,16565.0,66673.0,2,1
+"Bellevue village, Wisconsin",55,5506350,16442.0,84672.0,3,1
+"Beloit city, Wisconsin",55,5506500,36534.0,62663.0,3,1
+"Berlin city, Wisconsin",55,5506925,5562.0,59472.0,1,0
+"Bristol village, Wisconsin",55,5509800,5207.0,123648.0,0,0
+"Brookfield city, Wisconsin",55,5510025,41273.0,129548.0,3,1
+"Brown Deer village, Wisconsin",55,5510375,12564.0,93974.0,0,1
+"Burlington city, Wisconsin",55,5511200,10987.0,83419.0,1,1
+"Caledonia village, Wisconsin",55,5511950,25257.0,93152.0,1,1
+"Cedarburg city, Wisconsin",55,5513375,12605.0,84896.0,1,0
+"Chippewa Falls city, Wisconsin",55,5514575,14782.0,57873.0,1,1
+"Columbus city, Wisconsin",55,5516450,5488.0,75427.0,1,1
+"Cottage Grove village, Wisconsin",55,5517175,8513.0,139313.0,1,1
+"Cudahy city, Wisconsin",55,5517975,17853.0,66719.0,1,0
+"DeForest village, Wisconsin",55,5519350,11501.0,106419.0,1,0
+"Delafield city, Wisconsin",55,5519400,7202.0,94806.0,2,0
+"Delavan city, Wisconsin",55,5519450,8689.0,65357.0,1,1
+"De Pere city, Wisconsin",55,5519775,25301.0,84869.0,1,1
+"Dodgeville city, Wisconsin",55,5520350,5042.0,72288.0,1,1
+"Eau Claire city, Wisconsin",55,5522300,70322.0,67395.0,4,1
+"Edgerton city, Wisconsin",55,5522575,6014.0,72489.0,0,0
+"Elkhorn city, Wisconsin",55,5523300,10221.0,77649.0,2,1
+"Elm Grove village, Wisconsin",55,5523575,6459.0,158016.0,0,1
+"Evansville city, Wisconsin",55,5524550,5782.0,81149.0,1,1
+"Fitchburg city, Wisconsin",55,5525950,32619.0,86516.0,2,0
+"Fond du Lac city, Wisconsin",55,5526275,44494.0,62260.0,3,1
+"Fort Atkinson city, Wisconsin",55,5526675,12463.0,79302.0,1,1
+"Fox Crossing village, Wisconsin",55,5526982,19131.0,79187.0,0,0
+"Fox Point village, Wisconsin",55,5527075,6683.0,141467.0,0,0
+"Franklin city, Wisconsin",55,5527300,35886.0,106894.0,1,1
+"Germantown village, Wisconsin",55,5528875,20962.0,100231.0,2,0
+"Glendale city, Wisconsin",55,5529400,13656.0,78092.0,2,1
+"Grafton village, Wisconsin",55,5530000,12445.0,89861.0,2,1
+"Green Bay city, Wisconsin",55,5531000,106253.0,66206.0,5,1
+"Greendale village, Wisconsin",55,5531125,14594.0,94769.0,0,0
+"Greenfield city, Wisconsin",55,5531175,37345.0,70459.0,4,1
+"Greenville village, Wisconsin",55,5531525,12987.0,117977.0,1,0
+"Hales Corners village, Wisconsin",55,5532075,7689.0,87740.0,1,1
+"Harrison village, Wisconsin",55,5532790,13658.0,121504.0,0,0
+"Hartford city, Wisconsin",55,5533000,15821.0,82014.0,1,1
+"Hartland village, Wisconsin",55,5533100,9972.0,87754.0,0,1
+"Hobart village, Wisconsin",55,5535150,10610.0,103440.0,0,0
+"Holmen village, Wisconsin",55,5535450,11372.0,79899.0,1,0
+"Howard village, Wisconsin",55,5535950,21087.0,85477.0,1,0
+"Hudson city, Wisconsin",55,5536250,14959.0,93937.0,2,1
+"Jackson village, Wisconsin",55,5537675,8003.0,93170.0,1,1
+"Janesville city, Wisconsin",55,5537825,66030.0,73446.0,5,1
+"Jefferson city, Wisconsin",55,5537900,7732.0,79006.0,1,0
+"Kaukauna city, Wisconsin",55,5538800,17706.0,80365.0,1,0
+"Kenosha city, Wisconsin",55,5539225,99372.0,71239.0,7,1
+"Kimberly village, Wisconsin",55,5539650,7447.0,70451.0,1,0
+"Kronenwetter village, Wisconsin",55,5540550,8395.0,115044.0,0,0
+"La Crosse city, Wisconsin",55,5540775,51356.0,55866.0,1,1
+"Lake Geneva city, Wisconsin",55,5541450,8521.0,75629.0,1,1
+"Lake Hallie village, Wisconsin",55,5541525,7285.0,86740.0,1,1
+"Lake Mills city, Wisconsin",55,5541675,6470.0,91027.0,1,1
+"Lake Wisconsin CDP, Wisconsin",55,5542012,5384.0,124127.0,0,0
+"Lisbon village, Wisconsin",55,5544847,10736.0,123720.0,0,0
+"Little Chute village, Wisconsin",55,5544950,11754.0,87538.0,1,1
+"McFarland village, Wisconsin",55,5546850,9160.0,97500.0,1,1
+"Madison city, Wisconsin",55,5548000,278001.0,78050.0,9,1
+"Manitowoc city, Wisconsin",55,5548500,34620.0,63757.0,2,1
+"Marinette city, Wisconsin",55,5549300,11115.0,58638.0,1,1
+"Marshfield city, Wisconsin",55,5549675,18700.0,58407.0,1,1
+"Mayville city, Wisconsin",55,5550200,5228.0,66834.0,2,0
+"Menasha city, Wisconsin",55,5550825,18273.0,64698.0,1,0
+"Menomonee Falls village, Wisconsin",55,5551000,39539.0,100238.0,2,1
+"Menomonie city, Wisconsin",55,5551025,16539.0,56889.0,1,1
+"Mequon city, Wisconsin",55,5551150,25270.0,144051.0,1,1
+"Merrill city, Wisconsin",55,5551250,9356.0,53148.0,1,1
+"Middleton city, Wisconsin",55,5551575,22301.0,89524.0,3,1
+"Milton city, Wisconsin",55,5552200,5706.0,85959.0,0,0
+"Milwaukee city, Wisconsin",55,5553000,566973.0,54234.0,27,1
+"Monona city, Wisconsin",55,5553675,8527.0,87773.0,2,0
+"Monroe city, Wisconsin",55,5553750,10587.0,69334.0,1,1
+"Mount Horeb village, Wisconsin",55,5554725,7736.0,107856.0,1,1
+"Mount Pleasant village, Wisconsin",55,5554875,27953.0,91616.0,3,0
+"Mukwonago village, Wisconsin",55,5555050,8415.0,98273.0,1,1
+"Muskego city, Wisconsin",55,5555275,25406.0,112221.0,1,1
+"Neenah city, Wisconsin",55,5555750,27336.0,75374.0,2,1
+"New Berlin city, Wisconsin",55,5556375,40270.0,101091.0,2,1
+"New London city, Wisconsin",55,5556925,7726.0,60612.0,1,0
+"New Richmond city, Wisconsin",55,5557100,10539.0,88157.0,1,1
+"North Fond du Lac village, Wisconsin",55,5558000,5392.0,62832.0,0,0
+"Oak Creek city, Wisconsin",55,5558800,37325.0,96555.0,3,1
+"Oconomowoc city, Wisconsin",55,5559250,19080.0,106425.0,1,1
+"Onalaska city, Wisconsin",55,5559925,19348.0,85867.0,2,1
+"Oregon village, Wisconsin",55,5560200,11547.0,102978.0,1,1
+"Oshkosh city, Wisconsin",55,5560500,66729.0,62188.0,3,1
+"Pewaukee city, Wisconsin",55,5562240,16211.0,108350.0,0,0
+"Pewaukee village, Wisconsin",55,5562250,8196.0,62139.0,2,0
+"Platteville city, Wisconsin",55,5563250,11499.0,43083.0,1,1
+"Pleasant Prairie village, Wisconsin",55,5563300,21669.0,103902.0,2,1
+"Plover village, Wisconsin",55,5563525,13884.0,88042.0,2,1
+"Plymouth city, Wisconsin",55,5563700,8890.0,68038.0,1,1
+"Portage city, Wisconsin",55,5564100,10236.0,64722.0,1,1
+"Port Washington city, Wisconsin",55,5564450,12645.0,81948.0,1,1
+"Prairie du Chien city, Wisconsin",55,5565050,5491.0,54268.0,1,1
+"Racine city, Wisconsin",55,5566000,77633.0,57740.0,4,1
+"Reedsburg city, Wisconsin",55,5566800,10168.0,75028.0,1,1
+"Rhinelander city, Wisconsin",55,5567200,8316.0,51421.0,2,1
+"Rib Mountain village, Wisconsin",55,5567320,7289.0,94294.0,1,1
+"Rice Lake city, Wisconsin",55,5567350,9030.0,52417.0,2,1
+"Richfield village, Wisconsin",55,5567475,11755.0,143963.0,0,0
+"Richland Center city, Wisconsin",55,5567625,5109.0,51932.0,1,1
+"Ripon city, Wisconsin",55,5568175,7772.0,54763.0,1,1
+"River Falls city, Wisconsin",55,5568275,16719.0,83627.0,1,1
+"Rothschild village, Wisconsin",55,5569725,5600.0,88261.0,0,1
+"St. Francis city, Wisconsin",55,5570650,9004.0,57368.0,0,0
+"Salem Lakes village, Wisconsin",55,5571163,14366.0,94819.0,0,0
+"Shawano city, Wisconsin",55,5572925,9522.0,57490.0,1,1
+"Sheboygan city, Wisconsin",55,5572975,49645.0,62927.0,4,1
+"Sheboygan Falls city, Wisconsin",55,5573025,8547.0,71477.0,1,0
+"Shorewood village, Wisconsin",55,5573725,13627.0,86726.0,0,1
+"Slinger village, Wisconsin",55,5574400,6307.0,101404.0,0,0
+"Somers village, Wisconsin",55,5574625,8216.0,80488.0,0,0
+"South Milwaukee city, Wisconsin",55,5575125,20442.0,73427.0,1,0
+"Sparta city, Wisconsin",55,5575325,9950.0,64973.0,1,1
+"Stevens Point city, Wisconsin",55,5577200,25785.0,58031.0,2,1
+"Stoughton city, Wisconsin",55,5577675,13033.0,79551.0,1,1
+"Sturgeon Bay city, Wisconsin",55,5577875,9806.0,59926.0,2,0
+"Sturtevant village, Wisconsin",55,5577925,6772.0,92647.0,0,0
+"Suamico village, Wisconsin",55,5577975,12985.0,118337.0,0,1
+"Summit village, Wisconsin",55,5578375,5114.0,140682.0,0,0
+"Sun Prairie city, Wisconsin",55,5578600,37570.0,90942.0,2,1
+"Superior city, Wisconsin",55,5578650,26677.0,64216.0,2,1
+"Sussex village, Wisconsin",55,5578750,12066.0,119041.0,1,1
+"Tichigan CDP, Wisconsin",55,5579740,5052.0,126933.0,0,0
+"Tomah city, Wisconsin",55,5580075,9532.0,51274.0,1,1
+"Twin Lakes village, Wisconsin",55,5581250,6309.0,86222.0,0,0
+"Two Rivers city, Wisconsin",55,5581325,11231.0,57222.0,1,0
+"Union Grove village, Wisconsin",55,5581775,5036.0,107482.0,1,0
+"Vernon village, Wisconsin",55,5582575,7481.0,120000.0,0,0
+"Verona city, Wisconsin",55,5582600,15232.0,119606.0,1,1
+"Waterford village, Wisconsin",55,5583825,5692.0,82404.0,1,0
+"Watertown city, Wisconsin",55,5583975,22774.0,70107.0,1,1
+"Waukesha city, Wisconsin",55,5584250,71233.0,83837.0,5,1
+"Waukesha village, Wisconsin",55,5584275,8514.0,130978.0,0,0
+"Waunakee village, Wisconsin",55,5584350,15687.0,125220.0,1,1
+"Waupaca city, Wisconsin",55,5584375,6283.0,52727.0,1,1
+"Waupun city, Wisconsin",55,5584425,11174.0,65625.0,1,1
+"Wausau city, Wisconsin",55,5584475,39996.0,64389.0,3,1
+"Wauwatosa city, Wisconsin",55,5584675,48529.0,101138.0,5,0
+"West Allis city, Wisconsin",55,5585300,59612.0,67611.0,3,1
+"West Bend city, Wisconsin",55,5585350,32030.0,74076.0,2,1
+"Weston village, Wisconsin",55,5586025,15749.0,78207.0,0,0
+"West Salem village, Wisconsin",55,5586275,5330.0,97019.0,0,0
+"Whitefish Bay village, Wisconsin",55,5586700,14665.0,157109.0,0,0
+"Whitewater city, Wisconsin",55,5586925,15807.0,54969.0,1,1
+"Windsor village, Wisconsin",55,5587725,9452.0,120048.0,0,0
+"Wisconsin Rapids city, Wisconsin",55,5588200,18722.0,55253.0,1,1

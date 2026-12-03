@@ -26,8 +26,27 @@ STATE_FIPS = {
     "Colorado": "08",
     "Oregon": "41",
     "Washington": "53",
-}
 
+    # Additional states for Whataburger
+    "New Mexico": "35",
+    "Oklahoma": "40",
+    "Florida": "12",
+    "Louisiana": "22",
+    "Alabama": "01",
+    "Arkansas": "05",
+    "Mississippi": "28",
+
+    # Additional states for Culver's
+    "Minnesota": "27",
+    "Wisconsin": "55",
+    "Iowa": "19",
+    "Michigan": "26",
+    "Kentucky": "21",
+
+    # Additional states for Top 10 cities
+    "New York": "36",
+    "Pennsylvania": "42",
+}
 
 def download_boundary(state_fips):
     BOUNDARY_DIR.mkdir(parents=True, exist_ok=True)

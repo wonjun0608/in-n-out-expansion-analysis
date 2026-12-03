@@ -1,0 +1,320 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,291033881,McDonald's,McDonald's,Minnesota,47.4820899,-92.8944112,,,
+node,456685696,McDonald's,McDonald's,Minnesota,45.156672,-93.2342401,Blaine,Baltimore Street Northeast,55449
+node,456702565,McDonald's,McDonald's,Minnesota,45.1407798,-93.1632686,Circle Pines,Central Street,55014-1761
+node,544194070,McDonald's,McDonald's,Minnesota,44.9491224,-93.2980632,Minneapolis,Hennepin Avenue South,55408
+node,572520021,McDonald's,McDonald's,Minnesota,44.8752473,-94.3766524,,,
+node,577287936,McDonald's,McDonald's,Minnesota,44.9022737,-93.5583546,,,
+node,616630929,McDonald's,McDonald's,Minnesota,46.7251718,-92.2188292,Proctor,West Skyline Parkway,55810
+node,654564749,McDonald's,McDonald's,Minnesota,45.0068842,-93.39854,Golden Valley,Medicine Lake Road,55427-3112
+node,661977886,McDonald's,McDonald's,Minnesota,43.6570111,-93.317156,,,
+node,665691839,McDonald's,McDonald's,Minnesota,45.2200809,-93.3568191,Andover,Round Lake Boulevard,55304
+node,715679159,McDonald's,McDonald's,Minnesota,45.7566856,-94.213114,,,
+node,889160235,McDonald's,McDonald's,Minnesota,43.9546107,-92.4704057,Rochester,Commercial Drive Southwest,55902
+node,906268375,McDonald's,McDonald's,Minnesota,44.4908942,-92.9077854,,65th Avenue,55009
+node,954617464,McDonald's,McDonald's,Minnesota,44.279634,-92.6714483,Zumbrota,180th Avenue,55992
+node,1131863317,McDonald's,McDonald's,Minnesota,46.8225358,-92.1847983,Hermantown,Menard Drive,55811
+node,1345144993,McDonald's,McDonald's,Minnesota,43.6784873,-92.9924225,Austin,14th Street Northwest,55912
+node,1345343877,McDonald's,McDonald's,Minnesota,43.6326225,-95.5943496,,,
+node,1811711365,McDonald's,McDonald's,Minnesota,44.987428,-93.3796029,Golden Valley,North Winnetka Avenue,55427-4530
+node,2087680496,McDonald's,McDonald's,Minnesota,44.566714,-92.575451,Red Wing,,
+node,2132444234,McDonald's,McDonald's,Minnesota,46.4430191,-95.1367388,Wadena,Ash Avenue Northwest,56482
+node,2249697488,McDonald's,McDonald's,Minnesota,45.1166719,-95.0421931,Willmar,1st Street South,56201
+node,2501244069,McDonald's,McDonald's,Minnesota,44.9495493,-95.7057734,,,
+node,2696750413,Five Guys,Five Guys,Minnesota,44.8700913,-93.3282201,Edina,Gallagher Drive,55435-5251
+node,2812537768,Five Guys,Five Guys,Minnesota,44.9514913,-92.9350645,Oakdale,Third Street North,55042
+node,3104270067,Five Guys,Five Guys,Minnesota,44.0648872,-92.5037475,Rochester,41st Street Northwest,55901
+node,3157297621,McDonald's,McDonald's,Minnesota,45.8468503,-95.3895453,Alexandria,South State Highway 29,56308
+node,3531566626,Five Guys,Five Guys,Minnesota,44.9597706,-93.2939432,Minneapolis,Hennepin Avenue South,55405
+node,4023182029,McDonald's,McDonald's,Minnesota,45.3360443,-93.0086108,,,
+node,4121880568,McDonald's,McDonald's,Minnesota,44.8850104,-93.2103677,Saint Paul,CONC,55111
+node,4145067090,Five Guys,Five Guys,Minnesota,44.7759381,-93.414292,Shakopee,Old Carriage Court,55379
+node,4407652244,Shake Shack,Shake Shack,Minnesota,44.8837295,-93.2117762,,,
+node,4812439002,Five Guys,Five Guys,Minnesota,45.0580153,-93.1430457,Shoreview,Red Fox Road,55126
+node,4814314821,Five Guys,Five Guys,Minnesota,44.9176052,-93.1862712,Saint Paul,Ford Parkway,55116
+node,5579560834,McDonald's,McDonald's,Minnesota,44.6571469,-93.2542094,Lakeville,Icenic Trail,55044
+node,5635104465,McDonald's,McDonald's,Minnesota,45.5574404,-93.5839114,,,
+node,5739829668,Shake Shack,Shake Shack,Minnesota,44.855769,-93.2416375,,North Garden,
+node,6534314822,McDonald's,McDonald's,Minnesota,45.0363614,-93.7674002,Delano,Babcock Boulevard East,55328
+node,6567832624,Five Guys,Five Guys,Minnesota,44.9348774,-93.3852401,Hopkins,Blake Road North,55343
+node,6669023395,Five Guys,Five Guys,Minnesota,45.0299346,-93.4499681,Plymouth,Vinewood Lane North,55441
+node,6796168760,McDonald's,McDonald's,Minnesota,46.7999006,-92.1297501,,,
+node,7141553611,McDonald's,McDonald's,Minnesota,44.8295659,-92.9588239,Cottage Grove,Point Douglas Road,55016
+node,7159496433,McDonald's,McDonald's,Minnesota,44.9620404,-93.1914247,Saint Paul,University Avenue West,55114
+node,7168433529,Five Guys,Five Guys,Minnesota,44.8839549,-93.2483195,Richfield,East 66th Street,55423
+node,8566324461,Five Guys,Five Guys,Minnesota,44.8599547,-93.4418421,Eden Prairie,Technology Drive,55344
+node,8902410068,Five Guys,Five Guys,Minnesota,45.0963767,-93.4414003,Maple Grove,Main Street North,55369
+node,9032854456,Five Guys,Five Guys,Minnesota,45.2450122,-93.6643435,Albertville,Labeaux Avenue Northeast,55301
+node,9198614171,Culver's,Culver's,Minnesota,44.9351563,-93.607523,Orono,Shoreline Drive,55391
+node,10815310886,Culver's,Culver's,Minnesota,44.8637704,-93.4427586,Eden Prairie,Prairie Center Drive,55344
+node,11144269622,Five Guys,Five Guys,Minnesota,44.746995,-93.2975706,Burnsville,County Road 42 West,55337
+node,11261793745,McDonald's,McDonald's,Minnesota,44.0469698,-92.4307298,Rochester,Wheelock Drive Northeast,55906
+node,11347066718,McDonald's,McDonald's,Minnesota,44.9802603,-93.2345744,Minneapolis,4th Street Southeast,55414
+node,11712171816,McDonald's,McDonald's,Minnesota,44.99978,-93.292348,Minneapolis,West Broadway Avenue,55411
+node,11712199677,McDonald's,McDonald's,Minnesota,45.4925098,-93.2381956,Isanti,Heritage Boulevard Northeast,55040-7109
+node,11990796361,Shake Shack,Shake Shack,Minnesota,44.9465449,-92.9240765,,,
+node,12001681803,Culver's,Culver's,Minnesota,45.0359255,-93.7772632,Delano,,55328
+node,12288700868,McDonald's,McDonald's,Minnesota,45.9705425,-94.8648754,,Lake Street South,56347
+node,12781980814,Culver's,Culver's,Minnesota,45.1647072,-93.027832,Lino Lakes,Otter Lake Road,55038
+node,12781980851,Culver's,Culver's,Minnesota,45.5717583,-93.6000748,Princeton,19th Avenue North,55371
+node,14073670158,Five Guys,Five Guys,Minnesota,44.9780164,-93.2709995,Minneapolis,Nicollet Mall,55402
+node,14294920859,McDonald's,McDonald's,Minnesota,44.7377033,-92.8790294,Hastings,South Frontage Road,55033
+way,35412662,McDonald's,McDonald's,Minnesota,44.9282017,-93.22390860526316,Minneapolis,Hiawatha Avenue,55406
+way,40112447,Culver's,Culver's,Minnesota,44.85775638,-93.53242136000001,Chanhassen,Pond Promenade,55317
+way,42745169,Culver's,Culver's,Minnesota,44.83025675384616,-93.60169501538464,Chaska,Pioneer Trail,55318
+way,42780505,McDonald's,McDonald's,Minnesota,44.853494714285716,-93.42999765714285,,,
+way,42848369,Freddy's,Freddy's,Minnesota,44.7472465,-93.37859581999999,Savage,Highway 13 South,55378
+way,42850903,McDonald's,McDonald's,Minnesota,44.86108884,-93.52363367999999,Chanhassen,Lake Drive East,
+way,42963006,McDonald's,McDonald's,Minnesota,44.78445516,-93.47033236,,12th Avenue East,55379
+way,42963007,Culver's,Culver's,Minnesota,44.784590120000004,-93.46908644,Shakopee,12th Avenue East,55379
+way,43323849,Five Guys,Five Guys,Minnesota,44.96733148,-93.35062518,Saint Louis Park,16th Street West,55416
+way,43346250,McDonald's,McDonald's,Minnesota,44.79559522000001,-93.59143384000001,,,
+way,44696139,Culver's,Culver's,Minnesota,44.95214644615385,-93.01318421538463,Saint Paul,Old Hudson Road,55119
+way,45298755,McDonald's,McDonald's,Minnesota,45.00275746666666,-93.2283154,Minneapolis,Stinson Boulevard,55413-1723
+way,48579896,McDonald's,McDonald's,Minnesota,46.80516548333333,-92.06891136666667,Duluth,London Road,55812-2128
+way,55177180,Culver's,Culver's,Minnesota,44.91341384285714,-93.50250165714284,Minnetonka,Highway 7,55345
+way,57883636,McDonald's,McDonald's,Minnesota,45.010598214285714,-93.0249192142857,Maplewood,Cope Avenue East,55109
+way,60934091,McDonald's,McDonald's,Minnesota,44.79953400000001,-93.50829496666667,Shakopee,Marschall Road,55379
+way,88160597,McDonald's,McDonald's,Minnesota,44.9708106875,-93.49502007500001,,,
+way,89049904,McDonald's,McDonald's,Minnesota,44.83583122,-93.39701305999999,Bloomington,Bloomington Ferry Road,55438
+way,89061636,McDonald's,McDonald's,Minnesota,44.810819,-93.33095825,Bloomington,West Old Shakopee Road,55437-2947
+way,89080629,McDonald's,McDonald's,Minnesota,44.859888299999994,-93.3081608181818,Bloomington,Southtown Center,55431
+way,92926355,McDonald's,McDonald's,Minnesota,44.82987224,-93.16531228,Eagan,Town Centre Drive,55123
+way,93142306,McDonald's,McDonald's,Minnesota,44.94860344285714,-93.2737015,Minneapolis,East Lake Street,55408-2450
+way,93966936,McDonald's,McDonald's,Minnesota,44.90407004,-93.16431978,Saint Paul,West 7th Street,55116
+way,101457937,McDonald's,McDonald's,Minnesota,44.857888419999995,-93.27920508,Bloomington,Nicollet Avenue,55420-1230
+way,101458330,Culver's,Culver's,Minnesota,44.86056435555555,-93.27783035555555,Bloomington,Nicollet Avenue,55420
+way,102923605,Culver's,Culver's,Minnesota,43.980398099999995,-92.46111011999999,Rochester,28th Street Southeast,55904
+way,102923623,Culver's,Culver's,Minnesota,44.7369346,-92.89081171999999,,Market Boulevard,
+way,102923629,Culver's,Culver's,Minnesota,44.0957877,-93.24892978,Owatonna,West Frontage Road,55060
+way,102923641,Culver's,Culver's,Minnesota,45.20123926,-93.55502966,Rogers,Northdale Boulevard,55374
+way,102923643,Culver's,Culver's,Minnesota,46.372118,-94.24382344,Baxter,Dellwood Drive,56425
+way,102923685,McDonald's,McDonald's,Minnesota,45.06718264,-93.44395462,,,
+way,102923703,Culver's,Culver's,Minnesota,45.550102720000005,-94.23072663999999,Waite Park,2nd Street,56387
+way,102923716,Culver's,Culver's,Minnesota,45.040467559999996,-92.84000048000001,Stillwater,Market Drive,55082
+way,102923738,McDonald's,McDonald's,Minnesota,45.20750125,-93.40663018333333,,,
+way,102923751,Culver's,Culver's,Minnesota,45.20833116,-93.40791487999999,Anoka,West Main Street,55303
+way,102923760,Culver's,Culver's,Minnesota,44.047111400000006,-91.67650562,Winona,Service Drive,55987-2512
+way,102923826,Culver's,Culver's,Minnesota,45.286991746153845,-93.80579456153845,Monticello,State Highway 25,55362
+way,102923848,Culver's,Culver's,Minnesota,45.15867521428571,-93.39273137142857,Champlin,Commerce Drive North,55316
+way,102923860,Culver's,Culver's,Minnesota,45.04146561538461,-93.21898436923077,Saint Anthony,Silver Lake Road,55421
+way,102923887,Culver's,Culver's,Minnesota,45.08069436,-93.33679702,Brooklyn Center,Brooklyn Boulevard,55429
+way,102923905,Culver's,Culver's,Minnesota,44.778641542857144,-93.33884468571429,Savage,HWY 13,55378
+way,102923929,Culver's,Culver's,Minnesota,44.86673815,-94.37461513333335,,Montreal Street Northeast,
+way,102923931,Culver's,Culver's,Minnesota,45.14575138,-93.28225454000001,Coon Rapids,Coon Rapids Boulevard,55433
+way,102923935,Culver's,Culver's,Minnesota,44.690681559999994,-93.28112048,Lakeville,Kenwood Trail,55044
+way,102923952,Culver's,Culver's,Minnesota,45.06528636,-93.44029723999999,Plymouth,Quinwood Lane,55442
+way,102923971,McDonald's,McDonald's,Minnesota,45.08021906315789,-93.05488150000001,White Bear Lake,County Highway 96,55127
+way,102923980,Culver's,Culver's,Minnesota,45.84528922307693,-95.38682353846154,Alexandria,50th Avenue West,56308
+way,102923982,Culver's,Culver's,Minnesota,44.728384240000004,-93.20813897999999,Apple Valley,Galaxie Avenue West,55124
+way,102924003,Culver's,Culver's,Minnesota,45.2797125,-92.99663638000001,Forest Lake,West Broadway Avenue,55025
+way,102924051,Culver's,Culver's,Minnesota,45.5730878076923,-93.20464580769233,Cambridge,Opportunity Boulevard North,55008
+way,102924068,Culver's,Culver's,Minnesota,45.07679721111111,-93.05681308888889,Vadnais Heights,Centerville Road,55127
+way,102924094,Culver's,Culver's,Minnesota,47.02421461666666,-91.69053444999999,Two Harbors,Highway 61,55616
+way,102924113,Culver's,Culver's,Minnesota,45.23845906,-93.66419465999999,Albertville,61st Street,55301
+way,102924119,Culver's,Culver's,Minnesota,45.034527080000004,-93.50954068000001,Plymouth,Peony Lane,55447
+way,102924122,Culver's,Culver's,Minnesota,45.17680306,-93.86732239999999,Buffalo,Minnesota Highway 55,55313
+way,102924154,Culver's,Culver's,Minnesota,44.89126916153847,-93.07940436153847,West St Paul,Marie Avenue East,55118
+way,102924187,Culver's,Culver's,Minnesota,45.32534489999999,-93.56023424,Elk River,Evans Street Northwest,55330
+way,102924223,Culver's,Culver's,Minnesota,44.17985522307692,-94.03350619230767,North Mankato,Commerce Drive,56003
+way,102924287,Culver's,Culver's,Minnesota,45.10282971111111,-95.04033736666666,Willmar,19th Avenue Southeast,56201
+way,116781653,McDonald's,McDonald's,Minnesota,44.99916637142858,-93.26376878571429,Minneapolis,Northeast University Avenue,55413
+way,119871072,McDonald's,McDonald's,Minnesota,44.9077657090909,-93.08149020909092,West St Paul,Robert Street South,55118
+way,119960867,McDonald's,McDonald's,Minnesota,44.919663560000004,-93.42659842,,,
+way,122609102,McDonald's,McDonald's,Minnesota,44.958925516666675,-93.27827446666667,Minneapolis,Nicollet Avenue,55404
+way,125173142,McDonald's,McDonald's,Minnesota,46.875729841666676,-96.73059628333333,Moorhead,Highway 10 East,56560-2549
+way,125709210,McDonald's,McDonald's,Minnesota,44.030266260000005,-92.63021102,Byron,High Point Place Northeast,55920
+way,126100357,McDonald's,McDonald's,Minnesota,45.091172220000004,-93.00618216,White Bear Lake,Highway 61,55110
+way,126102149,McDonald's,McDonald's,Minnesota,45.05595434285715,-93.32244852857141,Brooklyn Center,Xerxes Avenue North,55430-2856
+way,126310226,McDonald's,McDonald's,Minnesota,45.04984874,-93.01380762,White Bear Lake,East County Road East,55110
+way,126581533,McDonald's,McDonald's,Minnesota,45.0295787,-93.0259192,Maplewood,Southlawn Drive,55109
+way,129971620,Culver's,Culver's,Minnesota,43.68364508,-92.98429694000001,Austin,8th Street Northwest,55912
+way,134018258,Culver's,Culver's,Minnesota,44.95592875555556,-93.16345574444443,Saint Paul,University Avenue West,55104
+way,136036095,McDonald's,McDonald's,Minnesota,44.00536176666666,-92.47484642222223,Rochester,Apache Drive Southwest,55902
+way,140358327,McDonald's,McDonald's,Minnesota,44.03473242,-92.46246285999999,Rochester,North Broadway,55906
+way,141282480,McDonald's,McDonald's,Minnesota,44.95554322,-93.10989271999999,Saint Paul,Marion Street,55103
+way,141600498,McDonald's,McDonald's,Minnesota,44.02194575714286,-92.48555351428571,Rochester,2nd Street Southwest,55902-0356
+way,143788992,Culver's,Culver's,Minnesota,44.07907225,-92.51210242999998,Rochester,55th Street Northwest,55901
+way,144178566,McDonald's,McDonald's,Minnesota,44.08030008,-92.50504182,Rochester,Bandel Road Northwest,55901
+way,159506289,McDonald's,McDonald's,Minnesota,46.011798766666665,-92.92735933333331,Hinckley,Morris Avenue,55037
+way,160171100,McDonald's,McDonald's,Minnesota,44.172034860000004,-93.26100662,Medford,West Frontage Road,55049
+way,165755652,McDonald's,McDonald's,Minnesota,45.050660577777776,-93.15607743333334,Arden Hills,West County Road East,55112
+way,166552239,McDonald's,McDonald's,Minnesota,45.095804314285715,-93.19294015714286,Mounds View,Highway 10,55112-4924
+way,167126984,McDonald's,McDonald's,Minnesota,44.19015002857143,-94.01481314285715,Mankato,West Lind Court,56001
+way,171280417,McDonald's,McDonald's,Minnesota,45.05145811000001,-93.36074262999999,Crystal,West Broadway,55428-3506
+way,191939605,McDonald's,McDonald's,Minnesota,44.93181418461538,-93.34715395384616,Saint Louis Park,Excelsior Boulevard,55416
+way,194233601,McDonald's,McDonald's,Minnesota,44.7455526,-93.28066087857142,Burnsville,Grand Avenue,55337-5704
+way,200976851,McDonald's,McDonald's,Minnesota,44.54185581666666,-95.09779114999999,,,
+way,211419723,McDonald's,McDonald's,Minnesota,44.93108709285714,-93.12284983571428,Saint Paul,Jefferson Avenue,55102
+way,214792800,Culver's,Culver's,Minnesota,45.16199368,-93.23408612,Blaine,Baltimore Street Northeast,55449-4512
+way,216241807,McDonald's,McDonald's,Minnesota,44.774661800000004,-93.31709884,Burnsville,West Highway 13,55337-1707
+way,222183604,McDonald's,McDonald's,Minnesota,45.72310145454546,-94.95038435454545,,,
+way,222217097,McDonald's,McDonald's,Minnesota,45.332188066666674,-93.74481253333333,,,
+way,225053995,McDonald's,McDonald's,Minnesota,46.71148913333334,-92.46203363333332,,,
+way,228466579,McDonald's,McDonald's,Minnesota,47.02509044074074,-91.68200590370373,Two Harbors,7th Avenue,55616-1154
+way,229018469,McDonald's,McDonald's,Minnesota,47.51133594615385,-92.55147844615385,Virginia,South 12th Avenue West,55792
+way,232721344,McDonald's,McDonald's,Minnesota,45.03713114,-93.19731536,New Brighton,Long Lake Road,55112-7770
+way,236992198,Culver's,Culver's,Minnesota,44.56542035714285,-92.58481007142856,Red Wing,Tyler Road,55066
+way,238263363,McDonald's,McDonald's,Minnesota,44.77038961000001,-93.91896875000002,,North Faxon Road,
+way,243691670,Five Guys,Five Guys,Minnesota,45.54942674,-94.21080668,Saint Cloud,2nd Street South,56301
+way,251339798,McDonald's,McDonald's,Minnesota,45.561875977777774,-94.22852032222222,,,
+way,251892685,McDonald's,McDonald's,Minnesota,45.55292214,-94.18342938,,,
+way,253505292,McDonald's,McDonald's,Minnesota,45.07134662,-93.26550154,Fridley,57th Avenue Northeast,55432
+way,254979063,McDonald's,McDonald's,Minnesota,45.1993506,-93.34614434,Coon Rapids,Northdale Boulevard,55433
+way,255977690,McDonald's,McDonald's,Minnesota,44.705125525,-93.43458587500001,Prior Lake,Highway 13 Southeast,55372
+way,259972303,McDonald's,McDonald's,Minnesota,44.838691317647054,-93.80078740588236,Waconia,Strong Drive,55387
+way,277652436,McDonald's,McDonald's,Minnesota,44.6699941,-93.63753862000002,,,
+way,284868843,McDonald's,McDonald's,Minnesota,44.94881807777777,-93.22677467777777,Minneapolis,East Lake Street,55406
+way,305062210,McDonald's,McDonald's,Minnesota,44.88209832,-93.31968368,Edina,Southdale Circle,55435
+way,312981985,McDonald's,McDonald's,Minnesota,45.12759142,-93.48909304,Maple Grove,Blackoaks Lane North,55311
+way,312981992,Culver's,Culver's,Minnesota,45.12951093846153,-93.48857304615385,Maple Grove,96th Avenue North,55311
+way,315417327,McDonald's,McDonald's,Minnesota,43.86275113333333,-95.11456777777776,,,
+way,320466564,McDonald's,McDonald's,Minnesota,44.79181926666667,-93.21840266000001,Eagan,Erin Lane,55122
+way,324914628,McDonald's,McDonald's,Minnesota,43.98118284285714,-94.63148301428573,St. James,1st Avenue South,56081
+way,337178535,McDonald's,McDonald's,Minnesota,44.99708706,-92.94857782,Oakdale,32nd Street North,55128
+way,347660963,McDonald's,McDonald's,Minnesota,47.21809551111111,-93.5292904,,,
+way,355205889,McDonald's,McDonald's,Minnesota,44.05199256666666,-91.63791851666667,,,
+way,356342299,McDonald's,McDonald's,Minnesota,44.97721886000001,-93.04265305999999,Saint Paul,Maryland Avenue,55106
+way,357515794,McDonald's,McDonald's,Minnesota,44.64124306923077,-93.16204333846153,Farmington,Knutsen Drive,55024
+way,357515821,McDonald's,McDonald's,Minnesota,45.047085440000004,-93.5431371,,,
+way,357515952,McDonald's,McDonald's,Minnesota,45.10922735882354,-93.30013929411766,Brooklyn Park,85th Avenue North,55444-1416
+way,362871191,McDonald's,McDonald's,Minnesota,44.02816376,-91.61995718,Winona,East Highway 61,55987
+way,378244474,McDonald's,McDonald's,Minnesota,46.356334266666664,-94.21825315555557,,,
+way,378357833,McDonald's,McDonald's,Minnesota,45.17577267272728,-93.27727003636365,Coon Rapids,Foley Boulevard,55448-3348
+way,381557242,McDonald's,McDonald's,Minnesota,44.841675928571426,-93.53940747142859,Chanhassen,Crossroads Boulevard,55317
+way,386203979,McDonald's,McDonald's,Minnesota,47.46451558181818,-94.87307879999999,,,
+way,387046610,McDonald's,McDonald's,Minnesota,47.49273720000001,-94.89805720000001,,,
+way,396963981,Culver's,Culver's,Minnesota,44.985418114285714,-93.39232107142857,Golden Valley,7th Avenue North,55427
+way,407495537,McDonald's,McDonald's,Minnesota,44.74705446,-93.33008182,Savage,County Road 42,55378
+way,419492095,McDonald's,McDonald's,Minnesota,45.00981832222223,-93.45245054444445,,Annapolis Circle North,
+way,422738895,McDonald's,McDonald's,Minnesota,44.33939848888888,-93.9491126111111,,,
+way,422738900,Five Guys,Five Guys,Minnesota,44.17094908,-93.94712627999999,Mankato,Adams Street,56001
+way,448054069,McDonald's,McDonald's,Minnesota,44.940932266666664,-92.90728547777778,Woodbury,Commerce Drive,55125
+way,451291466,McDonald's,McDonald's,Minnesota,44.846934688888894,-93.1241722111111,Eagan,Holiday Lane,55121
+way,451485608,McDonald's,McDonald's,Minnesota,44.865128999999996,-93.04181744,Inver Grove Heights,Cahill Avenue,55076
+way,453196925,McDonald's,McDonald's,Minnesota,44.09591864,-93.25219362,Owatonna,West Frontage Road,55060
+way,454775653,McDonald's,McDonald's,Minnesota,44.29623057142857,-94.44395261428572,,,
+way,460009675,McDonald's,McDonald's,Minnesota,45.00949078888889,-93.10530244444445,Little Canada;Roseville,Rice Street,55113
+way,470094120,McDonald's,McDonald's,Minnesota,45.177375559999994,-93.39319028,Champlin,Champlin Drive,55316
+way,478876168,McDonald's,McDonald's,Minnesota,46.36052255714286,-94.18174880000002,Brainerd,Northeast Washington Street,56401
+way,478881923,Culver's,Culver's,Minnesota,44.45019636,-93.17083624,Northfield,Highway 3 South,55057
+way,504404803,McDonald's,McDonald's,Minnesota,44.73113452857143,-93.13196230000001,Rosemount,Canada Avenue,55068
+way,504554613,Culver's,Culver's,Minnesota,44.735231285714285,-93.12651878571428,Rosemount,Robert Trail South,55068
+way,509546044,McDonald's,McDonald's,Minnesota,44.942507661538464,-93.35992461538461,Saint Louis Park,Lake Street West,55416
+way,512753796,McDonald's,McDonald's,Minnesota,45.38839947142856,-93.36882634285715,Saint Francis,Saint Francis Boulevard,55070
+way,516761942,McDonald's,McDonald's,Minnesota,44.44870182000001,-93.17012526,Northfield,South Highway 3,55057-3086
+way,518945709,McDonald's,McDonald's,Minnesota,44.692230977777776,-93.21668222222223,Lakeville,Cedar Avenue,55044
+way,520624363,McDonald's,McDonald's,Minnesota,45.09295002857143,-93.37737655714284,Brooklyn Park,West Broadway Avenue,55428
+way,528259039,McDonald's,McDonald's,Minnesota,44.71435531428572,-93.2892676142857,Lakeville,Kenyon Avenue,55044
+way,529046050,McDonald's,McDonald's,Minnesota,44.8829629,-93.12413046666667,Mendota Heights,Dodd Road,55120
+way,530959636,McDonald's,McDonald's,Minnesota,44.64432016470589,-93.29252224705881,Lakeville,Kenrick Avenue,55044
+way,531595440,McDonald's,McDonald's,Minnesota,44.83459094736842,-93.04258485789474,Inver Grove Heights,80th Street East,55076
+way,533507278,Culver's,Culver's,Minnesota,44.83228546923077,-93.15117060769231,Eagan,O'Leary Lane,55123
+way,535651025,McDonald's,McDonald's,Minnesota,44.17014035714286,-93.94719694285716,Mankato,Adams Street,56001
+way,543974465,McDonald's,McDonald's,Minnesota,45.1331214,-93.3547831,Brooklyn Park,Xenia Avenue North,55443
+way,545903581,McDonald's,McDonald's,Minnesota,48.11416828,-96.15603291999999,,,
+way,546161827,McDonald's,McDonald's,Minnesota,43.64130017142857,-96.21241831428571,,,
+way,546373657,McDonald's,McDonald's,Minnesota,44.29433027777778,-93.27715599999999,Faribault,Northwest 4th Street,55021-5032
+way,553154276,McDonald's,McDonald's,Minnesota,45.210912244444444,-93.65681098888889,,,
+way,565127171,McDonald's,McDonald's,Minnesota,46.53411496,-93.6973383,,,
+way,570542719,McDonald's,McDonald's,Minnesota,45.27869191999999,-93.00105604000001,Forest Lake,West Broadway,55025-1417
+way,573333370,McDonald's,McDonald's,Minnesota,47.848795983333346,-92.68692908888887,,,
+way,574855151,McDonald's,McDonald's,Minnesota,45.164755699999986,-93.02479317999999,Lino Lakes,Otter Lake Road,55038
+way,575066964,McDonald's,McDonald's,Minnesota,45.195699263636364,-93.54982548181819,,,
+way,598950879,Culver's,Culver's,Minnesota,45.03843832857143,-93.01719925714285,White Bear Lake,White Bear Avenue,55110
+way,598957682,Culver's,Culver's,Minnesota,44.839264442857136,-93.7959561,Waconia,West 10th Street,55387
+way,599410852,Culver's,Culver's,Minnesota,46.80217466,-92.15613085999999,Duluth,Mall Drive,55806
+way,599980604,McDonald's,McDonald's,Minnesota,46.87208728,-96.7673917,Moorhead,8th Street South,56560-2811
+way,603199464,Culver's,Culver's,Minnesota,44.83410335454545,-92.96169067272727,Cottage Grove,Hardwood Avenue South,55016
+way,603572979,McDonald's,McDonald's,Minnesota,44.81956483636364,-93.20729489090908,Eagan,Silver Bell Road,55122
+way,606969505,McDonald's,McDonald's,Minnesota,45.10548111052631,-93.45239335263157,Maple Grove,83rd Way North,55369-4644
+way,607969853,McDonald's,McDonald's,Minnesota,44.98770817777778,-93.10617563333334,Saint Paul,Rice Street,55117
+way,611644680,McDonald's,McDonald's,Minnesota,45.195660999999994,-93.23581747142858,Blaine,Ulysses Street Northeast,55434-3940
+way,611709228,Culver's,Culver's,Minnesota,47.49524413333334,-94.91165451111112,Bemidji,Paul Bunyan Drive Northwest,56601
+way,615660764,McDonald's,McDonald's,Minnesota,45.12189844444444,-94.50539678888889,Litchfield,East Highway 12,55355
+way,629541692,Culver's,Culver's,Minnesota,44.43589877142857,-95.77135732857143,Marshall,Susan Drive,56258
+way,629541704,Culver's,Culver's,Minnesota,44.16729316153846,-93.95331767692306,Mankato,East Madison Avenue,56001
+way,629541711,Culver's,Culver's,Minnesota,45.55782458,-94.1303777,Saint Cloud,HWY 10 South,56304
+way,629541769,Culver's,Culver's,Minnesota,45.02766134444444,-93.1056349,Little Canada,Rice Street,55113
+way,654102729,McDonald's,McDonald's,Minnesota,44.05112992857143,-91.68144871428571,Winona,Service Drive,55987-2177
+way,662649791,McDonald's,McDonald's,Minnesota,45.510205279999994,-92.98990664,,Saint Croix Trail,
+way,668191867,McDonald's,McDonald's,Minnesota,47.789618499999996,-96.6121054111111,,,
+way,687388927,McDonald's,McDonald's,Minnesota,47.937027560000004,-97.01925164,East Grand Forks,Central Avenue Northeast,56721-1603
+way,697179884,McDonald's,McDonald's,Minnesota,45.56930632666667,-94.14020309333334,,,
+way,697633869,McDonald's,McDonald's,Minnesota,46.2889164,-96.11010648,Fergus Falls,College Way,56537
+way,702289563,McDonald's,McDonald's,Minnesota,45.00353263043479,-93.16744152173915,Roseville,Snelling Avenue North,55113
+way,705283678,McDonald's,McDonald's,Minnesota,43.68639938571429,-93.35850919999999,Albert Lea,East Plaza Street,56007
+way,707134649,Culver's,Culver's,Minnesota,47.21901799999999,-93.52933326,Grand Rapids,South Pokegama Avenue,55744
+way,709043770,McDonald's,McDonald's,Minnesota,44.44998618888889,-95.77361153333332,,,
+way,710769806,McDonald's,McDonald's,Minnesota,43.666254339999995,-92.9868271,Austin,West Oakland Avenue,55912-2217
+way,712409922,McDonald's,McDonald's,Minnesota,45.38448904285714,-93.86268605714284,Becker,Rolling Ridge Road,55308
+way,715873814,McDonald's,McDonald's,Minnesota,43.67674658,-94.448982,,,
+way,730795181,McDonald's,McDonald's,Minnesota,45.66449275,-93.91947688333333,,Highway 23 West,56329-8533
+way,736905646,McDonald's,McDonald's,Minnesota,45.2970680375,-93.79953787500001,,,
+way,744706606,McDonald's,McDonald's,Minnesota,45.17417275454546,-93.3462674181818,Coon Rapids,Coon Rapids Boulevard,55433-3474
+way,746189412,McDonald's,McDonald's,Minnesota,45.06703084,-93.21923294,New Brighton,Silver Lake Road,55112-6325
+way,746275461,McDonald's,McDonald's,Minnesota,44.95007558571428,-93.02248994285715,Saint Paul,Suburban Avenue,55119
+way,754640181,McDonald's,McDonald's,Minnesota,44.04658403333334,-92.51963308888891,Rochester,Commerce Drive Northwest,55901
+way,758770597,McDonald's,McDonald's,Minnesota,45.0331806,-93.38094620588234,New Hope,Winnetka Avenue,55428
+way,758787520,McDonald's,McDonald's,Minnesota,45.031658865000004,-93.33834571999999,Robbinsdale,Lake Drive,55422
+way,759683164,McDonald's,McDonald's,Minnesota,48.60691784000001,-93.42473292000003,,,
+way,770819765,McDonald's,McDonald's,Minnesota,45.57234115999999,-93.21345618000001,,,
+way,770995085,McDonald's,McDonald's,Minnesota,45.5950944,-94.1926832,,,
+way,771801721,McDonald's,McDonald's,Minnesota,44.88205006666667,-93.28684371666667,Richfield,Lyndale Avenue South,55423
+way,792329618,McDonald's,McDonald's,Minnesota,48.58768105600001,-93.40339907999999,,,
+way,796488369,McDonald's,McDonald's,Minnesota,45.042677957142864,-92.83941345714285,Stillwater,Orleans Street West,55082
+way,799565405,McDonald's,McDonald's,Minnesota,46.290710399999995,-93.82591356,Garrison,State Hwy 169,56450
+way,830874116,McDonald's,McDonald's,Minnesota,45.49449755714285,-94.14860201428571,,,
+way,842792406,Freddy's,Freddy's,Minnesota,45.19333366,-93.55357589999998,Rogers,Main Street,55374
+way,850927958,Freddy's,Freddy's,Minnesota,45.553066259999994,-94.20893994,,,
+way,875573661,Freddy's,Freddy's,Minnesota,45.13463156,-93.35702278,,,
+way,918683585,Freddy's,Freddy's,Minnesota,44.71606438333333,-93.17593196666667,Lakeville,Pilot Knob Road,55044
+way,920548612,McDonald's,McDonald's,Minnesota,44.9886402,-93.58505588,,,
+way,930719727,McDonald's,McDonald's,Minnesota,46.81518266,-95.83772744000001,,,
+way,934120936,McDonald's,McDonald's,Minnesota,45.03642854444444,-93.28843293333334,Minneapolis,North Lyndale Avenue,55412-1436
+way,943673901,McDonald's,McDonald's,Minnesota,46.92180057272728,-95.05893688181817,,,
+way,954116701,McDonald's,McDonald's,Minnesota,44.9247478,-92.97191366666665,Woodbury,Weir Drive,55125
+way,959590907,Culver's,Culver's,Minnesota,44.94093704117647,-92.90527892941178,Woodbury,Commerce Drive,55125
+way,980199927,McDonald's,McDonald's,Minnesota,44.73292582222222,-93.22102687777777,Apple Valley,150th Street West,55124-7166
+way,993315820,McDonald's,McDonald's,Minnesota,45.109389699999994,-93.39621325714286,Brooklyn Park,85th Avenue North,55445-2153
+way,994083406,McDonald's,McDonald's,Minnesota,45.18409302222223,-93.31445212222224,Coon Rapids,Gateway Drive,55448
+way,1004511049,Freddy's,Freddy's,Minnesota,45.09234166,-93.42631305,,,
+way,1008797776,McDonald's,McDonald's,Minnesota,48.71252564545455,-94.61339816363635,Baudette,Main Street West,56623
+way,1021270929,McDonald's,McDonald's,Minnesota,44.83499556666666,-93.59999357777777,Chaska,Hazeltine Boulevard,55318
+way,1027394685,McDonald's,McDonald's,Minnesota,45.24695472,-93.30478229999999,Andover,Bluebird Street Northwest,55304
+way,1029175314,McDonald's,McDonald's,Minnesota,45.56807532,-94.30119286000001,,,
+way,1052556751,McDonald's,McDonald's,Minnesota,45.18262138,-93.11059084,Lino Lakes,Apollo Drive,55014
+way,1080144170,McDonald's,McDonald's,Minnesota,43.65280268,-94.0930825,Blue Earth,Buccaneer Drive,56013
+way,1084139451,McDonald's,McDonald's,Minnesota,43.6502241,-93.36208979999999,,,
+way,1103294289,McDonald's,McDonald's,Minnesota,44.83040866666667,-93.28769144444443,Bloomington,Lyndale Avenue South,55420-4213
+way,1111536072,McDonald's,McDonald's,Minnesota,46.74042177692308,-92.16602515384616,Duluth,North Central,55807-2530
+way,1113175547,Shake Shack,Shake Shack,Minnesota,44.883161862499996,-93.3283943125,,West 66th Street,
+way,1122510347,McDonald's,McDonald's,Minnesota,44.1665448,-93.9714521,Mankato,Madison Avenue,56001-5441
+way,1131990361,McDonald's,McDonald's,Minnesota,45.90018793636364,-95.36574814545453,,,
+way,1135312589,McDonald's,McDonald's,Minnesota,44.09329982,-93.50621926,Waseca,North State Street,56093
+way,1136873146,Five Guys,Five Guys,Minnesota,45.162998088888884,-93.23381994444445,Blaine,Baltimore Street Northeast,55449
+way,1149920438,McDonald's,McDonald's,Minnesota,43.994430553333345,-96.30689715333334,,,
+way,1152213799,McDonald's,McDonald's,Minnesota,45.54930224285715,-94.21940914285713,,2nd Street South,56387
+way,1179639623,McDonald's,McDonald's,Minnesota,45.17892596470589,-93.87148532352941,Buffalo,7th Street Northeast,55313
+way,1217913229,Shake Shack,Shake Shack,Minnesota,45.013722179999995,-93.16852982,,,
+way,1229056744,McDonald's,McDonald's,Minnesota,45.26262664,-94.12819942,,Elm Street West,
+way,1229057467,McDonald's,McDonald's,Minnesota,45.59174234444445,-95.91897478888887,Morris,Atlantic Avenue,56267
+way,1229145306,McDonald's,McDonald's,Minnesota,45.97468154,-94.3380334,Little Falls,Lemieur Street,56345
+way,1230637640,McDonald's,McDonald's,Minnesota,45.845645555555556,-92.97386896666666,,8th Street Northwest,
+way,1239934617,McDonald's,McDonald's,Minnesota,47.400050820000004,-92.92365448000001,Hibbing,East 40th Street,55746
+way,1243550722,McDonald's,McDonald's,Minnesota,45.1155937,-93.24220015714285,Spring Lake Park,Highway 65,55432-2020
+way,1259809197,McDonald's,McDonald's,Minnesota,45.87186424285714,-93.28957605714287,Mora,Highway 65,55051
+way,1259812885,McDonald's,McDonald's,Minnesota,45.05213412222221,-93.24686473333333,Minneapolis,Central Avenue Northeast,55421-2435
+way,1259812994,McDonald's,McDonald's,Minnesota,45.11551137777778,-93.26455757777778,Fridley,University Avenue Northeast,55432-1864
+way,1259813212,McDonald's,McDonald's,Minnesota,44.98837062,-93.42353446,Plymouth,MN 55,55441
+way,1259814041,McDonald's,McDonald's,Minnesota,44.962858088888886,-92.98520117777777,Maplewood,Minnehaha Avenue East,55119
+way,1259816386,McDonald's,McDonald's,Minnesota,45.3770574,-92.88149643333334,Chisago,Sportsman Drive,55013
+way,1259819790,McDonald's,McDonald's,Minnesota,45.3101509,-93.556456,Elk River,Dodge Avenue Northwest,55330-1977
+way,1305798585,McDonald's,McDonald's,Minnesota,44.5431088,-93.5556395,New Prague,Chalupsky Avenue Southeast,56071
+way,1347233285,Culver's,Culver's,Minnesota,44.707035139999995,-93.40964572,Prior Lake,Credit River Rd SE,55372
+way,1362544285,McDonald's,McDonald's,Minnesota,45.14076907692308,-93.1633037,,,
+way,1365590864,Shake Shack,Shake Shack,Minnesota,45.09363218,-93.43765292,Maple Grove,Elm Creek Blvd N,55369
+way,1390604079,McDonald's,McDonald's,Minnesota,46.58501088571428,-95.5754436,Perham,Judd Street Suit A,56573
+way,1442847487,Culver's,Culver's,Minnesota,45.16616786666666,-93.16634914444445,Blaine,108th Avenue Northeast,55449
+way,1498652393,McDonald's,McDonald's,Minnesota,45.035187011111105,-92.81151542222223,Stillwater,60th Street North,55082-6314
+way,1571504529,McDonald's,McDonald's,Minnesota,46.435033,-92.74895494,,,

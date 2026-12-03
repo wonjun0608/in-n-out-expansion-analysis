@@ -1,0 +1,334 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,676018018,McDonald's,McDonald's,Alabama,34.7355504,-86.6287345,Huntsville,University Drive,35816
+node,850015088,Five Guys,Five Guys,Alabama,34.675253,-86.5474789,Huntsville,Carl T Jones Drive Southeast,35802
+node,891233738,McDonald's,McDonald's,Alabama,30.5883175,-88.1701768,,,
+node,891322056,McDonald's,McDonald's,Alabama,31.4555063,-86.9644117,,,
+node,891970745,McDonald's,McDonald's,Alabama,32.3256964,-86.3281257,Montgomery,W Southern Boulevard,36105
+node,891970790,McDonald's,McDonald's,Alabama,32.3519884,-86.3187356,Montgomery,West Fairview Avenue,36105
+node,894539554,McDonald's,McDonald's,Alabama,32.644184,-85.3498898,Opelika,Columbus Parkway,36801
+node,1252155508,McDonald's,McDonald's,Alabama,33.6692393,-85.8263794,Anniston,Quintard Avenue,36201
+node,1360686786,McDonald's,McDonald's,Alabama,34.432892,-85.7333163,,,
+node,1378949059,McDonald's,McDonald's,Alabama,33.2619082,-87.5159619,Tuscaloosa,Rice Mine Road Northeast,35406
+node,1385429553,Five Guys,Five Guys,Alabama,33.1966376,-87.5270368,Tuscaloosa,McFarland Boulevard,35404
+node,1566545893,McDonald's,McDonald's,Alabama,34.3672753,-86.8935812,,,
+node,1668905863,McDonald's,McDonald's,Alabama,32.430784,-87.0318669,,Highland Ave,36701
+node,1863594313,McDonald's,McDonald's,Alabama,33.1970793,-87.5292074,Tuscaloosa,15th Street East,35401
+node,2323246196,McDonald's,McDonald's,Alabama,34.512594,-87.7167808,,,
+node,2443447710,McDonald's,McDonald's,Alabama,31.5363017,-87.8886962,,,
+node,2450054181,McDonald's,McDonald's,Alabama,33.6531467,-86.8096584,Gardendale,Decatur Highway,35071
+node,2578567536,McDonald's,McDonald's,Alabama,33.1795941,-86.615709,Columbiana,West College Street,35051
+node,2631872519,McDonald's,McDonald's,Alabama,34.4378876,-88.1364919,,,
+node,3282347761,McDonald's,McDonald's,Alabama,30.649549,-87.911852,Daphne,Old Spanish Trail,36526
+node,3446674475,McDonald's,McDonald's,Alabama,33.4951142,-86.878443,Birmingham,Bessemer Road,35208
+node,3462799954,McDonald's,McDonald's,Alabama,34.6245375,-85.7527029,,,
+node,4234467126,McDonald's,McDonald's,Alabama,31.3215285,-85.8302678,Enterprise,Boll Weevil,36330
+node,4315597171,Five Guys,Five Guys,Alabama,32.359387,-86.1660134,Montgomery,Eastchase Parkway,36117
+node,4427285127,McDonald's,McDonald's,Alabama,30.7014515,-88.114862,Mobile,Moffet Road,36607
+node,4525616193,McDonald's,McDonald's,Alabama,32.497523,-85.0446434,Phenix City,Highway 431 North,36867
+node,4840193229,McDonald's,McDonald's,Alabama,33.2627066,-86.8121588,Alabaster,1st Avenue North,35007
+node,4921723937,McDonald's,McDonald's,Alabama,33.7908946,-87.2423157,,,
+node,4982534030,McDonald's,McDonald's,Alabama,33.3041201,-87.601438,Northport,Highway 43 North,35475
+node,5004107213,McDonald's,McDonald's,Alabama,34.1610593,-86.8360107,,,
+node,5013099167,McDonald's,McDonald's,Alabama,31.5053559,-87.318137,Monroeville,South Alabama Avenue,36460
+node,5014244115,McDonald's,McDonald's,Alabama,31.9258271,-87.7394892,,,
+node,5026319414,McDonald's,McDonald's,Alabama,32.5037676,-87.8379465,,,
+node,5030875096,McDonald's,McDonald's,Alabama,34.1597879,-85.6682889,,,
+node,5046578525,McDonald's,McDonald's,Alabama,32.8003881,-86.5759038,Clanton,7th Street South,35045
+node,5475769694,McDonald's,McDonald's,Alabama,34.6971546,-87.6356146,Tuscumbia,Highway 20,35674
+node,5706045509,McDonald's,McDonald's,Alabama,34.8169734,-87.6808547,Florence,North Wood Avenue,35630
+node,5712089767,McDonald's,McDonald's,Alabama,33.810602,-86.8235699,Warrior,Cane Creek Road,35180
+node,5840213934,Shake Shack,Shake Shack,Alabama,33.4486944,-86.7317479,,,
+node,6185182230,McDonald's,McDonald's,Alabama,33.4460087,-86.8277025,Homewood,State Farm Parkway,35209
+node,6211676918,Five Guys,Five Guys,Alabama,33.3689037,-86.7998316,Hoover,Chace Circle,35244
+node,6361203291,McDonald's,McDonald's,Alabama,33.5338246,-86.7994447,Birmingham,30th Street North,35234
+node,6432124827,Five Guys,Five Guys,Alabama,33.4103524,-86.6683593,,,
+node,6632679688,McDonald's,McDonald's,Alabama,33.1466775,-87.5434776,Tuscaloosa,Highway 69 South,35405
+node,6786660066,McDonald's,McDonald's,Alabama,33.4509821,-86.9859517,Hueytown,Allison-Bonnett Memorial Drive,35023
+node,6982054534,McDonald's,McDonald's,Alabama,33.9673758,-85.9432796,Glencoe,West Chastain Boulevard,35904
+node,6982056018,McDonald's,McDonald's,Alabama,34.6924288,-86.5686849,Huntsville,Whiteburg Drive,35802
+node,6982097686,McDonald's,McDonald's,Alabama,33.8162513,-85.7617772,Jacksonville,Pelham Road North,36265
+node,6982113049,McDonald's,McDonald's,Alabama,30.6891694,-88.1719968,Mobile,Old Shell Road,36608
+node,6982115379,McDonald's,McDonald's,Alabama,32.6251387,-88.2063022,Livingston,AL 28,35470
+node,6982135760,McDonald's,McDonald's,Alabama,30.6468231,-87.7611816,Loxley,North Hickory Street,36551-3131
+node,6982151086,McDonald's,McDonald's,Alabama,30.7172477,-88.0834034,Mobile,Saint Stephens Road,36617
+node,7106400123,McDonald's,McDonald's,Alabama,32.6070807,-85.4838628,Auburn,West Magnolia Avenue,36830
+node,7106404461,McDonald's,McDonald's,Alabama,33.2030138,-87.5676817,Tuscaloosa,12th Street,35401
+node,7106416132,McDonald's,McDonald's,Alabama,33.5002154,-86.8472081,Birmingham,Lomb Avenue,35211
+node,7106424786,McDonald's,McDonald's,Alabama,32.3277128,-86.2550756,Montgomery,East South Boulevard,36116
+node,7142098709,McDonald's,McDonald's,Alabama,33.639855,-86.6142582,Trussville,Chalkville Road,35173
+node,7234309072,McDonald's,McDonald's,Alabama,33.3958018,-86.9691541,Bessemer,9th Avenue North,35020
+node,7308295676,McDonald's,McDonald's,Alabama,33.1757133,-87.4482654,Cottondale,Interstate Lane,35453
+node,7340809080,Five Guys,Five Guys,Alabama,33.6016343,-86.8054411,Fultondale,Lowery Parkway,35068
+node,7786122083,McDonald's,McDonald's,Alabama,33.2788594,-87.0988137,,,
+node,7989040453,Five Guys,Five Guys,Alabama,32.4590593,-86.3981876,Prattville,Legends Parkway,36066
+node,8062866216,Freddy's,Freddy's,Alabama,30.6744657,-87.851744,Spanish Fort,AL-181,36527
+node,9316437971,Five Guys,Five Guys,Alabama,34.8317979,-87.6231178,Florence,Florence Boulevard,35630
+node,9316437983,Culver's,Culver's,Alabama,34.8425283,-87.6890542,Florence,Cloverdale Road,35633
+node,9538629206,Five Guys,Five Guys,Alabama,31.2390596,-85.4614206,Dothan,West Main Street,36305
+node,9610853952,Whataburger,Whataburger,Alabama,33.4485887,-86.823642,Homewood,State Farm Parkway,35209
+node,9760608660,Five Guys,Five Guys,Alabama,34.6883848,-86.7166635,Madison,Moon Shot Drive,35758
+node,9932850121,Freddy's,Freddy's,Alabama,30.8038194,-88.1072538,,,
+node,9938349834,McDonald's,McDonald's,Alabama,32.497674,-85.0168363,Phenix City,Stadium Drive,36867
+node,10779424232,McDonald's,McDonald's,Alabama,34.0716071,-86.7764582,,,
+node,10783567669,McDonald's,McDonald's,Alabama,34.5361615,-86.9081234,Decatur,Point Mallard Parkway,35601
+node,10911682375,McDonald's,McDonald's,Alabama,32.5385096,-85.8990221,,,
+node,11042482272,Whataburger,Whataburger,Alabama,33.2110219,-87.5531182,Tuscaloosa,University Boulevard,35401
+node,11331222621,McDonald's,McDonald's,Alabama,34.87359,-85.8118684,,,
+node,11712066237,McDonald's,McDonald's,Alabama,34.4946442,-85.8476298,,Main Street West,35986
+node,11751496088,McDonald's,McDonald's,Alabama,32.4694785,-85.0930125,Phenix City,US Highway 80,36867
+node,11751506137,McDonald's,McDonald's,Alabama,33.5763435,-86.4778713,Moody,Kelly Creek Road South,35004
+node,11751524578,McDonald's,McDonald's,Alabama,34.0517797,-86.8686481,,Highway 69,35077
+node,11967629613,McDonald's,McDonald's,Alabama,31.6857717,-87.7819987,,Highway 43,36451
+node,11978981482,McDonald's,McDonald's,Alabama,30.5611342,-88.206608,,Theodore Dawes Road,36582
+node,12026970612,Five Guys,Five Guys,Alabama,32.6166432,-85.4042926,Opelika,Interstate Drive,36801
+node,12026998160,Culver's,Culver's,Alabama,32.626656,-85.4493001,Auburn,East University Drive,36830
+node,12065174408,Five Guys,Five Guys,Alabama,33.6092888,-86.6259287,Trussville,Patrick Way,35235
+node,12150989088,Five Guys,Five Guys,Alabama,34.743268,-86.6785265,Huntsville,Enterprise Way Northwest,35806
+node,12292526645,McDonald's,McDonald's,Alabama,30.7199068,-88.1575371,,Moffett Road,36618
+node,12292550817,McDonald's,McDonald's,Alabama,30.6071474,-88.0755979,,Dauphin Island Parkway,36605
+node,12292567321,McDonald's,McDonald's,Alabama,30.7453274,-88.1116985,,Saint Stephens Road,36610-1249
+node,12292570423,McDonald's,McDonald's,Alabama,30.4287222,-88.2454296,,,36544
+node,12292572610,McDonald's,McDonald's,Alabama,30.6661116,-88.1063154,,Government Boulevard,36606
+node,12292631384,McDonald's,McDonald's,Alabama,32.4042285,-85.9563402,,Main Street,36075
+node,12292644948,McDonald's,McDonald's,Alabama,33.998245,-86.0038839,,Rainbow Drive,35901
+node,12292645837,McDonald's,McDonald's,Alabama,32.3802732,-86.2756115,,Madison Avenue,36107
+node,12292655507,McDonald's,McDonald's,Alabama,32.3559033,-86.2182675,,Eastern Boulevard,36106
+node,12292656225,McDonald's,McDonald's,Alabama,32.2705183,-86.3572382,,Wasden Road,36043
+node,12292660623,McDonald's,McDonald's,Alabama,34.1989115,-86.1510347,,,35957
+node,12292660742,McDonald's,McDonald's,Alabama,33.6250422,-85.5956415,,Almon Street,36264
+node,12292663618,McDonald's,McDonald's,Alabama,30.7606918,-88.224337,,Moffett Road,36618
+node,12292664806,McDonald's,McDonald's,Alabama,30.4989118,-88.3354127,,Grand Bay Wilmer Road,36541
+node,12292665403,McDonald's,McDonald's,Alabama,32.4198883,-86.2314349,,,36105
+node,12292665404,McDonald's,McDonald's,Alabama,31.0947915,-88.2386833,,North 3rd Street,36522
+node,12338037754,Five Guys,Five Guys,Alabama,34.5602987,-86.9703437,Decatur,Point Mallard Parkway,35601
+node,12466143192,Five Guys,Five Guys,Alabama,34.6489436,-86.5674475,,,
+node,12649220381,McDonald's,McDonald's,Alabama,34.8564851,-87.5538467,Killen,Highway 72,35645
+node,12781980813,Culver's,Culver's,Alabama,34.278656,-86.21035,Albertville,Mathis Mill Road,35951
+node,12781980826,Culver's,Culver's,Alabama,30.290781,-87.6216049,Orange Beach,Canal Road,36561
+node,12781980842,Culver's,Culver's,Alabama,33.6060775,-85.8266648,Oxford,Recreation Drive,36203
+node,12781980856,Culver's,Culver's,Alabama,34.6644058,-86.486763,Hampton Cove,US 431,35763
+node,12781980859,Culver's,Culver's,Alabama,34.9374123,-86.572403,Hazel Green,US 231,35750
+node,12781980874,Culver's,Culver's,Alabama,34.5740013,-86.9746017,Decatur,6th Avenue Southeast,35601
+node,12781980893,Culver's,Culver's,Alabama,34.8155241,-86.4999355,Huntsville,Winchester Road,35811
+node,12781980915,Culver's,Culver's,Alabama,33.4215571,-86.6698896,Birmingham,Tattersall Boulevard,35242
+node,12854339813,Five Guys,Five Guys,Alabama,33.3535733,-86.8478966,Hoover,Marble Terrace,35244
+node,12869375750,Steak 'n Shake,Steak 'n Shake,Alabama,31.8012509,-85.955923,,,
+node,12892553871,Whataburger,Whataburger,Alabama,34.0076998,-85.9845494,,,
+node,13253372633,Freddy's,Freddy's,Alabama,33.283011,-86.8507253,,,
+node,13322836620,Whataburger,Whataburger,Alabama,34.1475598,-86.8462363,Cullman,Cherokee Avenue Southwest,35055
+node,13322887404,Whataburger,Whataburger,Alabama,34.2750026,-86.2006514,Albertville,Florida Short Route,35950
+node,13353510829,McDonald's,McDonald's,Alabama,32.9635526,-87.1699662,,,
+node,13358276490,Freddy's,Freddy's,Alabama,34.557229,-86.9997886,,,
+node,13761865091,Five Guys,Five Guys,Alabama,34.7502545,-86.7627467,,,
+node,13800005270,McDonald's,McDonald's,Alabama,31.2083576,-85.4239635,,,
+way,75498908,McDonald's,McDonald's,Alabama,30.870633500000004,-88.04720111999998,Satsuma,Highway 43 North,36572
+way,121150020,McDonald's,McDonald's,Alabama,33.24025262222223,-87.578224,Northport,Highway 82 Bypass,35476
+way,124669318,McDonald's,McDonald's,Alabama,33.16526634,-87.52474188,Tuscaloosa,McFarland Boulevard East,35401
+way,124673254,McDonald's,McDonald's,Alabama,33.36279582,-86.99806848,Bessemer,Academy Drive,35022-5276
+way,200118344,McDonald's,McDonald's,Alabama,33.60703412,-85.82825969999999,Oxford,Highway 21 South,36201
+way,202905740,McDonald's,McDonald's,Alabama,32.38282358461539,-86.20029085384616,Montgomery,Atlanta Highway,36117
+way,204276968,McDonald's,McDonald's,Alabama,33.595976085714284,-86.64729552857145,Birmingham,Edwards Lake Road,35235
+way,210312361,McDonald's,McDonald's,Alabama,31.247206799999997,-85.4258435,Dothan,Ross Clark Circle,36303
+way,218675302,McDonald's,McDonald's,Alabama,32.36956048,-86.34504974000001,Montgomery,Day Street,36108-2118
+way,219856117,Five Guys,Five Guys,Alabama,30.598114588888887,-88.1663218,,,
+way,220966966,McDonald's,McDonald's,Alabama,34.8208533076923,-87.65528040000001,Florence,Florence Boulevard,35630
+way,220970116,McDonald's,McDonald's,Alabama,34.8375229,-87.63134778000001,Florence,Cox Creek Parkway,35630
+way,240649733,McDonald's,McDonald's,Alabama,33.76934416428572,-86.468161,Springville,Marietta Road,35146
+way,243869701,McDonald's,McDonald's,Alabama,33.71882362,-85.81874420000001,Anniston,McClellan Boulevard,36206
+way,255533134,McDonald's,McDonald's,Alabama,33.62884165714286,-85.78667444285715,Anniston,Green Brier Dear Drive,36207
+way,261165758,Whataburger,Whataburger,Alabama,33.233337119999995,-86.80999302000001,Alabaster,1st Street South,35007
+way,261166059,Whataburger,Whataburger,Alabama,31.14920156,-87.06596696,Brewton,Douglas Avenue,36427
+way,261178885,Whataburger,Whataburger,Alabama,30.761569199999997,-88.0734116,Chickasaw,North Craft Highway,36611
+way,261179674,Whataburger,Whataburger,Alabama,32.80093083999999,-86.57460084,Clanton,7th Street South,35046
+way,261179872,Whataburger,Whataburger,Alabama,33.60908914615385,-86.79999765384615,Fultondale,Main Street,35068
+way,261180086,Whataburger,Whataburger,Alabama,30.672176306249998,-88.09824859375,Mobile,Government Street,36606
+way,261180735,Whataburger,Whataburger,Alabama,30.639233660000002,-88.2251909,Mobile,Schillinger Road South,36695
+way,261180815,Whataburger,Whataburger,Alabama,30.67100038,-88.27819862000001,Mobile,Airport Boulevard,36608
+way,300544317,McDonald's,McDonald's,Alabama,32.362659185714286,-86.1377883857143,Montgomery,Eastchase Parkway,36117
+way,321216749,Five Guys,Five Guys,Alabama,30.653779760000003,-87.90534238000001,Daphne,Highway 90,36526
+way,329516001,Whataburger,Whataburger,Alabama,32.62106698,-85.4035028,Opelika,Gateway Drive,36801
+way,329516002,McDonald's,McDonald's,Alabama,32.61965624,-85.40481953999999,Opelika,Tiger Town Parkway,36801
+way,333490285,McDonald's,McDonald's,Alabama,30.66082315555555,-88.1911313777778,Mobile,Hillcrest Road,36695
+way,335750861,McDonald's,McDonald's,Alabama,30.675861080000004,-88.12083898,Mobile,Airport Boulevard,36606
+way,335753137,McDonald's,McDonald's,Alabama,30.68798368888889,-88.12381964444444,Mobile,Springdale Boulevard,36606
+way,337427628,McDonald's,McDonald's,Alabama,33.460438339999996,-86.81833474,Homewood,Green Springs Highway,35209
+way,337430576,McDonald's,McDonald's,Alabama,33.407363555555555,-86.80595474444443,Hoover,Montgomery Highway,35216
+way,338321105,McDonald's,McDonald's,Alabama,33.63684896666666,-86.68341055,Birmingham,Center Point Parkway,35215
+way,340317356,McDonald's,McDonald's,Alabama,30.684232200000004,-88.22509149999999,Mobile,Schillinger Road,36608
+way,342125793,Five Guys,Five Guys,Alabama,30.67554082,-88.17111680000001,Mobile,Airport Boulevard,36608
+way,354669361,McDonald's,McDonald's,Alabama,34.72031785,-86.58396723333334,Huntsville,Governors Drive Southwest,35801
+way,356107947,Culver's,Culver's,Alabama,30.676505511111113,-88.14568113333334,Mobile,Airport Boulevard,36608
+way,358271664,McDonald's,McDonald's,Alabama,30.64861744,-88.15909495999999,Mobile,Cottage Hill Road,36609
+way,361433095,McDonald's,McDonald's,Alabama,30.5544913,-88.17125067142857,,,
+way,384774994,McDonald's,McDonald's,Alabama,34.67709697272727,-86.74872896363637,Madison,Madison Boulevard,35758
+way,391119699,McDonald's,McDonald's,Alabama,32.84464558888889,-85.18091926666665,,,
+way,405470097,McDonald's,McDonald's,Alabama,34.70884538,-86.59069712,Huntsville,Memorial Parkway Southwest,35801-5631
+way,407737691,McDonald's,McDonald's,Alabama,30.640965119999997,-88.22414996,,,
+way,422550660,McDonald's,McDonald's,Alabama,31.877085360000002,-85.15121728,,South Eufaula Avenue,36027
+way,422802791,Freddy's,Freddy's,Alabama,31.212329223076917,-85.3610551923077,,,
+way,432553172,Whataburger,Whataburger,Alabama,32.35932325555555,-86.1693546111111,Montgomery,Eastchase Loop,36117
+way,434930543,McDonald's,McDonald's,Alabama,30.687754860000002,-88.05017336,Mobile,Government Boulevard,36602
+way,435207328,Steak 'n Shake,Steak 'n Shake,Alabama,30.65341886,-88.11899942,,Government Boulevard,36606
+way,435224277,Five Guys,Five Guys,Alabama,30.65337692,-88.11747270000001,Mobile,Satchel Page Drive,36606
+way,436322011,Whataburger,Whataburger,Alabama,30.368361390909094,-87.68240459090907,Foley,McKenzie Street,36535
+way,440065400,McDonald's,McDonald's,Alabama,31.217715828571425,-85.36025312857143,Dothan,Ross Clark Circle,36301
+way,443407496,McDonald's,McDonald's,Alabama,34.8037331,-86.9518685625,Athens,US Highway 31 North,35611
+way,443430094,McDonald's,McDonald's,Alabama,34.78286297142857,-86.93708562857144,Athens,US Highway 72 East,35611
+way,453550723,McDonald's,McDonald's,Alabama,33.28024698,-86.8520719,,,
+way,468756624,McDonald's,McDonald's,Alabama,32.6245264,-85.44570971818182,Auburn,Opelika Highway,36830
+way,468838660,McDonald's,McDonald's,Alabama,34.64297175555555,-86.56607987777778,Huntsville,Memorial Parkway Southwest,35803
+way,469799308,McDonald's,McDonald's,Alabama,34.20672208571428,-86.87650501428571,Cullman,Highway 157,35057
+way,480962883,McDonald's,McDonald's,Alabama,34.589191119999995,-86.9799963,Decatur,6th Avenue Southeast,35601
+way,498327532,McDonald's,McDonald's,Alabama,33.8491611,-87.2691078,Jasper,Highway 78 East,35501
+way,511409798,McDonald's,McDonald's,Alabama,32.1468461,-85.71314208461538,,,
+way,511616428,McDonald's,McDonald's,Alabama,33.49939066666667,-86.90810805555554,Ensley,Avenue E,
+way,547085398,Freddy's,Freddy's,Alabama,33.19751944444444,-87.53195494444445,,,
+way,549404086,McDonald's,McDonald's,Alabama,34.751740893333334,-86.74935391333334,Madison,Highway 72 West,35758
+way,560592786,McDonald's,McDonald's,Alabama,33.92374244,-86.02321748,Southside,Al Highway,35907
+way,562771006,Whataburger,Whataburger,Alabama,34.75304732,-86.74238822,,,
+way,565589110,McDonald's,McDonald's,Alabama,33.1979943,-87.47983428,Tuscaloosa,University Boulevard East,35404
+way,568363827,Steak 'n Shake,Steak 'n Shake,Alabama,34.74005581111111,-86.66442126666668,Huntsville,University Drive Northwest,35806
+way,568511860,McDonald's,McDonald's,Alabama,30.272775420000006,-87.68651114000001,Gulf Shores,Gulf Shores Pkwy,36542
+way,571799230,McDonald's,McDonald's,Alabama,34.34101244285714,-86.3086988,Guntersville,Gunter Avenue,35976
+way,572661262,McDonald's,McDonald's,Alabama,30.670870984615384,-88.14918795384614,Mobile,Azalea Road,36609
+way,572679729,Steak 'n Shake,Steak 'n Shake,Alabama,30.67678786,-88.22497410999999,Mobile,Schillinger Road South,36695
+way,572776712,McDonald's,McDonald's,Alabama,30.671314271428574,-88.2767275857143,Mobile,Airport Boulevard,36608
+way,574844985,McDonald's,McDonald's,Alabama,34.701430714285706,-86.78718678571428,Madison,County Line Road,35758
+way,588823962,Steak 'n Shake,Steak 'n Shake,Alabama,34.557936240000004,-86.99971952000001,,,35603
+way,592497008,McDonald's,McDonald's,Alabama,33.99762272,-86.09296651999999,Gadsden,Enterprise Drive,35904
+way,605974870,McDonald's,McDonald's,Alabama,30.290710340000004,-87.58179876,Orange Beach,Orange Beach Boulevard,36561
+way,610605469,McDonald's,McDonald's,Alabama,33.42913600909091,-86.70707035454546,Birmingham,Highway 280 South,35242
+way,611712700,McDonald's,McDonald's,Alabama,31.84813624285714,-86.63887125714287,,,
+way,615573936,McDonald's,McDonald's,Alabama,30.666293033333332,-87.85316443333333,Daphne,Woodrow Lane,36526
+way,621552131,Freddy's,Freddy's,Alabama,33.40807242,-86.66573194,,,
+way,623950946,McDonald's,McDonald's,Alabama,33.38426083,-86.73965127,Birmingham,Valleydale Road,35244
+way,626535105,McDonald's,McDonald's,Alabama,33.446021055555555,-86.79038037777778,Vestavia Hills,Montgomery Highway,35216
+way,626542320,McDonald's,McDonald's,Alabama,33.50967792,-86.78775809999999,Birmingham,8th Avenue,35233
+way,627057283,McDonald's,McDonald's,Alabama,33.50469444,-86.80804782000001,Birmingham,5th Avenue South,35203
+way,631087954,McDonald's,McDonald's,Alabama,33.410789386666664,-86.76183426666667,Vestavia Hills,Acton Road,35243
+way,637134955,McDonald's,McDonald's,Alabama,34.8488319,-87.69076826,Florence,Cloverdale Road,35633
+way,642668791,McDonald's,McDonald's,Alabama,34.82365033846154,-87.29402606923077,,United States Highway 72,35652
+way,665712191,McDonald's,McDonald's,Alabama,34.64835814285714,-86.03076107142859,,,
+way,675907148,McDonald's,McDonald's,Alabama,33.147271620000005,-86.74966493999999,Calera,Supercenter Drive,35040
+way,677553105,McDonald's,McDonald's,Alabama,31.30838391111111,-86.49888545555555,,,
+way,678503362,McDonald's,McDonald's,Alabama,33.38054494615385,-86.80484024615384,Hoover,Montgomery Highway,35244
+way,698362892,McDonald's,McDonald's,Alabama,33.225611300000004,-86.8026777857143,Alabaster,South Colonial Drive,35007-4691
+way,727623459,McDonald's,McDonald's,Alabama,33.348880109999996,-86.63224989999999,Chelsea,US Highway 280,35043
+way,728262127,McDonald's,McDonald's,Alabama,34.744023479999996,-86.67481438,Huntsville,University Drive Northwest,35816
+way,730788867,McDonald's,McDonald's,Alabama,32.36459226923077,-86.2683246,Montgomery,Zelda Road,36107-3143
+way,734555024,McDonald's,McDonald's,Alabama,33.52464795,-86.72270523333333,Birmingham,Montclair Road,35210
+way,736305617,McDonald's,McDonald's,Alabama,33.56170328888889,-86.89257796666668,Birmingham,Forestdale Boulevard,35214
+way,739675296,McDonald's,McDonald's,Alabama,33.48012524285715,-86.84002335714285,Birmingham,Dennison Avenue Southwest,35211
+way,740863254,McDonald's,McDonald's,Alabama,33.46422214545454,-86.90988607272728,Midfield,Phillips Drive,35228
+way,741930164,Culver's,Culver's,Alabama,34.70711024444444,-86.7504094222222,Madison,Wall Triana Highway,35758
+way,744135862,Culver's,Culver's,Alabama,33.35461588571429,-86.84822324285713,Hoover,Amber Drive,35244
+way,747886669,McDonald's,McDonald's,Alabama,33.588367625,-86.6966999375,Birmingham,Gadsden Highway,35235
+way,751411114,McDonald's,McDonald's,Alabama,33.695356007142856,-86.68246964285713,Pinson,Alabama Highway 151,35126
+way,751589712,McDonald's,McDonald's,Alabama,33.54121055454546,-86.82776002727273,Birmingham,Finley Boulevard,35204
+way,757341677,McDonald's,McDonald's,Alabama,34.81748606,-86.49089167999999,Huntsville,Winchester Road,35811
+way,764288503,Freddy's,Freddy's,Alabama,33.60923406,-86.62955534,,,
+way,766027141,McDonald's,McDonald's,Alabama,32.51963296,-86.21008338,,,
+way,768390180,McDonald's,McDonald's,Alabama,32.51807559090909,-86.37407625454547,Millbrook,Highway 14,36054
+way,783481716,McDonald's,McDonald's,Alabama,33.56142271111112,-86.52182825555556,Leeds,Ashville Road,35094
+way,803093696,McDonald's,McDonald's,Alabama,33.32978264545454,-87.0000414,McCalla,Eastern Valley Road,35111
+way,803104895,McDonald's,McDonald's,Alabama,33.337221647058826,-86.91864035882352,Bessemer,Greenmor Drive,35022-6445
+way,803104902,McDonald's,McDonald's,Alabama,33.35684007142857,-86.85537573571428,Hoover,Medford Drive,35226
+way,810277503,Whataburger,Whataburger,Alabama,33.16582579130435,-87.54964003913044,Tuscaloosa,Skyland Boulevard,35405
+way,812741947,Culver's,Culver's,Alabama,32.49618878571429,-85.04343475714288,Phenix City,,36867
+way,821973585,McDonald's,McDonald's,Alabama,33.53324164736842,-86.69487025263156,Irondale,Grants Mill Road,35210
+way,824652068,Whataburger,Whataburger,Alabama,33.42558700000001,-86.70536294761904,Birmingham,Resource Center Parkway,35242
+way,836223055,McDonald's,McDonald's,Alabama,34.276630828571435,-86.2077329142857,Albertville,Highway 431,35950
+way,852310547,McDonald's,McDonald's,Alabama,31.047666699999997,-85.8913603,,,
+way,854395090,Whataburger,Whataburger,Alabama,30.8018098076923,-88.09410197692308,Saraland,Industrial Parkway,36571
+way,854395306,Whataburger,Whataburger,Alabama,33.20055086,-87.52478952,Tuscaloosa,McFarland Boulevard East,35404
+way,856893647,McDonald's,McDonald's,Alabama,32.46102108,-86.39158152,Prattville,Cobbs Ford Road,36066
+way,859406451,McDonald's,McDonald's,Alabama,32.4591446,-86.4508745888889,Prattville,South Memorial Drive,36067
+way,861143309,Whataburger,Whataburger,Alabama,32.4872682,-86.41155404,,,
+way,861143313,McDonald's,McDonald's,Alabama,32.4865353,-86.40995944,Prattville,Interstate Commercial Park Loop,36066
+way,863659206,Whataburger,Whataburger,Alabama,33.33464123809524,-86.78564539523809,Pelham,Cahaba Valley Road,35124
+way,876423748,McDonald's,McDonald's,Alabama,33.33483344761904,-86.78261894285716,Pelham,Cahaba Valley Road,35124
+way,880729287,McDonald's,McDonald's,Alabama,32.4213024,-85.69358544,,,
+way,885665708,McDonald's,McDonald's,Alabama,33.60767251428572,-86.80537258571427,Fultondale,Howell Street,35068
+way,893686826,Whataburger,Whataburger,Alabama,33.56232368888888,-86.52288976666667,Leeds,Ashville Road,35094
+way,946896645,McDonald's,McDonald's,Alabama,31.189289663636362,-85.39787661818183,Dothan,Ross Clark Circle,36301
+way,946919823,McDonald's,McDonald's,Alabama,31.224812879999995,-85.40054769999999,Dothan,West Main Street,36303
+way,946956142,McDonald's,McDonald's,Alabama,31.238353557142858,-85.46401147142858,Dothan,West Main Street,36305
+way,946982011,McDonald's,McDonald's,Alabama,31.27083738,-85.44940468,Dothan,Montgomery Highway,36303
+way,956172455,McDonald's,McDonald's,Alabama,34.61919154,-87.05090307999998,Decatur,Alabama Highway 20 Northwest,35601
+way,956446615,McDonald's,McDonald's,Alabama,34.65825743999999,-86.48202504,Owens Cross Roads,South US Highway 431 South,35763
+way,959595989,McDonald's,McDonald's,Alabama,32.561318140000004,-85.50555334,Auburn,College Street,36830
+way,960753698,McDonald's,McDonald's,Alabama,34.0183768,-86.07673980000001,Attalla,Cleveland Avenue,35954
+way,960753823,McDonald's,McDonald's,Alabama,34.0203744,-86.0202824,Gadsden,North 12th Street,35901
+way,964418426,McDonald's,McDonald's,Alabama,30.395185059999996,-87.68385432,Foley,McKenzie Street,36535
+way,965330900,Whataburger,Whataburger,Alabama,33.996812111111105,-86.09465765555557,,,
+way,974155263,McDonald's,McDonald's,Alabama,33.16701762,-86.26063986,,,
+way,991816560,McDonald's,McDonald's,Alabama,33.15231454,-85.35926732,,,
+way,1008733438,McDonald's,McDonald's,Alabama,31.2552551,-85.38903669999999,Dothan,Reeves Street,36303
+way,1009698269,McDonald's,McDonald's,Alabama,34.71275264,-87.6687641,Tuscumbia,US-43,35674
+way,1009698298,McDonald's,McDonald's,Alabama,34.77413996,-87.66988802,Sheffield,North Jackson Highway,35660
+way,1015381678,McDonald's,McDonald's,Alabama,32.339594544444445,-86.18013456666668,Montgomery,Taylor Road,36117
+way,1015705779,McDonald's,McDonald's,Alabama,33.932549259999995,-85.61201250000002,,,
+way,1020582641,McDonald's,McDonald's,Alabama,31.783474445454548,-85.95555302727273,,,
+way,1069806467,McDonald's,McDonald's,Alabama,32.95916226000001,-86.74307768,Jemison,US-31,35085
+way,1070087298,McDonald's,McDonald's,Alabama,34.64738064,-86.7180592,Huntsville,Zierdt Road,35824
+way,1102352307,McDonald's,McDonald's,Alabama,33.42764888461539,-86.95233639230767,Brighton,Jaybird Road,35020
+way,1111866212,Whataburger,Whataburger,Alabama,34.61729692,-86.56640598,Huntsville,Memorial Parkway Southwest,35803
+way,1117167019,McDonald's,McDonald's,Alabama,30.87871894,-87.78333849999999,,,36507
+way,1131686630,McDonald's,McDonald's,Alabama,34.85832216,-86.57202216,Meridianville,231-431 Highway,35759
+way,1153488284,McDonald's,McDonald's,Alabama,34.1186567625,-86.3949115625,,,
+way,1177674916,McDonald's,McDonald's,Alabama,31.55032732,-85.28578124,Abbeville,Highway 431,36310
+way,1178172465,Whataburger,Whataburger,Alabama,33.37972906,-86.80428094,Hoover,Montgomery Highway,35244
+way,1180554443,McDonald's,McDonald's,Alabama,31.448779480000002,-85.65804994,,,
+way,1181904292,McDonald's,McDonald's,Alabama,34.847306014285714,-86.71295814285715,Harvest,AL-53,35749
+way,1184775616,McDonald's,McDonald's,Alabama,33.704017300000004,-87.82670766000001,,,
+way,1184780594,McDonald's,McDonald's,Alabama,33.9360719375,-87.8358729375,Winfield,US Hwy 43,35594
+way,1188771235,McDonald's,McDonald's,Alabama,32.922835126315796,-85.96094548421053,Alexander City,Highway 280,35010
+way,1192713614,McDonald's,McDonald's,Alabama,32.46957773333334,-85.02792160000001,Phenix City,280 By-Pass,36867
+way,1205560391,McDonald's,McDonald's,Alabama,30.79728390909091,-88.0714933090909,Saraland,Highway 43 South,36571-3611
+way,1219373483,McDonald's,McDonald's,Alabama,34.77351415555555,-86.52686544444445,Huntsville,US Highway 72 East,35811
+way,1223358645,Whataburger,Whataburger,Alabama,30.65712425454545,-87.85291562727274,Daphne,State Highway 181,36526
+way,1226074393,McDonald's,McDonald's,Alabama,33.94996620769231,-86.47074230769228,Oneonta,2nd Avenue East,35121
+way,1234375169,Freddy's,Freddy's,Alabama,34.74726988571429,-86.76716314285716,,,
+way,1235504564,McDonald's,McDonald's,Alabama,31.127206642857143,-88.0091003142857,,,
+way,1235509714,McDonald's,McDonald's,Alabama,33.59406088888889,-86.28236784444445,,,
+way,1235509951,McDonald's,McDonald's,Alabama,34.22735412857143,-87.62199634285716,,,
+way,1239180394,McDonald's,McDonald's,Alabama,33.75884991538461,-87.0661564076923,,Highway 78,35062
+way,1252424792,McDonald's,McDonald's,Alabama,34.991589899999994,-86.8406058,Ardmore,Main Street,35739
+way,1252425658,McDonald's,McDonald's,Alabama,34.79352035,-86.74855983333333,Madison,Wall Triana Highway,35757
+way,1252426546,McDonald's,McDonald's,Alabama,34.75803315714286,-86.59183885714286,Huntsville,North Memorial Parkway,35810
+way,1259800637,McDonald's,McDonald's,Alabama,34.57233138,-87.0140138,Decatur,Danville Road Southwest,35601
+way,1259800969,McDonald's,McDonald's,Alabama,34.44092936,-86.94221019999999,,Highway 31 South,35640
+way,1259801399,McDonald's,McDonald's,Alabama,34.48545004,-87.27439104,,Highway 157,35650
+way,1264964404,McDonald's,McDonald's,Alabama,30.542863779999998,-87.70791376,,Media Street,36567
+way,1264965919,McDonald's,McDonald's,Alabama,31.00570296,-87.49408278000001,,South Main Street,36502
+way,1264966371,McDonald's,McDonald's,Alabama,31.106738,-87.4773638,Atmore,Highway 21,36502
+way,1264966693,McDonald's,McDonald's,Alabama,31.021170385714292,-87.2514548857143,,Highway 113,36441
+way,1264968351,McDonald's,McDonald's,Alabama,31.314969988888883,-85.71188094444443,Daleville,Daleville Avenue,36322
+way,1264971987,McDonald's,McDonald's,Alabama,32.83648388571429,-85.76414705714286,,Highway 280,36853
+way,1264972653,McDonald's,McDonald's,Alabama,33.27560262,-85.82561505999999,,Highway 9,36251
+way,1264972872,McDonald's,McDonald's,Alabama,33.440038019999996,-86.08268996,,Haynes Street,35160
+way,1264973221,McDonald's,McDonald's,Alabama,33.589598099999996,-86.76620304000001,Tarrant City,Pinson Valley Parkway,35217
+way,1264974522,McDonald's,McDonald's,Alabama,34.32671778,-86.50237934,,North Brindlee Mountain Parkway,35016-1067
+way,1266420594,McDonald's,McDonald's,Alabama,33.75274062857142,-88.11010402857143,,Pond Street,35592
+way,1266420832,McDonald's,McDonald's,Alabama,34.12387942,-87.99027068,Hamilton,Military Street South,35570-8702
+way,1290550062,Whataburger,Whataburger,Alabama,30.597498379999998,-88.16062918,,,
+way,1290763750,McDonald's,McDonald's,Alabama,31.7048266,-86.26471006,,South Forest Avenue,36049
+way,1312270541,McDonald's,McDonald's,Alabama,32.09031084000001,-88.21939456,,East Pushmataha Street,36904
+way,1328666212,McDonald's,McDonald's,Alabama,33.1010785,-86.86128092857143,,Main Street,35115-3847
+way,1333585851,Whataburger,Whataburger,Alabama,34.566585280000005,-87.0121633,Decatur,Beltline Road Southwest,35601
+way,1349125402,McDonald's,McDonald's,Alabama,30.526046946153844,-87.88680693846153,Fairhope,Greeno Road,36532
+way,1414991003,Whataburger,Whataburger,Alabama,34.74164042857143,-86.66543002857144,,University Drive Northwest,
+way,1426238259,Culver's,Culver's,Alabama,30.365439769230765,-87.68250706923078,Foley,S McKenzie St,36535
+way,1427040500,Whataburger,Whataburger,Alabama,34.00772062,-85.9846086,Gadsden,East Meighan Boulevard,35903
+way,1427364373,Five Guys,Five Guys,Alabama,30.368614360000002,-87.68239576,Foley,McKenzie Street,36535
+way,1430578531,McDonald's,McDonald's,Alabama,30.373621957142856,-87.65400734285711,Foley,Walk Magnolia Drive,36535
+way,1433480147,Freddy's,Freddy's,Alabama,32.613281040000004,-85.40025838,Opelika,Capps Landing,36804
+way,1456800005,McDonald's,McDonald's,Alabama,34.555204200000006,-86.99965501428572,Decatur,Spring Avenue Southwest,35603
+way,1476331657,McDonald's,McDonald's,Alabama,33.264542271428574,-86.34987227142857,Childersburg,US Highway 280,35044
+way,1476694063,McDonald's,McDonald's,Alabama,31.100285157142856,-87.07918378571428,Brewton,South Boulevard,36426
+way,1477326252,McDonald's,McDonald's,Alabama,34.74697486666667,-87.6671862888889,Muscle Shoals,Woodward Avenue,35661
+way,1477336108,McDonald's,McDonald's,Alabama,33.587317139999996,-86.12464023333332,Lincoln,AL-77,35096
+way,1485573519,Freddy's,Freddy's,Alabama,31.236701955555557,-85.43235261111111,,,
+way,1503740232,Culver's,Culver's,Alabama,34.750096799999994,-86.76484408888888,,,
+way,1580918478,Whataburger,Whataburger,Alabama,30.60091344,-87.89757756,,,
+way,1587071476,Whataburger,Whataburger,Alabama,34.727203671428576,-86.78700679999999,Madison,Field View Ln,35758

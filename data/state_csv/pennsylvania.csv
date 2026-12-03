@@ -1,0 +1,564 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,35314235,McDonald's,McDonald's,Pennsylvania,40.2313592,-76.9532518,Camp Hill,Trindle Road,17011
+node,61367536,McDonald's,McDonald's,Pennsylvania,41.623477,-79.6728774,,,
+node,245484534,McDonald's,McDonald's,Pennsylvania,40.2487671,-77.0299094,Mechanicsburg,Shadow Oak Drive,17055
+node,352754216,McDonald's,McDonald's,Pennsylvania,40.2113029,-76.9612458,Mechanicsburg,Wesley Drive,17055
+node,595485034,McDonald's,McDonald's,Pennsylvania,41.0330305,-77.5169777,,,
+node,617835951,McDonald's,McDonald's,Pennsylvania,41.0194425,-76.8536812,,,
+node,636392576,McDonald's,McDonald's,Pennsylvania,39.939472,-75.1911543,Philadelphia,Grays Ferry Avenue,19146
+node,737071940,McDonald's,McDonald's,Pennsylvania,42.0711634,-80.0398271,Erie,Perry Highway,16509
+node,793413281,Five Guys,Five Guys,Pennsylvania,40.2451364,-76.8032713,Harrisburg,High Pointe Boulevard,17111
+node,802319349,Five Guys,Five Guys,Pennsylvania,40.0752586,-76.3233335,Lancaster,Fruitville Pike,17601
+node,802356341,Five Guys,Five Guys,Pennsylvania,40.7927674,-77.8632257,State College,West College Avenue,16801
+node,833393974,McDonald's,McDonald's,Pennsylvania,40.0124179,-75.1189846,Philadelphia,Whitaker Avenue,19124
+node,849818099,McDonald's,McDonald's,Pennsylvania,40.5625799,-76.0056182,,,
+node,878211800,McDonald's,McDonald's,Pennsylvania,39.9926951,-76.6367219,York,East Market Street,17402
+node,891045944,Five Guys,Five Guys,Pennsylvania,40.0740951,-75.4315848,Wayne,East Swedesford Road,19087
+node,996099290,Five Guys,Five Guys,Pennsylvania,40.3119317,-76.8024884,Harrisburg,Jonestown Road,17109
+node,1045850155,McDonald's,McDonald's,Pennsylvania,40.0425957,-75.5295119,Frazer,Lancaster Avenue,19355
+node,1055543107,McDonald's,McDonald's,Pennsylvania,41.0714533,-75.7021738,,,
+node,1069401925,McDonald's,McDonald's,Pennsylvania,40.9214257,-77.0360224,,,
+node,1080146271,McDonald's,McDonald's,Pennsylvania,40.1522684,-75.3470012,East Norristown,West Germantown Pike,19403-4233
+node,1360738844,McDonald's,McDonald's,Pennsylvania,39.9659728,-75.2322532,,Vine Street,19139
+node,1417497054,McDonald's,McDonald's,Pennsylvania,41.8224975,-75.6824808,New Milford,Oliver Road,18834
+node,1499554532,McDonald's,McDonald's,Pennsylvania,41.9942965,-76.5299298,,,
+node,1556507778,McDonald's,McDonald's,Pennsylvania,41.78934,-76.7804807,,,
+node,1595843028,McDonald's,McDonald's,Pennsylvania,40.1105975,-75.2133181,Flourtown,Bethlehem Pike,19031
+node,1673961944,McDonald's,McDonald's,Pennsylvania,40.6151006,-77.568352,,Electric Avenue,17044
+node,1681570505,McDonald's,McDonald's,Pennsylvania,41.0111991,-80.3940245,New Castle,West State Street,16101
+node,1702872783,McDonald's,McDonald's,Pennsylvania,40.2104994,-74.7951489,Morrisville,West Trenton Avenue,19067
+node,1762177711,Fast Freddy's Sub Shop,Freddy's,Pennsylvania,40.6867243,-76.1919403,,E. Norwegian St.,17901
+node,1769678443,McDonald's,McDonald's,Pennsylvania,39.9911772,-75.135305,Philadelphia,Lehigh Avenue,19133
+node,1806599443,McDonald's,McDonald's,Pennsylvania,40.4547522,-76.9259398,,,
+node,1813560943,McDonald's,McDonald's,Pennsylvania,40.4009177,-79.5850392,Delmont,Route 22,15626
+node,2003085994,McDonald's,McDonald's,Pennsylvania,39.9885248,-75.7896091,Coatesville,East Lincoln Highway,19320
+node,2015425324,Five Guys,Five Guys,Pennsylvania,40.3068348,-75.8608803,Reading,Perkiomen Avenue,19606
+node,2061740347,McDonald's,McDonald's,Pennsylvania,42.0531571,-80.086586,Erie,Peach Street,16509
+node,2061773972,Five Guys,Five Guys,Pennsylvania,42.0587931,-80.0891017,Erie,Rotunda Drive,16509
+node,2061795161,McDonald's,McDonald's,Pennsylvania,42.0640215,-80.1008001,Erie,Interchange Road,16509
+node,2188757768,Five Guys,Five Guys,Pennsylvania,39.951014,-75.1981005,Philadelphia,Spruce Street,19104
+node,2245696084,Five Guys,Five Guys,Pennsylvania,40.4468629,-75.3610111,Quakertown,North West End Boulevard,18951
+node,2356798126,McDonald's,McDonald's,Pennsylvania,40.1854268,-80.2220841,,,
+node,2358533526,McDonald's,McDonald's,Pennsylvania,40.1301361,-80.0018618,,,
+node,2441957382,McDonald's,McDonald's,Pennsylvania,40.6331514,-80.2297891,Baden,Ohio River Boulevard,15005
+node,2502383446,McDonald's,McDonald's,Pennsylvania,40.1341851,-79.861659,,,
+node,2502967815,McDonald's,McDonald's,Pennsylvania,40.3842371,-79.8632369,Duquesne,Hoffman Boulevard,15110
+node,2503424774,McDonald's,McDonald's,Pennsylvania,40.1818347,-80.2645872,Washington,Jefferson Avenue,15301
+node,2504344797,McDonald's,McDonald's,Pennsylvania,40.2778791,-80.1240155,Mc Murray,Washington Road,15317
+node,2509635191,McDonald's,McDonald's,Pennsylvania,39.9027247,-79.7528642,,,
+node,2556356237,McDonald's,McDonald's,Pennsylvania,41.2302036,-76.7348443,,,
+node,2567024831,McDonald's,McDonald's,Pennsylvania,39.9925666,-76.2850594,Lancaster,Willow Valley Square,17602
+node,2629343879,Five Guys,Five Guys,Pennsylvania,40.0033634,-75.2243646,Bala Cynwyd,East City Avenue,19004
+node,2661548601,Steak 'n Shake,Steak 'n Shake,Pennsylvania,40.6776211,-80.3111142,,,
+node,2697295556,McDonald's,McDonald's,Pennsylvania,40.1069336,-79.3782847,,,
+node,2699432051,Shake Shack,Shake Shack,Pennsylvania,39.9538,-75.1885,Philadelphia,Chestnut Street,19104
+node,2699764814,McDonald's,McDonald's,Pennsylvania,40.5813641,-77.3702534,,,
+node,2701408642,McDonald's,McDonald's,Pennsylvania,39.9838735,-76.8222122,Dover,Carlisle Road,17315
+node,2710170982,McDonald's,McDonald's,Pennsylvania,40.4412363,-79.9572632,Pittsburgh,Forbes Avenue,15213
+node,2795499669,McDonald's,McDonald's,Pennsylvania,40.4409111,-80.2393153,,,
+node,2807544309,Five Guys,Five Guys,Pennsylvania,40.3323258,-75.1317981,Doylestown,West Swamp Road,18902
+node,2823227305,McDonald's,McDonald's,Pennsylvania,40.6343856,-80.317652,,,
+node,2910156409,Shake Shack,Shake Shack,Pennsylvania,39.9512405,-75.173792,Philadelphia,Sansom Street,19103
+node,2951817226,McDonald's,McDonald's,Pennsylvania,40.0495938,-75.6622487,Exton,Eagleview Boulevard,19341
+node,3008094926,McDonald's,McDonald's,Pennsylvania,41.9348441,-79.6526217,Corry,West Columbus Avenue,16407
+node,3190546917,McDonald's,McDonald's,Pennsylvania,40.2714295,-76.8442979,Harrisburg,South 25th Street,17111
+node,3227138466,McDonald's,McDonald's,Pennsylvania,40.2845687,-79.3894063,,,
+node,3416294732,McDonald's,McDonald's,Pennsylvania,41.7507718,-77.2966153,,,
+node,3426081351,McDonald's,McDonald's,Pennsylvania,40.0679253,-75.3115512,West Conshohocken,Moorehead Avenue,19428
+node,3445748300,McDonald's,McDonald's,Pennsylvania,40.212561,-76.8788286,New Cumberland,Limekiln Road,17070
+node,3474945638,McDonald's,McDonald's,Pennsylvania,39.9069632,-79.7409893,,,
+node,3476826283,Five Guys,Five Guys,Pennsylvania,40.1654358,-76.1579574,Ephrata,East Main Street,17522
+node,3522399707,Five Guys,Five Guys,Pennsylvania,39.9512998,-75.1665787,Philadelphia,Chestnut Street,19102
+node,3555024369,Five Guys,Five Guys,Pennsylvania,40.7129665,-75.2851567,Easton,Dryland Way,18045
+node,3678421644,McDonald's,McDonald's,Pennsylvania,40.5824348,-77.6133968,,,
+node,3690100450,Five Guys,Five Guys,Pennsylvania,41.2486223,-76.9729471,Williamsport,Liberty Lane,17701
+node,3782331718,Five Guys,Five Guys,Pennsylvania,40.1556552,-75.1400551,Willow Grove,Welsh Road,19090
+node,3878961969,McDonald's,McDonald's,Pennsylvania,39.8785971,-75.344149,,Macdade Boulevard,19094
+node,3878994461,McDonald's,McDonald's,Pennsylvania,39.834309,-75.424918,Linwood,Market Street,19061
+node,4018025912,McDonald's,McDonald's,Pennsylvania,39.958115,-75.2250337,Philadelphia,South 52nd Street,19139
+node,4406303235,Five Guys,Five Guys,Pennsylvania,40.1893855,-80.2208561,Washington,Old Mill Boulevard,15301
+node,4408584889,Five Guys,Five Guys,Pennsylvania,40.9897817,-75.2350753,Stroudsburg,Charles Way,18360
+node,4636077043,McDonald's,McDonald's,Pennsylvania,40.0273538,-76.3261958,Lancaster,Millersville Pike,17603
+node,4636615970,McDonald's,McDonald's,Pennsylvania,41.2440217,-76.8297975,Muncy,Lycoming Mall,17756
+node,4649479320,Five Guys,Five Guys,Pennsylvania,40.306343,-76.4234539,Lebanon,Rocherty Road,17042
+node,4658869073,McDonald's,McDonald's,Pennsylvania,40.2273701,-75.2591348,North Wales,Welsh Road,19454
+node,4747611056,McDonald's,McDonald's,Pennsylvania,40.4432312,-79.2294723,,,
+node,4839186662,McDonald's,McDonald's,Pennsylvania,41.2270326,-76.9871141,Williamsport,Montgomery Pike,17702
+node,4915857151,Five Guys,Five Guys,Pennsylvania,41.243527,-75.8427322,Wilkes-Barre,Mundy Street,18702
+node,4955005093,Five Guys,Five Guys,Pennsylvania,40.438569,-79.7776502,Monroeville,Northern Pike,15146
+node,5035927414,Five Guys,Five Guys,Pennsylvania,40.2072784,-75.1043327,Warminster,West Street Road,18974
+node,5156181016,Five Guys,Five Guys,Pennsylvania,40.4881184,-79.8854814,Pittsburgh,Freeport Road,15238
+node,5291671311,Five Guys,Five Guys,Pennsylvania,40.1470975,-74.998932,Feasterville,East Street Road,19053
+node,5341728721,McDonald's,McDonald's,Pennsylvania,40.9647565,-80.1398939,,,
+node,5411129614,Five Guys,Five Guys,Pennsylvania,40.4488097,-80.1749673,Pittsburgh,McHolme Drive,15275
+node,5411129616,McDonald's,McDonald's,Pennsylvania,40.4492144,-80.1730541,Pittsburgh,Davis Boulevard,15275-1219
+node,5519127204,Five Guys,Five Guys,Pennsylvania,40.570088,-79.8024871,Tarentum,Pittsburgh Mills Boulevard,15084
+node,5534093379,McDonald's,McDonald's,Pennsylvania,40.0503709,-75.0094773,Philadelphia,Frankford Avenue,19136
+node,5696661150,McDonald's,McDonald's,Pennsylvania,40.3163506,-75.3089971,Souderton,,18964
+node,5718820402,Freddy & Tony's,Freddy's,Pennsylvania,39.9955354,-75.1297924,Philadelphia,North Front Street,19133
+node,5800087247,Five Guys,Five Guys,Pennsylvania,40.5934554,-75.5449055,Allentown,Tilghman Street,18104
+node,5808226407,McDonald's,McDonald's,Pennsylvania,39.9559986,-75.321056,Upper Darby,Township Line Road,19026
+node,5810351732,McDonald's Lunch,McDonald's,Pennsylvania,40.7935609,-76.2837671,Girardville,North 2nd Street,17935
+node,5837307386,McDonald's,McDonald's,Pennsylvania,40.6408623,-76.157327,Schuylkill Haven,East Main Street,17972
+node,5895510393,McDonald's,McDonald's,Pennsylvania,40.2973146,-78.8347634,,,
+node,5898376601,Five Guys,Five Guys,Pennsylvania,40.2785138,-78.8458607,Johnstown,Town Center Drive,15904
+node,6281209780,McDonald's,McDonald's,Pennsylvania,40.986883,-76.0131144,Hazle Township,Airport Road,18202
+node,6317365630,Five Guys,Five Guys,Pennsylvania,39.8292131,-76.9943197,Hanover,Wilson Avenue,17331
+node,6342956203,McDonald's,McDonald's,Pennsylvania,40.9700975,-80.3118519,New Castle,Elwood Road,16101
+node,6381961071,McDonald's,McDonald's,Pennsylvania,41.010769,-78.4495695,,,
+node,6603260049,McDonald's,McDonald's,Pennsylvania,40.2600947,-75.0860017,Jamison,York Road,18929
+node,6618563906,Shake Shack,Shake Shack,Pennsylvania,40.088615,-75.3888082,King of Prussia,North Gulph Road,19406
+node,6698952376,McDonald's,McDonald's,Pennsylvania,39.8819174,-75.3063528,Prospect Park,Chester Pike,19076
+node,6727277339,McDonald's,McDonald's,Pennsylvania,40.0367113,-75.1743019,Philadelphia,East Chelten Avenue,19144
+node,6791626960,McDonald's,McDonald's,Pennsylvania,40.3635176,-74.9661924,New Hope,West Bridge Street,18938
+node,6843912838,Five Guys,Five Guys,Pennsylvania,39.9604145,-75.3532288,Broomall,Sproul Road,19008
+node,6851905690,McDonald's,McDonald's,Pennsylvania,40.2178436,-79.6105011,,,
+node,6897200023,McDonald's,McDonald's,Pennsylvania,39.9307993,-75.2276463,Philadelphia,Woodland Avenue,19143
+node,6978404981,Five Guys,Five Guys,Pennsylvania,40.269569,-76.687138,Hummelstown,Mae Street,17036
+node,7115722382,McDonald's,McDonald's,Pennsylvania,40.0011969,-75.152622,Philadelphia,North Broad Street,19132
+node,7178327784,McDonald's,McDonald's,Pennsylvania,41.4329449,-79.7073032,Oil City,Elm Street,16301
+node,7178328273,McDonald's,McDonald's,Pennsylvania,42.1227793,-80.0851632,Erie,Sassafras Street,16501
+node,7178369849,McDonald's,McDonald's,Pennsylvania,41.3997037,-79.8307358,,,
+node,7178370650,McDonald's,McDonald's,Pennsylvania,40.3075648,-79.3715899,,,
+node,7178382934,McDonald's,McDonald's,Pennsylvania,40.0241669,-79.5916088,,,
+node,7205223575,McDonald's,McDonald's,Pennsylvania,40.0558535,-75.1578594,Philadelphia,Stenton Avenue,19141
+node,7393396261,Shake Shack,Shake Shack,Pennsylvania,39.9502748,-75.1601262,,,
+node,7468505887,Five Guys,Five Guys,Pennsylvania,39.914478,-75.4327955,Media,West Baltimore Pike,19603
+node,7573305924,McDonald's,McDonald's,Pennsylvania,42.0893217,-80.0854826,Erie,Peach Street,16509
+node,7638790605,McDonald's,McDonald's,Pennsylvania,40.3686088,-80.0378328,Pittsburgh,Mount Lebanon Boulevard,15234
+node,7697718703,Five Guys,Five Guys,Pennsylvania,42.0975586,-80.1447946,Erie,Peninsula Drive,16505
+node,7779487192,McDonald's,McDonald's,Pennsylvania,42.0893437,-80.1330466,Erie,West 26th Street,16506
+node,7788331567,McDonald's,McDonald's,Pennsylvania,42.0097431,-80.3017022,Girard,West Ridge Road,16417
+node,7940217761,Shake Shack,Shake Shack,Pennsylvania,39.9148333,-75.3429704,Springfield,Baltimore Pike,19064
+node,8014410198,Five Guys,Five Guys,Pennsylvania,40.5615943,-76.0102485,Hamburg,Tilden Ridge Drive,19526
+node,8094007530,Five Guys,Five Guys,Pennsylvania,40.3581103,-80.1208606,Bridgeville,Millers Run Road,15017
+node,8122212261,McDonald's,McDonald's,Pennsylvania,40.0063022,-75.0945945,Philadelphia,Torresdale Avenue,19124
+node,8173668664,McDonald's,McDonald's,Pennsylvania,41.8757385,-80.1292117,Edinboro,East Plum Street,16412
+node,8184323627,McDonald's,McDonald's,Pennsylvania,42.2317542,-79.7831216,North East,East Main Street,16428
+node,8464737110,Five Guys,Five Guys,Pennsylvania,39.7690595,-76.672144,Shrewsbury,Sofia Drive,17361
+node,8707004039,McDonald's,McDonald's,Pennsylvania,41.9007114,-79.8450082,Union City,North Main Street,16438
+node,8818996616,Five Guys,Five Guys,Pennsylvania,39.9787077,-75.1536624,Philadelphia,North 12th Street,19122
+node,8946729269,Freddy and Chino's Place,Freddy's,Pennsylvania,40.4641949,-75.548722,Zionsville,Chestnut Street,18092
+node,9153322366,Five Guys,Five Guys,Pennsylvania,40.0878733,-75.392912,King of Prussia,North Gulph Road,19406
+node,9212860363,McDonald's,McDonald's,Pennsylvania,40.4496884,-76.5152297,Jonestown,Old Forge Road,17038
+node,9308377961,McDonald's,McDonald's,Pennsylvania,41.4043765,-75.4174555,,,
+node,9682736825,Shake Shack,Shake Shack,Pennsylvania,40.0084229,-75.2896696,Ardmore,Coulter Avenue,19003
+node,10110497874,McDonald's,McDonald's,Pennsylvania,41.2560628,-77.0431935,Williamsport,Lycoming Creek Road,17701
+node,11045540779,McDonald's,McDonald's,Pennsylvania,40.2667785,-75.3763687,Harleysville,West Main Street,19438
+node,11057760354,Five Guys,Five Guys,Pennsylvania,40.4573674,-79.9407446,Pittsburgh,Liberty Avenue,15224
+node,11158870209,McDonald's,McDonald's,Pennsylvania,41.009454,-76.4852726,Bloomsburg,Lunger Drive,18635
+node,11183801363,McDonald's,McDonald's,Pennsylvania,40.3781442,-76.3109971,Jackson Township,West Lincoln Avenue,17067
+node,11252128087,Five Guys,Five Guys,Pennsylvania,41.3629546,-75.6808243,Moosic,Radcliffe Drive,18507
+node,11599390467,McDonald's,McDonald's,Pennsylvania,41.368549,-75.7378685,Lackawanna County,South Main Street,18518
+node,11599446474,McDonald's,McDonald's,Pennsylvania,40.443081,-75.9538896,Berks County,Pottsville Pike,19533
+node,11633046738,Shake Shack,Shake Shack,Pennsylvania,40.4961786,-80.2463228,,,
+node,11939387947,McDonald's,McDonald's,Pennsylvania,39.926222,-75.141272,Philadelphia,South Christopher Columbus Boulevard,19148
+node,11939389075,Five Guys,Five Guys,Pennsylvania,39.8826367,-75.528116,Glen Mills,Town Center Drive,19342
+node,12030081683,McDonald's,McDonald's,Pennsylvania,40.7154716,-75.2852108,Easton,Nazareth Road,18045
+node,12136598532,Five Guys,Five Guys,Pennsylvania,40.0179726,-75.6772004,Downingtown,East Lancaster Avenue,19335
+node,12270106489,McDonald's,McDonald's,Pennsylvania,39.9543767,-75.2023753,Philadelphia,Walnut Street,19104
+node,12288249399,McDonald's,McDonald's,Pennsylvania,40.0420601,-79.0749342,,North Center Avenue,15501
+node,12288252067,McDonald's,McDonald's,Pennsylvania,40.4599887,-78.5954768,,,16630
+node,12288265573,McDonald's,McDonald's,Pennsylvania,40.0629005,-79.765113,,Pittsburgh Road,15482
+node,12288265582,McDonald's,McDonald's,Pennsylvania,40.3946078,-78.6718839,,Portage Street,15946
+node,12288280700,McDonald's,McDonald's,Pennsylvania,40.2294955,-78.8285083,,21st Street,15963
+node,12288283618,McDonald's,McDonald's,Pennsylvania,40.4482709,-80.1555521,,Steubenville Pike,15205
+node,12288331318,McDonald's,McDonald's,Pennsylvania,40.0223734,-75.0506995,,Torresdale Avenue,19135
+node,12288333482,McDonald's,McDonald's,Pennsylvania,39.9194387,-75.1873043,,Oregon Avenue,19145
+node,12288352079,McDonald's,McDonald's,Pennsylvania,40.1511629,-74.8594478,,New Falls Road,19056
+node,12292519716,McDonald's,McDonald's,Pennsylvania,40.6151216,-79.1562582,,Wayne Avenue,15701
+node,12292645808,McDonald's,McDonald's,Pennsylvania,39.972258,-77.6327444,,Philadelphia Avenue,17201
+node,12437544971,Five Guys,Five Guys,Pennsylvania,40.5589341,-75.4130431,Center Valley,Center Valley Parkway,18034
+node,12709754719,McDonald's,McDonald's,Pennsylvania,40.6439876,-75.4049192,Bethlehem,Schoenersville Road,18017
+node,13102830000,Shake Shack,Shake Shack,Pennsylvania,40.4511817,-79.9858992,Pittsburgh,Smallman Street,15222
+node,13176983220,Five Guys,Five Guys,Pennsylvania,40.6421981,-75.4898881,Whitehall,MacArthur Road,18052
+node,13287253168,Five Guys,Five Guys,Pennsylvania,40.0558417,-76.3997128,Lancaster,Centerville Road,17601
+node,13388371474,Freddy's Street Food,Freddy's,Pennsylvania,40.2473668,-75.2427459,Montgomeryville,Horsham Road,
+node,13455345775,Shake Shack,Shake Shack,Pennsylvania,40.4589652,-79.9217594,,,
+node,13593522557,McDonald's,McDonald's,Pennsylvania,40.0530797,-78.511435,Bedford,Business 220,15522
+node,13903187552,Five Guys,Five Guys,Pennsylvania,40.4401286,-80.0026818,Pittsburgh,Ppg Place,15222
+node,13903190307,Five Guys,Five Guys,Pennsylvania,40.4401597,-80.0027536,Pittsburgh,Ppg Place,15222
+node,13961306627,Shake Shack,Shake Shack,Pennsylvania,40.4504573,-80.175804,Pittsburgh,Andrew Drive,15275
+node,14084548001,Five Guys,Five Guys,Pennsylvania,40.5006767,-80.223003,,University Boulevard,15108
+node,14142391129,McDonald's,McDonald's,Pennsylvania,39.9156479,-76.6308375,Red Lion,Lombard Road,17356
+node,14271510702,McDonald's,McDonald's,Pennsylvania,39.8969272,-76.6223481,Red Lion,West Broadway,17313
+way,29472009,McDonald's,McDonald's,Pennsylvania,39.9142731,-75.43385945000001,Lima,West Baltimore Pike,19063
+way,30385805,McDonald's,McDonald's,Pennsylvania,40.60911046,-75.38559738,Bethlehem,Wyandotte Street,18015
+way,38166621,McDonald's,McDonald's,Pennsylvania,40.23042002,-76.89155329999998,Camp Hill,Carlisle Road,17011
+way,40692210,McDonald's,McDonald's,Pennsylvania,40.070638859999995,-75.44273536,Berwyn,West Swedesford Road,19312
+way,42978420,McDonald's,McDonald's,Pennsylvania,41.026504546153845,-76.31725826153846,Nescopeck,West 3rd Street,18635
+way,42982006,McDonald's,McDonald's,Pennsylvania,41.0051452,-76.43658616,,,
+way,45295003,McDonald's,McDonald's,Pennsylvania,41.421278175,-75.650608775,Scranton,Wyoming Avenue,18509
+way,48077719,McDonald's,McDonald's,Pennsylvania,41.39974353076923,-75.67334806923077,Scranton,South Washington Avenue,18519
+way,49916279,McDonald's,McDonald's,Pennsylvania,39.97999382424242,-75.22442629090911,Philadelphia,North 52nd Street,19131
+way,52495486,McDonald's,McDonald's,Pennsylvania,40.06384328461537,-75.23878838461538,Philadelphia,Henry Avenue,19128
+way,55100226,McDonald's,McDonald's,Pennsylvania,40.164270225,-74.902432875,Penndel,Lincoln Highway,19047
+way,58078397,McDonald's,McDonald's,Pennsylvania,40.28816682,-75.26566684,,,
+way,60921545,McDonald's,McDonald's,Pennsylvania,40.35616168,-75.98288622,Wyomissing,North Meridian Boulevard,19610
+way,74002379,McDonald's,McDonald's,Pennsylvania,40.52863008,-80.00830425999999,Pittsburgh,McKnight Road,15237
+way,94395441,McDonald's,McDonald's,Pennsylvania,40.63611467142857,-75.48720037142857,Whitehall,Macarthur Road,18052
+way,97578479,McDonald's,McDonald's,Pennsylvania,40.137221800000006,-79.84345968571428,,,15012
+way,103022661,McDonald's,McDonald's,Pennsylvania,40.050850679999996,-76.39434933999999,Lancaster,Centerville Road,17601
+way,109563467,McDonald's,McDonald's,Pennsylvania,40.45877081818182,-79.91847421818181,Pittsburgh,Penn Avenue,15206
+way,109719574,McDonald's,McDonald's,Pennsylvania,40.46307254444444,-79.92686014444445,Pittsburgh,North Euclid Avenue,15206
+way,110536877,McDonald's,McDonald's,Pennsylvania,41.061514328571434,-80.05409339999999,Slippery Rock,South Main Street,16057
+way,116022508,McDonald's,McDonald's,Pennsylvania,41.301310771428575,-75.8541019,Wyoming,Wyoming Avenue,18644
+way,116498643,McDonald's,McDonald's,Pennsylvania,41.258611745454544,-75.90155001818181,Edwardsville,South Wyoming Avenue,18704
+way,117033581,McDonald's,McDonald's,Pennsylvania,41.2508698,-75.84460006,Wilkes-Barre,Kidder Street,18702
+way,128243456,McDonald's,McDonald's,Pennsylvania,40.80850042,-77.89582132000001,State College,North Atherton Street,16803
+way,134318078,McDonald's,McDonald's,Pennsylvania,41.81046196,-77.07892552,Mansfield,North Main Street,16933
+way,140300303,McDonald's,McDonald's,Pennsylvania,40.25555632,-76.83875044000001,Harrisburg,Paxton Street,17111-8050
+way,149304755,McDonald's,McDonald's,Pennsylvania,40.01690538571428,-79.07885258571427,Somerset Township,North Center Avenue,15501
+way,151494196,McDonald's,McDonald's,Pennsylvania,40.38237458,-77.87835202000001,Mount Union,East Shirley Street,17066
+way,152422543,McDonald's,McDonald's,Pennsylvania,39.965269539999994,-75.59559046000001,West Chester,East Gay Street,19380
+way,153007094,McDonald's,McDonald's,Pennsylvania,39.99857715384615,-78.23989000769231,,,
+way,153924909,McDonald's,McDonald's,Pennsylvania,40.59855223333333,-75.52770252500001,Allentown,Cedar Crest Boulevard,18104
+way,154192492,McDonald's,McDonald's,Pennsylvania,40.232605544444446,-77.14257852222222,,,
+way,159732690,McDonald's,McDonald's,Pennsylvania,40.3035139,-79.5105858,,,
+way,164597290,McDonald's,McDonald's,Pennsylvania,40.87813215999999,-79.94804814,Butler,Butler Crossing,16001
+way,173045802,McDonald's,McDonald's,Pennsylvania,39.77061921111111,-76.67043731111112,Shrewsbury,Shrewsbury Commons Avenue,17361
+way,175277974,McDonald's,McDonald's,Pennsylvania,39.770833457142864,-76.95975058571427,,,
+way,179646984,McDonald's,McDonald's,Pennsylvania,41.307965849999995,-75.5144716875,,,
+way,182240462,McDonald's,McDonald's,Pennsylvania,40.13142331578947,-77.01842904736841,,,
+way,198872819,McDonald's,McDonald's,Pennsylvania,40.64391444,-75.34600056,Bethlehem,Easton Avenue,18017
+way,198968048,McDonald's,McDonald's,Pennsylvania,40.68712943846154,-75.20929176923076,Easton,South 3rd Street,18042
+way,199270654,McDonald's,McDonald's,Pennsylvania,40.14929391176471,-76.38039635294119,Manheim,Lancaster Road,17545
+way,204137465,McDonald's,McDonald's,Pennsylvania,40.67570976,-75.34477898,Bethlehem,Nazareth Pike,18017
+way,207665338,McDonald's,McDonald's,Pennsylvania,39.87911216,-75.54590256,Chadds Ford,Christy Drive,19317
+way,209291118,McDonald's,McDonald's,Pennsylvania,40.43539487777778,-79.78686887777778,Monroeville,William Penn Highway,15146
+way,213271573,McDonald's,McDonald's,Pennsylvania,39.99465582857143,-75.09369275714286,Philadelphia,Aramingo Avenue,19137
+way,218542538,McDonald's,McDonald's,Pennsylvania,41.4711002,-75.6375285,Dickson City,Scranton Carbondale Highway,18508
+way,219246185,Freddy's,Freddy's,Pennsylvania,39.96756185454545,-75.36008653636364,Broomall,Sproul Road,19008
+way,220062667,McDonald's,McDonald's,Pennsylvania,40.84164034285714,-76.82709554285714,Shamokin Dam,,17876
+way,223767979,McDonald's,McDonald's,Pennsylvania,40.68856562,-75.25281903999999,Easton,Nazareth Road,18042
+way,224882383,McDonald's,McDonald's,Pennsylvania,40.89461324,-79.90651596000001,,,
+way,226298629,McDonald's,McDonald's,Pennsylvania,39.9239646,-75.14256394444445,Philadelphia,Christopher Columbus Boulevard,19148
+way,226579490,McDonald's,McDonald's,Pennsylvania,40.450807961538466,-80.01905947692308,Pittsburgh,Allegheny Avenue,15233
+way,227549852,McDonald's,McDonald's,Pennsylvania,40.44458759999999,-79.8886459111111,Pittsburgh,Penn Avenue,15221
+way,229105879,McDonald's,McDonald's,Pennsylvania,40.17616279090908,-76.98547073636365,Mechanicsburg,Bumble Bee Hollow Road,17055
+way,230914431,McDonald's,McDonald's,Pennsylvania,40.81243212,-79.54813204,,,
+way,232847120,McDonald's,McDonald's,Pennsylvania,40.68611276666667,-80.08260743333334,Cranberry Township,,16066
+way,233080616,McDonald's,McDonald's,Pennsylvania,41.190429280000004,-79.39594562,Clarion,Perkins Road,16214
+way,234798181,Five Guys,Five Guys,Pennsylvania,40.23702078,-76.96651354,Mechanicsburg,Carlisle Pike,17050
+way,234878142,McDonald's,McDonald's,Pennsylvania,40.53919552,-79.83018412,Pittsburgh,Freeport Road,15238
+way,235670699,McDonald's,McDonald's,Pennsylvania,39.98370756,-76.7366016,York,Arsenal Road,17404
+way,235761655,McDonald's,McDonald's,Pennsylvania,39.91068654285715,-76.7044309857143,York,Leader Heights Road,17403
+way,237617134,McDonald's,McDonald's,Pennsylvania,40.842886019999995,-79.91872768,,,
+way,240521268,McDonald's,McDonald's,Pennsylvania,39.93756032,-76.69277094,York,South Queen Street,17403
+way,245144183,McDonald's,McDonald's,Pennsylvania,41.76887818,-76.42286514,,,
+way,248771259,McDonald's,McDonald's,Pennsylvania,40.04697003333333,-76.72326325555555,Manchester,North George Street Extended,17345
+way,252807210,McDonald's,McDonald's,Pennsylvania,40.347946538461535,-79.94531486923076,West Mifflin,Lebanon Church Road,15122
+way,254371390,McDonald's,McDonald's,Pennsylvania,41.54217492,-75.95950722,,,
+way,254500975,McDonald's,McDonald's,Pennsylvania,40.14412594,-75.16769058000001,Dresher,Limekiln Pike,19025
+way,255566556,McDonald's,McDonald's,Pennsylvania,40.51759468,-80.02927788000001,Pittsburgh,Perry Highway,15229
+way,255774752,McDonald's,McDonald's,Pennsylvania,41.411163953846156,-78.56019433076924,Saint Marys,South Saint Marys Street,15857
+way,259293928,Five Guys,Five Guys,Pennsylvania,39.957597379999996,-76.68211349999999,York,Hanes Road,17402
+way,260465188,McDonald's,McDonald's,Pennsylvania,40.26359612,-80.1723194,Canonsburg,Bobby Vinton Boulevard,15317
+way,262774714,McDonald's,McDonald's,Pennsylvania,40.33656074444444,-75.95428176666667,Wyomissing,Hill Avenue,19610
+way,263170772,McDonald's,McDonald's,Pennsylvania,40.03721978181818,-76.30859938181818,Lancaster,West King Street,17601
+way,264199994,McDonald's,McDonald's,Pennsylvania,40.223598585714285,-80.21053967142858,Washington,Meadowlands Boulevard,15301
+way,264540584,McDonald's,McDonald's,Pennsylvania,40.265766899999996,-75.22668699999998,Chalfont,County Line Road,18914
+way,265349315,McDonald's,McDonald's,Pennsylvania,41.48643768,-75.69509554,Clarks Summit,Northern Boulevard,18411
+way,266045011,McDonald's,McDonald's,Pennsylvania,39.96614442857143,-76.7760045142857,York,York Crossing Drive,17408
+way,266642283,McDonald's,McDonald's,Pennsylvania,40.55131316,-75.59388564,Trexlertown,Hamilton Boulevard,18087
+way,278756625,McDonald's,McDonald's,Pennsylvania,40.607312449999995,-75.49162504285714,Allentown,Tilghman Street,18102
+way,278761360,McDonald's,McDonald's,Pennsylvania,40.559762146666664,-75.48773921333333,Allentown,Lehigh Street,18103
+way,284936111,McDonald's,McDonald's,Pennsylvania,39.89585305999999,-80.17010138,,,
+way,284939553,McDonald's,McDonald's,Pennsylvania,39.94242522,-75.59084116,West Chester,South High Street,19380
+way,286198450,McDonald's,McDonald's,Pennsylvania,40.09449224285714,-75.28999701428572,Conshohocken,West Ridge Pike,19428
+way,289483566,McDonald's,McDonald's,Pennsylvania,40.943902531250004,-78.9708921125,,,
+way,290938691,McDonald's,McDonald's,Pennsylvania,40.32505172,-76.01661332,Sinking Spring,Penn Avenue,19608
+way,292658354,McDonald's,McDonald's,Pennsylvania,40.13928292000001,-76.58945866,Elizabethtown,South Market Street,17022
+way,292771201,McDonald's,McDonald's,Pennsylvania,41.282371292307694,-75.89668724615385,Luzerne,Union Street,18709
+way,292771248,McDonald's,McDonald's,Pennsylvania,41.322262411111105,-75.94246053333333,Shavertown,North Memorial Highway,18708
+way,297254307,McDonald's,McDonald's,Pennsylvania,40.16655691818182,-75.04683089090909,Southampton,2nd Street Pike,18966
+way,298456990,McDonald's,McDonald's,Pennsylvania,40.43561738571429,-78.41418238571428,Duncansville,Old Route 220,16635
+way,303898400,McDonald's,McDonald's,Pennsylvania,40.17997711428571,-75.10587478571428,Hatboro,North York Road,19040
+way,304617758,McDonald's,McDonald's,Pennsylvania,40.32737411428571,-75.88107884285714,Reading,Perkiomen Avenue,19606
+way,305855196,McDonald's,McDonald's,Pennsylvania,40.33192391428572,-80.02238232857142,Bethel Park,Library Road,15102
+way,306457660,McDonald's,McDonald's,Pennsylvania,40.33809123529412,-80.05075442941177,Pittsburgh,Fort Couch Road,15241
+way,316665931,McDonald's,McDonald's,Pennsylvania,40.41589447142858,-75.92185392857144,Temple,Allentown Pike,19560
+way,320127328,McDonald's,McDonald's,Pennsylvania,41.5660424,-75.51428756,,,
+way,322416749,McDonald's,McDonald's,Pennsylvania,40.43447787142857,-79.75182125714286,Monroeville,Northern Pike,15146
+way,324503694,McDonald's,McDonald's,Pennsylvania,40.671780411111115,-80.09869494444445,Mars,Perry Highway,16046
+way,324506809,McDonald's,McDonald's,Pennsylvania,39.900296918181816,-75.30397522727273,Holmes,Macdade Boulevard,19043
+way,327152880,McDonald's,McDonald's,Pennsylvania,40.09274735555556,-76.11687013333334,New Holland,West Main Street,17557
+way,327302080,McDonald's,McDonald's,Pennsylvania,40.621486250000004,-79.94415328333334,Gibsonia,Walmart Plaza,15044
+way,327518666,McDonald's,McDonald's,Pennsylvania,40.202920666666664,-79.92551022222221,,,
+way,329266819,McDonald's,McDonald's,Pennsylvania,40.82348681111111,-75.98155661111112,Tamaqua,Lincoln Drive,18252
+way,334952732,McDonald's,McDonald's,Pennsylvania,39.991625660000004,-76.0203496,Gap,Lincoln Highway,17527
+way,334952774,McDonald's,McDonald's,Pennsylvania,39.98317604,-75.93395804000001,Parkesburg,Commons Drive,19365
+way,335163052,McDonald's,McDonald's,Pennsylvania,40.02679334,-75.32841718,Bryn Mawr,Lancaster Avenue,19010
+way,338332552,McDonald's,McDonald's,Pennsylvania,39.883905285714285,-79.73483088571427,,,
+way,338982729,McDonald's,McDonald's,Pennsylvania,39.78670998888889,-77.71128434444445,Greencastle,Buchanan Trail East,17225
+way,342389609,McDonald's,McDonald's,Pennsylvania,39.95977963846154,-75.28747165384615,Upper Darby,South State Road,19082
+way,346669436,McDonald's,McDonald's,Pennsylvania,40.567214217647056,-75.34018031764705,Hellertown,South Main Street,18055
+way,347009225,McDonald's,McDonald's,Pennsylvania,40.54634910000001,-80.01644062307693,Pittsburgh,McKnight Road,15237
+way,347722649,McDonald's,McDonald's,Pennsylvania,41.35037526,-79.7152492,,,
+way,348128084,McDonald's,McDonald's,Pennsylvania,40.45062514,-79.71422532,Plum,New Texas Road,15239-2528
+way,348495622,McDonald's,McDonald's,Pennsylvania,40.49214872857142,-80.06219301428571,Pittsburgh,Ohio River Boulevard,15202
+way,348842894,McDonald's,McDonald's,Pennsylvania,40.58997381818182,-79.9478908,Allison Park,William Flynn Highway,15101
+way,350275865,McDonald's,McDonald's,Pennsylvania,40.68064322142857,-80.30143153571429,,,
+way,350390253,McDonald's,McDonald's,Pennsylvania,40.240624759999996,-76.80505644,Harrisburg,Eisenhower Boulevard,17111
+way,351698574,McDonald's,McDonald's,Pennsylvania,40.15381381818182,-76.81971337272726,Etters,Robinhood Drive,17319
+way,352419555,McDonald's,McDonald's,Pennsylvania,40.61014254545454,-80.05406961818181,Wexford,Perry Highway,15090
+way,354869831,McDonald's,McDonald's,Pennsylvania,40.03122624000001,-76.47389912000001,Columbia,Columbia Avenue,17512-9508
+way,355405968,McDonald's,McDonald's,Pennsylvania,39.968305066666666,-75.13566766000002,Philadelphia,West Girard Avenue,19123
+way,358717349,McDonald's,McDonald's,Pennsylvania,39.95987528571429,-76.72689991428571,York,South George Street,17401
+way,359182546,McDonald's,McDonald's,Pennsylvania,40.26790858,-76.68982258,Hummelstown,East Main Street,17036
+way,359427124,McDonald's,McDonald's,Pennsylvania,39.749720520000004,-77.0937302,,,
+way,365764493,McDonald's,McDonald's,Pennsylvania,40.07085489999999,-76.3334852,Lancaster,Manheim Pike,17601
+way,366049827,McDonald's,McDonald's,Pennsylvania,40.12806295714285,-75.40515243571429,Audubon,South Trooper Road,19403
+way,367161618,McDonald's,McDonald's,Pennsylvania,40.071602479999996,-74.96625137999999,Bensalem,Bristol Pike,19020
+way,367536404,Freddy's,Freddy's,Pennsylvania,39.906096028571426,-75.56844798571429,West Chester,Wilmington Pike,19382
+way,368071347,McDonald's,McDonald's,Pennsylvania,40.20963447333333,-75.22427227333333,North Wales,Bethlehem Pike,19454
+way,368956262,Shake Shack,Shake Shack,Pennsylvania,40.09021593,-75.39544547,King of Prussia,North Gulph Road,19406
+way,369399401,Five Guys,Five Guys,Pennsylvania,40.6745697,-80.09807315999998,Cranberry Township,Route 19,16066
+way,372413721,McDonald's,McDonald's,Pennsylvania,40.24086284,-76.9870296,Mechanicsburg,Carlisle Pike,17050
+way,372469811,McDonald's,McDonald's,Pennsylvania,40.2002498,-77.17740857999999,Carlisle,East High Street,17013
+way,372748045,Five Guys,Five Guys,Pennsylvania,40.42211166,-79.66232691999998,,,
+way,374033180,McDonald's,McDonald's,Pennsylvania,41.4122845,-80.35891606,Greenville,Hadley Road,16125
+way,376316011,McDonald's,McDonald's,Pennsylvania,40.47393956666667,-80.0957225222222,McKees Rocks,Pine Hollow Road,15136
+way,376556083,McDonald's,McDonald's,Pennsylvania,41.63480484,-80.15451002,Meadville,Park Avenue,16335
+way,377571468,McDonald's,McDonald's,Pennsylvania,40.1439182,-75.31155623333333,East Norriton,Dekalb Pike,19401
+way,377921872,McDonald's,McDonald's,Pennsylvania,40.772804907142856,-80.37297263571428,Beaver Falls,Constitution Boulevard,15010
+way,385685895,McDonald's,McDonald's,Pennsylvania,40.33181158888888,-79.94541316666667,Pleasant Hills,Clairton Boulevard,15122
+way,388123558,McDonald's,McDonald's,Pennsylvania,40.38628905555556,-75.14593676666665,Plumsteadville,Easton Road,18949
+way,389323038,McDonald's,McDonald's,Pennsylvania,40.517878540000005,-80.16311556000001,Coraopolis,4th Avenue,15108
+way,389933746,McDonald's,McDonald's,Pennsylvania,40.32272934,-75.13020644000001,Doylestown,North Main Street,18901
+way,391307329,McDonald's,McDonald's,Pennsylvania,40.07292615238096,-75.15768517619047,Philadelphia,Ogontz Avenue,19150
+way,397126033,McDonald's,McDonald's,Pennsylvania,40.32065264,-75.93440972,Reading,East Lancaster Avenue,19602
+way,397180506,McDonald's,McDonald's,Pennsylvania,40.386297077777776,-80.0931405,Heidelberg,Washington Pike,15106
+way,398073517,McDonald's,McDonald's,Pennsylvania,41.12469202,-78.73790464,,,
+way,398631844,McDonald's,McDonald's,Pennsylvania,39.98012038125,-75.26857864375,Philadelphia,City Avenue,19151
+way,399126094,McDonald's,McDonald's,Pennsylvania,40.42734575555555,-80.05341702222222,Pittsburgh,Poplar Street,15205
+way,405570892,McDonald's,McDonald's,Pennsylvania,40.47715808461539,-79.78805167692309,Penn Hills,Saltsburg Road,15235
+way,408371217,McDonald's,McDonald's,Pennsylvania,39.957389639999995,-75.2577131,Upper Darby,South 69th Street,19082
+way,410408688,McDonald's,McDonald's,Pennsylvania,41.213588,-79.38173001999999,,,
+way,414303476,McDonald's,McDonald's,Pennsylvania,40.98677864,-75.22484144,Stroudsburg,North 9th Street,18360
+way,415378974,McDonald's,McDonald's,Pennsylvania,41.26128086,-75.86758979999999,Wilkes-Barre,North River Street,18705
+way,417932419,McDonald's,McDonald's,Pennsylvania,40.41208244,-79.90994082,Homestead,East Waterfront Drive,15120
+way,419426685,McDonald's,McDonald's,Pennsylvania,41.30704828,-75.76412158000001,Pittston,Route 315,18640
+way,419473853,McDonald's,McDonald's,Pennsylvania,40.60540202,-79.6050084,,,
+way,420914513,McDonald's,McDonald's,Pennsylvania,39.825391236363636,-76.98339453636363,,,
+way,421942185,McDonald's,McDonald's,Pennsylvania,41.50227072,-75.58087834,Eynon,Scranton Carbondale Highway,18403
+way,422333641,McDonald's,McDonald's,Pennsylvania,41.445389219999996,-75.66967859999998,Scranton,North Keyser Avenue,18508
+way,422700728,McDonald's,McDonald's,Pennsylvania,39.8707291,-77.02972618000001,,,
+way,422899626,McDonald's,McDonald's,Pennsylvania,41.240978000000005,-75.8811012,Wilkes-Barre,East Northampton Street,18702
+way,423683079,McDonald's,McDonald's,Pennsylvania,40.32104692,-79.6920375,North Huntingdon,US Highway 30,15642
+way,425446315,McDonald's,McDonald's,Pennsylvania,40.90318704,-78.23213261999999,Philipsburg,North Front Street,16866
+way,425542861,McDonald's,McDonald's,Pennsylvania,40.33207254,-79.74219611999999,Irwin,US Route 30,15642
+way,426709225,McDonald's,McDonald's,Pennsylvania,40.981341040000004,-76.0176472,Hazle Township,Susquehanna Boulevard,18202
+way,427656121,McDonald's,McDonald's,Pennsylvania,40.126046699999996,-79.55213255999999,,,
+way,430412909,McDonald's,McDonald's,Pennsylvania,39.83548938571429,-77.905938,,,
+way,430859818,McDonald's,McDonald's,Pennsylvania,41.956402963636364,-78.6458851,Bradford,Main Street,16701
+way,432950659,McDonald's,McDonald's,Pennsylvania,40.51690531333333,-80.21956251333333,,,
+way,433417842,McDonald's,McDonald's,Pennsylvania,40.342967511111105,-76.39788782222223,Lebanon,East Cumberland Street,17042
+way,436806001,McDonald's,McDonald's,Pennsylvania,40.11284369285714,-76.45069338571429,Manheim,Strickler Road,17545
+way,439513192,McDonald's,McDonald's,Pennsylvania,39.93001594,-77.99020852,,,
+way,440521584,McDonald's,McDonald's,Pennsylvania,40.57453474666668,-75.53273615333333,Allentown,Hamilton Boulevard,18103
+way,440633089,McDonald's,McDonald's,Pennsylvania,41.835945623076924,-75.86505106153847,,,
+way,441624108,McDonald's,McDonald's,Pennsylvania,40.678165348,-75.61430444000001,Schnecksville,State Highway 873,18078
+way,443074116,McDonald's,McDonald's,Pennsylvania,40.427458439999995,-79.6991371,Murrysville,William Penn Highway,15668
+way,444797443,McDonald's,McDonald's,Pennsylvania,39.9138551826087,-75.15112489130435,Philadelphia,Oregon Avenue,19148
+way,446230086,McDonald's,McDonald's,Pennsylvania,40.836086544,-75.29712704800001,,,
+way,447039237,McDonald's,McDonald's,Pennsylvania,40.993645428571426,-76.64013172857143,Danville,Old Valley School Road,17821
+way,449478306,McDonald's,McDonald's,Pennsylvania,40.18491146,-75.45121773000001,Collegeville,East Main Street,19426
+way,449888293,McDonald's,McDonald's,Pennsylvania,40.78520465217391,-77.8299947521739,State College,South Atherton Street,16801
+way,459908491,McDonald's,McDonald's,Pennsylvania,39.75229266,-77.57243826,Waynesboro,East Main Street,17268
+way,460848033,McDonald's,McDonald's,Pennsylvania,41.22504988,-75.87861394000001,Wilkes-Barre,Wilkes-Barre Township Boulevard,18702
+way,463726152,McDonald's,McDonald's,Pennsylvania,40.05184692,-76.25562210000001,Lancaster,Hempstead Road,17601
+way,463747660,Five Guys,Five Guys,Pennsylvania,40.029714390909085,-76.23494632727274,Lancaster,Lincoln Highway East,17602
+way,463747662,McDonald's,McDonald's,Pennsylvania,40.03030734,-76.23492284,Lancaster,Lincoln Highway East,17602
+way,463775179,Freddy's,Freddy's,Pennsylvania,40.02567556,-76.20670400000002,Lancaster,Lincoln Highway East,17602
+way,463939515,McDonald's,McDonald's,Pennsylvania,40.130257719999996,-76.3056153,Lititz,Lititz Pike,17543
+way,464620789,McDonald's,McDonald's,Pennsylvania,40.32099252857143,-79.83573934285714,McKeesport,Walnut Street,15132
+way,466365898,McDonald's,McDonald's,Pennsylvania,41.43557122,-75.62019122,Dunmore,Harry P Oneill,18512
+way,471615642,McDonald's,McDonald's,Pennsylvania,40.3132735,-76.42494114444445,Lebanon,Quentin Road,17042
+way,471985793,McDonald's,McDonald's,Pennsylvania,40.398811457142855,-80.02651142857144,Pittsburgh,West Liberty Avenue,15226
+way,473677877,McDonald's,McDonald's,Pennsylvania,40.137438471428574,-79.89586398571429,,,
+way,474685192,McDonald's,McDonald's,Pennsylvania,40.47963874,-78.40245347999999,Altoona,East Plank Road,16602
+way,478647566,McDonald's,McDonald's,Pennsylvania,40.364617177777774,-79.98395326666667,Brentwood,Brownsville Road,15227
+way,484776067,McDonald's,McDonald's,Pennsylvania,39.87292752,-75.38976694,Brookhaven,Edgmont Avenue,19015
+way,486388009,McDonald's,McDonald's,Pennsylvania,41.35184646363636,-74.73367177272728,Milford,Route 6 & 209,18337
+way,497570034,McDonald's,McDonald's,Pennsylvania,41.23196418571428,-75.92125751428571,Wilkes Barre,San Souci Highway,18702
+way,497737978,McDonald's,McDonald's,Pennsylvania,40.25922632,-75.72843759999999,Douglassville,West Ben Franklin Highway,19518
+way,499359822,McDonald's,McDonald's,Pennsylvania,40.218337741666666,-75.138909975,Warrington Township,Metro Drive,18976
+way,518906020,McDonald's,McDonald's,Pennsylvania,40.689139422222226,-80.32000692222223,Beaver,State Street,15009
+way,521147191,Shake Shack,Shake Shack,Pennsylvania,40.237739315384616,-75.24132697692306,North Wales,Airport Square,19454
+way,533839884,McDonald's,McDonald's,Pennsylvania,40.922172999999994,-75.39999081428572,Brodheadsville,Rodenbach Lane,18322
+way,534289370,McDonald's,McDonald's,Pennsylvania,40.49674245333334,-79.8449403,Verona,Allegheny River Boulevard,15147
+way,535374031,McDonald's,McDonald's,Pennsylvania,40.49275124285714,-77.11408815238094,,,
+way,536526249,McDonald's,McDonald's,Pennsylvania,40.757472240000006,-75.59450038,Walnutport,Main Street,18088
+way,538632870,McDonald's,McDonald's,Pennsylvania,42.14616956,-80.00455462,Erie,Buffalo Road,16510
+way,539043597,McDonald's,McDonald's,Pennsylvania,40.35066262631579,-75.91937193157897,Reading,North 9th Street,19604
+way,543320260,McDonald's,McDonald's,Pennsylvania,41.77086392499999,-78.02175669166667,,,
+way,543762110,McDonald's,McDonald's,Pennsylvania,40.25267530000001,-75.65983931999999,Pottstown,Shoemaker Road,19464
+way,543827845,McDonald's,McDonald's,Pennsylvania,40.17156339090909,-74.85164837272727,Fairless Hills,South Oxford Valley Road,19030
+way,544665032,McDonald's,McDonald's,Pennsylvania,40.790233920000006,-76.53824647999998,Coal Township,PA 61,17866
+way,544851356,McDonald's,McDonald's,Pennsylvania,40.31407591428571,-76.58306982857142,Palmyra,East Main Street,17078
+way,545710375,McDonald's,McDonald's,Pennsylvania,39.99581822857143,-75.16615141428572,Philadelphia,West Lehigh Avenue,19132
+way,548165717,McDonald's,McDonald's,Pennsylvania,40.5353173,-78.40206493333332,Altoona,East 25th Avenue,16601
+way,551098892,McDonald's,McDonald's,Pennsylvania,40.551911177777775,-79.75690418888888,Lower Burrell,Logans Ferry Road,15068
+way,553368719,McDonald's,McDonald's,Pennsylvania,40.513350390909096,-79.95168871818183,Glenshaw,William Flinn Highway,15116
+way,554091134,McDonald's,McDonald's,Pennsylvania,40.00763867777777,-75.70064984444444,Downingtown,East Lancaster Avenue,19335
+way,554497266,McDonald's,McDonald's,Pennsylvania,40.18603739090909,-77.21084574545456,Carlisle,Walnut Bottom Road,17013
+way,555281633,McDonald's,McDonald's,Pennsylvania,40.03370122857143,-75.6328522,Exton,North Pottstown Pike,19341
+way,555598221,McDonald's,McDonald's,Pennsylvania,40.13687731428571,-74.96516199999999,Trevose,Horizon Boulevard,19053
+way,556396404,McDonald's,McDonald's,Pennsylvania,40.77029307333333,-76.22246618000001,Frackville,Schuylkill Mall Road,17931
+way,557063556,McDonald's,McDonald's,Pennsylvania,40.48696041428571,-79.8896328,Pittsburgh,Freeport Road,15238
+way,557272368,McDonald's,McDonald's,Pennsylvania,40.30014831999999,-76.92802668,Enola,North Enola Road,17025
+way,558645776,McDonald's,McDonald's,Pennsylvania,40.480220284615385,-78.01716863076923,,,
+way,559528798,McDonald's,McDonald's,Pennsylvania,40.62639252727272,-79.72220363636363,,,15065
+way,560199271,McDonald's,McDonald's,Pennsylvania,40.468264833333336,-78.75785127777777,,,
+way,562950518,Five Guys,Five Guys,Pennsylvania,39.90802306,-79.74355962,Uniontown,Restaurant Row,15401
+way,563042873,McDonald's,McDonald's,Pennsylvania,40.349983699999996,-76.43288186000001,Lebanon,West Maple Street,17046
+way,564116273,McDonald's,McDonald's,Pennsylvania,40.10220716363636,-75.02946921818183,Philadelphia,Bustleton Avenue,19115
+way,568400577,McDonald's,McDonald's,Pennsylvania,40.074097469230765,-75.08438337692309,Philadelphia,Oxford Avenue,19111
+way,570793077,McDonald's,McDonald's,Pennsylvania,40.146125311111106,-74.9934843111111,Feasterville,East Street Road,19047
+way,575127054,McDonald's,McDonald's,Pennsylvania,40.6157577,-79.17058124,,,
+way,585265651,Five Guys,Five Guys,Pennsylvania,40.18984238,-77.191363,Carlisle,Noble Boulevard,17013
+way,587959060,McDonald's,McDonald's,Pennsylvania,40.6009134,-79.19474096000002,,,
+way,604057847,McDonald's,McDonald's,Pennsylvania,40.38480472857143,-75.92693795714285,Reading,Elizabeth Avenue,19605
+way,609837157,McDonald's,McDonald's,Pennsylvania,40.39294704,-75.50195656000001,,,
+way,610929643,McDonald's,McDonald's,Pennsylvania,40.58604566999999,-75.4605033,Allentown,South 4th Street,18103
+way,612115045,McDonald's,McDonald's,Pennsylvania,40.988521818181816,-75.18950062727272,Stroudsburg,Main Street,18360
+way,612115876,McDonald's,McDonald's,Pennsylvania,41.055706155555555,-75.09276552222222,East Stroudsburg,Milford Road,18302
+way,626514035,McDonald's,McDonald's,Pennsylvania,40.032315688888886,-75.10654195555556,Philadelphia,Adams Avenue,19124
+way,631431409,McDonald's,McDonald's,Pennsylvania,40.131223080000005,-75.11574950000002,Abington,Old York Road,19001
+way,637021158,McDonald's,McDonald's,Pennsylvania,39.79612229999999,-75.97655042000001,Oxford,Commons Drive,19363
+way,637509089,McDonald's,McDonald's,Pennsylvania,40.98034072352941,-76.88519910000001,,,
+way,641028665,McDonald's,McDonald's,Pennsylvania,40.55907547692308,-76.78898631538462,,,
+way,641900524,McDonald's,McDonald's,Pennsylvania,39.85060996,-75.45055016,Boothwyn,Conchester Highway,19061
+way,641952456,McDonald's,McDonald's,Pennsylvania,39.86582463333333,-75.34173303333334,Eddystone,Chester Pike,19022
+way,642033554,McDonald's,McDonald's,Pennsylvania,40.21358177857144,-75.01119594285714,Richboro,2nd Street Pike,18954
+way,642215947,McDonald's,McDonald's,Pennsylvania,39.92020266,-75.26435159999998,Darby,South MacDade Boulevard,19023
+way,642215950,McDonald's,McDonald's,Pennsylvania,40.17501378461539,-75.12871692307692,Horsham,Easton Road,19044
+way,642693865,McDonald's,McDonald's,Pennsylvania,41.13490362,-77.45375,Lock Haven,Bellefonte Avenue,17745
+way,644999770,McDonald's,McDonald's,Pennsylvania,40.36995996666667,-76.19020098333334,Womelsdorf,Conrad Weiser Parkway,19567
+way,645515150,McDonald's,McDonald's,Pennsylvania,40.51776334285715,-76.11194975714285,Shartlesville,Mountain Road,19526
+way,648653005,McDonald's,McDonald's,Pennsylvania,40.320582894736845,-78.91927002631577,,,
+way,650404719,McDonald's,McDonald's,Pennsylvania,41.35607998,-75.05478714,Lords Valley,PA-739,18428
+way,654762305,Five Guys,Five Guys,Pennsylvania,39.940530525,-77.6308471,Chambersburg,Norland Avenue,17201
+way,656395647,McDonald's,McDonald's,Pennsylvania,41.027628979999996,-80.35334832,New Castle,Wilmington Road,16105
+way,660494368,McDonald's,McDonald's,Pennsylvania,40.13231136666667,-75.53435697777778,Phoenixville,Nutt Road,19460
+way,660771892,McDonald's,McDonald's,Pennsylvania,40.1945808,-75.5336537,Royersford,North Lewis Road,19468
+way,663632556,McDonald's,McDonald's,Pennsylvania,40.97972178,-75.97943842,Hazleton,North Church Street,18202
+way,664932837,McDonald's,McDonald's,Pennsylvania,39.842365433333335,-75.72976445555555,Kennett Square,Scarlet Road,19348
+way,667760392,McDonald's,McDonald's,Pennsylvania,40.650628807692314,-75.50107236923077,Whitehall,MacArthur Road,18052
+way,670365442,McDonald's,McDonald's,Pennsylvania,40.32663668181818,-75.61995021818183,Gilbertsville,East Philadelphia Avenue,19525
+way,678004969,McDonald's,McDonald's,Pennsylvania,40.1164607375,-75.347974075,Norristown,West Main Street,19401
+way,678304274,McDonald's,McDonald's,Pennsylvania,40.8147944,-75.73442838000001,Lehighton,Blakeslee Boulevard Drive East,18235
+way,680456460,McDonald's,McDonald's,Pennsylvania,39.8235717,-75.87283318,Jennersville,West Baltimore Pike,19390
+way,681429968,McDonald's,McDonald's,Pennsylvania,40.38094371666667,-80.39359890000001,,,
+way,683824215,McDonald's,McDonald's,Pennsylvania,40.830185619999995,-77.8042726,State College,East College Avenue,16801
+way,690929303,McDonald's,McDonald's,Pennsylvania,41.14357906,-75.90053069999999,Mountain Top,South Mountain Boulevard,18707
+way,690934996,McDonald's,McDonald's,Pennsylvania,40.26395409999999,-76.78396866,Harrisburg,Derry Street,17111
+way,692782006,McDonald's,McDonald's,Pennsylvania,40.2637478,-75.3179182,Lansdale,Welsh Road,19446
+way,692793317,McDonald's,McDonald's,Pennsylvania,40.22979696,-75.313326,Lansdale,South Valley Forge Road,19446
+way,699138245,McDonald's,McDonald's,Pennsylvania,39.9031705,-75.23923582,Philadelphia,Island Avenue,19153
+way,710987627,McDonald's,McDonald's,Pennsylvania,40.22579064,-76.72057032000001,Middletown,Vine Street,17057
+way,712350480,McDonald's,McDonald's,Pennsylvania,40.364351892307695,-75.29770759230767,,,
+way,725999377,McDonald's,McDonald's,Pennsylvania,41.14386451818182,-80.15804490909092,,,
+way,727539960,McDonald's,McDonald's,Pennsylvania,41.0473663,-76.27426916,Berwick,Briar Creek Plaza,18603
+way,732668728,McDonald's,McDonald's,Pennsylvania,40.165412155555565,-80.27095442222222,Washington,West Chestnut Street,15301
+way,738604169,McDonald's,McDonald's,Pennsylvania,40.323355619999994,-78.95559499999999,,Plaza Drive,15905
+way,739674866,McDonald's,McDonald's,Pennsylvania,40.165090647058825,-76.1569382,Ephrata,East Main Street,17522
+way,753507317,McDonald's,McDonald's,Pennsylvania,39.99573095714286,-75.74533122857143,Thorndale,East Lincoln Highway,19372
+way,755964512,McDonald's,McDonald's,Pennsylvania,40.75761864444444,-80.31973343333334,,7th Avenue,15010
+way,757393222,McDonald's,McDonald's,Pennsylvania,39.97250648,-75.31846738000002,Havertown,West Chester Pike,19083
+way,768281607,Five Guys,Five Guys,Pennsylvania,40.44228555714285,-79.95666778571429,Pittsburgh,South Bouquet Street,15213
+way,769635917,McDonald's,McDonald's,Pennsylvania,40.353743618181824,-80.11454889999999,Bridgeville,Washington Pike,15017
+way,779578592,McDonald's,McDonald's,Pennsylvania,40.712486628571426,-75.2195236142857,Easton,Town Center Boulevard,18040
+way,783392992,McDonald's,McDonald's,Pennsylvania,40.534383227272734,-76.42626275454545,Pine Grove,Suedberg Road,17963
+way,786389883,McDonald's,McDonald's,Pennsylvania,41.153190928571426,-77.35402714285713,,McDonald Lane,
+way,788258955,McDonald's,McDonald's,Pennsylvania,40.0964786,-74.94582902,Bensalem,Street Road,19020
+way,809224434,McDonald's,McDonald's,Pennsylvania,42.123125200000004,-80.04310366,Erie,Broad Street,16503
+way,817733983,McDonald's,McDonald's,Pennsylvania,39.8179894,-77.23592302857142,Gettysburg,Steinwehr Avenue,17325
+way,834837074,McDonald's,McDonald's,Pennsylvania,39.9303535,-77.63890486,Chambersburg,Lincoln Way East,17201
+way,837916291,McDonald's,McDonald's,Pennsylvania,41.890698037499995,-80.350999175,Albion,Route 6N,16401
+way,844133603,McDonald's,McDonald's,Pennsylvania,41.173827800000005,-79.0989354,Brookville,Allegheny Boulevard,15825
+way,845715438,McDonald's,McDonald's,Pennsylvania,42.102366177272735,-80.14671634545454,Erie,Peninsula Drive,16505
+way,846603330,McDonald's,McDonald's,Pennsylvania,40.52901929473685,-75.5066756894737,Emmaus,Chestnut Street,18049
+way,851738338,McDonald's,McDonald's,Pennsylvania,40.08843710952382,-74.9649749857143,Philadelphia,Franklin Mill Circle,19154
+way,855546131,McDonald's,McDonald's,Pennsylvania,40.1875678,-76.18487904,Ephrata,North Reading Road,17522
+way,878780788,McDonald's,McDonald's,Pennsylvania,40.24295782857143,-75.61964417142858,Pottstown,East High Street,19464
+way,880254745,McDonald's,McDonald's,Pennsylvania,40.95764772222222,-77.76678768888888,Milesburg,North Eagle Valley Road,16853
+way,882214352,McDonald's,McDonald's,Pennsylvania,40.33571127500001,-78.391439875,Roaring Spring,East Main Street,16673
+way,887386393,McDonald's,McDonald's,Pennsylvania,39.97808821428571,-76.68200127142856,York County,Memory Lane,17402
+way,888795600,McDonald's,McDonald's,Pennsylvania,40.217261840000006,-75.50198708,Limerick,Ridge Pike,19468
+way,893724382,McDonald's,McDonald's,Pennsylvania,40.35255878,-76.72544678,,Linglestown Road,17112
+way,908242968,McDonald's,McDonald's,Pennsylvania,39.982419220000004,-75.36144915999999,Broomall,West Chester Pike,19008
+way,912440660,McDonald's,McDonald's,Pennsylvania,40.2920934,-76.8926158,Harrisburg,Division Street,17110
+way,913271862,McDonald's,McDonald's,Pennsylvania,40.2985722,-75.84765769999998,Reading,Perkiomen Avenue,19606
+way,913732323,McDonald's,McDonald's,Pennsylvania,40.280364788888896,-78.86203240000002,Johnstown,Scalp Avenue,15904
+way,915312667,McDonald's,McDonald's,Pennsylvania,40.46509682,-79.82898582,Pittsburgh,Frankstown Road,15235
+way,918267732,McDonald's,McDonald's,Pennsylvania,40.300896939999994,-76.81474132,Harrisburg,Jonestown Road,17109
+way,923846752,McDonald's,McDonald's,Pennsylvania,40.25051391333333,-76.91447676000001,Lemoyne,Lemoyne Drive,17043
+way,930468448,Freddy's,Freddy's,Pennsylvania,40.26274578,-75.32189328,Towamencin,Forty Foot Road,19446
+way,936384974,McDonald's,McDonald's,Pennsylvania,40.32510940666667,-76.89863164666667,Harrisburg,North Front Street,17110
+way,955925933,McDonald's,McDonald's,Pennsylvania,41.23548770000001,-80.45031958571428,,North Hermitage Road,
+way,962381356,McDonald's,McDonald's,Pennsylvania,40.44408802916667,-75.35928192916667,Quakertown,North West End Boulevard,18951
+way,965431628,Five Guys,Five Guys,Pennsylvania,40.63883836,-75.43859592,Allentown,Airport Center Drive,18107
+way,965517591,McDonald's,McDonald's,Pennsylvania,40.04451234444444,-75.05340206666666,Philadelphia,Cottman Avenue,19149-1420
+way,966060518,McDonald's,McDonald's,Pennsylvania,41.84293494,-79.14540287999999,,,
+way,966591179,McDonald's,McDonald's,Pennsylvania,41.1579428,-80.0894418,Grove City,West Main Street,16127
+way,967098906,McDonald's,McDonald's,Pennsylvania,41.964798036842105,-75.74072136842105,Hallstead,State Route 11,18822
+way,973971958,McDonald's,McDonald's,Pennsylvania,39.98523922,-75.15605123999998,Philadelphia,North Broad Street,19122
+way,989796580,McDonald's,McDonald's,Pennsylvania,39.93992557777777,-75.2645646888889,Lansdowne,East Baltimore Avenue,19050
+way,1001650811,McDonald's,McDonald's,Pennsylvania,40.27800551111111,-76.8217571,Harrisburg,Briarsdale Road,17109
+way,1002409921,McDonald's,McDonald's,Pennsylvania,40.10048533,-74.86941899000001,Bristol,Bristol Commerce Park,19007
+way,1008259910,McDonald's,McDonald's,Pennsylvania,40.13274768,-74.82905738000001,Levittown,Bristol Pike,19055
+way,1010818859,McDonald's,McDonald's,Pennsylvania,40.038469584615385,-76.35172514615385,Lancaster,Columbia Avenue,17603
+way,1012319763,McDonald's,McDonald's,Pennsylvania,39.92640591666667,-75.30694789166665,Clifton Heights,Baltimore Pike,19018
+way,1057727335,McDonald's,McDonald's,Pennsylvania,40.056393660000005,-75.06053476000001,Philadelphia,Castor Avenue,19152
+way,1058135978,McDonald's,McDonald's,Pennsylvania,39.89969936,-80.147134,,,
+way,1067702865,McDonald's,McDonald's,Pennsylvania,40.284807539999996,-79.54805060000001,,,
+way,1071803892,McDonald's,McDonald's,Pennsylvania,39.841660239999996,-77.20698492,Gettysburg,York Road,17325
+way,1072483153,McDonald's,McDonald's,Pennsylvania,40.43556476,-75.41830317999998,Quakertown,John Fries Highway,18951
+way,1075628320,McDonald's,McDonald's,Pennsylvania,41.62404618,-80.19962858000001,,,
+way,1076696212,McDonald's,McDonald's,Pennsylvania,40.861132742857144,-75.81875495714287,,,
+way,1079798903,McDonald's,McDonald's,Pennsylvania,40.02536134,-78.446488,Everett,Bedford Square Plaza,15537
+way,1085597211,McDonald's,McDonald's,Pennsylvania,41.03795888,-78.39887332,,,
+way,1086824162,McDonald's,McDonald's,Pennsylvania,41.232827263636366,-80.4719552,,,
+way,1094609326,McDonald's,McDonald's,Pennsylvania,41.24547968,-78.78714862000001,Brockway,Clark Street,15824
+way,1096834345,Freddy's,Freddy's,Pennsylvania,40.054829918181824,-75.66370110909091,Exton,Eagleview Boulevard,19341
+way,1102421168,McDonald's,McDonald's,Pennsylvania,40.12512862,-74.88129508,Bristol,Veterans Highway,19007
+way,1103676042,McDonald's,McDonald's,Pennsylvania,40.09562138333333,-75.36507525,King of Prussia,North Henderson Road,19406
+way,1106902089,McDonald's,McDonald's,Pennsylvania,40.011868039999996,-79.86544706,,,
+way,1107585813,Five Guys,Five Guys,Pennsylvania,41.2306133,-80.45057596000001,Hermitage,Glimcher Boulevard,16148
+way,1128068352,Five Guys,Five Guys,Pennsylvania,40.3250251,-76.01397104,Sinking Spring,Penn Avenue,19608
+way,1143802472,McDonald's,McDonald's,Pennsylvania,40.409987279999996,-79.99100372000001,Mount Oliver,Brownsville Road,15210
+way,1148915099,McDonald's,McDonald's,Pennsylvania,40.15809428888889,-75.89137735555556,Morgantown,Morgantown Road,19543
+way,1151084779,McDonald's,McDonald's,Pennsylvania,40.076247630769224,-76.29603123076923,Lancaster,Oregon Pike,17601
+way,1154046076,McDonald's,McDonald's,Pennsylvania,39.99937940000001,-75.2293830157895,Philadelphia,City Line Avenue,19131
+way,1162250674,McDonald's,McDonald's,Pennsylvania,40.20165373636364,-76.77022073636363,Middletown,West Harrisburg Pike,17057
+way,1167802989,McDonald's,McDonald's,Pennsylvania,40.86042718,-76.54996268,,,
+way,1206471787,Freddy's,Freddy's,Pennsylvania,39.879201679999994,-75.39673406,Brookhaven,Edgemont Avenue,19015
+way,1206760186,McDonald's,McDonald's,Pennsylvania,40.52212134,-75.38865012,Coopersburg,Short Drive,18036
+way,1228449618,McDonald's,McDonald's,Pennsylvania,41.23259332307692,-80.51019715384616,,,
+way,1231398926,McDonald's,McDonald's,Pennsylvania,40.86196262,-80.28699207999999,,5th Street,
+way,1234979946,McDonald's,McDonald's,Pennsylvania,40.336163633333335,-76.48448374444443,Cleona,West Penn Avenue,17042
+way,1238410896,McDonald's,McDonald's,Pennsylvania,41.24963971999999,-76.97003672,Williamsport,East 3rd Street,17701
+way,1258875040,McDonald's,McDonald's,Pennsylvania,40.51159506,-78.40169384000001,Altoona,9th Avenue Station Mall,16602
+way,1267125278,McDonald's,McDonald's,Pennsylvania,40.048115159999995,-76.29323829999998,Lancaster,North Franklin Street,17602
+way,1267125568,McDonald's,McDonald's,Pennsylvania,40.7044306,-76.18699092,,,17901
+way,1267125622,McDonald's,McDonald's,Pennsylvania,40.52030976,-75.5696698,Macungie,Village Lane,18062
+way,1267126083,McDonald's,McDonald's,Pennsylvania,41.12272652,-75.37235088,,PA 940,18344
+way,1281275476,Shake Shack,Shake Shack,Pennsylvania,40.62823450833333,-75.48311204166666,Whitehall,MacArthur Road,18052
+way,1282446231,McDonald's,McDonald's,Pennsylvania,40.87827556,-77.77925444,Bellefonte,Benner Pike,16823
+way,1285165581,McDonald's,McDonald's,Pennsylvania,39.962310227272724,-77.57758008181818,,Black Gap Road,17201
+way,1290764608,McDonald's,McDonald's,Pennsylvania,40.59102666,-79.73552122,,Leechburg Road,15068
+way,1290764646,McDonald's,McDonald's,Pennsylvania,40.570444466666665,-80.25604853333333,,Heights Road,15001
+way,1320444668,Freddy's,Freddy's,Pennsylvania,40.198409080000005,-75.52665512,Royersford,Buckwalter Road,19468
+way,1327967244,McDonald's,McDonald's,Pennsylvania,41.553170099999996,-75.2257022,,Texas Palmyra Highway,18431
+way,1329387040,McDonald's,McDonald's,Pennsylvania,40.00481972692308,-75.17983481923076,Philadelphia,West Allegheny Avenue,19132
+way,1336580354,McDonald's,McDonald's,Pennsylvania,40.01740472941177,-75.14987277941177,Philadelphia,North Broad Street,19140
+way,1381012531,McDonald's,McDonald's,Pennsylvania,39.81594092666668,-76.99283701333333,,,
+way,1417457178,McDonald's,McDonald's,Pennsylvania,40.62503704285714,-75.43544082857143,Allentown,Union Boulevard,18109
+way,1461421407,McDonald's,McDonald's,Pennsylvania,40.054263320000004,-77.51447449999999,Shippensburg,East King Street,17257
+way,1476266500,Five Guys,Five Guys,Pennsylvania,40.23392757142857,-74.9414953,Newtown,S Eagle Rd,18940
+way,1477333212,McDonald's,McDonald's,Pennsylvania,40.56260428,-76.00562694,Hamburg,Wilderness Trail,19526
+way,1527945272,Shake Shack,Shake Shack,Pennsylvania,40.1143005,-75.28465814,Plymouth Meeting,West Germantown Pike,19462
+way,1549679039,McDonald's,McDonald's,Pennsylvania,40.305653042857145,-79.59118367142857,,,
+way,1575910539,McDonald's,McDonald's,Pennsylvania,40.210458259999996,-74.79510136,,,

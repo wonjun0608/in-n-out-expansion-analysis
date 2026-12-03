@@ -1,4 +1,3 @@
-
 from pathlib import Path
 import sqlite3
 import pandas as pd
@@ -7,9 +6,19 @@ DATA_DIR = Path("data")
 DB_FILE = DATA_DIR / "in_n_out.db"
 
 STATE_FIPS = {
+    # Original 17 states
     "29", "20", "17", "18", "39", "47",
     "37", "45", "13", "04", "48", "06",
-    "32", "49", "08", "41", "53"
+    "32", "49", "08", "41", "53",
+
+    # Additional states for Whataburger
+    "35", "40", "12", "22", "01", "05", "28",
+
+    # Additional states for Culver's
+    "27", "55", "19", "26", "21",
+
+    # Additional states for Top 10 cities
+    "36", "42"
 }
 
 
@@ -24,7 +33,7 @@ def main():
         dtype={"place_geoid": str}
     )
 
-    # Restrict the analysis to our 17 collected states.
+    # Restrict the analysis to our 31 collected states.
     cities["state_fips"] = cities["state_fips"].str.zfill(2)
     cities = cities[
         cities["state_fips"].isin(STATE_FIPS)
@@ -39,6 +48,7 @@ def main():
     chains = pd.DataFrame({
         "brand": sorted(restaurants["brand"].dropna().unique())
     })
+
     chains.insert(0, "chain_id", range(1, len(chains) + 1))
 
     matched_restaurants = matched_restaurants.merge(
@@ -62,10 +72,12 @@ def main():
             "CREATE INDEX IF NOT EXISTS idx_cities_geoid "
             "ON cities(place_geoid)"
         )
+
         conn.execute(
             "CREATE INDEX IF NOT EXISTS idx_restaurants_geoid "
             "ON restaurants(place_geoid)"
         )
+
         conn.execute(
             "CREATE INDEX IF NOT EXISTS idx_restaurants_chain "
             "ON restaurants(chain_id)"
@@ -75,6 +87,7 @@ def main():
             count = conn.execute(
                 f"SELECT COUNT(*) FROM {table}"
             ).fetchone()[0]
+
             print(f"{table}: {count} rows")
 
     print(f"\nDatabase saved to: {DB_FILE}")

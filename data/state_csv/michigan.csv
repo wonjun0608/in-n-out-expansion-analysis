@@ -1,0 +1,708 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,459408949,McDonald's,McDonald's,Michigan,42.4519315,-84.4399643,,,
+node,459413389,McDonald's,McDonald's,Michigan,42.2628729,-84.4229914,Jackson,North West Avenue,49202-2046
+node,462095865,McDonald's,McDonald's,Michigan,42.3024998,-85.0825855,Battle Creek,11 Mile Road,49014
+node,525668327,McDonald's,McDonald's,Michigan,42.7973436,-84.7384255,Grand Ledge,West Grand River Avenue,48837
+node,530819130,McDonald's,McDonald's,Michigan,42.7692557,-84.6012621,Lansing,North Grand River Avenue,48917
+node,558680180,McDonald's,McDonald's,Michigan,43.5654397,-83.8941347,,,
+node,602699180,McDonald's,McDonald's,Michigan,47.1103465,-88.5907589,,,
+node,634780162,McDonald's,McDonald's,Michigan,42.3566506,-82.987821,Detroit,East Jefferson,48214-2811
+node,767590376,Steak 'n Shake,Steak 'n Shake,Michigan,42.2391372,-85.5900274,,,49002
+node,865673723,McDonald's,McDonald's,Michigan,42.2201645,-85.5953108,,,
+node,1260968924,McDonald's,McDonald's,Michigan,42.8242396,-84.5437978,Dewitt,South US 27,48820-9325
+node,1607140853,McDonald's,McDonald's,Michigan,42.6149632,-82.5417844,,,
+node,1666248628,McDonald's,McDonald's,Michigan,43.2348489,-86.1556105,Muskegon,East Apple Avenue,49442
+node,1746692034,McDonald's,McDonald's,Michigan,43.2669779,-86.2493829,North Muskegon,Whitehall,49445
+node,1754602930,McDonald's,McDonald's,Michigan,43.8531258,-84.0150771,Pinconning,East Pinconning Road,48650
+node,1781754918,McDonald's,McDonald's,Michigan,43.012228,-85.6879585,Walker,Alpine Avenue,49504-1963
+node,2014109821,McDonald's,McDonald's,Michigan,42.6302821,-85.5437092,Wayland,Patterson Road,49348
+node,2149182215,McDonald's,McDonald's,Michigan,42.783063,-83.0123305,Washington,Van Dyke,48095-2015
+node,2244964366,McDonald's,McDonald's,Michigan,44.4266221,-83.3296445,,,
+node,2436118753,Steak 'n Shake,Steak 'n Shake,Michigan,42.8857368,-85.7810882,Grandville,Kenowa Avenue Southwest,49418
+node,2480672853,McDonald's,McDonald's,Michigan,45.7877277,-87.9159427,Norway,Murray Road,49870
+node,2652786343,McDonald's,McDonald's,Michigan,42.8635711,-83.738259,Fenton,West Thompson Road,48430
+node,2689802508,McDonald's,McDonald's,Michigan,44.2809512,-85.405395,Cadillac,East Boon Road,49601
+node,2727262853,McDonald's,McDonald's,Michigan,45.7530585,-87.0820496,,,
+node,2911732854,McDonald's,McDonald's,Michigan,42.1053299,-84.9911108,,,
+node,2923296176,McDonald's,McDonald's,Michigan,42.7467726,-86.0733728,Holland,Cabill Drive,49423
+node,2940925680,McDonald's,McDonald's,Michigan,43.9001433,-85.2726756,,,
+node,2956707951,McDonald's,McDonald's,Michigan,43.6111271,-84.7375552,Mount Pleasant,East Pickard Road,48858
+node,2956782870,McDonald's,McDonald's,Michigan,42.9154894,-83.7231409,Grand Blanc,West Grand Blanc Road,48439
+node,2964775712,McDonald's,McDonald's,Michigan,45.8366047,-87.0371275,Gladstone,Lake Shore Drive,49837
+node,2976441123,McDonald's,McDonald's,Michigan,43.5236179,-84.6794928,Shepherd,East Wright Avenue,48883
+node,3056513418,McDonald's,McDonald's,Michigan,42.2750373,-85.4282316,Galesburg,Miller Drive,49053
+node,3063389033,McDonald's,McDonald's,Michigan,42.5682523,-84.445551,Mason,West Kipp Road,48854
+node,3128685254,McDonald's,McDonald's,Michigan,42.4497897,-82.940036,Harper Woods,East 8 Mile Road,48225
+node,3297394064,McDonald's,McDonald's,Michigan,43.6150817,-84.2137344,Midland,South Saginaw Road,48640
+node,3312911857,McDonald's,McDonald's,Michigan,42.590577,-84.4589464,Mason,North Cedar Street,48854
+node,3336396292,McDonald's,McDonald's,Michigan,41.9119364,-86.0019378,Cassopolis,East State Street,49031
+node,3340708702,McDonald's,McDonald's,Michigan,42.6489432,-85.3039635,Hastings,West State Street,49058
+node,3490028861,McDonald's,McDonald's,Michigan,46.5001234,-87.6803085,,,
+node,3490041710,McDonald's,McDonald's,Michigan,46.4877578,-87.3485631,Marquette,M28 East,49855
+node,3509148436,Five Guys,Five Guys,Michigan,42.6415893,-83.2006276,Rochester Hills,South Adams Road,48309
+node,3511236434,McDonald's,McDonald's,Michigan,43.4497483,-83.8872476,Saginaw,East Washington Road,48601
+node,3514069465,McDonald's,McDonald's,Michigan,42.2070295,-84.5518987,Spring Arbor,East Main Street,49283
+node,3528810852,Five Guys,Five Guys,Michigan,42.4375415,-83.4370351,Northville,Haggerty Road,48167
+node,3545877051,McDonald's,McDonald's,Michigan,42.6629812,-84.5917043,Lansing,Eaton Rapids Road,48911
+node,3582169893,McDonald's,McDonald's,Michigan,42.6418391,-83.1713962,Rochester Hills,Crooks Road,48309-3603
+node,3657268207,McDonald's,McDonald's,Michigan,42.0722659,-83.9816668,,,
+node,3716827986,McDonald's,McDonald's,Michigan,43.6902044,-84.3673594,Sanford,North M-30,48657
+node,3739553431,McDonald's,McDonald's,Michigan,42.1721425,-83.7676677,Saline,East Michigan Avenue,48176
+node,4039411412,McDonald's,McDonald's,Michigan,42.4482498,-83.0552218,Warren,East Eight Mile Road,48091-2767
+node,4074491265,McDonald's,McDonald's,Michigan,42.2766999,-84.3113712,Jackson,Ann Arbor Road,49201-8884
+node,4146890203,McDonald's,McDonald's,Michigan,42.9463024,-85.0753026,,South State Road,
+node,4156251477,McDonald's,McDonald's,Michigan,43.2048448,-86.2002016,Muskegon,East Sherman Boulevard,49444
+node,4219977199,McDonald's,McDonald's,Michigan,42.9422747,-83.3126452,,,
+node,4299252668,McDonald's,McDonald's,Michigan,43.886598,-85.522167,Reed City,Howard Street,49677
+node,4361746751,Five Guys,Five Guys,Michigan,42.0565869,-86.457109,Saint Joseph,Niles Road,49085
+node,4371586289,McDonald's,McDonald's,Michigan,42.0801451,-86.4178951,Benton Harbor,Pipestone Road,49022
+node,4400176052,McDonald's,McDonald's,Michigan,41.9421961,-84.8966513,,,
+node,4461181548,McDonald's,McDonald's,Michigan,43.8398728,-84.7675654,,,
+node,4462551604,McDonald's,McDonald's,Michigan,42.8635003,-84.8888294,,,
+node,4469418234,McDonald's,McDonald's,Michigan,44.2757005,-83.5053074,,,
+node,4561026950,McDonald's,McDonald's,Michigan,41.8153888,-86.2475077,Niles,11th Street,49120
+node,4643458435,McDonald's,McDonald's,Michigan,42.7779989,-85.1306289,,,
+node,4656203151,McDonald's,McDonald's,Michigan,43.0465181,-86.2210963,Grand Haven,South Beacon Boulevard,49417-2613
+node,4658191168,McDonald's,McDonald's,Michigan,41.7986355,-83.6943965,Ottawa Lake,US 223,49267
+node,4661291377,McDonald's,McDonald's,Michigan,42.2920717,-84.4130998,Jackson,Lansing Avenue,49201
+node,4670579518,McDonald's,McDonald's,Michigan,43.0763652,-86.2022597,Spring Lake,West Savidge,49456
+node,4686216192,McDonald's,McDonald's,Michigan,42.6194656,-83.9917636,,,
+node,4701462959,Shake Shack,Shake Shack,Michigan,42.3310799,-83.0460237,Detroit,Woodward Avenue,48226
+node,4731355522,McDonald's,McDonald's,Michigan,42.9132939,-85.6559483,Grand Rapids,28th Street Southeast,49548
+node,4751405084,McDonald's,McDonald's,Michigan,41.9325984,-86.5705818,,,
+node,4794285716,Five Guys,Five Guys,Michigan,42.5453416,-83.1873704,Troy,Coolidge Highway,48084
+node,4869986157,McDonald's,McDonald's,Michigan,41.9386715,-84.9854726,Coldwater,East Chicago Street,49036
+node,4886269996,McDonald's,McDonald's,Michigan,46.5477019,-87.4608167,Marquette,Highway 41 West,49855
+node,4947845982,Five Guys,Five Guys,Michigan,42.2404127,-83.7691344,Pittsfield,Ann Arbor-Saline Road,48103
+node,4959263122,McDonald's,McDonald's,Michigan,43.6894331,-86.3844473,,West Polk Road,
+node,5020835331,McDonald's,McDonald's,Michigan,42.207856,-83.3582193,Romulus,,48242
+node,5282976108,Five Guys,Five Guys,Michigan,42.7331926,-84.4756303,East Lansing,Grand River Avenue,48823
+node,5356917647,McDonald's,McDonald's,Michigan,44.9130452,-85.0502854,,,
+node,5459428731,Five Guys,Five Guys,Michigan,42.1383195,-83.2273514,Woodhaven,Allen Road,48183
+node,5459648992,McDonald's,McDonald's,Michigan,42.1388973,-83.2486013,Woodhaven,West Road,48183
+node,5529601457,McDonald's,McDonald's,Michigan,42.7271185,-84.6416763,Lansing,West Saint Joseph Highway,48917
+node,5560331423,McDonald's,McDonald's,Michigan,43.6060528,-84.1880865,Midland,Waldo Avenue,48642
+node,5615677913,McDonald's,McDonald's,Michigan,42.7131417,-83.0362291,Shelby Township,Van Dyke Avenue,48316
+node,5703510102,Culver's,Culver's,Michigan,43.2186681,-85.5705421,Cedar Springs,White Creek Avenue Northeast,49319
+node,5703515205,Culver's,Culver's,Michigan,43.1766151,-85.2834128,Greenville,West Washington Street,48838
+node,5777684245,McDonald's,McDonald's,Michigan,43.611402,-84.7665542,Mount Pleasant,East Pickard Avenue,48858
+node,5818500632,McDonald's,McDonald's,Michigan,42.5175778,-85.8363041,,,
+node,5919013742,McDonald's,McDonald's,Michigan,42.331474,-83.1295954,Detroit,Michigan Avenue,48210
+node,5952846072,McDonald's,McDonald's,Michigan,42.2256394,-83.3485481,Romulus,,48242
+node,5954319004,McDonald's,McDonald's,Michigan,44.3354204,-84.7995635,,,
+node,6083055340,McDonald's,McDonald's,Michigan,42.4094595,-82.9144782,Detroit,Mack Avenue,48224
+node,6379812635,Freddy's,Freddy's,Michigan,42.9123401,-85.5195092,,28th Street Southeast,
+node,6388005294,Five Guys,Five Guys,Michigan,42.2561152,-83.6880428,Ann Arbor,Washtenaw Avenue,48104
+node,6481668579,McDonald's,McDonald's,Michigan,42.5656349,-83.0499687,Sterling Heights,Mound Road,48310
+node,6544417077,McDonald's,McDonald's,Michigan,43.1547029,-86.2034273,Muskegon,Sternberg Road,49444
+node,6740125412,Five Guys,Five Guys,Michigan,43.0337129,-85.6886626,Comstock Park,Alpine Avenue Northwest,49321
+node,6816258608,McDonald's,McDonald's,Michigan,43.0588002,-85.957278,,,
+node,6906989976,Freddy's,Freddy's,Michigan,42.972812,-85.785465,,Lake Michigan Drive,
+node,6918431797,McDonald's,McDonald's,Michigan,43.2337877,-86.2069727,Muskegon,Apple Avenue,49442-3748
+node,6918431807,McDonald's,McDonald's,Michigan,43.2958178,-86.203182,Muskegon,Holton Road,49445
+node,6933369270,McDonald's,McDonald's,Michigan,42.9578906,-85.4932363,Ada,Fulton Street,49301
+node,6952381476,Five Guys,Five Guys,Michigan,42.2783372,-83.2153249,Allen Park,West Outer Drive,48101
+node,6952383328,Five Guys,Five Guys,Michigan,42.2258339,-85.5914093,Portage,Westnedge,49002
+node,6964899301,Culver's,Culver's,Michigan,41.8115727,-86.2487411,Niles,South 11th Street,49120
+node,7047831714,McDonald's,McDonald's,Michigan,42.9894686,-82.9294327,,,
+node,7055596195,Five Guys,Five Guys,Michigan,42.9378095,-83.6434159,,,
+node,7057469844,Five Guys,Five Guys,Michigan,42.9821604,-83.7574316,Flint Township,Miller Road,48507
+node,7141647290,McDonald's,McDonald's,Michigan,43.6429437,-84.2475642,Midland,Eastman Avenue,48640
+node,7141677482,McDonald's,McDonald's,Michigan,43.1767355,-84.8530944,,,
+node,7239330096,McDonald's,McDonald's,Michigan,43.1204436,-83.6753525,Mount Morris,North Dort Highway,48458
+node,7239331961,McDonald's,McDonald's,Michigan,43.0109409,-83.5561805,Davison,Lapeer Road,48423
+node,7242834327,McDonald's,McDonald's,Michigan,42.8634955,-82.5589259,,,
+node,7243779142,McDonald's,McDonald's,Michigan,42.2574323,-84.3600368,Jackson,East Michigan Avenue,49202-3854
+node,7774559993,McDonald's,McDonald's,Michigan,45.8119349,-88.0607754,Iron Mountain,South Stephenson Avenue,49801
+node,7805320629,McDonald's,McDonald's,Michigan,45.3043623,-85.2595121,,,
+node,7810350738,Five Guys,Five Guys,Michigan,42.7129652,-83.0322943,Shelby Township,26 Mile Road,48316
+node,7841597473,Five Guys,Five Guys,Michigan,42.4642416,-82.9594624,Eastpointe,South Gratiot Avenue,48021
+node,7841669043,Five Guys,Five Guys,Michigan,45.0281804,-84.6986247,Gaylord,West Main Street,49735
+node,7902733495,McDonald's,McDonald's,Michigan,44.5002388,-84.5965196,Roscommon,North 5th Street,48653
+node,7961537211,McDonald's,McDonald's,Michigan,43.6672968,-83.9505348,Kawkawlin,South Huron Road,48631
+node,7966615516,McDonald's,McDonald's,Michigan,43.5805172,-83.8563882,Bay City,South Tuscola Road,48706
+node,8016962011,McDonald's,McDonald's,Michigan,43.1767827,-85.2760819,,,
+node,8016993939,McDonald's,McDonald's,Michigan,43.1899565,-85.2525071,,,
+node,8089923653,McDonald's,McDonald's,Michigan,43.2028971,-83.3136566,North Branch,North Lapeer Road,48461
+node,8115403426,McDonald's,McDonald's,Michigan,43.1677069,-83.5250757,,,
+node,8121842954,McDonald's,McDonald's,Michigan,42.8938661,-83.6313401,Grand Blanc,Holly Road,48439
+node,8152800488,McDonald's,McDonald's,Michigan,42.6800551,-83.1927649,Rochester Hills,Walton Boulevard,48309-1419
+node,8170622485,McDonald's,McDonald's,Michigan,43.0751067,-83.6931717,Flint,North Saginaw Street,48505
+node,8193918590,McDonald's,McDonald's,Michigan,43.0884563,-85.2427824,,,
+node,8199671174,McDonald's,McDonald's,Michigan,42.9310774,-85.3542722,,,
+node,8204023788,McDonald's,McDonald's,Michigan,42.8937374,-85.6655838,Wyoming,South Division Street,49548-3251
+node,8204023936,McDonald's,McDonald's,Michigan,42.9138031,-85.6963165,Wyoming,28th Street Southwest,49509
+node,8204024002,McDonald's,McDonald's,Michigan,42.9142293,-85.7325116,Wyoming,28th Street Southwest,49509-2109
+node,8204024108,McDonald's,McDonald's,Michigan,42.8838034,-85.6871085,Wyoming,West 44th Street,49509-4416
+node,8205216147,McDonald's,McDonald's,Michigan,42.9705165,-85.6590915,Grand Rapids,Michigan Avenue,49503-3316
+node,8206672985,McDonald's,McDonald's,Michigan,42.5315983,-83.0299016,Warren,Van Dyke Avenue,48093
+node,8220171261,McDonald's,McDonald's,Michigan,42.8413559,-85.6768504,Grand Rapids,68th Street Southwest,49548
+node,8226241735,McDonald's,McDonald's,Michigan,42.8098227,-85.9929366,Zeeland,Homestead Drive,49464
+node,8267572308,Five Guys,Five Guys,Michigan,42.8839264,-85.7400493,Grandville,44th Street,49418
+node,8327866480,McDonald's,McDonald's,Michigan,42.2401071,-84.3528235,Jackson,Page Avenue,49203
+node,8328460311,McDonald's,McDonald's,Michigan,42.2270119,-84.4160298,Jackson,West Prospect,49203-4008
+node,8331932048,McDonald's,McDonald's,Michigan,42.2722003,-84.9827912,,,
+node,8343473721,McDonald's,McDonald's,Michigan,42.2984983,-85.2147487,Battle Creek,West Columbia,49015-3030
+node,8378453082,McDonald's,McDonald's,Michigan,42.1945321,-86.1672387,,,
+node,8382541052,McDonald's,McDonald's,Michigan,42.0846708,-86.4858864,,,
+node,8399638294,McDonald's,McDonald's,Michigan,41.796598,-85.6618542,,,
+node,8400658911,McDonald's,McDonald's,Michigan,41.7940984,-85.4288842,,,
+node,8416789629,McDonald's,McDonald's,Michigan,42.0061033,-83.9639783,Tecumseh,West Chicago Boulevard,49236
+node,8443671627,McDonald's,McDonald's,Michigan,42.7198174,-82.7981079,New Haven,Gratiot Avenue,48048
+node,8455253307,McDonald's,McDonald's,Michigan,42.3684644,-83.1393249,Detroit,Grand River Avenue,48204
+node,8462066059,McDonald's,McDonald's,Michigan,42.5340549,-82.9120038,Roseville,Gratiot Avenue,48066-1140
+node,8462083067,McDonald's,McDonald's,Michigan,42.4936732,-82.9400725,Roseville,Gratiot Avenue,48066
+node,8464304491,McDonald's,McDonald's,Michigan,42.6439842,-83.0334999,Utica,Van Dyke Road,48317-3366
+node,8465121862,McDonald's,McDonald's,Michigan,42.6699211,-83.037948,Utica,23 Mile Road,48316-4421
+node,8467789123,McDonald's,McDonald's,Michigan,42.4428971,-83.2600211,Detroit,8 Mile Road,48219
+node,8484269504,McDonald's,McDonald's,Michigan,42.5261567,-82.8970038,Saint Clair Shores,Harper Avenue,48082
+node,8492122834,McDonald's,McDonald's,Michigan,42.5563186,-82.9227193,Clinton Township,Groesbeck Highway,48035
+node,8492123249,McDonald's,McDonald's,Michigan,42.5557061,-82.8710546,Clinton Township,Harper Avenue,48035
+node,8495369821,McDonald's,McDonald's,Michigan,42.4760497,-83.0802923,Warren,East 10 Mile Road,48091-3701
+node,8501615149,McDonald's,McDonald's,Michigan,42.6635698,-83.2464136,Auburn Hills,Opdyke Road,48321-4887
+node,8547228999,McDonald's,McDonald's,Michigan,42.6770217,-83.2813434,Pontiac,East Walton,48340
+node,8569809092,McDonald's,McDonald's,Michigan,42.469008,-83.2792559,Southfield,Telegraph Road,48034
+node,8570222580,McDonald's,McDonald's,Michigan,42.5894965,-83.1296638,Troy,Rochester Road,48098-4962
+node,8583523317,McDonald's,McDonald's,Michigan,42.6705569,-83.3352826,Waterford,Dixie Highway,48328
+node,8583523832,McDonald's,McDonald's,Michigan,42.6389914,-83.3492441,Waterford,Elizabeth Lake Road,48328-3004
+node,8615393169,McDonald's,McDonald's,Michigan,42.2331085,-83.3852521,Romulus,Wayne Road,48174-1550
+node,8618149926,McDonald's,McDonald's,Michigan,42.29595,-83.387652,Westland,South Wayne Road,48186
+node,8691224339,McDonald's,McDonald's,Michigan,42.3456626,-83.1569217,Dearborn,Wyoming Road,48126-1623
+node,8787170882,McDonald's,McDonald's,Michigan,42.4408727,-83.0239767,Detroit,Van Dyke,48234
+node,8791513487,McDonald's,McDonald's,Michigan,42.3573433,-83.2173257,Detroit,Joy Road,48228
+node,8793316809,McDonald's,McDonald's,Michigan,42.393463,-83.1219973,,,
+node,8910644462,Shake Shack,Shake Shack,Michigan,42.2569904,-83.6987858,,Washtenaw Avenue,
+node,9061158119,McDonald's,McDonald's,Michigan,42.367849,-83.0807964,Detroit,West Grand Boulevard,48202
+node,9095050676,McDonald's,McDonald's,Michigan,42.3513463,-83.0464906,Detroit,Mack Avenue,48207
+node,9114928976,McDonald's,McDonald's,Michigan,42.0996282,-84.2484337,,,
+node,9325521665,Five Guys,Five Guys,Michigan,42.3685469,-83.334005,Livonia,Plymouth Road,48150
+node,9349867750,McDonald's,McDonald's,Michigan,44.2982212,-84.6782933,,West Houghton Lake Drive,48651
+node,9358878401,McDonald's,McDonald's,Michigan,42.372243,-83.1980967,Detroit,Plymouth Road,48227
+node,9395966436,McDonald's,McDonald's,Michigan,42.3692645,-83.2749431,Redford,Telegraph Road,48239
+node,9478712459,McDonald's,McDonald's,Michigan,42.3713265,-83.2957689,Redford,Plymouth Road,48239
+node,9644437622,McDonald's,McDonald's,Michigan,42.434744,-82.9784853,Detroit,East 7 Mile Road,48205
+node,9817892569,McDonald's,McDonald's,Michigan,42.3992738,-83.0006291,Detroit,Gratiot Avenue,48213
+node,9839349303,Five Guys,Five Guys,Michigan,42.6289598,-82.9452026,Macomb,Hall Road,48044
+node,9872827292,Shake Shack,Shake Shack,Michigan,42.5623511,-83.1645349,Troy,West Big Beaver Road,48084
+node,9982475228,Five Guys,Five Guys,Michigan,42.9128961,-85.5798217,Grand Rapids,28th Street Southeast,49512
+node,10136477993,McDonald's,McDonald's,Michigan,42.6287975,-82.9415604,Macomb,Hall Road,48044
+node,10223878149,Shake Shack,Shake Shack,Michigan,42.3222325,-83.4539944,Canton,Ford Road,48187
+node,10558533498,McDonald's,McDonald's,Michigan,42.4453164,-83.0829174,Detroit,Conant Street,48234
+node,10728706220,McDonald's,McDonald's,Michigan,42.4174353,-83.1414009,Detroit,Livernois Avenue,48221
+node,10803599015,McDonald's,McDonald's,Michigan,42.4154941,-82.9377867,Detroit,Harper Avenue,48224
+node,10805211407,Five Guys,Five Guys,Michigan,42.3348684,-83.042402,Detroit,Monroe Street,48226
+node,10833998855,Five Guys,Five Guys,Michigan,42.3950168,-83.5110125,Northville,Beck Road,48168
+node,10969443550,McDonald's,McDonald's,Michigan,42.4016706,-83.2216485,Detroit,Grand River Avenue,48223
+node,10971012628,Culver's,Culver's,Michigan,42.4032376,-86.2472774,,Cecilia Drive,
+node,11050087527,McDonald's,McDonald's,Michigan,42.3749545,-85.6592563,Kalamazoo,Adobe Road,49009
+node,11075241331,Five Guys,Five Guys,Michigan,42.8255897,-86.0926812,Holland,West Shore Drive,49424
+node,11075296479,McDonald's,McDonald's,Michigan,42.8270967,-86.095089,Holland,Riley Street,49424
+node,11179586399,Culver's,Culver's,Michigan,42.5707396,-84.8243414,Charlotte,Lansing Street,48813
+node,11343873557,Culver's,Culver's,Michigan,42.9507915,-85.0753512,Ionia,South State Road,48846
+node,11952747622,Five Guys,Five Guys,Michigan,42.5014703,-83.28639,Southfield,Twelve Mile Road,48034
+node,11952747635,Five Guys,Five Guys,Michigan,42.462419,-83.20189,Southfield,Greenfield Road,48075
+node,11952747642,McDonald's,McDonald's,Michigan,42.447498,-83.199951,Oak Park,Greenfield Road,48237-3025
+node,11952747660,Five Guys,Five Guys,Michigan,42.3258178,-83.3029102,Dearborn Heights,Ford Road,48127
+node,11952747662,McDonald's,McDonald's,Michigan,42.334595,-83.272377,Dearborn Heights,North Telegraph Road,48127-2204
+node,11952787391,McDonald's,McDonald's,Michigan,42.466953,-82.895935,Saint Clair Shores,East 9 Mile Road,48080
+node,11952787418,Five Guys,Five Guys,Michigan,42.5077838,-83.04887,Warren,Mound Road,48092
+node,11968102981,Culver's,Culver's,Michigan,42.8380713,-85.8625511,Hudsonville,,49426
+node,12005946404,McDonald's,McDonald's,Michigan,42.334595,-83.272377,,,48127-2204
+node,12282636153,McDonald's,McDonald's,Michigan,41.7980932,-86.078508,,M 62,49112
+node,12282673783,McDonald's,McDonald's,Michigan,42.312287,-86.1100762,,West Monroe Street,49013
+node,12292316589,McDonald's,McDonald's,Michigan,42.2471601,-84.4369927,,West Michigan Avenue,49202-4008
+node,12292378628,McDonald's,McDonald's,Michigan,42.6715698,-82.941707,,23 Mile Road,48044
+node,12292381772,McDonald's,McDonald's,Michigan,42.9404297,-85.6668912,,,49508
+node,12312987429,Five Guys,Five Guys,Michigan,42.3216586,-83.4595992,Canton,Ford Road,48187
+node,12385559155,Five Guys,Five Guys,Michigan,42.6110501,-83.3020139,Bloomfield Hills,South Telegraph Road,48302
+node,12624115226,Five Guys,Five Guys,Michigan,42.2957396,-85.6510507,Kalamazoo,West Main Street,49009
+node,12768584420,Five Guys,Five Guys,Michigan,42.2875367,-83.8406252,Ann Arbor,Jackson Road,48103
+node,12781980827,Culver's,Culver's,Michigan,42.5335007,-83.4385986,Commerce Charter Twp,Haggerty Road,48390
+node,12781980834,Culver's,Culver's,Michigan,43.1582541,-86.201776,Muskegon,Independence Drive,49444
+node,12781980852,Culver's,Culver's,Michigan,43.0401648,-83.3227407,Lapeer,West Street,48446
+node,12781980862,Culver's,Culver's,Michigan,42.5475652,-83.1653968,Clawson,West Maple Road,48017
+node,12781980863,Culver's,Culver's,Michigan,43.2836189,-86.2228775,Muskegon,North Getty Road,49445
+node,12781980869,Culver's,Culver's,Michigan,42.8280612,-84.5445532,Dewitt,West Herbison Road,48820
+node,12781980871,Culver's,Culver's,Michigan,42.9834544,-83.7539442,Flint,Miller Road,48507
+node,12781980877,Culver's,Culver's,Michigan,42.4487,-83.6498032,South Lyon,Pontiac Trail,48178
+node,12781980903,Culver's,Culver's,Michigan,42.9320846,-85.3531569,Lowell,West Main Street,49331
+node,12781980908,Culver's,Culver's,Michigan,43.0337939,-82.4558136,Fort Gratiot,24th Avenue,48059
+node,12781980912,Culver's,Culver's,Michigan,42.7812004,-83.0137024,Washington Township,Van Dyke Avenue,48095
+node,12956775929,Five Guys,Five Guys,Michigan,43.0233517,-85.6885019,,,
+node,13049826073,Culver's,Culver's,Michigan,42.5099443,-83.2221915,,,
+node,13734780970,Shake Shack,Shake Shack,Michigan,42.7404642,-84.5079013,Lansing,East Saginaw Street,48912
+node,14137816401,Culver's,Culver's,Michigan,46.4722811,-84.3622326,,,
+node,14141305302,Culver's,Culver's,Michigan,46.4721953,-84.3618984,,,
+node,14313123877,Culver's,Culver's,Michigan,42.2039759,-85.888532,,County Road 665,
+node,14397146801,McDonald's,McDonald's,Michigan,42.2052498,-84.552443,,East Main Street,49283
+node,14414961200,Culver's,Culver's,Michigan,41.9607327,-83.681708,Dundee,Tecumseh Road,48131
+node,14434547324,Five Guys,Five Guys,Michigan,42.6667892,-83.1323594,,,
+node,14434858412,Culver's,Culver's,Michigan,42.5059945,-83.286092,,,
+way,52836045,McDonald's,McDonald's,Michigan,42.563548372727276,-83.12956049090909,Troy,Rochester Road,48083
+way,67970636,McDonald's,McDonald's,Michigan,43.59387345384615,-83.83651002307693,Essexville,Center Road,48732
+way,69139684,McDonald's,McDonald's,Michigan,42.352035920000006,-83.06154262,Detroit,Woodward Avenue,48201
+way,85342942,McDonald's,McDonald's,Michigan,42.56236034,-83.089338,Troy,Dequindre Road,48083
+way,93830831,McDonald's,McDonald's,Michigan,42.2516351,-83.66564468,Ann Arbor,Washtenaw Boulevard,48108
+way,95493813,McDonald's,McDonald's,Michigan,46.47431534,-84.35855382,,,
+way,98401612,McDonald's,McDonald's,Michigan,46.462872399999995,-90.16494894,Ironwood,East Cloverland Drive,49938
+way,102923621,Culver's,Culver's,Michigan,42.24330035384616,-85.67694376923079,Kalamazoo,South 9th Street,49009
+way,102923668,Culver's,Culver's,Michigan,42.26622174,-84.45512873999999,Jackson,O'Neil Drive,49202
+way,102923696,Culver's,Culver's,Michigan,45.06109058666667,-83.47282950666666,Alpena,M-32 West,49707
+way,102923707,Culver's,Culver's,Michigan,45.75265841428571,-87.07812864285714,Escanaba,North Lincoln Road,49829
+way,102923717,Culver's,Culver's,Michigan,41.87895528461539,-84.04388312307691,Adrian,South Main Street,49221
+way,102923722,Culver's,Culver's,Michigan,42.82367368461538,-86.09215617692308,Holland,West Shore Drive,49424
+way,102923727,Culver's,Culver's,Michigan,42.912571686666666,-85.51187097999998,Grand Rapids,28th Street Southeast,49546
+way,102923729,McDonald's,McDonald's,Michigan,43.250531280000004,-83.78025871999999,Birch Run,Main Street,48415-9700
+way,102923739,Culver's,Culver's,Michigan,45.027149233333326,-84.70154123333333,Gaylord,West Main Street,49735
+way,102923742,Culver's,Culver's,Michigan,42.90325844615385,-85.79336953076921,Jenison,Cottonwood Drive,49428
+way,102923754,Culver's,Culver's,Michigan,46.54882101538461,-87.45400430000001,Marquette,US Highway 41 West,49855
+way,102923757,Culver's,Culver's,Michigan,42.3325768,-83.40825578461538,Westland,North Newburgh Road,48185
+way,102923775,Culver's,Culver's,Michigan,42.035637776923075,-86.51331609999998,Stevensville,Red Arrow Highway,49127
+way,102923798,Culver's,Culver's,Michigan,42.21155795384617,-85.58997296153848,Portage,South Westnedge Avenue,49002
+way,102923805,Culver's,Culver's,Michigan,42.522960584615376,-82.90831074615386,Roseville,Little Mack Avenue,48066
+way,102923829,Culver's,Culver's,Michigan,42.86676939230769,-85.66976410769229,Wyoming,54th Street Southwest,49548
+way,102923856,Culver's,Culver's,Michigan,43.485235176923084,-83.97555296923078,Saginaw,Bay Road,48604
+way,102923891,Culver's,Culver's,Michigan,43.612548223076914,-84.7650424076923,Mount Pleasant,East Pickard Street,48858
+way,102923960,McDonald's,McDonald's,Michigan,45.06204502,-83.47958658,,,
+way,102924025,Culver's,Culver's,Michigan,42.19906530769231,-83.24905296923076,Taylor,Racho Road,48180
+way,102924233,Culver's,Culver's,Michigan,43.250785738461545,-83.78313291538461,Birch Run,Main Street,48415
+way,108275811,McDonald's,McDonald's,Michigan,42.2377502,-83.32699708333332,Romulus,Middlebelt Road,48174
+way,108498181,McDonald's,McDonald's,Michigan,42.246184385714294,-83.34711302142857,Romulus,Merriman Road,48174
+way,116771700,McDonald's,McDonald's,Michigan,42.19854595,-83.1507892375,Wyandotte,Biddle Avenue,48192
+way,121846861,McDonald's,McDonald's,Michigan,42.48949144615385,-83.1488368153846,Royal Oak,West 11 Mile Road,48067-2240
+way,146688998,McDonald's,McDonald's,Michigan,42.254190455555566,-83.17283691111112,Lincoln Park,Fort Street,48146
+way,152572283,McDonald's,McDonald's,Michigan,42.14055350666667,-83.21011365999999,Trenton,West Road,48183
+way,152582776,McDonald's,McDonald's,Michigan,42.18770802105263,-83.18469599999999,Southgate,Fort Street,48195
+way,152903086,McDonald's,McDonald's,Michigan,42.22839993448276,-83.22933396206896,Allen Park,Allen Road,48101
+way,153465383,McDonald's,McDonald's,Michigan,42.256622644444434,-83.24588251111112,Taylor,Ecorse Road,48180
+way,154891332,McDonald's,McDonald's,Michigan,42.740431644444435,-84.50613405925925,Lansing,East Saginaw Street,48912-4714
+way,162566537,McDonald's,McDonald's,Michigan,42.68242943846154,-84.51559765384617,Lansing,East Jolly Road,48911
+way,171536777,McDonald's,McDonald's,Michigan,42.26235567142857,-84.75702744285715,,N Eaton St,49224
+way,191236167,McDonald's,McDonald's,Michigan,42.51955664545455,-83.13877546363636,Royal Oak,Rochester Road,48073-2811
+way,197067453,McDonald's,McDonald's,Michigan,43.291153981818184,-84.5860246090909,Ithaca,East Center Street,48847
+way,204270708,McDonald's,McDonald's,Michigan,42.51565216,-83.18495908,Royal Oak,Woodward Avenue,48073
+way,206856481,McDonald's,McDonald's,Michigan,42.22499587692308,-83.61883886923077,Ypsilanti,James L Hart Parkway,48197
+way,208346700,McDonald's,McDonald's,Michigan,42.49483332,-83.53678084,Wixom,Grand River Avenue,48393
+way,208631624,McDonald's,McDonald's,Michigan,41.942101099999995,-85.64568932222224,Three Rivers,West Michigan Avenue,49093
+way,220525181,McDonald's,McDonald's,Michigan,42.21257782857143,-83.22584204285715,Southgate,Northline Road,48195
+way,224430730,McDonald's,McDonald's,Michigan,42.985226999999995,-85.69596582,Grand Rapids,West Leonard,49504
+way,225642853,McDonald's,McDonald's,Michigan,42.8349776,-84.22147048000002,,,
+way,226472260,McDonald's,McDonald's,Michigan,43.03488092666667,-85.69026305333333,Comstock Park,Alpine Avenue Northwest,49321
+way,226472275,Culver's,Culver's,Michigan,43.04150738,-85.68888122,Comstock Park,Alpine Avenue Northwest,49321
+way,234818548,Steak 'n Shake,Steak 'n Shake,Michigan,43.02657636,-85.68859978,Grand Rapids,Alpine Avenue Northwest,49544
+way,235062958,McDonald's,McDonald's,Michigan,45.75112992222222,-87.07943722222223,,North Lincoln Road,49829
+way,241961772,Shake Shack,Shake Shack,Michigan,42.42539307,-83.43226432000002,Livonia,7 Mile Road,48152
+way,241966296,McDonald's,McDonald's,Michigan,42.46876381111111,-83.42591565555556,,,
+way,243592425,McDonald's,McDonald's,Michigan,42.49711648947368,-83.4183838736842,,,
+way,256768965,McDonald's,McDonald's,Michigan,43.016710972727275,-83.5182624090909,Davison,South State Road,48423-1906
+way,258148966,McDonald's,McDonald's,Michigan,42.29641201666667,-85.68364046666666,Kalamazoo,West Main,49009
+way,258203152,McDonald's,McDonald's,Michigan,42.63349663000001,-83.74343027,,,
+way,259225121,McDonald's,McDonald's,Michigan,42.3904082,-86.26843814,,,
+way,259265552,McDonald's,McDonald's,Michigan,42.296567372727274,-85.65656110909092,Kalamazoo,West Main Street,49009
+way,259489033,McDonald's,McDonald's,Michigan,42.21655758461538,-85.58862164615385,Portage,South Westnedge Avenue,49002
+way,259617502,McDonald's,McDonald's,Michigan,42.27101180769231,-85.64241056923076,Kalamazoo,Stadium Drive,49008
+way,259802173,McDonald's,McDonald's,Michigan,42.74028644,-84.74208958,Grand Ledge,East Saginaw Highway,48837
+way,259921622,Steak 'n Shake,Steak 'n Shake,Michigan,42.73927062,-84.67239698,Lansing,Marketplace Boulevard,48917
+way,260004961,McDonald's,McDonald's,Michigan,42.74154837391304,-84.6566497869565,Lansing,West Saginaw Highway,48917-1129
+way,260324997,Culver's,Culver's,Michigan,42.918290814285704,-85.58337135714285,Grand Rapids,East Beltline Avenue Southeast,49546
+way,261285298,Steak 'n Shake,Steak 'n Shake,Michigan,42.29557902222222,-85.65591536666665,Kalamazoo,West Main Street,49009
+way,261411295,McDonald's,McDonald's,Michigan,42.23764112857143,-85.56066254285714,,,
+way,261439226,McDonald's,McDonald's,Michigan,42.25806894,-85.59021052,Kalamazoo,South Westnedge,49008-2903
+way,261453824,Culver's,Culver's,Michigan,42.26059575714286,-85.19681187142858,Battle Creek,Beckley Road,49015
+way,261453841,McDonald's,McDonald's,Michigan,42.263460114285714,-85.19812465714287,Battle Creek,Capital Avenue Southwest,49015-4160
+way,261567196,Culver's,Culver's,Michigan,42.32941297142857,-85.51069665714284,Kalamazoo,Gull Road,49048
+way,261623851,McDonald's,McDonald's,Michigan,42.527318944444445,-83.36068820000001,Farmington Hills,Orchard Lake Road,48334
+way,261738902,McDonald's,McDonald's,Michigan,42.26158284,-85.17864741000001,Battle Creek,B Drive North,49057
+way,261742348,Steak 'n Shake,Steak 'n Shake,Michigan,42.260412499999994,-85.17961937999999,Battle Creek,Beckley Road,49015
+way,261950312,McDonald's,McDonald's,Michigan,42.90351335,-85.78594838333333,Jenison,Chicago Drive,49428
+way,264708894,McDonald's,McDonald's,Michigan,42.49511385454546,-83.47096176363637,Novi,12 Mile Road,48377-3004
+way,266901983,McDonald's,McDonald's,Michigan,44.76388378888889,-85.60700111111112,,,
+way,268123153,McDonald's,McDonald's,Michigan,42.9133455,-85.54208908000001,Grand Rapids,28th Street Southeast,49512
+way,268526347,McDonald's,McDonald's,Michigan,41.94256045454546,-83.40503037272725,Monroe,Telegraph Road,48161
+way,268786179,McDonald's,McDonald's,Michigan,41.90679321818182,-83.40491511818183,Monroe,South Monroe Street,48161-3930
+way,270695365,McDonald's,McDonald's,Michigan,44.739072725,-85.64346195833333,,,
+way,274866531,McDonald's,McDonald's,Michigan,42.46863349090909,-83.35653738181817,,,
+way,275383671,McDonald's,McDonald's,Michigan,43.039019016666664,-85.66393525,Comstock Park,West River Drive,49321-8924
+way,278834077,McDonald's,McDonald's,Michigan,42.64947678666667,-83.52564911333333,White Lake,Highland Road,48386
+way,288546057,McDonald's,McDonald's,Michigan,42.39148597142857,-83.50952354285714,Plymouth Township,Beck Road,48170
+way,288666250,McDonald's,McDonald's,Michigan,42.49928621111111,-83.30366882222222,Southfield,Northwestern Highway,48034
+way,291795810,Steak 'n Shake,Steak 'n Shake,Michigan,42.86452034444445,-85.68443447777778,Wyoming,Clyde Park Avenue Southwest,49509
+way,295265284,McDonald's,McDonald's,Michigan,42.20849270000001,-83.68108807272728,Ypsilanti,West Michigan Avenue,48197
+way,295271241,McDonald's,McDonald's,Michigan,42.234733414285714,-83.6794451,Ypsilanti,Carpenter Road,48197
+way,295573904,McDonald's,McDonald's,Michigan,42.682204940000005,-84.43341572,Okemos,Okemos Road,48864
+way,297742791,McDonald's,McDonald's,Michigan,42.67445563636363,-85.65705785454547,,,
+way,298917114,McDonald's,McDonald's,Michigan,42.29495832,-83.8787409,Dexter,Baker Road,48130
+way,300727046,McDonald's,McDonald's,Michigan,42.507153981818185,-83.76104797272728,,,
+way,300834361,McDonald's,McDonald's,Michigan,42.30310696,-83.70792702,Ann Arbor,Plymouth,48105
+way,303248014,McDonald's,McDonald's,Michigan,42.97277032222222,-85.77431074444445,Walker,Lake Michigan Drive Northwest,49534
+way,304329701,McDonald's,McDonald's,Michigan,42.37191035714286,-83.33249027142857,Livonia,Middlebelt Road,48154
+way,306181799,McDonald's,McDonald's,Michigan,42.52636220000001,-83.51593110000002,Commerce Township,Beck Road,48390
+way,308669357,McDonald's,McDonald's,Michigan,43.43204624285714,-85.2655741,Lakeview,Howard City Edmore Road,48850
+way,309269122,McDonald's,McDonald's,Michigan,43.34168988666667,-83.73888540666667,,,
+way,314324596,Steak 'n Shake,Steak 'n Shake,Michigan,42.23032137777778,-83.67780561111111,Ypsilanti,Ellsworth Road,48197
+way,314941410,McDonald's,McDonald's,Michigan,42.398985055555556,-83.33513044444443,Livonia,Middlebelt Road,48154-3805
+way,315133395,McDonald's,McDonald's,Michigan,42.42816904210526,-83.37574632105263,Livonia,Farmington Road,48152-1404
+way,315148048,McDonald's,McDonald's,Michigan,42.325208339999996,-83.33132355999999,Garden City,Middlebelt Road,48135-2814
+way,316425013,McDonald's,McDonald's,Michigan,44.7339882,-85.6245388181818,Traverse City,West South Airport Road,49684
+way,316618833,McDonald's,McDonald's,Michigan,42.43861680909091,-83.31131527272727,Redford,Grand River Avenue,48240
+way,316744994,McDonald's,McDonald's,Michigan,42.41628225238096,-83.25605485714286,,,
+way,317117676,McDonald's,McDonald's,Michigan,42.32428745555555,-83.37503751111109,Westland,Ford Road,48185-3006
+way,320215422,McDonald's,McDonald's,Michigan,42.26797936,-83.13536703999999,River Rouge,West Jefferson Avenue,48218
+way,325120151,McDonald's,McDonald's,Michigan,42.353924553846156,-83.35027002307692,Westland,Joy Road,48185
+way,326173285,Culver's,Culver's,Michigan,42.38001261111111,-83.33106264444444,Livonia,Middlebelt Road,48150
+way,327597002,McDonald's,McDonald's,Michigan,42.66049104285714,-83.40319307142856,Waterford,Highland Road,48327-1827
+way,330302428,McDonald's,McDonald's,Michigan,45.108394700000005,-87.61823455714284,Menominee,10th Avenue,49858
+way,332994639,Culver's,Culver's,Michigan,42.501204037499996,-83.53549787499999,Wixom,Alpha Drive,48393
+way,337280950,McDonald's,McDonald's,Michigan,42.46962012857143,-83.39489687142857,Farmington Hills,Grand River Avenue,48335
+way,340332072,McDonald's,McDonald's,Michigan,44.673462276923075,-85.65568390769232,Traverse City,US 31 South,49686
+way,341834279,McDonald's,McDonald's,Michigan,42.3226542,-83.48216316666668,Canton,Ford Road,48187-2939
+way,342233618,McDonald's,McDonald's,Michigan,46.54550794000001,-87.41844128,Marquette,West Washington,49855-4001
+way,342514755,Culver's,Culver's,Michigan,42.50498364285714,-83.11332127142857,Madison Heights,West 12 Mile Road,48071
+way,345330851,McDonald's,McDonald's,Michigan,42.25675706,-83.6938193,Ann Arbor,Washtenaw Avenue,48104
+way,345593630,McDonald's,McDonald's,Michigan,42.70022428181819,-84.56683112727272,Lansing,South Martin Luther King Boulevard,48910-2939
+way,347606537,McDonald's,McDonald's,Michigan,42.45852217222222,-83.1340006,Ferndale,Woodward Avenue,48220
+way,349509790,McDonald's,McDonald's,Michigan,42.66297186923076,-84.19786944615385,Webberville,Highview Drive,
+way,357019901,McDonald's,McDonald's,Michigan,43.976563433333325,-83.95919964444445,,,
+way,358408791,McDonald's,McDonald's,Michigan,43.19127946,-86.26189351999999,Norton Shores,West Norton Avenue,49441
+way,359505424,McDonald's,McDonald's,Michigan,42.532564400000005,-83.10763553076923,Madison Heights,John R Road,48071-4731
+way,360604785,McDonald's,McDonald's,Michigan,42.22390706666666,-83.48553609333334,Belleville,Belleville Road,48111
+way,360609623,Culver's,Culver's,Michigan,42.22198611111112,-83.48397606666667,Belleville,Belleville Road,48111
+way,370418266,McDonald's,McDonald's,Michigan,42.53445022727272,-83.43859604545455,Walled Lake,Haggerty Road,48390
+way,370418267,McDonald's,McDonald's,Michigan,42.440377971428575,-83.43524305714287,Novi,Haggerty Road,48375
+way,372417784,McDonald's,McDonald's,Michigan,46.302959945454546,-85.50794587272728,Newberry,,
+way,374521272,McDonald's,McDonald's,Michigan,44.25132388888889,-84.22645061111112,,,
+way,377264387,McDonald's,McDonald's,Michigan,42.31588602,-83.10597642,Detroit,West Vernor Highway,48209-2059
+way,378706168,McDonald's,McDonald's,Michigan,43.81683341428572,-83.00156077142857,Bad Axe,North Van Dyke Road,
+way,380724633,McDonald's,McDonald's,Michigan,43.35443322,-83.87105070000001,Bridgeport,Dixie Highway,48722-9566
+way,381724451,McDonald's,McDonald's,Michigan,42.2139217909091,-83.5428453909091,Belleville,Rawsonville Road,48111
+way,384621725,McDonald's,McDonald's,Michigan,44.22510714,-86.31108852,,,
+way,386785437,Culver's,Culver's,Michigan,42.79034548888889,-83.73393088888888,Fenton,Owen Road,48430
+way,389027881,McDonald's,McDonald's,Michigan,42.25205523333333,-85.53140891111113,Kalamazoo,Sprinkle Road,49001
+way,390473265,McDonald's,McDonald's,Michigan,42.478362292307686,-83.00564616153846,Warren,10 Mile Road,48089
+way,391912798,McDonald's,McDonald's,Michigan,42.36151105,-83.41605008333333,Livonia,Ann Arbor Road,48150-3499
+way,394545413,McDonald's,McDonald's,Michigan,42.67398676,-82.82479156,Chesterfield,23 Mile Road,48051-2320
+way,398001999,McDonald's,McDonald's,Michigan,43.95561778571429,-86.41370771428572,Ludington,West US Highway 10,49431
+way,400633023,McDonald's,McDonald's,Michigan,42.9742607,-83.71111366666668,Flint,West Bristol Road,48507
+way,402541697,McDonald's,McDonald's,Michigan,45.027839728571436,-84.68313641428571,Gaylord,West Main Street,49735
+way,403471118,McDonald's,McDonald's,Michigan,43.20526546,-86.28968603999999,Muskegon,Sherman Boulevard West,49441-3428
+way,403512303,McDonald's,McDonald's,Michigan,42.24207544,-83.76570319999999,Ann Arbor,Lohr Road,48108
+way,403512341,Culver's,Culver's,Michigan,42.24201247777777,-83.76446826666667,Pittsfield Charter Township,Lohr Road,48103
+way,404070733,McDonald's,McDonald's,Michigan,44.772242860000006,-85.50075544666667,Williamsburg,US-31 North,49690
+way,409260676,Culver's,Culver's,Michigan,42.70956647333333,-83.24163344666665,Lake Orion,Interpark Drive North,48359
+way,409411191,McDonald's,McDonald's,Michigan,42.44600938,-83.12018258,Detroit,8 Mile Road West,48203
+way,410383822,McDonald's,McDonald's,Michigan,42.23207295454545,-83.27023450000002,Taylor,South Telegraph Road,48180-3330
+way,412579624,McDonald's,McDonald's,Michigan,42.54313335714286,-83.78713804285714,,West Grand River Avenue,
+way,413097769,McDonald's,McDonald's,Michigan,42.359425519999995,-83.46250762,Plymouth,Ann Arbor Road,48170
+way,416883553,McDonald's,McDonald's,Michigan,42.38399642,-82.96875703999999,Detroit,Connor Street,48215
+way,420566161,McDonald's,McDonald's,Michigan,42.501599479999996,-82.93457052,Roseville,Gratiot Avenue,48066
+way,426951160,McDonald's,McDonald's,Michigan,42.795343620000004,-85.5076246,Caledonia,Cherry Valley Avenue Southeast,49316
+way,427328795,McDonald's,McDonald's,Michigan,42.911866144444446,-85.59777844444444,Kentwood,28th Street Southeast,49508
+way,428051802,Culver's,Culver's,Michigan,47.112902213333335,-88.58992653333334,Houghton,West Sharon Avenue,49931
+way,429299884,McDonald's,McDonald's,Michigan,45.41152288235294,-83.82503372941177,Rogers City,South Bradley Highway,49779
+way,432710920,McDonald's,McDonald's,Michigan,42.30326278,-83.12090952,Detroit,Springwells Street,48209
+way,435486922,McDonald's,McDonald's,Michigan,45.85692984285715,-84.73881098571428,,,
+way,438353091,Culver's,Culver's,Michigan,42.680363414285715,-84.43198462857143,Okemos,Okemos Road,48864
+way,439193704,McDonald's,McDonald's,Michigan,42.30997202000001,-85.12540886,Battle Creek,East Michigan Avenue,49014
+way,440735832,McDonald's,McDonald's,Michigan,42.58198383,-83.61187518999999,Milford,South Milford Road,48381-2741
+way,441362662,McDonald's,McDonald's,Michigan,42.276646146153844,-83.77774737692309,Ann Arbor,West Stadium Boulevard,48103
+way,442774511,McDonald's,McDonald's,Michigan,42.53784957777777,-83.47580038888889,Walled Lake,West Maple Road,48390
+way,442785496,McDonald's,McDonald's,Michigan,42.198685579999996,-83.20465078,Southgate,Eureka Road,48195
+way,443375757,McDonald's,McDonald's,Michigan,42.88314858,-85.62341971999999,Kentwood,44th Street Southeast,49508-5004
+way,445557626,McDonald's,McDonald's,Michigan,41.777753800000006,-86.73232217142856,New Buffalo,Laporte Road,49117
+way,447760927,Culver's,Culver's,Michigan,44.68504756923077,-85.65519976153846,Traverse City,US-31 South,48685
+way,448681115,Culver's,Culver's,Michigan,43.06694798,-86.22131817333334,Grand Haven,A Way,49417
+way,448711030,McDonald's,McDonald's,Michigan,43.685836557142856,-85.4843892857143,Big Rapids,South State Street,49307
+way,474810512,McDonald's,McDonald's,Michigan,43.3985662,-83.91159008,Saginaw,East Genesee Street,48601-4280
+way,475048649,McDonald's,McDonald's,Michigan,42.51630445714286,-83.6099146,New Hudson,Lyon Center Drive East,48165-8901
+way,477061178,McDonald's,McDonald's,Michigan,42.75544466666666,-86.11712797777778,Holland,Washington Avenue,49423-5293
+way,478723101,McDonald's,McDonald's,Michigan,43.480561009090906,-83.97399300909092,Saginaw,Tittabawassee Road,48604-9468
+way,481107648,McDonald's,McDonald's,Michigan,42.79091513846154,-86.07903472307693,Holland,East 8th Street,49423-3064
+way,481148279,McDonald's,McDonald's,Michigan,42.29395861176471,-83.83925911764706,Ann Arbor,North Zeeb Road,48103
+way,488091845,McDonald's,McDonald's,Michigan,42.09532106363636,-83.67710820909089,Milan,Dexter Street,48160
+way,492615217,Culver's,Culver's,Michigan,44.749616085714294,-85.56163457142857,Traverse City,Munson Avenue,49686
+way,493361178,Culver's,Culver's,Michigan,41.93700272857143,-84.98214147142856,Coldwater,East Chicago Street,49036
+way,496752462,McDonald's,McDonald's,Michigan,45.07268594,-83.44523527999999,Alpena,West Chisholm Street,49707
+way,497276891,Culver's,Culver's,Michigan,42.89921947142857,-83.63177235714285,Grand Blanc,Holly Road,48439
+way,504632202,McDonald's,McDonald's,Michigan,42.279029200000004,-83.27010367142859,Dearborn Heights,Telegraph Road,48125
+way,504665229,McDonald's,McDonald's,Michigan,43.58463988333333,-84.76829513333334,Mount Pleasant,South Mission,48858
+way,513740995,Culver's,Culver's,Michigan,42.73051726153846,-84.41032338461538,Okemos,Times Square Drive,48864
+way,516474035,McDonald's,McDonald's,Michigan,44.6532531,-84.70914017272727,,,
+way,519755570,Culver's,Culver's,Michigan,42.290366857142864,-83.84667055714284,Ann Arbor,Jackson Road,48103
+way,525484011,McDonald's,McDonald's,Michigan,42.612318699999996,-83.3281746,Sylvan Lake,Orchard Lake Road,48320-1750
+way,527088251,McDonald's,McDonald's,Michigan,43.132952044444444,-86.15452104444444,Fruitport,Airline Road,49415
+way,530134397,McDonald's,McDonald's,Michigan,42.32428354,-83.4188667,Westland,Ford Road,48185
+way,530676490,McDonald's,McDonald's,Michigan,42.9246951,-83.99395036000001,Durand,Lansing Road,48429
+way,533972151,McDonald's,McDonald's,Michigan,42.339420935294115,-83.3842580882353,Westland,Warren Avenue,48185-2772
+way,534838691,McDonald's,McDonald's,Michigan,42.58904315384616,-83.87874967692308,,,
+way,538529505,McDonald's,McDonald's,Michigan,42.43977262,-84.17551338666665,,,
+way,539473496,McDonald's,McDonald's,Michigan,41.82926606363636,-83.8513319,Blissfield,East Adrian Street,49228
+way,544379773,McDonald's,McDonald's,Michigan,43.1169402,-85.54739072,,,
+way,544972647,McDonald's,McDonald's,Michigan,42.96351020000001,-85.69611612857143,Grand Rapids,West Fulton Street,49504-6117
+way,545285998,Culver's,Culver's,Michigan,42.67189381111112,-82.97733354444443,Shelby Township,23 Mile Road,48315
+way,545742001,McDonald's,McDonald's,Michigan,42.62769754285715,-83.0073383,Utica,Utica Park Boulevard,48315-5911
+way,545791034,McDonald's,McDonald's,Michigan,42.61824463846154,-82.99087626923075,Sterling Heights,Southcove Drive,48313-1334
+way,545796486,McDonald's,McDonald's,Michigan,42.60196929999999,-82.89994307999999,Mount Clemens,North Groesbeck,48043
+way,546489853,McDonald's,McDonald's,Michigan,42.67830504444445,-83.22238031111111,Auburn Hills,East Walton,48321-4080
+way,546531641,McDonald's,McDonald's,Michigan,42.62798639333333,-82.89394627999998,Clinton Township,Hall Road,48038
+way,546667341,McDonald's,McDonald's,Michigan,42.594546060000006,-82.85988586,Mount Clemens,North River Road,48043
+way,546674977,McDonald's,McDonald's,Michigan,42.197188340000004,-83.26025744,Taylor,Eureka Road,48180
+way,547135045,McDonald's,McDonald's,Michigan,42.24099832,-85.67816194000001,Kalamazoo,South 9th Street,49009-9503
+way,547556175,Culver's,Culver's,Michigan,42.58663324285715,-83.87537348571428,Howell,East Grand River Avenue,48843
+way,547788324,McDonald's,McDonald's,Michigan,42.63570215555555,-82.85728575555555,Macomb,North Gratiot Avenue,48042
+way,548036304,McDonald's,McDonald's,Michigan,41.93062643636364,-84.64216488181819,,,
+way,548283960,McDonald's,McDonald's,Michigan,41.87354147142857,-85.18435092857143,,,
+way,548976272,McDonald's,McDonald's,Michigan,42.41016189333333,-83.43451358666667,Northville Township,6 Mile Road,48167
+way,550544718,McDonald's,McDonald's,Michigan,42.6693083,-83.13407506666665,Rochester,Roche Ster Road,48307-2740
+way,550723796,McDonald's,McDonald's,Michigan,42.907581379999996,-85.82849006000001,Jenison,Baldwin Road,49428
+way,551358729,Culver's,Culver's,Michigan,42.7648488625,-84.51827800000001,Lansing,Towne Centre Boulevard,48912
+way,553198362,McDonald's,McDonald's,Michigan,41.98465365,-86.12270605,,,
+way,556182499,McDonald's,McDonald's,Michigan,42.79028957999999,-83.73481868,,,
+way,556334873,McDonald's,McDonald's,Michigan,42.57842182307694,-83.44690303076923,Commerce Township,Richardson Road,48382
+way,556741192,Culver's,Culver's,Michigan,42.74161229999999,-84.67766535714284,Lansing,West Saginaw Highway,48917
+way,556867546,McDonald's,McDonald's,Michigan,45.369859059999996,-84.9702892,,,
+way,556934317,McDonald's,McDonald's,Michigan,42.701542980000006,-83.30556622,Auburn Hills,Baldwin Road,48326
+way,556934322,Steak 'n Shake,Steak 'n Shake,Michigan,42.70004788000001,-83.29639386000001,Auburn Hills,Baldwin Road,48326
+way,557184509,McDonald's,McDonald's,Michigan,42.74068068333333,-84.60458384166667,Lansing,West Saginaw Highway,48917-2107
+way,557745008,McDonald's,McDonald's,Michigan,45.38915044,-84.91770800000002,,,
+way,557745018,Culver's,Culver's,Michigan,45.388819840000004,-84.91409356000001,Petoskey,US 31,49770
+way,558059084,McDonald's,McDonald's,Michigan,43.16068108,-85.7211258,,,
+way,559964002,McDonald's,McDonald's,Michigan,42.28202236,-83.38449297999999,Wayne,Michigan Avenue West,48184
+way,560241365,McDonald's,McDonald's,Michigan,42.8842129875,-85.73812903749999,Grandville,44th Street,49418
+way,563084058,McDonald's,McDonald's,Michigan,42.689221272727266,-84.28557944545454,Williamston,West Grand River Avenue,48895-1320
+way,566001259,McDonald's,McDonald's,Michigan,43.01951892222222,-85.7245932888889,Walker,Walker Avenue,49504
+way,572443878,McDonald's,McDonald's,Michigan,42.6135278,-82.97198094285714,Clinton Township,Hayes Road,48038
+way,572465764,McDonald's,McDonald's,Michigan,42.67828857777778,-82.74184641111111,,,
+way,574567783,McDonald's,McDonald's,Michigan,42.5777075,-82.88681604,Clinton Township,South Gratiot,48043
+way,575118815,McDonald's,McDonald's,Michigan,42.27261077777778,-84.45228745555556,Jackson,Airport Road,49202-1237
+way,577335725,McDonald's,McDonald's,Michigan,42.566897440000005,-84.82952866,,Lansing Street,
+way,579029013,McDonald's,McDonald's,Michigan,43.0512019,-83.29691591999999,,,
+way,579035784,McDonald's,McDonald's,Michigan,43.0459836,-83.31994164,,,
+way,581744116,McDonald's,McDonald's,Michigan,42.83731182857144,-83.27352520000001,Oxford,North Lapeer Road,
+way,581777327,McDonald's,McDonald's,Michigan,42.70759832,-83.24339398000001,Auburn Hills,Lapeer Road,48326
+way,582716233,McDonald's,McDonald's,Michigan,42.601836733333336,-82.95171226666666,Clinton Township,Garfield Road,
+way,583967465,McDonald's,McDonald's,Michigan,42.122112907142856,-85.63645897857144,Schoolcraft,North Grand Street,49087
+way,583975270,McDonald's,McDonald's,Michigan,42.929136177777785,-83.05007699999999,,,
+way,584491935,McDonald's,McDonald's,Michigan,43.22031058571429,-85.56768204285713,,,
+way,585109347,Culver's,Culver's,Michigan,41.79017581428571,-85.42769314285715,Sturgis,South Centerville Road,49091
+way,588232394,Five Guys,Five Guys,Michigan,42.999459933333334,-85.58924925000001,,East Beltline Avenue Northeast,
+way,588470100,McDonald's,McDonald's,Michigan,42.82039221428571,-82.50427594285715,,,
+way,589816241,McDonald's,McDonald's,Michigan,42.49392295714285,-84.65772134285714,,,
+way,597120811,McDonald's,McDonald's,Michigan,43.293086419999995,-85.07805885999998,,,
+way,598650165,McDonald's,McDonald's,Michigan,43.06077414545455,-83.81103095454544,Flushing,West Pierson Road,48433
+way,599399579,Culver's,Culver's,Michigan,45.81022591428571,-88.03543947142857,Iron Mountain,South Stephenson Avenue,49801
+way,599489082,Culver's,Culver's,Michigan,42.631948900000005,-82.85358271428571,Chesterfield,Marketplace Boulevard,48051
+way,599489232,Culver's,Culver's,Michigan,43.416378914285715,-84.07345338571429,Saginaw,Gratiot Road,48609
+way,599489465,Culver's,Culver's,Michigan,43.66358574285715,-84.24552728571429,Midland,Eastman Avenue,48642
+way,599489466,Culver's,Culver's,Michigan,44.28186136153847,-85.40390224615385,Cadillac,East 34 Road,49601
+way,599489560,Culver's,Culver's,Michigan,43.68843686,-85.5146675,Big Rapids,Waldron Way,49307
+way,599493197,Culver's,Culver's,Michigan,42.66012002857143,-83.43150841428572,Waterford,Highland Road,48327
+way,599493358,Culver's,Culver's,Michigan,42.45045984285714,-85.67806542857143,Otsego,M-89,49078
+way,602668138,McDonald's,McDonald's,Michigan,42.75698952222222,-84.54326542222222,Lansing,North Larch Street,48906
+way,605107677,McDonald's,McDonald's,Michigan,42.0948889,-83.23629966000001,Brownstown,Gibraltar Road,48183-5086
+way,605808904,McDonald's,McDonald's,Michigan,42.28123501428571,-83.18872772857142,Melvindale,Oakwood Boulevard,48122
+way,605908922,McDonald's,McDonald's,Michigan,44.41413490000001,-84.1156505923077,Rose City,North M-33,48654
+way,608340598,McDonald's,McDonald's,Michigan,42.62387338,-84.73978073999999,,East Lansing Road,
+way,609637579,McDonald's,McDonald's,Michigan,44.33963434,-85.21440336,,,
+way,610334615,McDonald's,McDonald's,Michigan,42.635633139999996,-83.13374827999999,Rochester Hills,West Auburn Road,48307
+way,618038864,McDonald's,McDonald's,Michigan,42.20978421666667,-85.89080696666667,,,
+way,620200161,McDonald's,McDonald's,Michigan,42.22253749285714,-83.1817189857143,Lincoln Park,Fort Street,48146
+way,624077407,McDonald's,McDonald's,Michigan,42.2409162,-83.59957464285715,Ypsilanti,Ecorse Road,48198-5711
+way,624530894,McDonald's,McDonald's,Michigan,42.29881122222221,-84.02429057777778,,,
+way,624530896,Culver's,Culver's,Michigan,42.298423263636366,-84.02558964545455,Chelsea,South Main Street,48118
+way,626043376,McDonald's,McDonald's,Michigan,42.72223768,-84.4251372,Okemos,West Grand River Avenue,48864
+way,628192732,McDonald's,McDonald's,Michigan,42.61426872307691,-83.95942291538462,,,
+way,628277749,McDonald's,McDonald's,Michigan,43.466683044444444,-85.96895325555556,,,
+way,628376684,McDonald's,McDonald's,Michigan,42.85363521666667,-85.62554315,Kentwood,Kalamazoo Avenue Southeast,49508
+way,628515063,McDonald's,McDonald's,Michigan,43.02189274615384,-83.59870786153844,Burton,East Court Street,48509
+way,629541691,Culver's,Culver's,Michigan,42.63576802857143,-83.13001512857143,Rochester Hills,East Auburn Road,48307
+way,631359804,McDonald's,McDonald's,Michigan,42.38534137142857,-83.17947267142857,Detroit,Grand River Avenue,48227
+way,633051512,McDonald's,McDonald's,Michigan,42.253700300000006,-83.19474494,Lincoln Park,Dix Highway,48146
+way,633209652,McDonald's,McDonald's,Michigan,43.41440436363636,-83.9675808090909,Saginaw,South Michigan Avenue,48602-1525
+way,633480098,McDonald's,McDonald's,Michigan,41.98189528571429,-84.66537874285714,,,
+way,634435636,McDonald's,McDonald's,Michigan,42.83769613076923,-83.44663441538462,Ortonville,South Ortonville Road,48462
+way,635297355,McDonald's,McDonald's,Michigan,42.59255767333333,-83.08867862000001,Sterling Heights,18 Mile Road,48310
+way,635375142,McDonald's,McDonald's,Michigan,41.749527194117654,-83.62731665294119,Lambertville,West Sterns Road,48144-9738
+way,636125449,Culver's,Culver's,Michigan,42.259352088888896,-83.20921001111111,Allen Park,Southfield Road,48101
+way,636127300,McDonald's,McDonald's,Michigan,42.258086786666674,-83.20433138000001,Allen Park,Southfield Road,48101
+way,641097612,Steak 'n Shake,Steak 'n Shake,Michigan,42.6644299,-84.54352268,Lansing,East Edgewood Boulevard,48911
+way,643256720,McDonald's,McDonald's,Michigan,42.17857348571429,-86.30363122857143,,,
+way,651066402,McDonald's,McDonald's,Michigan,42.605933799999995,-83.29490464,Bloomfield Hills,South Telegraph,48302-0258
+way,656208186,McDonald's,McDonald's,Michigan,42.19703630952381,-83.29992002857142,Taylor,Eureka Road,48180
+way,657049220,McDonald's,McDonald's,Michigan,43.177011685714284,-83.76575358571428,Clio,,48420
+way,662798436,McDonald's,McDonald's,Michigan,43.31948630000001,-83.08027574,,,
+way,666147479,McDonald's,McDonald's,Michigan,42.6192432,-83.27973397272726,Pontiac,Woodward Avenue,48341
+way,677513365,McDonald's,McDonald's,Michigan,42.53313137142857,-83.12086254285714,Madison Heights,Stephenson Highway,48071
+way,686974892,McDonald's,McDonald's,Michigan,42.31895954,-83.18839765999999,Dearborn,Michigan Avenue,48126-3445
+way,687656480,McDonald's,McDonald's,Michigan,42.166426818181826,-83.2660641818182,Brownstown Twp,Telegraph Road,48174
+way,692351261,McDonald's,McDonald's,Michigan,43.059710439999996,-85.58075258,Grand Rapids,Northland Drive,49505-1043
+way,694627387,McDonald's,McDonald's,Michigan,42.46359046,-83.02603174,Warren,Van Dyke,48089
+way,700616115,McDonald's,McDonald's,Michigan,42.509415842857145,-82.9639223857143,Roseville,East 12 Mile Road,48066-1840
+way,701181859,McDonald's,McDonald's,Michigan,45.04342168421053,-83.45597278947366,Alpena,US 23 South,49707
+way,705574095,McDonald's,McDonald's,Michigan,43.61346362,-83.91412696,Bay City,North Euclid Avenue,48706
+way,705579297,McDonald's,McDonald's,Michigan,43.59370558,-83.8879944,Bay City,Washington Avenue,48708
+way,707365224,McDonald's,McDonald's,Michigan,43.394387280000004,-84.66750298,,,
+way,720586687,McDonald's,McDonald's,Michigan,42.85292223333334,-85.8604765,Hudsonville,32nd Avenue,49426-9499
+way,727784799,McDonald's,McDonald's,Michigan,42.804257077777784,-86.11357913333335,Holland,North River Avenue,49424
+way,728251102,McDonald's,McDonald's,Michigan,43.43727557142857,-84.01534228571428,Saginaw,State Street,48603-3708
+way,729186578,McDonald's,McDonald's,Michigan,44.725344923076925,-85.1837326923077,,,
+way,737620224,McDonald's,McDonald's,Michigan,41.911034766666674,-84.02927974444444,Adrian,North Main Street,49221-1722
+way,742364687,McDonald's,McDonald's,Michigan,43.11638018888888,-83.61714126666668,Mount Morris,North Genesee Road,48437
+way,744186534,Culver's,Culver's,Michigan,42.50337195714286,-83.75925349999999,Brighton,Whitmore Lake Road,48116
+way,745150012,McDonald's,McDonald's,Michigan,43.40758732,-84.60804566000002,,,
+way,745169447,McDonald's,McDonald's,Michigan,42.32326028,-85.52111779999998,Kalamazoo,Gull Road,49001-1017
+way,745169459,McDonald's,McDonald's,Michigan,42.37941428,-85.4545876,Richland,North 32nd Street,49083
+way,745337383,McDonald's,McDonald's,Michigan,42.200273679999995,-85.56079059999999,Portage,Portage Road,49081
+way,749115314,McDonald's,McDonald's,Michigan,42.68656219999999,-84.5485626,Lansing,South Cedar Street,48910-5470
+way,749272952,McDonald's,McDonald's,Michigan,43.556454055555555,-83.9506554888889,Bay City,West Side Saginaw Road,48706-9385
+way,749946574,Culver's,Culver's,Michigan,42.66666061428572,-84.5386304,Lansing,South Pennsylvania Avenue,48911
+way,750888710,Steak 'n Shake,Steak 'n Shake,Michigan,42.1390316,-83.22691540000001,Woodhaven,Allen Road,48183
+way,753797080,McDonald's,McDonald's,Michigan,42.65519188333334,-83.47688868333334,White Lake,Highland Road,48386-2315
+way,754118159,McDonald's,McDonald's,Michigan,43.02929394666668,-82.45669030666666,Fort Gratiot,24th Avenue,48059
+way,754144601,McDonald's,McDonald's,Michigan,43.00090532857143,-82.43919101428571,Port Huron,Pine Grove Avenue,48060-2868
+way,754391980,McDonald's,McDonald's,Michigan,42.97074878,-82.45327862,Port Huron,24th Street,48060-4849
+way,754401949,McDonald's,McDonald's,Michigan,42.985040600000005,-82.53832558,Smiths Creek,Wadhams,48074-1433
+way,754421105,McDonald's,McDonald's,Michigan,42.9165343,-82.4837549,Marysville,Gratiot Avenue,48040-1278
+way,754644711,McDonald's,McDonald's,Michigan,43.05247366,-83.61528794,Flint,North Genesee Road,48506
+way,755077789,McDonald's,McDonald's,Michigan,43.01628678,-83.07135839999998,,,
+way,755083522,McDonald's,McDonald's,Michigan,43.421460422222225,-82.84496332222221,,,
+way,755222706,McDonald's,McDonald's,Michigan,42.99180425714286,-83.6330279142857,Burton,Center Road,48519
+way,755223815,McDonald's,McDonald's,Michigan,43.00840324000001,-83.65372224,Flint,South Dort Highway,48504
+way,755325808,McDonald's,McDonald's,Michigan,42.92146266666668,-83.621381,Grand Blanc,South Saginaw,48439-1469
+way,755329659,McDonald's,McDonald's,Michigan,43.033519571428585,-83.63960228571429,Flint,Davison Road East,48506-4205
+way,755342395,McDonald's,McDonald's,Michigan,43.053590400000004,-83.6724068,Flint,Stewart,48505-3600
+way,755540200,McDonald's,McDonald's,Michigan,42.99806099999999,-83.77160229999998,Flint,South Linden Road,48532-4175
+way,755541916,McDonald's,McDonald's,Michigan,42.9923606,-83.7341742,Flint,Miller Road,48507-1354
+way,755542727,McDonald's,McDonald's,Michigan,42.978187,-83.6729424,Burton,South Saginaw Street,48529-1244
+way,755638225,McDonald's,McDonald's,Michigan,43.02310498947369,-83.73202634210524,Flint,North Ballenger Highway,48504
+way,755642190,McDonald's,McDonald's,Michigan,43.11180954545455,-83.69380236363637,Mount Morris,North Saginaw Road,48458
+way,758265211,McDonald's,McDonald's,Michigan,44.235428639999995,-85.45209832,Cadillac,M 115,48601
+way,760398489,McDonald's,McDonald's,Michigan,46.09215184,-88.63279080666666,Iron River,East Genesee Street,49935
+way,761840067,McDonald's,McDonald's,Michigan,42.441977933333334,-83.75622407777776,,,
+way,762762499,McDonald's,McDonald's,Michigan,43.725771216666665,-83.44538213333335,,,
+way,765238047,McDonald's,McDonald's,Michigan,42.297065399999994,-83.2851406,At Gulley,Michigan Avenue,48124
+way,768297143,Culver's,Culver's,Michigan,42.7398234,-83.37896835714285,Clarkston,Sashabaw Road,48348
+way,768972010,McDonald's,McDonald's,Michigan,42.94356,-83.726332,Flint,Hill 23 Drive,48507-3894
+way,768972341,McDonald's,McDonald's,Michigan,42.94462847999999,-83.69161005999999,Flint,Fenton Road,48507-4030
+way,768975174,McDonald's,McDonald's,Michigan,42.965402,-83.81078042857143,Swartz Creek,Elms Road,48473-1560
+way,768976837,McDonald's,McDonald's,Michigan,43.06015119999999,-83.758317,Flint,West Pierson Road,48504-1334
+way,769078803,McDonald's,McDonald's,Michigan,43.414241200000006,-83.9007408,Saginaw,Holland Road,48601-6600
+way,770071587,McDonald's,McDonald's,Michigan,43.416301999999995,-84.06734111111112,Saginaw,Gratiot Avenue,48609-5017
+way,770082599,McDonald's,McDonald's,Michigan,43.4452974,-83.9761288,Saginaw,Bay Road,48603-3310
+way,771173013,McDonald's,McDonald's,Michigan,43.59256233333333,-83.91487787777777,Bay City,South Euclid,48706
+way,771174960,McDonald's,McDonald's,Michigan,43.623366999999995,-83.90069257142856,Bay City,East Wilder Road,48706-2146
+way,771762283,McDonald's,McDonald's,Michigan,42.5206966,-82.98870037272727,Warren,Schoenherr Road,48093-6857
+way,772566624,McDonald's,McDonald's,Michigan,42.731236306666666,-84.47019311333334,East Lansing,East Grand River Road,48823-4542
+way,774747260,McDonald's,McDonald's,Michigan,42.41629214545455,-83.20031451818183,Detroit,West McNichols Road,48235-3762
+way,775838306,McDonald's,McDonald's,Michigan,43.59287412,-83.99189034,Bay City,McKinaw Road,48706
+way,775838631,McDonald's,McDonald's,Michigan,43.59937622222222,-84.08901933333333,Auburn,Garfield Road,48611-9421
+way,775855780,Culver's,Culver's,Michigan,42.99892414,-84.11990424,Owosso,East Main Street,48867
+way,775855782,McDonald's,McDonald's,Michigan,42.99793872,-84.1200996,,,
+way,775857630,McDonald's,McDonald's,Michigan,42.99721157142858,-84.1788377142857,,,
+way,775995980,McDonald's,McDonald's,Michigan,43.17659400000001,-83.887573,,East State Street,48457
+way,776134362,McDonald's,McDonald's,Michigan,42.77763244444444,-83.23880066666668,Lake Orion,South Broadway,48362-2744
+way,776266692,McDonald's,McDonald's,Michigan,43.13124170588236,-82.79893837058825,,,
+way,776267304,McDonald's,McDonald's,Michigan,43.265134499999995,-82.62024722,,,
+way,776269533,McDonald's,McDonald's,Michigan,43.42852816,-83.95094386000001,Saginaw,North Michigan Avenue,48602
+way,776270598,McDonald's,McDonald's,Michigan,43.51579048,-84.11838003999999,Freeland,Midland Road,48623-8803
+way,776271559,McDonald's,McDonald's,Michigan,43.3736788,-83.5941296,,,
+way,776272748,McDonald's,McDonald's,Michigan,43.600161,-83.18312619999999,,,
+way,776275085,McDonald's,McDonald's,Michigan,43.483974428571436,-83.40363328571428,,,
+way,776279342,McDonald's,McDonald's,Michigan,43.59749666666667,-84.80852011666667,Mount Pleasant,East Remus Road,48858
+way,776279832,McDonald's,McDonald's,Michigan,43.4084382,-85.03472180000001,,,
+way,776280931,McDonald's,McDonald's,Michigan,43.303837800000004,-84.1433646,,,
+way,776281906,McDonald's,McDonald's,Michigan,43.186123,-84.16735014285713,,,
+way,776283137,McDonald's,McDonald's,Michigan,43.031969675,-85.62537376666667,Grand Rapids,Plainfield Road Northeast,49505-2406
+way,776286838,Freddy's,Freddy's,Michigan,43.032000800000006,-85.62748312,,,
+way,778406019,McDonald's,McDonald's,Michigan,42.46164644,-83.10525580000002,Hazel Park,West 9 Mile,48030
+way,784106722,McDonald's,McDonald's,Michigan,42.330215824999996,-83.172379275,Dearborn,Ford Road,48126-3325
+way,793929363,McDonald's,McDonald's,Michigan,42.615674969230774,-83.43416063846153,Waterford,Cooley Lake Road,48327-4190
+way,806068158,McDonald's,McDonald's,Michigan,44.9735716875,-85.1990361125,,,
+way,806866879,McDonald's,McDonald's,Michigan,42.77244087142857,-84.41247105714287,Haslett,Marsh Road,48840
+way,808217546,McDonald's,McDonald's,Michigan,43.98048278666667,-84.50047015333334,,,
+way,809690561,Shake Shack,Shake Shack,Michigan,42.5624682764706,-83.18428337058825,,,
+way,816736052,McDonald's,McDonald's,Michigan,42.10533628333334,-85.98173648333334,,,
+way,836261712,Culver's,Culver's,Michigan,45.30599220909092,-85.2585452909091,Charlevoix,Bridge Street,49720
+way,837111615,McDonald's,McDonald's,Michigan,45.62785046470588,-84.4791722117647,,,
+way,837917781,McDonald's,McDonald's,Michigan,42.107081609090905,-83.2857835,Flat Rock,Telegraph Road,48134
+way,839787718,McDonald's,McDonald's,Michigan,45.152882840000004,-85.14045275999999,,,
+way,840359997,McDonald's,McDonald's,Michigan,42.4655944,-82.93599520000001,Eastpointe,East 9 Mile Road,48021
+way,842811273,McDonald's,McDonald's,Michigan,42.65202856,-84.52894192,Holt,Cedar Street,48842
+way,846718539,McDonald's,McDonald's,Michigan,42.339256477777774,-85.15565523333333,Battle Creek,Capital Avenue Northeast,49015
+way,859255506,McDonald's,McDonald's,Michigan,42.44275122727273,-83.65072771818183,South Lyon,Pontiac Trail,48178-1620
+way,864492892,McDonald's,McDonald's,Michigan,42.44948418,-85.66293806,,,
+way,879412359,McDonald's,McDonald's,Michigan,42.50546792,-83.04730352,Warren,Mound Road,48092
+way,884454352,McDonald's,McDonald's,Michigan,41.92487559999999,-83.3652064,Monroe,Dixie Highway,48161
+way,888539076,Culver's,Culver's,Michigan,42.811540155555555,-85.6766023111111,Byron Center,84th Street Southwest,49315
+way,889444490,McDonald's,McDonald's,Michigan,42.7216768,-83.37981143157894,Clarkston,Sashabaw Road,48346-3149
+way,889649483,McDonald's,McDonald's,Michigan,42.68890674444444,-83.38327011111112,Waterford,Dixie Highway,48329-3525
+way,889964322,Culver's,Culver's,Michigan,42.970345800000004,-85.77585221428572,Walker,Wilson Avenue,49534
+way,890044416,McDonald's,McDonald's,Michigan,42.71886599333333,-83.41732498666667,Clarkston,Dixie Highway,48346
+way,890540037,McDonald's,McDonald's,Michigan,42.75515404285714,-83.48103807142857,Clarkston,Dixie Highway,48348
+way,893778053,McDonald's,McDonald's,Michigan,42.648692716666666,-84.07197516666666,Fowlerville,South Grand River Road,48836-7915
+way,896872055,McDonald's,McDonald's,Michigan,42.400646664285716,-83.27748397857142,Redford,Telegraph Road,48239
+way,904135023,McDonald's,McDonald's,Michigan,42.991031080000006,-84.54619646,,"US 127 Business (St. Johns, MI)",
+way,904145963,McDonald's,McDonald's,Michigan,42.346963360000004,-85.2403332,Battle Creek,Michigan Avenue,49017
+way,908558426,Culver's,Culver's,Michigan,42.56202114166667,-83.02787795,Sterling Heights,Van Dyke Avenue,48312
+way,909163149,McDonald's,McDonald's,Michigan,42.457372199999995,-83.93245440000001,,,
+way,909445975,McDonald's,McDonald's,Michigan,44.608190519999994,-86.10006671999999,,,
+way,914218274,McDonald's,McDonald's,Michigan,42.553729609090915,-82.96238919090908,Clinton Township,15 Mile Road,48035
+way,914524378,McDonald's,McDonald's,Michigan,42.49615032,-83.0271685,Warren,Van Dyke Road,48093-2804
+way,917601730,McDonald's,McDonald's,Michigan,42.6425571,-83.61701579999999,,,
+way,917648566,McDonald's,McDonald's,Michigan,42.80953272000001,-83.62768294,,,
+way,921794514,McDonald's,McDonald's,Michigan,43.409623475,-86.31844674999998,Whitehall,East Colby Street,49461
+way,923218854,McDonald's,McDonald's,Michigan,42.861665716666664,-85.72380378333334,Wyoming,Byron Center Avenue,49418
+way,925782909,McDonald's,McDonald's,Michigan,42.27915955555556,-83.43542310000001,Canton,Michigan Avenue,48188
+way,930638540,McDonald's,McDonald's,Michigan,42.27238246363636,-83.48798210000001,Canton,Michigan Avenue,48188
+way,937920253,McDonald's,McDonald's,Michigan,43.414943040000004,-84.2302253,,West Saginaw Street,
+way,941986288,McDonald's,McDonald's,Michigan,41.85444657647059,-84.36123191764706,,,
+way,944307404,McDonald's,McDonald's,Michigan,42.8118422,-85.72840744285713,Byron Center,84th Street Southwest,49315
+way,965002732,McDonald's,McDonald's,Michigan,41.87543741111111,-84.04194128888889,Adrian,US 223,49221
+way,973601824,McDonald's,McDonald's,Michigan,43.81001123333333,-83.00159476666667,,,
+way,999037037,Culver's,Culver's,Michigan,42.63532987142857,-83.74016964285715,Hartland,Highland Road,48353
+way,1011847418,McDonald's,McDonald's,Michigan,42.93591554,-85.69467363999999,Wyoming,Chicago Drive Southwest,49519
+way,1024768219,McDonald's,McDonald's,Michigan,44.65615943124999,-84.13068704375002,Mio,North Morenci Avenue,48647
+way,1033794764,McDonald's,McDonald's,Michigan,42.53517013999999,-83.06532849333334,Warren,East 14 Mile Road,48092
+way,1046725115,Culver's,Culver's,Michigan,43.40855388333333,-86.32053961666668,Whitehall,East Colby Street,49461
+way,1054879077,Culver's,Culver's,Michigan,41.9469447,-83.40214442,Monroe,North Telegraph Road,48162
+way,1054879085,McDonald's,McDonald's,Michigan,41.95915281818182,-83.66802118181818,Dundee,Tecumseh Road,48131
+way,1056767551,Steak 'n Shake,Steak 'n Shake,Michigan,42.85082627999999,-85.62548430000001,Kentwood,Kalamazoo Avenue Southeast,49508
+way,1058021235,McDonald's,McDonald's,Michigan,42.81239482105263,-83.78948446842107,Linden,West Broad Street,48451
+way,1076917711,McDonald's,McDonald's,Michigan,42.548829059999996,-83.14830834,Troy,West Maple Road,48084
+way,1077556712,McDonald's,McDonald's,Michigan,42.53216786,-83.18048096,Royal Oak,West 14 Mile Road,48073-1767
+way,1089934348,Culver's,Culver's,Michigan,43.83774052857143,-84.76742558571428,Clare,South Clare Avenue,48617
+way,1094569964,McDonald's,McDonald's,Michigan,43.40626774,-85.80326061999999,,,
+way,1103556438,Culver's,Culver's,Michigan,42.971816833333335,-85.91289707777779,Allendale,Lake Michigan Drive,49401
+way,1104537899,McDonald's,McDonald's,Michigan,42.97306554615385,-85.91847174615386,Allendale,Lake Michigan Drive,49401
+way,1140607395,Culver's,Culver's,Michigan,42.8422434,-85.53329169999999,Caledonia,Broadmoor Avenue Southeast,49316
+way,1158607122,McDonald's,McDonald's,Michigan,42.984111150000004,-85.63777130000003,Grand Rapids,Leonard Street Northeast,49505
+way,1161947243,McDonald's,McDonald's,Michigan,42.55077246666667,-83.02620732222222,Sterling Heights,15 Mile Road,48312
+way,1175765390,Culver's,Culver's,Michigan,42.41582973333333,-82.91138725555555,Detroit,Mack Avenue,48236
+way,1193144005,Culver's,Culver's,Michigan,41.93650567777778,-85.65244436666666,Three Rivers,South 131,49093
+way,1193897225,Culver's,Culver's,Michigan,42.6462606375,-85.318214625,Hastings,Green Street,49058
+way,1211480082,Culver's,Culver's,Michigan,43.95531031428571,-86.40646777142857,Ludington,West US Highway 10,49431
+way,1211722438,McDonald's,McDonald's,Michigan,43.0453851,-83.73207047894736,Flint,Clio Road,48504-7161
+way,1224808461,Culver's,Culver's,Michigan,43.01910036923078,-83.55700209230771,Davison,East Court Street,48423
+way,1228460959,Culver's,Culver's,Michigan,44.25128585714286,-84.22475947142857,West Branch,Cook Road,48661
+way,1228482573,McDonald's,McDonald's,Michigan,42.51099285,-83.22381361666667,Southfield,Southfield Road,48076
+way,1230650541,Culver's,Culver's,Michigan,43.6235225,-83.93526935555555,Bay City,East Wilder Road,48706
+way,1243003821,Culver's,Culver's,Michigan,42.8321706,-83.27112263333333,Oxford,North Lapeer Road,48371
+way,1277856805,McDonald's,McDonald's,Michigan,42.57175494444444,-82.85223034444444,Harrison Township,Crocker Boulevard,48045
+way,1286650254,McDonald's,McDonald's,Michigan,42.45193916363637,-84.43985796363638,,,
+way,1288155941,McDonald's,McDonald's,Michigan,44.02501372000001,-84.80226232666665,,,
+way,1295540828,McDonald's,McDonald's,Michigan,41.82765818,-86.35015682,Buchanan,Front Street,49107
+way,1302797284,McDonald's,McDonald's,Michigan,45.94779296,-86.23308992000001,Manistique,East Lakeshore Drive,49854
+way,1303135801,Culver's,Culver's,Michigan,44.26962795555556,-86.29295301111111,Manistee,East Parkdale Avenue,49660
+way,1303379712,McDonald's,McDonald's,Michigan,45.4028797375,-84.61255084999999,Indian River,M-68,49749
+way,1305881497,Culver's,Culver's,Michigan,42.67353858,-85.66004850000002,Wayland,,49438
+way,1324326911,Culver's,Culver's,Michigan,43.11761564545455,-85.59639544545456,Rockford,,49341
+way,1326086334,McDonald's,McDonald's,Michigan,42.58968684,-83.02987206,Sterling Heights,Van Dyke Avenue,48313-3735
+way,1328627696,McDonald's,McDonald's,Michigan,45.20453048,-84.99781534000002,,Boyne Avenue,49712
+way,1328628757,McDonald's,McDonald's,Michigan,42.79970857777778,-82.74165643333335,Richmond,Main Street,48062-1926
+way,1330768064,Culver's,Culver's,Michigan,42.320723959999995,-83.48609572,Canton,Ford Road,48187
+way,1353249463,McDonald's,McDonald's,Michigan,41.95028512,-86.34508108,,,
+way,1354480971,McDonald's,McDonald's,Michigan,42.48322154444444,-83.20156037777778,Oak Park,Greenfield Road,48237
+way,1380574739,Culver's,Culver's,Michigan,42.70804385714286,-83.29314369999999,Orion Township,Grand Avenue,48362
+way,1469893690,McDonald's,McDonald's,Michigan,42.50522276,-83.10639618,Madison Heights,John R Road,48071
+way,1494668554,Shake Shack,Shake Shack,Michigan,42.62640188181818,-82.98881170909091,Sterling Heights,Lakeside Circle,48313
+way,1499103821,Culver's,Culver's,Michigan,42.78361584444444,-86.08211773333333,Holland,East 16th Street,
+way,1518719914,Culver's,Culver's,Michigan,43.40096836666666,-84.66615333333334,Alma,North Alger Road,48801

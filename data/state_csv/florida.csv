@@ -1,0 +1,1269 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,358707573,McDonald's,McDonald's,Florida,27.9811245,-82.4549159,Tampa,East Drive M L K Jr Drive,33603
+node,444587195,McDonald's,McDonald's,Florida,27.9620945,-82.4023134,Tampa,North 50th Street,33619
+node,463297452,McDonald's,McDonald's,Florida,28.5999731,-81.2081905,Orlando,North Alafaya Trail,32817
+node,469064461,Steak 'n Shake,Steak 'n Shake,Florida,28.8207469,-81.7814097,,,34788
+node,472400543,McDonald's,McDonald's,Florida,27.3949596,-82.5630019,Sarasota,North Tamiami Trail,34243
+node,475274160,McDonald's,McDonald's,Florida,28.6565947,-81.1807701,Oviedo,East Mitchell Hammock Road,32765
+node,475277211,McDonald's,McDonald's,Florida,30.4562275,-86.6375456,Wright,Beal Parkway Northwest,32547
+node,485261681,Five Guys,Five Guys,Florida,27.9451628,-82.5076044,Tampa,West Kennedy Boulevard,33609
+node,493885543,McDonald's,McDonald's,Florida,27.9965335,-82.4385794,Tampa,East Hillsborough Avenue,33610
+node,594973197,Five Guys,Five Guys,Florida,28.5552466,-81.2024464,Orlando,North Alafaya Trail,32828
+node,616802192,McDonald's,McDonald's,Florida,29.4766027,-81.1810082,Flagler Beach,East Highway 100,32136
+node,631419777,McDonald's,McDonald's,Florida,25.8528148,-80.3197116,Hialeah,West 18th Avenue,33012
+node,683578237,McDonald's,McDonald's,Florida,27.9436998,-82.3365551,Tampa,Adamo Drive,33619
+node,704576310,Steak 'n Shake,Steak 'n Shake,Florida,27.8930638,-82.3339761,,,33578
+node,768575581,McDonald's,McDonald's,Florida,29.3332649,-81.1284424,Ormond Beach,US Highway 1,32174
+node,810210041,Steak 'n Shake,Steak 'n Shake,Florida,28.4926525,-82.5994014,Spring Hill,Commercial Way,34606
+node,923905565,McDonald's,McDonald's,Florida,28.5318526,-81.3976952,Orlando,South Orange Blossom Trail,32805
+node,923905566,McDonald's,McDonald's,Florida,28.5040681,-81.3962678,,,
+node,923905567,McDonald's,McDonald's,Florida,28.5538192,-81.3487712,Orlando,East Colonial Drive,32803
+node,923905570,McDonald's,McDonald's,Florida,28.5533242,-81.4150553,Orlando,West Colonial Drive,32808
+node,923906513,McDonald's,McDonald's,Florida,28.5879403,-81.3644379,,,
+node,923907407,McDonald's,McDonald's,Florida,28.5031665,-81.3108816,Orlando,South Semoran Boulevard,32822
+node,923934098,McDonald's,McDonald's,Florida,28.4813538,-81.330361,Orlando,South Conway Road,32812
+node,923934100,McDonald's,McDonald's,Florida,28.6054883,-81.3951888,Orlando,West Lee Road,32810
+node,923934104,McDonald's,McDonald's,Florida,28.6010363,-81.3200301,Winter Park,Aloma Avenue,32792
+node,923934107,McDonald's,McDonald's,Florida,28.5243793,-81.470636,Orlando,South Hiawassee Road,32835
+node,923934108,McDonald's,McDonald's,Florida,28.5774749,-81.4530567,Orlando,Silver Star Road,32808
+node,923934112,McDonald's,McDonald's,Florida,28.515407,-81.4622063,Orlando,South Kirkman Road,32811
+node,923934124,McDonald's,McDonald's,Florida,28.5373662,-81.2852198,Orlando,South Goldenrod Road,32822-8121
+node,923934127,McDonald's,McDonald's,Florida,28.5967348,-81.3049355,Winter Park,University Boulevard,32792
+node,923934130,McDonald's,McDonald's,Florida,28.626638,-81.3631946,Maitland,Orlando Avenue,32751
+node,923934132,McDonald's,McDonald's,Florida,28.4520729,-81.3368443,Orlando,Mc Coy Road,32812
+node,923934135,McDonald's,McDonald's,Florida,28.5528076,-81.4642898,Orlando,West Colonial Drive,32808
+node,923984505,McDonald's,McDonald's,Florida,28.6736082,-81.5065545,Apopka,East Main Street,32703
+node,923986327,McDonald's,McDonald's,Florida,28.6188448,-81.4419423,Lockhart,North Orange Blossom Trail,32810
+node,923986328,McDonald's,McDonald's,Florida,28.552093,-81.5444433,Ocoee,West Colonial Drive,34761
+node,923986330,McDonald's,McDonald's,Florida,28.5741887,-81.517955,Ocoee,East Silver Star Road,34761
+node,923986331,McDonald's,McDonald's,Florida,28.5204385,-81.5864168,Winter Garden,Daniels Road,34787
+node,923986333,McDonald's,McDonald's,Florida,28.5505977,-81.5830654,Winter Garden,West Colonial Drive,34787
+node,923986334,McDonald's,McDonald's,Florida,28.5513887,-81.5074709,Ocoee,West Colonial Drive,34761
+node,923986335,McDonald's,McDonald's,Florida,28.55677,-81.5156864,,,
+node,923988597,McDonald's,McDonald's,Florida,28.3999506,-81.4051933,Orlando,South Orange Blossom Trail,32837
+node,923988601,McDonald's,McDonald's,Florida,28.3610849,-81.4231257,Orlando,Towne Loop Boulevard,32837-6131
+node,923988602,McDonald's,McDonald's,Florida,28.4479191,-81.4248842,Orlando,South John Young Parkway,32819
+node,924797549,McDonald's,McDonald's,Florida,28.5381038,-81.1500618,Orlando,South Avalon Park Boulevard,32828
+node,924797550,McDonald's,McDonald's,Florida,28.5661851,-81.218443,Orlando,East Colonial Drive,32817
+node,1072058636,McDonald's,McDonald's,Florida,26.2387549,-80.2554838,Coral Springs,North University Drive,33071
+node,1072058683,McDonald's,McDonald's,Florida,26.2079072,-80.2215275,North Lauderdale,West McNab Road,33068
+node,1268101979,McDonald's,McDonald's,Florida,28.6658424,-80.8682305,Mims,West Main Street,32754
+node,1291917979,Steak 'n Shake,Steak 'n Shake,Florida,27.9931296,-81.9559372,,,33813
+node,1292539564,Five Guys,Five Guys,Florida,28.0133751,-81.9574767,Lakeland,South Florida Avenue,33803
+node,1307900193,McDonald's,McDonald's,Florida,28.1220689,-80.6390253,Melbourne,Sarno Road,32935
+node,1363750172,McDonald's,McDonald's,Florida,28.0685841,-82.4686415,Tampa,West Fletcher Avenue,33612
+node,1570396345,McDonald's,McDonald's,Florida,28.5526941,-80.8473213,Titusville,Ronald McNair Way,32780
+node,1576341806,McDonald's,McDonald's,Florida,25.7330265,-80.303271,Miami,Southwest 40th Street,33155
+node,1579239611,Steak 'n Shake,Steak 'n Shake,Florida,29.2114971,-82.0635177,,Northeast 24th Street,34470
+node,1595123873,Shake Shack,Shake Shack,Florida,28.5550293,-81.2046123,,,
+node,1607112098,Five Guys,Five Guys,Florida,28.0550022,-82.4293652,Tampa,East Fowler Avenue,33612
+node,1615165606,McDonald's,McDonald's,Florida,28.9816614,-81.2988269,Deland,US 17/92,32720
+node,1615951953,Steak 'n Shake,Steak 'n Shake,Florida,27.4619925,-82.5628667,,Cortez Road,34203
+node,1668185238,McDonald's,McDonald's,Florida,28.5685553,-80.7977789,Titusville,South Washington Avenue,32780
+node,1706451248,McDonald's,McDonald's,Florida,28.1461217,-82.3538165,Tampa,Bruce B Downs Boulevard,33647
+node,1720881184,McDonald's,McDonald's,Florida,28.0084259,-82.5045427,Tampa,North Dale Mabry Highway,33614
+node,1766521133,Five Guys,Five Guys,Florida,27.836713,-82.6834293,Pinellas Park,Highway 19 North,33781
+node,1767129686,Five Guys,Five Guys,Florida,27.9601286,-82.7276497,Clearwater,Gulf to Bay Boulevard,33759
+node,1767166652,McDonald's,McDonald's,Florida,28.0190154,-82.758631,Dunedin,Main Street,34698
+node,1768291161,McDonald's,McDonald's,Florida,27.8456665,-82.6853318,Pinellas Park,US-19,33781
+node,1770496720,McDonald's,McDonald's,Florida,28.6191245,-80.8426526,Titusville,Garden Street,32796
+node,1828125454,Five Guys,Five Guys,Florida,30.4646261,-84.2711463,Tallahassee,Thomasville Road,32303
+node,1828192563,McDonald's,McDonald's,Florida,28.0167216,-81.6326395,Dundee,US Highway 27 South,33838
+node,1832738567,Steak 'n Shake,Steak 'n Shake,Florida,27.9240077,-82.5064424,,South Dale Mabry Highway,33629
+node,1876304822,Five Guys,Five Guys,Florida,27.7854474,-82.7297312,,,
+node,1878789463,McDonald's,McDonald's,Florida,28.4669505,-82.6206176,Spring Hill,Commercial Way,34606
+node,1929879945,McDonald's,McDonald's,Florida,26.3933107,-80.1031,Boca Raton,Yamato Road,33431
+node,2012772243,McDonald's,McDonald's,Florida,27.8932145,-82.3198245,Riverview,Bloomingdale Avenue,33569
+node,2140735893,Five Guys,Five Guys,Florida,30.2625238,-81.5270565,Jacksonville,Town Center Parkway,32246
+node,2169308342,Five Guys,Five Guys,Florida,30.5070541,-84.2489721,Tallahassee,Thomasville Road,32309
+node,2255323154,McDonald's,McDonald's,Florida,30.47174,-83.890558,,,
+node,2265387249,McDonald's,McDonald's,Florida,28.4795816,-80.7704302,Port Saint John,North US Highway 1,32927
+node,2265500637,Five Guys,Five Guys,Florida,28.5240134,-81.5853505,Winter Garden,Daniels Road,34787
+node,2294954158,Five Guys,Five Guys,Florida,28.2427491,-80.7266723,Viera,Town Center Avenue,32940
+node,2340733010,Five Guys,Five Guys,Florida,29.6231135,-82.3757832,Gainesville,Southwest 35 Boulevard,32608
+node,2444640262,McDonald's,McDonald's,Florida,26.8962035,-82.0065824,Punta Gorda,Mac Drive,33950
+node,2459843438,McDonald's,McDonald's,Florida,28.025195,-82.150608,Plant City,Thonotosassa Road,33566-1400
+node,2555846993,Steak 'n Shake,Steak 'n Shake,Florida,28.662843,-81.382528,Altamonte Springs,East Altamonte Drive,32701
+node,2568569260,Five Guys,Five Guys,Florida,28.8450134,-82.02253,The Villages,Kiessel Road,32163
+node,2638492184,McDonald's,McDonald's,Florida,28.238544,-81.654434,Davenport,US Highway 27n,33897
+node,2685851535,McDonald's,McDonald's,Florida,30.1028611,-81.7116608,Orange Park,US Highway 17,32003
+node,2686072052,McDonald's,McDonald's,Florida,30.6278862,-81.5519238,,,
+node,2699200087,McDonald's,McDonald's,Florida,26.153268,-80.2836329,Sunrise,Sunset Strip,33322
+node,2699278842,Five Guys,Five Guys,Florida,26.1465674,-80.3332081,Sunrise,Sunrise Boulevard,33323
+node,2715625952,McDonald's,McDonald's,Florida,25.8968984,-80.3504653,Hialeah,West 80th Street,33016
+node,2723707472,McDonald's,McDonald's,Florida,29.2662758,-82.1905584,Ocala,Highway 326,34482
+node,2731406903,McDonald's,McDonald's,Florida,28.6711356,-81.4529996,Apopka,East Semoran Boulevard,32703
+node,2848754920,McDonald's,McDonald's,Florida,30.4027717,-87.3431884,Pensacola,South Blue Angel Parkway,32506
+node,2863177415,McDonald's,McDonald's,Florida,27.4133835,-80.4001527,Fort Pierce,West Okeechobee Road,34945
+node,2921612226,McDonald's,McDonald's,Florida,26.6181989,-81.7694938,Fort Myers,Colonial Boulevard,33905
+node,3010652438,Five Guys,Five Guys,Florida,28.1929954,-82.6380288,Trinity,SR-54,34655
+node,3152161829,Five Guys,Five Guys,Florida,25.813025,-80.3544276,Doral,Northwest 41st Street,33178
+node,3164028524,Five Guys,Five Guys,Florida,30.1968476,-81.8271217,Jacksonville,Apple Cross Road,32222
+node,3177685069,Steak 'n Shake,Steak 'n Shake,Florida,28.7556769,-81.3511285,,,32746
+node,3210930862,McDonald's,McDonald's,Florida,26.0357293,-80.1436411,Dania Beach,South Federal Highway,33004
+node,3221886736,McDonald's,McDonald's,Florida,27.8556756,-82.3260875,Riverview,US Highway 301,33569
+node,3234602914,McDonald's,McDonald's,Florida,28.4313801,-81.3077449,Orlando,Jeff Fuqua Boulevard,32827
+node,3235690281,McDonald's,McDonald's,Florida,26.0337984,-80.1651634,Hollywood,Sheridan Street,33020
+node,3251187943,McDonald's,McDonald's,Florida,26.7536849,-80.0736559,West Palm Beach,West 45th Street,33401
+node,3256558371,McDonald's,McDonald's,Florida,26.2438355,-80.1644377,Pompano Beach,Northwest 31st Avenue,33069
+node,3356013152,Five Guys,Five Guys,Florida,25.7555626,-80.3668745,Miami,Southwest 107th Avenue,33174
+node,3431100063,McDonald's,McDonald's,Florida,30.0577205,-81.5367331,Saint Augustine,Natures Walk Parkway,32092
+node,3452976010,,Five Guys,Florida,24.5511907,-81.7988753,,,
+node,3487574993,McDonald's,McDonald's,Florida,30.7487539,-85.3825209,,,
+node,3538799817,Five Guys,Five Guys,Florida,30.2176347,-85.8746189,Panama City Beach,South Pier Park Drive,32413
+node,3539665328,Shake Shack,Shake Shack,Florida,30.2588142,-81.5268578,,,
+node,3554478742,McDonald's,McDonald's,Florida,26.2036551,-80.1567523,Fort Lauderdale,West Cypress Creek Road,33309
+node,3577134769,McDonald's,McDonald's,Florida,26.230478,-80.157242,Pompano Beach,Southwest 26th Avenue,33069
+node,3679309893,McDonald's,McDonald's,Florida,27.9123916,-82.3488583,Riverview,US Highway 301 South,33578
+node,3723487910,McDonald's,McDonald's,Florida,28.0876792,-82.4604485,Tampa,West Bearss Avenue,33613
+node,3729509132,McDonald's,McDonald's,Florida,27.8718473,-82.5068485,Tampa,South Dale Mabry Drive,33611
+node,3812756188,McDonald's,McDonald's,Florida,28.0322543,-82.4222892,Tampa,East Busch Boulevard,33612
+node,3873242496,McDonald's,McDonald's,Florida,25.8419834,-80.3699713,Miami,Northwest 104 Avenue,33186
+node,3900612057,McDonald's,McDonald's,Florida,25.8099292,-80.3174087,Miami,Northwest 36th Street,33166
+node,3937067328,Five Guys,Five Guys,Florida,28.6488579,-81.267636,Winter Springs,Red Bug Lake Road,32708
+node,4001731082,McDonald's,McDonald's,Florida,25.7904261,-80.1320587,Miami Beach,Washington Avenue,33139
+node,4001770889,Five Guys,Five Guys,Florida,25.787687,-80.1319682,Miami Beach,Washington Avenue,33139
+node,4016454194,McDonald's,McDonald's,Florida,28.4615268,-82.5419905,Spring Hill,Springhill Drive,34608
+node,4060934125,McDonald's,McDonald's,Florida,28.663703,-81.3453055,Casselberry,East Altamonte Drive,32730
+node,4080738180,McDonald's,McDonald's,Florida,26.6782337,-80.2017548,West Palm Beach,South State Road 7,33411
+node,4086976112,Five Guys,Five Guys,Florida,26.1110168,-80.2521026,Plantation,South University Drive,33324
+node,4112997690,Five Guys,Five Guys,Florida,26.5577748,-81.8722527,Fort Myers,South Cleveland Avenue,33907
+node,4113045789,Culver's,Culver's,Florida,26.5583593,-81.871123,Fort Myers,South Cleveland Avenue,33907
+node,4129300189,Five Guys,Five Guys,Florida,26.5055201,-81.9100731,Fort Myers,Summerlin Road,33908
+node,4143678299,McDonald's,McDonald's,Florida,29.6793889,-82.3396003,Gainesville,Northwest 13th Street,32609
+node,4162337389,Steak 'n Shake,Steak 'n Shake,Florida,26.6135467,-81.8073486,,,33905
+node,4189898790,McDonald's,McDonald's,Florida,30.6421397,-81.4582154,,,
+node,4189899107,McDonald's,McDonald's,Florida,30.620008,-81.6454131,,,
+node,4191773456,Five Guys,Five Guys,Florida,29.6748473,-82.388374,Gainesville,Northwest 16th Boulevard,32605
+node,4257495008,McDonald's,McDonald's,Florida,28.8725581,-81.1648834,Deltona,Howland Boulevard,32738
+node,4323268636,Five Guys,Five Guys,Florida,28.0372329,-80.6636765,Melbourne,Palm Bay Road Northeast,32904
+node,4334563431,McDonald's,McDonald's,Florida,26.6205469,-81.9375935,,,
+node,4368854299,McDonald's,McDonald's,Florida,26.2732408,-80.1827315,Coconut Creek,West Sample Road,33073
+node,4424400306,Five Guys,Five Guys,Florida,26.53723,-80.0901573,Boynton Beach,North Congress Avenue,33426
+node,4499014495,Shake Shack,Shake Shack,Florida,25.7100843,-80.2819468,,,
+node,4499033889,Shake Shack,Shake Shack,Florida,25.7909719,-80.1401129,Miami Beach,Lincoln Road,33139
+node,4630900345,McDonald's,McDonald's,Florida,26.9416398,-80.1918555,Jupiter,Indian Town Road,33468
+node,4631086399,McDonald's,McDonald's,Florida,30.3016751,-81.7593287,Jacksonville,Normandy Boulevard,32205
+node,4740023322,Five Guys,Five Guys,Florida,30.416567,-87.2045951,Pensacola,,32502
+node,4740698959,McDonald's,McDonald's,Florida,26.3091589,-80.2015324,Coconut Creek,North State Road 7,33073
+node,4743865124,McDonald's,McDonald's,Florida,26.2864374,-80.247644,Coral Springs,Wiles Road,33076
+node,4745132254,McDonald's,McDonald's,Florida,26.2601371,-80.127606,Pompano Beach,Northwest 24th Street,33060
+node,4784130379,McDonald's,McDonald's,Florida,26.3015382,-80.132555,Deerfield Beach,South Military Trail,33442
+node,4811733616,McDonald's,McDonald's,Florida,29.6522698,-82.3373722,Gainesville,West University Avenue,32601
+node,4852923327,McDonald's,McDonald's,Florida,26.2736311,-81.746472,Naples,Tavilla Circle,34110
+node,4858714956,Five Guys,Five Guys,Florida,25.9554069,-80.1410483,Aventura,Biscayne Boulevard,33180
+node,4860845208,Five Guys,Five Guys,Florida,24.5658262,-81.7719919,Key West,North Roosevelt Boulevard,33040
+node,5015265223,McDonald's,McDonald's,Florida,27.2619482,-82.5234168,Sarasota,Tamiami Trail,34231
+node,5024187016,McDonald's,McDonald's,Florida,28.2309559,-80.7156019,Melbourne,North Wickham Road,32940
+node,5025208159,Five Guys,Five Guys,Florida,25.7784265,-80.1867486,Miami,Biscayne Boulevard,33132
+node,5109693867,McDonald's,McDonald's,Florida,26.2745414,-80.1323354,Pompano Beach,West Sample Road,33064
+node,5113108912,McDonald's,McDonald's,Florida,26.3180702,-80.1081781,Deerfield Beach,West Hillsboro Boulevard,33441-0978
+node,5120056096,McDonald's,McDonald's,Florida,26.1668203,-80.1488739,Oakland Park,West Oakland Park Boulevard,33311
+node,5127542116,Five Guys,Five Guys,Florida,28.3462874,-81.4850409,Kissimmee,Vineland Road,34746
+node,5187490151,McDonald's,McDonald's,Florida,29.2139429,-82.1989333,Ocala,Northwest 46th Terr,34482
+node,5198584590,McDonald's,McDonald's,Florida,26.3644882,-80.1221819,Boca Raton,North Military Trail,33486
+node,5272264356,McDonald's,McDonald's,Florida,26.0641495,-80.3600261,Davie,Weston Road,33331
+node,5273203844,McDonald's,McDonald's,Florida,28.7567175,-81.3510926,Lake Mary,West Lake Mary Boulevard,32746-3349
+node,5284876836,Five Guys,Five Guys,Florida,28.8260018,-81.6410656,Mount Dora,US Highway 441,32757
+node,5352146374,McDonald's,McDonald's,Florida,27.9812184,-82.2854208,Seffner,East Drive Martin Luther King Jr,33584
+node,5478020084,McDonald's,McDonald's,Florida,26.2121073,-81.729932,Naples,Pine Ridge Road,34119
+node,5496178076,McDonald's,McDonald's,Florida,26.1886755,-80.1288915,Fort Lauderdale,East Commercial,33334
+node,5504671950,Steak 'n Shake,Steak 'n Shake,Florida,28.9281559,-82.0283432,,,32162
+node,5526780191,Five Guys,Five Guys,Florida,26.0893367,-81.6879576,Naples,Collier Boulevard,34113
+node,5527389963,McDonald's,McDonald's,Florida,26.1493467,-81.6887301,,,
+node,5548387905,Five Guys,Five Guys,Florida,26.4072702,-81.8094902,Estero,Via Villagio Parkway,33928
+node,5571348085,McDonald's,McDonald's,Florida,29.6025035,-82.0861672,,,
+node,5577822821,McDonald's,McDonald's,Florida,28.6023977,-81.5518113,Ocoee,Ocoee Apopka Road,34761
+node,5657098023,Shake Shack,Shake Shack,Florida,28.4468017,-81.3950892,,,
+node,5657145521,Shake Shack,Shake Shack,Florida,28.486754,-81.4285417,,,
+node,5703854326,McDonald's,McDonald's,Florida,25.4576051,-80.472343,Florida City,South Dixie Highway,33034
+node,5748651770,Five Guys,Five Guys,Florida,30.6039473,-87.1233112,Pace,Highway 90,32571
+node,5764890535,Five Guys,Five Guys,Florida,26.6160171,-81.7995255,Fort Myers,Forum Boulevard,33905
+node,5813280731,Five Guys,Five Guys,Florida,26.0986432,-80.1295741,Fort Lauderdale,Cordova Road,33316
+node,5814026762,McDonald's,McDonald's,Florida,30.3064222,-81.8479528,Jacksonville,Chaffee Road South,32221-1105
+node,5835632620,Culver's,Culver's,Florida,27.1744283,-80.2522166,Stuart,South Kanner Highway,34994
+node,5882811288,McDonald's,McDonald's,Florida,26.1098876,-80.2984991,Davie,State Route 84,33325
+node,5884716369,McDonald's,McDonald's,Florida,29.1425421,-81.0358631,Port Orange,Clyde Morris Boulevard,32119
+node,5889528047,Five Guys,Five Guys,Florida,26.008665,-80.3546272,Pembroke Pines,Pines Boulevard,33027
+node,5943292015,Culver's,Culver's,Florida,28.9278221,-82.0119476,The Villages,Wedgewood Lane,32162
+node,5943292019,Culver's,Culver's,Florida,27.8388252,-82.6983185,Pinellas Park,Park Boulevard,33781
+node,5943292020,Culver's,Culver's,Florida,27.7861355,-82.6789205,Saint Petersburg,34th Street North,33713
+node,5943292022,Culver's,Culver's,Florida,26.3307198,-81.7565671,Bonita Springs,Bonita Beach Road Southeast,34135
+node,6011150552,Five Guys,Five Guys,Florida,30.189246,-85.6710539,Panama City,West 23rd Street,32405
+node,6027210486,Five Guys,Five Guys,Florida,28.4454092,-81.4715247,Orlando,International Drive,32819
+node,6027254386,Five Guys,Five Guys,Florida,28.4478716,-81.4769098,Orlando,Turkey Lake Road,32819
+node,6034440777,McDonald's,McDonald's,Florida,25.4852515,-80.4598279,Miami,South Dixie Highway,33033
+node,6037066620,McDonald's,McDonald's,Florida,25.8873541,-80.2910078,Hialeah,West 4th Avenue,33014-5373
+node,6076173901,McDonald's,McDonald's,Florida,25.7365769,-80.2462963,Miami,South Dixie Highway,33133
+node,6080057205,McDonald's,McDonald's,Florida,25.7649238,-80.2412173,Miami,Southwest 8th Street,33135
+node,6087806686,McDonald's,McDonald's,Florida,25.876693,-80.3308985,Hialeah,West 24th Avenue,33016-4429
+node,6096537780,McDonald's,McDonald's,Florida,25.8978241,-80.2316958,Opa Locka,Opa Locka Boulevard,33167
+node,6108953431,McDonald's,McDonald's,Florida,26.1693288,-80.295678,sunrise,West Oakland Park Boulevard,33351
+node,6258412690,McDonald's,McDonald's,Florida,26.6757472,-80.6700299,,,
+node,6304184053,Five Guys,Five Guys,Florida,27.2598193,-82.5200543,Sarasota,South Tamiami Trail,34231
+node,6322133783,McDonald's,McDonald's,Florida,27.0169996,-82.0549402,Port Charlotte,Peachland Boulevard,33954
+node,6371375498,Culver's,Culver's,Florida,27.0227978,-82.0472183,Port Charlotte,Kings Highway,33983
+node,6463548997,Five Guys,Five Guys,Florida,27.3924655,-82.452491,Bradenton,Cooper Creek Boulevard,34201
+node,6463710933,McDonald's,McDonald's,Florida,27.5310007,-82.5007957,Ellenton,US Highway 301 North,34222
+node,6556370990,McDonald's,McDonald's,Florida,30.7639852,-85.5419677,,,
+node,6577628739,Shake Shack,Shake Shack,Florida,25.9580826,-80.1428096,Aventura,Biscayne Boulevard,33180
+node,6601819680,Five Guys,Five Guys,Florida,27.7916936,-82.7271478,Saint Petersburg,Tyrone Boulevard North,33710
+node,6653699135,McDonald's,McDonald's,Florida,27.0059146,-82.1328757,Port Charlotte,Tamiami Trail,33948
+node,6681590709,Five Guys,Five Guys,Florida,26.8431532,-80.0891588,Palm Beach Gardens,Legacy Avenue,33410
+node,6700710907,Five Guys,Five Guys,Florida,27.4849899,-81.4810713,Sebring,North Highway 27,33870
+node,6738876504,Steak 'n Shake,Steak 'n Shake,Florida,26.070884,-80.1455388,,,33315
+node,6754826341,McDonald's,McDonald's,Florida,26.2706451,-81.7460784,,,
+node,6766703903,Shake Shack,Shake Shack,Florida,28.5977717,-81.3661078,,,
+node,6813150047,Five Guys,Five Guys,Florida,27.0060401,-82.1310098,Port Charlotte,Tamiami Trail,33948
+node,6903802643,Five Guys,Five Guys,Florida,28.4756224,-81.4506374,,,
+node,6923918386,McDonald's,McDonald's,Florida,28.5366688,-82.4077698,,,
+node,6948580115,McDonald's,McDonald's,Florida,28.4717383,-81.6284748,Winter Garden,Hamlin Groves Trail,34787
+node,6964250551,Culver's,Culver's,Florida,27.7915725,-82.3308974,Riverview,Big Bend Road,33579
+node,6964257256,Culver's,Culver's,Florida,30.1054386,-81.8257341,Middleburg,Blanding Boulevard,32068
+node,6964262698,Culver's,Culver's,Florida,28.5343093,-82.5195088,Brooksville,Cortez Boulevard,34613
+node,6964273593,Culver's,Culver's,Florida,28.1389968,-81.636749,Haines City,US 27 (FL),33844
+node,6982142840,McDonald's,McDonald's,Florida,30.3875905,-87.0856753,Gulf Breeze,Gulf Breeze Parkway,32563-3352
+node,6982143918,McDonald's,McDonald's,Florida,30.5373431,-87.0878586,Milton,Avalon Boulevard,32583
+node,6982149731,McDonald's,McDonald's,Florida,30.4142434,-86.6050047,Fort Walton Beach,Eglin Parkway Northeast,32548
+node,6982151087,McDonald's,McDonald's,Florida,30.5910815,-87.1759424,Pace,Caroline Street,32571
+node,7048198013,McDonald's,McDonald's,Florida,30.7341803,-86.3489913,Defuniak Springs,State Highway 285 South,32435
+node,7106227759,McDonald's,McDonald's,Florida,30.4428454,-85.0481486,,,
+node,7129730994,Five Guys,Five Guys,Florida,27.1778483,-80.2360269,Stuart,Southeast Federal Highway,34994
+node,7134852114,McDonald's,McDonald's,Florida,28.0257169,-82.4847329,Tampa,North Armenia Avenue,33604
+node,7200775854,McDonald's,McDonald's,Florida,30.0658805,-81.4942527,Jacksonville,County Road 210 West,32259
+node,7205158463,McDonald's,McDonald's,Florida,26.1002471,-80.2008264,Fort Lauderdale,South State Highway Seven,33317
+node,7212117853,McDonald's,McDonald's,Florida,30.1175753,-81.62627,Saint Johns,Fl-13 North,32259
+node,7447630482,McDonald's,McDonald's,Florida,28.0535436,-81.7766422,Auburndale,Havendale Boulevard,33823
+node,7516318946,McDonald's,McDonald's,Florida,25.7865943,-80.335388,,,
+node,7527823811,McDonald's,McDonald's,Florida,25.7633147,-80.2629154,Miami,Southwest 9th Street,33134
+node,7535463710,McDonald's,McDonald's,Florida,25.7776842,-80.2869516,Miami,Northwest 7th Street,33126
+node,7563793885,Freddy's,Freddy's,Florida,28.5059552,-81.3766657,,,
+node,7667661732,Five Guys,Five Guys,Florida,26.4402356,-80.0788841,Delray Beach,Linton Boulevard,33444
+node,7689402938,McDonald's,McDonald's,Florida,28.4074597,-81.4502894,Orlando,Central Florida Parkway,32821-9774
+node,7692941085,McDonald's,McDonald's,Florida,28.5662123,-81.1969919,Orlando,East Colonial Drive,32826
+node,7696015269,McDonald's,McDonald's,Florida,28.6969683,-81.261973,Winter Springs,E State Road 434,32708
+node,7721828084,Five Guys,Five Guys,Florida,28.0610901,-82.7097259,Palm Harbor,East Lake Road,34685
+node,7741608730,McDonald's,McDonald's,Florida,28.5247264,-81.310091,Orlando,South Semoran Boulevard,32807-2919
+node,7768341164,McDonald's,McDonald's,Florida,28.4620341,-81.2725241,Orlando,Narcoossee Road,32829
+node,7903474137,McDonald's,McDonald's,Florida,28.3366662,-81.5918338,Kissimmee,West Irlo Bronson Memorial Highway,34747
+node,8250477044,McDonald's,McDonald's,Florida,28.8918397,-82.485392,,,
+node,8270586737,Shake Shack,Shake Shack,Florida,26.072962,-80.1436721,,,
+node,8312907678,Five Guys,Five Guys,Florida,26.2108867,-81.7941811,Naples,Pine Ridge Road,34109
+node,8406412227,Steak 'n Shake,Steak 'n Shake,Florida,26.5887935,-81.8696696,,,33907
+node,8522610263,Five Guys,Five Guys,Florida,30.1795461,-82.679813,Lake City,West 90,32055
+node,8542662903,McDonald's,McDonald's,Florida,28.7868856,-81.3586837,Lake Mary,International Parkway,32746
+node,8616111581,McDonald's,McDonald's,Florida,30.4881404,-86.1230999,Freeport,US Highway 331 South,32439
+node,8616112018,Five Guys,Five Guys,Florida,30.3778496,-86.3518257,Miramar Beach,Poinciana Boulevard,32550
+node,8616333187,McDonald's,McDonald's,Florida,28.7005116,-81.3275649,Longwood,North Highway 17,32750
+node,8624220299,McDonald's,McDonald's,Florida,29.0872326,-81.3248122,Deland,Williamsburg Place,32720
+node,8626686862,McDonald's,McDonald's,Florida,28.9502572,-81.2521825,Deltona,Halifax Crossings Boulevard,32725
+node,8630561405,Culver's,Culver's,Florida,29.2795063,-81.0735923,Ormond Beach,West Granada Boulevard,32174
+node,8633143596,McDonald's,McDonald's,Florida,28.4960399,-81.3974238,Blossom,South Orange,32839
+node,8641488053,McDonald's,McDonald's,Florida,28.9212711,-81.2982209,Orange City,Enterprise Road,32763
+node,8641526236,McDonald's,McDonald's,Florida,29.0049366,-80.9154183,New Smyrna Beach,South Dixie Freeway,32168
+node,8649265042,McDonald's,McDonald's,Florida,30.325029,-81.4006078,Atlantic Beach,Atlantic Boulevard,32233
+node,8656810899,Five Guys,Five Guys,Florida,27.0234492,-82.0464508,Punta Gorda,Kings Highway,33983
+node,8668444161,McDonald's,McDonald's,Florida,27.0181977,-80.4639732,,,
+node,8676200789,Five Guys,Five Guys,Florida,28.0050963,-81.7209749,Winter Haven,Cypress Gardens Boulevard,33880
+node,8677292291,Five Guys,Five Guys,Florida,28.6628267,-81.3846977,Altamonte Springs,East Altamonte Drive,32701
+node,8681396196,McDonald's,McDonald's,Florida,30.352397,-81.5766408,Jacksonville,Merrill Road,32277
+node,8681398619,McDonald's,McDonald's,Florida,30.3656796,-81.5974406,Jacksonville,Fort Caroline Road,32277
+node,8681434326,Steak 'n Shake,Steak 'n Shake,Florida,28.552583,-81.478186,,,32818
+node,8693593368,Five Guys,Five Guys,Florida,28.4755151,-81.4508817,Orlando,International Drive,32819
+node,8712536643,McDonald's,McDonald's,Florida,30.3995501,-83.358307,,,
+node,8753231493,McDonald's,McDonald's,Florida,28.2455437,-81.2450062,Saint Cloud,East Irlo Bronson Memorial Highway,34769
+node,8839797137,Culver's,Culver's,Florida,27.0725084,-82.4227951,Venice,Tamiami Trail,34293
+node,8920856418,McDonald's,McDonald's,Florida,28.7468208,-81.8759788,Leesburg,US Highway 27,34748
+node,8926718568,McDonald's,McDonald's,Florida,30.294031,-81.6052493,Jacksonville,Beach Boulevard,32207
+node,8975197940,Five Guys,Five Guys,Florida,28.4472952,-81.3940265,Orlando,South Orange Blossom Trail,32809
+node,9010612072,McDonald's,McDonald's,Florida,26.7794171,-80.2927255,Loxahatchee,Orange Boulevard,33470
+node,9060707849,Five Guys,Five Guys,Florida,27.337247,-82.4630131,Sarasota,Fruitville Road,34232
+node,9241067591,Five Guys,Five Guys,Florida,27.3131055,-80.4050343,Port Saint Lucie,Northwest Saint Lucie West Boulevard,34986
+node,9273103211,McDonald's,McDonald's,Florida,28.4356813,-81.3013537,Orlando,,32827
+node,9335308993,Five Guys,Five Guys,Florida,25.8977326,-80.1622439,North Miami,Biscayne Boulevard,33181
+node,9397966760,Shake Shack,Shake Shack,Florida,25.6912626,-80.3136179,,,
+node,9419664140,McDonald's,McDonald's,Florida,30.4376444,-81.6980603,Jacksonville,Lem Turner Road,32218
+node,9601691896,Five Guys,Five Guys,Florida,27.0372077,-82.2130791,North Port,Tamiami Trail,34287
+node,9728526155,Culver's,Culver's,Florida,29.47508,-81.2205041,Palm Coast,East Highway 100,32164
+node,9910691123,McDonald's,McDonald's,Florida,27.2641277,-80.4011769,Port Saint Lucie,Southwest Gatlin Boulevard,34953
+node,10015215304,McDonald's,McDonald's,Florida,28.9279652,-82.0311838,The Villages,Wedgewood Lane,32162
+node,10015215313,Culver's,Culver's,Florida,28.8659968,-82.014799,Wildwood,Sundance Trail,34785
+node,10174910636,McDonald's,McDonald's,Florida,29.6362395,-83.1307179,,,
+node,10177592934,Whataburger,Whataburger,Florida,30.1058672,-81.8278904,Middleburg,Blanding Boulevard,32068
+node,10197168516,Five Guys,Five Guys,Florida,28.1952447,-82.5231487,Land o' Lakes,Aprile Drive,34638
+node,10198546128,McDonald's,McDonald's,Florida,29.7919442,-82.0422226,,,
+node,10224216928,McDonald's,McDonald's,Florida,27.894319,-81.9724728,,,
+node,10309016048,Whataburger,Whataburger,Florida,30.0600149,-81.5327287,Saint Johns,County Road 210,32259
+node,10557754463,McDonald's,McDonald's,Florida,30.7697483,-85.6840441,,,
+node,10580507037,McDonald's,McDonald's,Florida,29.0600441,-82.0568888,,,
+node,10686947650,McDonald's,McDonald's,Florida,25.6360729,-80.3361826,Palmetto Bay,South Dixie Highway,33176
+node,10742447369,McDonald's,McDonald's,Florida,28.2465152,-81.3006953,Saint Cloud,13th Street,34769
+node,10751906266,McDonald's,McDonald's,Florida,28.1809852,-81.4395373,Kissimmee,Pleasant Hill Road,34746
+node,10752136381,McDonald's,McDonald's,Florida,30.4959416,-87.2622706,Pensacola,Pensacola Boulevard,32505
+node,10785788059,McDonald's,McDonald's,Florida,28.9301423,-81.9297122,Lady Lake,North US Highway 27/441,32159
+node,10785882996,Culver's,Culver's,Florida,28.8234157,-81.6414768,Mount Dora,US Highway 441,32757
+node,10785883966,McDonald's,McDonald's,Florida,28.5930027,-81.7220176,Minneola,North Hancock Road,34715
+node,10785948596,McDonald's,McDonald's,Florida,28.8235738,-81.6433055,Mount Dora,US Highway 441,
+node,10786363874,McDonald's,McDonald's,Florida,28.8003441,-82.0075899,The Villages,Everglades Lane,32163
+node,10786373674,McDonald's,McDonald's,Florida,28.8427637,-82.0283221,Wildwood,Signature Drive,34785
+node,10786374560,McDonald's,McDonald's,Florida,28.8653217,-81.9554001,The Villages,Colony Boulevard,32162
+node,10824442409,McDonald's,McDonald's,Florida,25.8597789,-80.2100624,Miami,Northwest 7th Avenue,33150
+node,10938661910,Five Guys,Five Guys,Florida,30.4170467,-86.6070411,Fort Walton Beach,Eglin Parkway Northeast,32548
+node,10940499182,Freddy's,Freddy's,Florida,30.5289663,-87.2748947,,,
+node,11087809947,Shake Shack,Shake Shack,Florida,27.9523878,-82.5031937,,,
+node,11098441788,Steak 'n Shake,Steak 'n Shake,Florida,27.8125049,-82.7545665,Saint Petersburg,Park Street North,33709
+node,11148327550,Shake Shack,Shake Shack,Florida,28.387465,-81.4925603,,,
+node,11201035802,McDonald's,McDonald's,Florida,29.0541723,-81.303,DeLand,East International Speedway Boulevard,32724
+node,11587849079,McDonald's,McDonald's,Florida,26.1978878,-81.8007202,Naples,Tamiami Trail North,34103
+node,11608157911,Five Guys,Five Guys,Florida,28.3806328,-81.6156733,Winter Garden,Hartzog Road,34787
+node,11746719508,McDonald's,McDonald's,Florida,25.1087759,-80.427384,Key Largo,Overseas Highway,33037
+node,11751435768,McDonald's,McDonald's,Florida,30.5349409,-87.3800899,Pensacola,West Nine Mile Road,32526
+node,11833501469,McDonald's,McDonald's,Florida,28.8832461,-81.239666,,East Normandy Boulevard,32725
+node,11960062287,Five Guys,Five Guys,Florida,28.474189,-81.3091975,Orlando,South Semoran Boulevard,32822
+node,11960062323,Five Guys,Five Guys,Florida,28.4946234,-81.4246492,Orlando,Gardens Park Boulevard,32839
+node,11960062336,Five Guys,Five Guys,Florida,28.3181478,-81.4686992,Kissimmee,Vineland Road,34746
+node,11961207990,McDonald's,McDonald's,Florida,28.3085284,-81.6663336,Davenport,US 27,33897
+node,11962545970,Culver's,Culver's,Florida,28.0478202,-82.505083,Tampa,North Dale Mabry Highway,33618
+node,11962545975,Five Guys,Five Guys,Florida,28.0779731,-82.5072857,Tampa,North Dale Mabry Highway,33618
+node,11962546015,Five Guys,Five Guys,Florida,27.8953332,-82.7793265,Largo,Ulmerton Road,33771
+node,11964613181,Five Guys,Five Guys,Florida,25.6836351,-80.3133093,Pinecrest,South Dixie Highway,33156
+node,11964613191,Five Guys,Five Guys,Florida,25.6552612,-80.412877,Miami,Southwest 120th Street,33186
+node,11967641832,McDonald's,McDonald's,Florida,26.177102,-80.268358,,Pine Island Road,33351-6045
+node,11967692897,McDonald's,McDonald's,Florida,28.0546893,-81.9506922,,East Memorial Boulevard,33801
+node,11986376433,McDonald's,McDonald's,Florida,30.2506027,-81.7533502,Jacksonville,103rd Street,32210
+node,11986376447,Five Guys,Five Guys,Florida,30.478446,-81.6386579,Jacksonville,City Square Drive,32218
+node,11986376450,Five Guys,Five Guys,Florida,30.1947499,-81.5509645,Jacksonville,Southside Boulevard,32256
+node,11986376457,McDonald's,McDonald's,Florida,30.317354,-81.491443,Jacksonville,Atlantic Boulevard,32207
+node,11986393987,Five Guys,Five Guys,Florida,30.1949018,-81.622707,Jacksonville,San Jose Boulevard,32257
+node,12001383032,Five Guys,Five Guys,Florida,28.5982415,-81.2131688,Orlando,University Boulevard,32817
+node,12010080061,McDonald's,McDonald's,Florida,28.3690686,-81.5036862,Orlando,State Road 535,32821
+node,12058198623,McDonald's,McDonald's,Florida,25.822662,-80.271915,Hialeah,Hialeah Drive,33012
+node,12075600996,Culver's,Culver's,Florida,28.5646166,-81.1841102,Orlando,East Colonial Drive,32826
+node,12173836116,Five Guys,Five Guys,Florida,25.8073216,-80.1935913,Miami,Buena Vista Boulevard,33127
+node,12288492587,McDonald's,McDonald's,Florida,25.9353882,-80.2943474,,Northwest 57th Avenue,33015
+node,12288494155,McDonald's,McDonald's,Florida,25.9126667,-80.2121204,,Northwest 7th Avenue,33168
+node,12288498447,McDonald's,McDonald's,Florida,25.9109526,-80.319604,,Miami Lakes Drive,33014
+node,12288508531,McDonald's,McDonald's,Florida,25.9791879,-80.3367699,Miramar,Miramar Parkway,33027
+node,12288508544,McDonald's,McDonald's,Florida,26.1642562,-80.2244224,,West Oakland Park Boulevard,33313
+node,12288508545,McDonald's,McDonald's,Florida,26.2278635,-80.2255773,North Lauderdale,Southgate Boulevard,33068
+node,12288510005,McDonald's,McDonald's,Florida,25.9401943,-80.2455737,Miami Gardens,Northwest 27th Avenue,33056-3545
+node,12288510058,McDonald's,McDonald's,Florida,26.1799053,-80.202971,,State Road 7,33309
+node,12288510644,McDonald's,McDonald's,Florida,26.139551,-80.2021675,,,33313
+node,12288513631,McDonald's,McDonald's,Florida,25.8837447,-80.316942,,West 68th Street,33012
+node,12288514296,McDonald's,McDonald's,Florida,25.8618225,-80.2749556,,East 4th Avenue,33012
+node,12288514940,McDonald's,McDonald's,Florida,26.0222233,-80.2980852,,Taft Street,33026-2735
+node,12288516901,McDonald's,McDonald's,Florida,25.8595034,-80.3142986,,West 16th Avenue,33012
+node,12288522436,McDonald's,McDonald's,Florida,26.0071057,-80.3144393,,,33027
+node,12288528513,McDonald's,McDonald's,Florida,26.0455362,-80.3123856,,South Flamingo Road,33328
+node,12288530702,McDonald's,McDonald's,Florida,25.9876915,-80.2785331,,,33025
+node,12288530703,McDonald's,McDonald's,Florida,26.2849235,-80.2012909,Coconut Creek,North State Road 7,33073
+node,12288533290,McDonald's,McDonald's,Florida,26.0274073,-80.2087548,,,33021
+node,12288535465,McDonald's,McDonald's,Florida,26.5295334,-80.1479016,,Jog Road,33437
+node,12288536003,McDonald's,McDonald's,Florida,26.4542292,-80.1602255,,,33446
+node,12288543604,McDonald's,McDonald's,Florida,26.235887,-80.1992697,,West Atlantic Boulevard,33063
+node,12288543619,McDonald's,McDonald's,Florida,26.2909046,-80.0947415,,,33064
+node,12288544392,McDonald's,McDonald's,Florida,25.987104,-80.1429409,Hallandale Beach,Federal Highway,33009
+node,12288544503,McDonald's,McDonald's,Florida,26.2278634,-80.2701946,Tamarac,North Pine Island Road,33321
+node,12290198683,McDonald's,McDonald's,Florida,28.6542133,-81.2279078,,,32765
+node,12290384171,McDonald's,McDonald's,Florida,28.0819992,-81.9951183,,Kathleen Road,33810
+node,12290405913,McDonald's,McDonald's,Florida,28.9616537,-81.9679361,,,34491
+node,12290408459,McDonald's,McDonald's,Florida,29.1949133,-82.0917409,,East Silver Springs Boulevard,34470
+node,12290413958,McDonald's,McDonald's,Florida,29.222622,-82.1466393,,,34475
+node,12290423014,McDonald's,McDonald's,Florida,28.0230312,-81.9244807,,Bartow Road,33801
+node,12290426335,McDonald's,McDonald's,Florida,28.8328551,-82.3274038,,,34450
+node,12290427712,McDonald's,McDonald's,Florida,28.2461167,-82.1893707,,Gall Boulevard,33541
+node,12290435203,McDonald's,McDonald's,Florida,28.5465019,-82.3996901,,Broad Street,34601
+node,12290442363,McDonald's,McDonald's,Florida,29.0797683,-82.255753,,,34481
+node,12290444732,McDonald's,McDonald's,Florida,28.8540788,-82.3878146,,,34453
+node,12290446615,McDonald's,McDonald's,Florida,28.0262692,-81.97453,,Ariana Street,33803
+node,12290448612,McDonald's,McDonald's,Florida,28.5330821,-82.5092736,,Cortez Boulevard,34613
+node,12290448617,McDonald's,McDonald's,Florida,28.3478075,-82.1870077,,,33525
+node,12291894640,McDonald's,McDonald's,Florida,30.2237169,-81.6789813,,Ajax Street,32212
+node,12291918155,McDonald's,McDonald's,Florida,28.0044368,-81.7817761,,Spirit Lake Road,33880
+node,12291923659,McDonald's,McDonald's,Florida,28.1559916,-81.8023243,,,33868-9369
+node,12291923660,McDonald's,McDonald's,Florida,28.1051746,-81.6351422,,,33844
+node,12291923673,McDonald's,McDonald's,Florida,30.3206328,-81.4610613,,Atlantic Boulevard,32225
+node,12291927453,McDonald's,McDonald's,Florida,26.7098461,-80.1982724,,Okeechobee Boulevard,33411
+node,12291927455,McDonald's,McDonald's,Florida,26.6393274,-80.20475,,,33414
+node,12291927469,McDonald's,McDonald's,Florida,30.048813,-81.8089231,,Henley Road,32043
+node,12291927562,McDonald's,McDonald's,Florida,27.9681244,-81.8789426,,Clubhouse Road,33812
+node,12291927572,McDonald's,McDonald's,Florida,26.6180056,-80.1672977,,Lake Worth Road,33467
+node,12291929634,McDonald's,McDonald's,Florida,28.3412651,-81.43141,,Osceola Parkway,34741
+node,12291934935,McDonald's,McDonald's,Florida,26.6515727,-80.1458828,,Forest Hill Boulevard,33415
+node,12291934940,McDonald's,McDonald's,Florida,30.0051193,-81.6891015,,North Orange Avenue,32043
+node,12291934947,McDonald's,McDonald's,Florida,30.2708273,-81.7362475,,Blanding Boulevard,32210
+node,12291937989,McDonald's,McDonald's,Florida,26.6224064,-80.0893975,,South Congress Avenue,33460
+node,12291939667,McDonald's,McDonald's,Florida,27.9600221,-81.6229286,,Ridge Way,33859-7802
+node,12291943691,McDonald's,McDonald's,Florida,27.9388205,-81.9871302,,Shepherd Road,33811
+node,12291945288,McDonald's,McDonald's,Florida,28.1434604,-81.4715676,,Cypress Parkway,34759
+node,12291948236,McDonald's,McDonald's,Florida,26.58927,-80.1452017,,Lantana Road,33463
+node,12291948832,McDonald's,McDonald's,Florida,30.0997146,-81.775889,,Plantation Drive,32068
+node,12291951415,McDonald's,McDonald's,Florida,26.5123778,-80.0588394,,Federal Highway,33435
+node,12291955588,McDonald's,McDonald's,Florida,28.1845813,-80.5929216,,,32937
+node,12291963678,McDonald's,McDonald's,Florida,30.0719829,-81.8645118,,Blanding Boulevard,32068
+node,12291966062,McDonald's,McDonald's,Florida,30.1588353,-81.8329207,,Canavral Trace,32068
+node,12291969005,McDonald's,McDonald's,Florida,26.4253976,-81.4332801,,North 15th Street,34142
+node,12291969007,McDonald's,McDonald's,Florida,30.2873518,-81.4410561,,Beach Boulevard,32250
+node,12291969012,McDonald's,McDonald's,Florida,29.9561612,-82.9236059,,us 27,32008
+node,12291975674,McDonald's,McDonald's,Florida,30.1325103,-81.7823545,,Blanding Boulevard,32065
+node,12291983813,McDonald's,McDonald's,Florida,30.1604618,-81.6330529,,San Jose Boulevard,32223
+node,12291991921,McDonald's,McDonald's,Florida,30.4690563,-83.4088532,,East Base Street,32340-2768
+node,12333466290,Five Guys,Five Guys,Florida,28.3593401,-81.6780773,Clermont,US 27,34714
+node,12478608480,McDonald's,McDonald's,Florida,26.6801318,-80.1754928,,,
+node,12544263036,Culver's,Culver's,Florida,30.4265643,-84.2349833,,,
+node,12596120564,Culver's,Culver's,Florida,30.1369695,-85.5918068,Panama City,,32404
+node,12766705339,Five Guys,Five Guys,Florida,28.2259239,-81.6432198,Davenport,Posner Boulevard,33837
+node,12781980812,Culver's,Culver's,Florida,27.2084103,-81.8344421,Arcadia,Southeast Highway 70,34266
+node,12781980818,Culver's,Culver's,Florida,30.2545646,-81.4673152,Jacksonville,Hodges Boulevard,32224
+node,12781980819,Culver's,Culver's,Florida,30.610321,-87.0563202,Milton,US Highway 90,32570
+node,12781980820,Culver's,Culver's,Florida,28.5438175,-82.4009933,Brooksville,South Broad Street,34601
+node,12781980821,Culver's,Culver's,Florida,28.8885002,-82.4869995,Lecanto,North Lecanto Highway,34461-9678
+node,12781980824,Culver's,Culver's,Florida,27.9486586,-81.9702872,Lakeland,South Florida Avenue,33813
+node,12781980830,Culver's,Culver's,Florida,27.6074924,-81.5150757,Avon Park,US Highway 27 North,33825
+node,12781980832,Culver's,Culver's,Florida,29.8311633,-81.3229713,St. Augustine,US Highway 1,32086
+node,12781980833,Culver's,Culver's,Florida,27.9671993,-81.8781967,Highland City,Clubhouse Road,33812
+node,12781980836,Culver's,Culver's,Florida,26.0403053,-80.2505545,Cooper City,University Drive,33024
+node,12781980840,Culver's,Culver's,Florida,27.854142,-82.3046639,Riverview,Boyette Road,33569
+node,12781980843,Culver's,Culver's,Florida,29.0566425,-81.3049545,Deland,Summit Oak Place,32720
+node,12781980844,Culver's,Culver's,Florida,26.6818087,-81.9072115,Cape Coral,Northeast Pine Island Road,33909
+node,12781980847,Culver's,Culver's,Florida,27.4833948,-82.4124824,Bradenton,State Road 64 East,34211
+node,12781980848,Culver's,Culver's,Florida,26.2538994,-80.1996393,Margate,West Copans Road,33063
+node,12781980860,Culver's,Culver's,Florida,28.7645643,-81.2842761,Sanford,South Orlando Drive,32773
+node,12781980864,Culver's,Culver's,Florida,27.5206416,-82.5458969,Palmetto,US 301,34221
+node,12781980866,Culver's,Culver's,Florida,26.895597,-82.0105357,Punta Gorda,Jones Loop Road,33950
+node,12781980870,Culver's,Culver's,Florida,26.3922329,-81.8092499,Estero,Murano Del Lago Drive,34135
+node,12781980872,Culver's,Culver's,Florida,26.6837518,-80.287892,Loxahatchee Groves,Southern Boulevard,33470
+node,12781980876,Culver's,Culver's,Florida,27.471983,-81.4484177,Sebring,US 27,33870
+node,12781980879,Culver's,Culver's,Florida,28.8355007,-82.3516006,Inverness,West Main Street,34450
+node,12781980881,Culver's,Culver's,Florida,28.1106616,-81.9742229,Lakeland,US Highway 98 North,33809
+node,12781980884,Culver's,Culver's,Florida,30.4626005,-87.3011632,Pensacola,Mobile Highway,32526
+node,12781980888,Culver's,Culver's,Florida,28.4331442,-82.5457456,Spring Hill,County Line Road,34610
+node,12781980890,Culver's,Culver's,Florida,29.0137585,-80.977092,New Smyrna Beach,State Road 44,32168
+node,12781980895,Culver's,Culver's,Florida,28.2453848,-81.2570091,St. Cloud,East Irlo Bronson Memorial Highway,34769
+node,12781980896,Culver's,Culver's,Florida,26.7608833,-81.4483414,LaBelle,Lashley Street,33935
+node,12781980899,Culver's,Culver's,Florida,28.1764418,-82.4645622,Lutz,Walmart Way,33549
+node,12781980909,Culver's,Culver's,Florida,29.9150181,-81.3865585,St. Augustine,Stratton Boulevard,32084
+node,12781980917,Culver's,Culver's,Florida,26.1943291,-80.2605084,Tamarac,West Commercial Boulevard,33351
+node,12825664721,Five Guys,Five Guys,Florida,26.3307832,-81.7543834,,,
+node,12856646913,Five Guys,Five Guys,Florida,28.5457888,-81.7076087,,,
+node,12869297226,Steak 'n Shake,Steak 'n Shake,Florida,28.8738239,-82.0906172,,,
+node,12875637277,McDonald's,McDonald's,Florida,26.1300812,-81.771641,Naples,Tamiami Trail East,34112
+node,12908536902,Culver's,Culver's,Florida,29.1867479,-82.1830392,,West Silver Springs Boulevard,34475
+node,12977748117,Five Guys,Five Guys,Florida,26.7757223,-81.75863,,Cypress Parkway,
+node,13141936722,McDonald's,McDonald's,Florida,28.8075589,-82.577056,Homosassa Springs,South Suncoast Blvd,
+node,13153149101,Steak 'n Shake,Steak 'n Shake,Florida,26.2108175,-81.7648805,Naples,Pine Ridge Road,34109
+node,13153149107,McDonald's,McDonald's,Florida,26.2137806,-81.7690092,Naples,North Airport Road,34109
+node,13228716847,Shake Shack,Shake Shack,Florida,26.2540823,-81.7992679,,,
+node,13250302800,McDonald's,McDonald's,Florida,25.9529599,-81.7274023,Marco Island,North Collier Boulevard,34145
+node,13278574029,McDonald's,McDonald's,Florida,26.2732619,-81.8021493,Naples,Tamiami Trail North,34110
+node,13319416419,Culver's,Culver's,Florida,26.2163884,-81.7689296,Naples,Airport-Pulling Road,34109
+node,13413201901,Whataburger,Whataburger,Florida,29.8669023,-81.3290745,,Cobblestone Drive,32086
+node,13469755335,Shake Shack,Shake Shack,Florida,28.4114029,-81.3141176,Orlando,Jeff Fuqua Boulevard,32827
+node,13510188956,McDonald's,McDonald's,Florida,26.0659675,-81.7023231,Naples,Tamiami Trail East,33962
+node,13593556357,Culver's,Culver's,Florida,26.2738508,-81.6842457,Naples,Sage Avenue,34120
+node,13614699288,McDonald's,McDonald's,Florida,26.2857703,-81.5954236,,,
+node,13624572401,Five Guys,Five Guys,Florida,28.2755605,-82.6738243,,Little Road,
+node,13626187550,McDonald's,McDonald's,Florida,26.2725712,-81.6910772,Naples,Collier Boulevard,34119
+node,13641358678,Five Guys,Five Guys,Florida,26.244485,-81.6941814,,,
+node,13643155718,Five Guys,Five Guys,Florida,26.1566292,-81.7200618,,,
+node,13648636154,Five Guys,Five Guys,Florida,25.9850039,-80.1395898,Hallandale Beach,East Hallandale Beach Boulevard,33009
+node,13649972447,McDonald's,McDonald's,Florida,28.2675455,-82.1890741,Zephyrhills,Gall Boulevard,33541
+node,13650257195,McDonald's,McDonald's,Florida,27.9994583,-80.7385984,Palm Bay,Saint Johns Heritage Parkway Northwest,32907
+node,13655249928,McDonald's,McDonald's,Florida,26.1908388,-81.6877476,Golden Gate,Collier Boulevard,34116
+node,13665542401,Five Guys,Five Guys,Florida,28.0037796,-81.7187071,,,
+node,13835105598,McDonald's,McDonald's,Florida,28.1932816,-82.506743,,,
+node,13947648603,Five Guys,Five Guys,Florida,28.5670545,-81.3276869,Orlando,New Broad Street,32814
+node,13962703186,Five Guys,Five Guys,Florida,30.2865942,-81.4580173,Jacksonville,Hodges Boulevard,32224
+node,14075460224,Culver's,Culver's,Florida,26.1054129,-81.7472967,Naples,Tamiami Trail East,34113
+node,14075571185,McDonald's,McDonald's,Florida,26.1553446,-81.6882131,Naples,Davis Boulevard,34104
+node,14225684275,McDonald's,McDonald's,Florida,26.4375351,-81.7703918,Estero,Grande Oak Shoppes Boulevard,33928
+node,14230154001,Culver’s,Culver's,Florida,26.6997431,-81.7597252,,Palm Beach Boulevard,33905
+node,14318662514,Culver's,Culver's,Florida,26.7537562,-80.9507244,,,
+node,14329612303,Five Guys,Five Guys,Florida,26.1529872,-80.3184753,,,
+node,14329612318,Shake Shack,Shake Shack,Florida,26.1548187,-80.3223928,,,
+node,14397111746,Shake Shack,Shake Shack,Florida,26.3652551,-80.1331168,,,
+node,14400722501,Five Guys,Five Guys,Florida,28.9107978,-81.289813,,Saxon Boulevard,32763
+way,41615684,Steak 'n Shake,Steak 'n Shake,Florida,28.1271937,-82.36691432,Tampa,North Palms Village Place,33647
+way,43876234,McDonald's,McDonald's,Florida,27.828908088888888,-82.64786593333332,Saint Petersburg,62nd Avenue North,33702
+way,43886007,McDonald's,McDonald's,Florida,28.522415914285716,-82.23336459999999,,,
+way,44487609,McDonald's,McDonald's,Florida,28.348864100000004,-81.57690211666666,Kissimmee,West Buena Vista Drive,32830
+way,44617468,McDonald's,McDonald's,Florida,27.80649256666667,-82.63806300000002,Saint Petersburg,38th Avenue North,33704
+way,47887413,McDonald's,McDonald's,Florida,28.449532499999997,-81.48017668,Orlando,West Sand Lake Road,32819
+way,48870944,McDonald's,McDonald's,Florida,26.43921246,-80.08553142,Delray Beach,Linton Boulevard,33445
+way,48870965,Steak 'n Shake,Steak 'n Shake,Florida,26.438264200000003,-80.08588616,,,33444
+way,61432186,McDonald's,McDonald's,Florida,25.81213123,-80.35135448,Miami,Northwest 41st Street,33178
+way,82682867,McDonald's,McDonald's,Florida,28.055124366666668,-82.45011042222222,Tampa,East Fowler Avenue,33612
+way,83304357,McDonald's,McDonald's,Florida,30.253428066666668,-81.38912226666667,Jacksonville Beach,Marsh Landing Parkway,32250
+way,85113251,McDonald's,McDonald's,Florida,24.71641796666667,-81.0733273111111,Marathon,Overseas Highway,
+way,93551650,McDonald's,McDonald's,Florida,27.171926260000003,-80.29262966,Palm City,Southwest Martin Downs Boulevard,34990
+way,95186440,McDonald's,McDonald's,Florida,27.11144164,-80.2583424,Stuart,Southwest Lost River Road,34997-7454
+way,98963487,McDonald's,McDonald's,Florida,28.065632299999997,-82.57065889999998,Tampa,Citrus Park Drive,33625
+way,98964225,Culver's,Culver's,Florida,28.065566633333333,-82.5774192222222,Tampa,Citrus Park Drive,33625
+way,99007013,McDonald's,McDonald's,Florida,28.0828295,-82.54337556666665,Tampa,Ehrlich Road,33624
+way,110853530,McDonald's,McDonald's,Florida,26.1069001,-80.36266958888889,Weston,Weston Road,33326
+way,112489025,McDonald's,McDonald's,Florida,28.511454022222225,-81.45979631111112,Orlando,South Kirkman Road,32811
+way,112930006,McDonald's,McDonald's,Florida,27.24507974,-80.27276438,Jensen Beach,Northwest Federal Highway,34957-4424
+way,113009431,Steak 'n Shake,Steak 'n Shake,Florida,27.23639816,-80.26970367999999,Stuart,Northwest Federal Highway,34994
+way,113009434,Culver's,Culver's,Florida,27.256403740000003,-80.27867196,Jensen Beach,Northwest Federal Highway,34957
+way,123622069,McDonald's,McDonald's,Florida,30.458399528571427,-84.36408467142857,Tallahassee,West Tennessee Street,32304-3555
+way,124521126,McDonald's,McDonald's,Florida,26.80921977692308,-80.09447366153846,Palm Beach Gardens,Northlake Boulevard,33406
+way,128965397,McDonald's,McDonald's,Florida,27.83597514,-82.68095220000001,Pinellas Park,34th Street,33781
+way,130127295,McDonald's,McDonald's,Florida,30.46340661428572,-84.21702367142858,Tallahassee,Mahan Drive,32308
+way,132644684,McDonald's,McDonald's,Florida,26.1931419,-80.27335268,Sunrise,West Commercial Boulevard,33351
+way,137069185,McDonald's,McDonald's,Florida,28.44787820588235,-81.56101411176472,Windermere,Winter Garden Vineland Road,34786-5689
+way,140619626,McDonald's,McDonald's,Florida,28.423777305263158,-81.46132735789473,Orlando,International Drive,32819-8123
+way,141017012,McDonald's,McDonald's,Florida,28.469311411111114,-81.4510445111111,Orlando,Altamira Drive,32819
+way,141901669,Steak 'n Shake,Steak 'n Shake,Florida,28.38880998333333,-81.50488466666667,Orlando,Apopka Vineland Road,32836
+way,142217232,McDonald's,McDonald's,Florida,28.38892186,-81.48902966,Orlando,Vineland Avenue,32821-6807
+way,142540127,McDonald's,McDonald's,Florida,30.40206677777778,-84.23618903333332,Tallahassee,Blair Stone Road,32301-6980
+way,144847314,McDonald's,McDonald's,Florida,29.159924159999996,-82.16836714,Ocala,Southwest 27th Avenue,34474
+way,148282149,McDonald's,McDonald's,Florida,30.161303325000002,-85.753667225,Panama City,Thomas Drive,32408
+way,154252026,McDonald's,McDonald's,Florida,28.49158134,-81.42953243999999,Orlando,Millenia Boulevard,32839
+way,156652466,McDonald's,McDonald's,Florida,27.96429961538461,-82.4353552846154,Tampa,East 13th Avenue,33605
+way,159697321,McDonald's,McDonald's,Florida,26.370235557142855,-80.20265367142858,Boca Raton,State Road 7,33498
+way,162937350,McDonald's,McDonald's,Florida,25.9792367,-80.37465199166667,Miramar,Miramar Parkway,33027
+way,165474761,McDonald's,McDonald's,Florida,27.9157349,-82.72644022,Clearwater,Roosevelt Boulevard,33760
+way,165614277,McDonald's,McDonald's,Florida,26.485234555555557,-81.78491063333335,Fort Myers,Ben Hill Griffin Parkway,33913
+way,170281629,McDonald's,McDonald's,Florida,30.728662000000003,-86.56713136,Crestview,South Ferdon Boulevard,32536-9471
+way,172432025,McDonald's,McDonald's,Florida,28.29254198,-80.72269804,Rockledge,Murrel Road,32955
+way,172456211,McDonald's,McDonald's,Florida,27.821398685714286,-82.72900455714286,Saint Petersburg,66th Street North,33709
+way,176994721,McDonald's,McDonald's,Florida,28.12643124,-81.64029746,Haines City,US Highway 27 North,33844
+way,177931370,McDonald's,McDonald's,Florida,30.366926328571427,-87.17209851428572,Gulf Breeze,Gulf Breeze Parkway,32561-4465
+way,180073796,McDonald's,McDonald's,Florida,28.044536057142857,-82.73926214285714,Clearwater,Congress Avenue,33763
+way,180148217,McDonald's,McDonald's,Florida,28.142247199999996,-82.74108674,Tarpon Springs,US Highway 19 North,34689
+way,181317640,McDonald's,McDonald's,Florida,26.610159219999996,-81.81056441999999,Fort Myers,Dani Drive,33966
+way,182032406,McDonald's,McDonald's,Florida,27.85935614615384,-82.63937357692308,Saint Petersburg,4th Street North,33702
+way,183628641,McDonald's,McDonald's,Florida,28.023092579999997,-82.45989004,Tampa,North Florida Avenue,33604
+way,184589618,McDonald's,McDonald's,Florida,30.4264772,-84.23163516470588,Tallahassee,Apalachee Parkway,32301
+way,188433811,McDonald's,McDonald's,Florida,27.960894940000003,-82.76040728,Clearwater,Gulf to Bay Boulevard,33765
+way,188469957,McDonald's,McDonald's,Florida,27.894701433333335,-82.74726703333334,Largo,Ulmerton Road,33771
+way,188509315,Steak 'n Shake,Steak 'n Shake,Florida,27.846451719999997,-82.64617328,Saint Petersburg,Doctor Martin Luther King Junior Street North,33702
+way,189070225,McDonald's,McDonald's,Florida,25.442599530000003,-80.47458802000001,Florida City,Southeast 1st Avenue,33034
+way,189296691,McDonald's,McDonald's,Florida,27.863862714285712,-82.7282766,Pinellas Park,66th Street North,33764
+way,189314941,McDonald's,McDonald's,Florida,28.0104975,-82.70840268888888,Safety Harbor,McMullen Booth Road,34695
+way,189470114,McDonald's,McDonald's,Florida,28.141919660000003,-82.46337354,Lutz,Crystal Grove Boulevard,33549
+way,189870568,McDonald's,McDonald's,Florida,27.96022996,-82.71839322000001,Clearwater,Gulf To Bay Boulevard,33759
+way,190538631,McDonald's,McDonald's,Florida,27.738626879999998,-82.74875962,Saint Pete Beach,Gulf Boulevard,33706
+way,191623864,McDonald's,McDonald's,Florida,27.793914339999997,-82.72963372,Saint Petersburg,Tyrone Boulevard North,33709
+way,192508095,McDonald's,McDonald's,Florida,27.83876996153846,-82.70339342307693,Pinellas Park,Park Boulevard,33781
+way,192516452,McDonald's,McDonald's,Florida,27.809820557142853,-82.69948718571428,Saint Petersburg,49th Street North,33709-5735
+way,192545414,McDonald's,McDonald's,Florida,27.782354380000005,-82.67994746,Saint Petersburg,34th Street North,33713-6544
+way,192566894,McDonald's,McDonald's,Florida,27.9170211,-82.76334098,Largo,East Bay Drive,33771
+way,192569306,McDonald's,McDonald's,Florida,27.93111278888889,-82.78719228888889,Largo,Missouri Avenue North,33770
+way,197430622,McDonald's,McDonald's,Florida,27.89316766923077,-82.68101808461537,Clearwater,Ulmerton Road,33762
+way,202995939,McDonald's,McDonald's,Florida,27.795175739999998,-82.33424740000001,Riverview,South US Highway 301,33569
+way,203531609,McDonald's,McDonald's,Florida,26.7001321,-81.94124529999999,Cape Coral,Del Prado North,33909
+way,205870661,McDonald's,McDonald's,Florida,27.189316400000003,-80.25023844,Stuart,Southeast Federal Highway,34994-3703
+way,206196254,Whataburger,Whataburger,Florida,30.432825299999998,-84.30183888,Tallahassee,North Lake Bradford Road,32304
+way,206478367,Steak 'n Shake,Steak 'n Shake,Florida,28.35775018,-80.68422114,Merritt Island,East Merritt Island Causeway,32952
+way,207124236,Whataburger,Whataburger,Florida,30.448742,-84.30892896666666,Tallahassee,West Tennessee Street,32304
+way,207830237,McDonald's,McDonald's,Florida,27.310861399999997,-80.4054451769231,Port Saint Lucie,Southwest Saint Lucie West Boulevard,34986-2504
+way,207830296,McDonald's,McDonald's,Florida,27.249772022222217,-80.37638406666667,Port Saint Lucie,Southwest Port Saint Lucie Boulevard,34953-3228
+way,209699977,McDonald's,McDonald's,Florida,27.753877399999997,-82.63877731666666,Saint Petersburg,4th Street South,33705
+way,210242900,McDonald's,McDonald's,Florida,28.45261532,-81.3647705,Orlando,South Orange Avenue,32809
+way,211033930,McDonald's,McDonald's,Florida,27.89454386,-82.51787793999999,Tampa,South Manhattan Avenue,33611
+way,211567899,McDonald's,McDonald's,Florida,27.354324360000003,-80.35675488,Port Saint Lucie,Saint James Drive,34983
+way,217382137,McDonald's,McDonald's,Florida,28.3976367625,-80.76456436250001,Cocoa,State Road 524,32926
+way,217715981,McDonald's,McDonald's,Florida,27.949780499999996,-80.65687368,Palm Bay,Bayside Lakes BLVD,32909
+way,218816326,Five Guys,Five Guys,Florida,28.357645244444445,-80.6903164,Merritt Island,East Merritt Island Causeway,32952
+way,218816606,McDonald's,McDonald's,Florida,28.37461942,-80.70052796,Merritt Island,North Courtenay Boulevard,32953
+way,219362700,Steak 'n Shake,Steak 'n Shake,Florida,27.638750999999996,-80.52122021111111,Vero Beach,94th Court,32966
+way,219468772,McDonald's,McDonald's,Florida,28.3966951882353,-80.61181949411765,Cape Canaveral,Astronaut Boulevard,32920
+way,219576586,McDonald's,McDonald's,Florida,28.355405757142854,-80.6088488857143,Cocoa Beach,North Atlantic Avenue,32931
+way,219612519,McDonald's,McDonald's,Florida,30.440986600000002,-84.31999074285714,Tallahassee,West Pensacola Street,32304
+way,225519762,McDonald's,McDonald's,Florida,27.8398938125,-82.7628224625,Seminole,Park Boulevard,33777-4301
+way,227003402,McDonald's,McDonald's,Florida,27.83631815714286,-82.78658318571429,Seminole,Seminole Boulevard,33772
+way,227550429,McDonald's,McDonald's,Florida,27.94425652,-82.47541804,Tampa,W Kennedy Boulevard,33606
+way,229490913,McDonald's,McDonald's,Florida,30.1963164625,-81.82569939999999,Jacksonville,Argyle Forest Boulevard,32222
+way,229616429,McDonald's,McDonald's,Florida,28.11799492,-82.37929272,Tampa,Pointe Of Tampa Way,33647
+way,230244294,Whataburger,Whataburger,Florida,30.4761083,-84.29767228,Tallahassee,North Monroe Street,32303
+way,233822445,McDonald's,McDonald's,Florida,25.0046773,-80.52269698,Key Largo,Overseas Highway,33037
+way,235005146,McDonald's,McDonald's,Florida,27.917149744444448,-82.8002526,Largo,West Bay Drive,33770
+way,237438786,Steak 'n Shake,Steak 'n Shake,Florida,26.14600808,-80.31833637999999,Sunrise,West Sunrise Boulevard,33323
+way,238390668,McDonald's,McDonald's,Florida,28.08628644,-81.97237404,Lakeland,US Highway 98 North,33809-2803
+way,239613439,McDonald's,McDonald's,Florida,29.476169040000002,-81.2168484,Palm Coast,East Highway 100,32164
+way,242794787,McDonald's,McDonald's,Florida,26.709546433333333,-80.22840368888889,,Royal Palm Beach Boulevard,33411
+way,243307036,McDonald's,McDonald's,Florida,27.971942266666666,-82.82918056666665,Clearwater,South Gulfview Boulevard,33767
+way,244058519,McDonald's,McDonald's,Florida,27.463070700000003,-82.63455748000001,Bradenton,Cortez Road,34210
+way,244138491,McDonald's,McDonald's,Florida,27.462056699999998,-82.59852949999998,Bradenton,Cortez Road West,34210-3106
+way,246094974,McDonald's,McDonald's,Florida,27.893428219999997,-81.56373654,,,
+way,247779121,McDonald's,McDonald's,Florida,29.801012919999998,-82.51279232,,,
+way,251651556,McDonald's,McDonald's,Florida,27.13202330909091,-80.20561827272728,Stuart,Southeast Federal Highway,34997
+way,252074233,McDonald's,McDonald's,Florida,27.162212220000004,-80.22547827999999,Stuart,Southeast Federal Highway,34997
+way,253419786,McDonald's,McDonald's,Florida,28.48107152,-82.47890555999999,Spring Hill,Spring Hill Drive,34604
+way,253551840,Whataburger,Whataburger,Florida,30.395462139999996,-86.50984654000001,Destin,Harbor Boulevard,32541
+way,254448897,McDonald's,McDonald's,Florida,30.14641284444444,-85.59171957777777,Callaway,North Tyndall Parkway,32404
+way,255095805,McDonald's,McDonald's,Florida,26.136542079999998,-80.14094875999999,Fort Lauderdale,East Sunrise Boulevard,33304
+way,255112782,McDonald's,McDonald's,Florida,26.1226568,-80.14427570909092,Fort Lauderdale,West Broward Boulevard,33301
+way,255236238,McDonald's,McDonald's,Florida,25.940136159999998,-80.12183172,Sunny Isles Beach,Collins Avenue,33160
+way,255485672,McDonald's,McDonald's,Florida,25.783509340000002,-80.33258048,Doral,Northwest 12th Street,33126
+way,255491085,McDonald's,McDonald's,Florida,25.811176519999997,-80.3811819,Doral,Northwest 41st Street,33178
+way,255521862,McDonald's,McDonald's,Florida,26.935559720000004,-80.08108108000002,Jupiter,North US 1,33458
+way,255978088,McDonald's,McDonald's,Florida,27.900252119999998,-81.59875806,,,
+way,256320740,McDonald's,McDonald's,Florida,27.893601519999997,-81.55644534000001,,,
+way,256728142,McDonald's,McDonald's,Florida,27.2715881,-80.42973197142858,Port Saint Lucie,Village Parkway,34987
+way,259878675,McDonald's,McDonald's,Florida,28.08542637142857,-82.57967302857142,Odessa,Gunn Highway,33556
+way,260712723,McDonald's,McDonald's,Florida,29.60398578,-82.37160492000001,Gainesville,Southwest Williston Road,32608
+way,261432804,Whataburger,Whataburger,Florida,30.56862221764706,-87.28936792352941,Cantonment,South Highway 29,32533
+way,261433746,Whataburger,Whataburger,Florida,30.98016696,-87.25805672000001,Century,North Century Boulevard,32535
+way,261434061,Whataburger,Whataburger,Florida,30.72176691111111,-86.56984763333334,Crestview,South Ferdon Boulevard,32536
+way,261435649,Whataburger,Whataburger,Florida,30.686932359999997,-86.12334010000002,Defuniak Springs,US Highway 331 South,32434
+way,261455277,Whataburger,Whataburger,Florida,30.42429314705882,-86.60957032941175,Fort Walton Beach,Eglin Parkway,32505
+way,261457551,Whataburger,Whataburger,Florida,30.29595433076923,-81.7756344153846,Jacksonville,Normandy Boulevard,32221
+way,261467726,Whataburger,Whataburger,Florida,30.2863645,-81.56349244285714,Jacksonville,Beach Boulevard,32216
+way,261478976,Whataburger,Whataburger,Florida,30.242645028571427,-81.59805528571428,Jacksonville,Philips Highway,32256
+way,261479772,Whataburger,Whataburger,Florida,30.62909844,-87.04259982,Milton,Stewart Street,32570
+way,261546394,Whataburger,Whataburger,Florida,30.3240688,-81.40944099999999,Neptune Beach,Atlantic Boulevard,32266
+way,261554698,Whataburger,Whataburger,Florida,30.485851600000004,-86.41861560526314,Niceville,East Highway 20,32578
+way,261558037,Whataburger,Whataburger,Florida,30.17151714285714,-81.74625567142857,Orange Park,Blanding Boulevard,32073
+way,261558605,Whataburger,Whataburger,Florida,30.60288286,-87.1159853,Pace,Highway 90,32571
+way,261559432,Whataburger,Whataburger,Florida,30.642206199999997,-87.18037763999999,Pace,Woodbine Road,32571
+way,261579806,Whataburger,Whataburger,Florida,30.47106352,-87.24473434,Pensacola,Pensacola Boulevard,32505
+way,261582253,Whataburger,Whataburger,Florida,30.47242644285714,-87.21229162857142,Pensacola,North 9th Avenue,32504
+way,261638417,Whataburger,Whataburger,Florida,30.46363364,-87.30273876000001,Pensacola,Mobile Highway,32526
+way,261638485,Whataburger,Whataburger,Florida,30.4456301,-87.23868888000001,Pensacola,W Fairfield Drive,32505
+way,261638676,Whataburger,Whataburger,Florida,30.533460639999998,-87.26485914,Pensacola,East Nine Mile Road,32534
+way,261639047,Whataburger,Whataburger,Florida,30.427367919999995,-87.2708893,Pensacola,New Warrington Road,32506
+way,261639263,Whataburger,Whataburger,Florida,30.417173660000003,-87.20463636000001,Pensacola,East Gregory Street,32502
+way,261639566,Whataburger,Whataburger,Florida,30.493745660000002,-87.22239884000001,Pensacola,East Burgess Road,32504
+way,261643341,Whataburger,Whataburger,Florida,30.62760246,-81.55080284,Yulee,State Road 200,32097
+way,262596946,McDonald's,McDonald's,Florida,28.931527764705876,-81.66618494705882,,,
+way,262639544,McDonald's,McDonald's,Florida,30.19522868461538,-81.79618323076923,Jacksonville,Argyle Forest Boulevard,32244
+way,264127009,McDonald's,McDonald's,Florida,25.600912488235288,-80.35231903529412,Palmetto Bay,South Dixie Highway,33157
+way,264388394,Steak 'n Shake,Steak 'n Shake,Florida,28.07845364,-80.64818541999999,West Melbourne,New Haven Avenue,32904
+way,272560170,McDonald's,McDonald's,Florida,26.177334780000002,-80.09865812000001,Fort Lauderdale,North Ocean Boulevard,33308
+way,278554777,McDonald's,McDonald's,Florida,25.7605285,-80.39047645714287,Miami,Southwest 8th Street,33184
+way,278823403,McDonald's,McDonald's,Florida,25.715942300000002,-80.27458677058823,Coral Gables,South Dixie Highway,33141
+way,278910499,McDonald's,McDonald's,Florida,26.100999280000003,-80.13621880000001,Fort Lauderdale,South Federal Highway,33316
+way,279187450,McDonald's,McDonald's,Florida,25.796175299999998,-80.33645236,Miami,Northwest 87th Avenue,33126
+way,279427560,McDonald's,McDonald's,Florida,25.770158483333333,-80.32607656666666,Miami,West Flagler Street,33144
+way,279630054,McDonald's,McDonald's,Florida,25.925468439999996,-80.30880592,Hialeah,Northwest 67th Avenue,33015
+way,281326046,Culver's,Culver's,Florida,27.839990785714285,-82.78386078571428,Seminole,Park Boulevard North,33772
+way,282407172,McDonald's,McDonald's,Florida,27.521621439999997,-80.39775458,Fort Pierce,North Kings Highway,34951
+way,282407233,McDonald's,McDonald's,Florida,27.412870285714288,-80.3957755,Fort Pierce,Okeechobee Road,34945-2605
+way,285137432,McDonald's,McDonald's,Florida,27.7137198,-82.3929827,,,
+way,285605826,Steak 'n Shake,Steak 'n Shake,Florida,26.28049624,-80.2026518,,,
+way,286204169,McDonald's,McDonald's,Florida,25.65558684285714,-80.3840159,Miami,Southwest 117th Avenue,33186
+way,286375938,McDonald's,McDonald's,Florida,26.494526020000002,-81.94387706,Fort Myers,Summerlin Road,33908
+way,287671092,McDonald's,McDonald's,Florida,26.607321730769232,-81.97485199230768,Cape Coral,Santa Barbara Boulevard,33914
+way,287671106,McDonald's,McDonald's,Florida,26.619430299999998,-81.94042193636363,Cape Coral,Del Prado Boulevard,33904
+way,288435698,McDonald's,McDonald's,Florida,26.556043092307693,-81.9036185076923,Fort Myers,College Parkway,33919
+way,288435707,McDonald's,McDonald's,Florida,26.596298819999998,-81.884543,Fort Myers,Colonial Boulevard,33919
+way,288435712,McDonald's,McDonald's,Florida,26.609551780000004,-81.87149306,Fort Myers,Cleveland Avenue,33901
+way,288435754,McDonald's,McDonald's,Florida,26.598145955555555,-81.85247312222222,Fort Myers,Colonial Boulevard,33912
+way,288437856,McDonald's,McDonald's,Florida,26.563785080000002,-81.87267604,Fort Myers,South Clevelnd Avenue,33907
+way,288458511,McDonald's,McDonald's,Florida,26.562300788888887,-81.94918312222222,Cape Coral,Cape Coral Parkway East,33904
+way,288458543,McDonald's,McDonald's,Florida,26.652020779999997,-81.97301282,Cape Coral,Northeast Pine Island Road,33909
+way,288458560,Steak 'n Shake,Steak 'n Shake,Florida,26.66983792,-81.93810266,Cape Coral,Northeast Pine Island Road,33909
+way,288607158,McDonald's,McDonald's,Florida,26.546542679999998,-81.80068106,Fort Myers,Indian Paint Lane,33912
+way,289693516,McDonald's,McDonald's,Florida,26.68258925714286,-81.90548544285716,Cape Coral,Northeast Pine Island Road,33909
+way,289697008,McDonald's,McDonald's,Florida,26.477944960000002,-81.83738037999998,Fort Myers,Constitution Boulevard,33912
+way,289697030,McDonald's,McDonald's,Florida,26.66449584,-81.88824944000001,North Fort Myers,North Cleveland Avenue,33903
+way,290490775,McDonald's,McDonald's,Florida,25.670329319999997,-80.44330006,Miami,Southwest 104th Street,33196
+way,290490817,McDonald's,McDonald's,Florida,25.684808079999996,-80.44665116666665,Miami,Southwest 88th Street,33196
+way,290490906,McDonald's,McDonald's,Florida,25.6861737,-80.40347128,Miami,North Kendall Drive,33186
+way,290490914,McDonald's,McDonald's,Florida,25.6860106,-80.3827535875,Miami,Southwest 88th Street,33176
+way,290498116,McDonald's,McDonald's,Florida,25.71412658,-80.41601920000001,Miami,Southwest 56th Street,33175
+way,290498140,McDonald's,McDonald's,Florida,25.72899486,-80.43143617999999,Miami,Southwest 42th Street,33175
+way,290515379,McDonald's,McDonald's,Florida,25.810025366666668,-80.18914082222223,Miami,Biscayne Boulevard,33137
+way,290535776,McDonald's,McDonald's,Florida,25.94496004,-80.1638866,Miami,Northeast 18th Road,33179
+way,290571169,McDonald's,McDonald's,Florida,25.895745166666668,-80.16222810000001,North Miami,Biscayne Boulevard,33181
+way,290571175,McDonald's,McDonald's,Florida,25.889939879999996,-80.18613504,North Miami,Northeast 125th Street,33161
+way,290631074,McDonald's,McDonald's,Florida,25.849860759999995,-80.18514136,Miami,Biscayne Boulevard,33138
+way,291263027,McDonald's,McDonald's,Florida,27.940374299999995,-82.36829598,Tampa,South 78th Street,33619
+way,291766287,McDonald's,McDonald's,Florida,26.760102966666665,-80.10466011111112,West Palm Beach,45th Street,33409
+way,291815155,McDonald's,McDonald's,Florida,29.86133302,-81.28088454,Saint Augustine,A1A South,32080
+way,292759642,Steak 'n Shake,Steak 'n Shake,Florida,30.477095900000002,-87.20491204,,,32504
+way,292767866,McDonald's,McDonald's,Florida,26.88360948,-80.10482642,Jupiter,Military Trail,33458-2862
+way,294606207,McDonald's,McDonald's,Florida,25.702023271428573,-80.3494277857143,Miami,Southwest 72nd Street,33173
+way,294606209,McDonald's,McDonald's,Florida,25.598177980000003,-80.41399786,Miami,Southwest 137th Avenue,33177
+way,294719969,McDonald's,McDonald's,Florida,25.76048196,-80.4320697,Miami,Southwest 8th Street,33184
+way,294766986,McDonald's,McDonald's,Florida,26.152476439999997,-80.2566297,Sunrise,North University Drive,33322
+way,294779751,McDonald's,McDonald's,Florida,26.707233839999997,-80.15287378,West Palm Beach,Okeechobee Boulevard,33411
+way,294921453,McDonald's,McDonald's,Florida,25.994811140000003,-80.22179624,Pembroke Pines,Pembroke Road,33023
+way,295704650,McDonald's,McDonald's,Florida,29.816114319999997,-85.30560484,,,32456
+way,297085964,Steak 'n Shake,Steak 'n Shake,Florida,27.89523726,-82.78488558000001,Largo,Ulmerton Road,33771
+way,300753330,McDonald's,McDonald's,Florida,25.766588650000003,-80.19895628333335,Miami,Southwest 8th Street,33130
+way,304451954,McDonald's,McDonald's,Florida,30.40595528,-87.27566918,Pensacola,North Navy Boulevard,32507-1250
+way,307882104,McDonald's,McDonald's,Florida,27.496413159999996,-82.62897842,Bradenton,Manatee Avenue West,34209
+way,307992884,McDonald's,McDonald's,Florida,27.493679160000006,-82.47834082,Bradenton,67th Street Circle East,34208
+way,307992969,McDonald's,McDonald's,Florida,27.457311011111113,-82.5749502,Bradenton,14th Street West,34207-2002
+way,308005795,McDonald's,McDonald's,Florida,27.268742120000002,-82.48350528,Sarasota,Derek Avenue,34233
+way,308005821,McDonald's,McDonald's,Florida,27.29920852857143,-82.53007552857143,Sarasota,South Tamiami Trail,34239
+way,308005834,McDonald's,McDonald's,Florida,27.328794,-82.53019296,Sarasota,Washington Boulevard,34236
+way,308005859,McDonald's,McDonald's,Florida,27.371751842857144,-82.53157645714285,Sarasota,North Washington Boulevard,34234
+way,308030614,McDonald's,McDonald's,Florida,28.03417374,-82.05550597999999,Lakeland,Frontage Road South,33815-0902
+way,308030627,McDonald's,McDonald's,Florida,28.078650219999997,-81.96295144,Lakeland,North US Highway 98,33805
+way,308645911,McDonald's,McDonald's,Florida,25.77927781111111,-80.25656465555556,Miami,Northwest 7th Street,33126
+way,308833689,McDonald's,McDonald's,Florida,28.12344422,-81.97415162,Lakeland,US Highway 98 North,33809-6247
+way,308833707,McDonald's,McDonald's,Florida,28.113564379999996,-81.94612022,Lakeland,Walt Loop Road,33809-8213
+way,309003737,Five Guys,Five Guys,Florida,28.103665585714285,-81.95067415714284,Lakeland,North Socrum Loop Road,33809
+way,309172566,McDonald's,McDonald's,Florida,28.26257036,-81.43426858000001,Kissimmee,South John Young Parkway,34746
+way,309172646,McDonald's,McDonald's,Florida,28.305002777777776,-81.41155407777778,Kissimmee,West Vine Street,34741
+way,309380880,Five Guys,Five Guys,Florida,25.708802071428572,-80.2835805,Coral Gables,South Dixie Highway,33146
+way,309859991,Steak 'n Shake,Steak 'n Shake,Florida,28.30449666,-81.45580162,Kissimmee,West Vine Street,34746
+way,309860105,McDonald's,McDonald's,Florida,28.288174940000005,-81.35870575999999,Kissimmee,Bronson Highway,34744
+way,309867270,McDonald's,McDonald's,Florida,28.320306344444447,-81.47157611111112,Kissimmee,West Irlo Bronson Memorial Highway,34746
+way,309929646,McDonald's,McDonald's,Florida,26.51275099375,-80.08956874375,Boynton Beach,South Congress Avenue,33426
+way,310030780,McDonald's,McDonald's,Florida,28.333574319999997,-81.51376764,Kissimmee,West Irlo Bronson Memorial Highway,34746
+way,310227352,McDonald's,McDonald's,Florida,25.74975414,-80.24810822666667,Miami,Coral Way,33145
+way,311216035,McDonald's,McDonald's,Florida,28.34620234,-81.62878982,Kissimmee,West Irlo Bronson Memorial Highway,34747
+way,311216111,McDonald's,McDonald's,Florida,28.35159378,-81.67631429999999,Clermont,Corner Center Drive,34714
+way,311223764,McDonald's,McDonald's,Florida,28.50075332,-81.7184137,Clermont,South US Highway 27,34711-5349
+way,311223795,McDonald's,McDonald's,Florida,28.54744268,-81.74436570000002,Clermont,East Highway 50,34711-3187
+way,311223858,McDonald's,McDonald's,Florida,28.561910420000004,-81.85899184000002,Groveland,West Broad Street,34736
+way,312218246,McDonald's,McDonald's,Florida,27.98100292857143,-82.3869178857143,Tampa,East Drive Martin Luther King Jr Boulevard,33619
+way,312366251,McDonald's,McDonald's,Florida,28.341116633333332,-81.3884411,Kissimmee,East Osceola Parkway,34744
+way,312540164,Steak 'n Shake,Steak 'n Shake,Florida,28.5460288,-81.71094246,Clermont,East Highway 50,34711
+way,312540180,McDonald's,McDonald's,Florida,28.547260528571428,-81.705645,Clermont,East Highway 50,34711-6034
+way,314672792,McDonald's,McDonald's,Florida,28.37183642,-81.36633004,Orlando,Landstar Boulevard,32824-9436
+way,314705278,McDonald's,McDonald's,Florida,28.37463186,-80.7409868,Cocoa,Dixon Boulevard,32922
+way,314705311,McDonald's,McDonald's,Florida,28.359344240000002,-80.7978037,Cocoa,State Road 520,32926
+way,314810880,McDonald's,McDonald's,Florida,26.78391722,-80.1020434,Riviera Beach,West Blue Heron Boulevard,33404
+way,314811008,McDonald's,McDonald's,Florida,26.85291686,-80.0589295,North Palm Beach,US 1,33408
+way,315575018,McDonald's,McDonald's,Florida,26.161298799999997,-80.11583909999999,Fort Lauderdale,Federal Highway,33304
+way,315575039,McDonald's,McDonald's,Florida,26.206608520000003,-80.10741837999998,Fort Lauderdale,Federal Highway,33308
+way,315575128,McDonald's,McDonald's,Florida,26.268916179999998,-80.09898906,Pompano Beach,North Federal Highway,33064
+way,316330881,McDonald's,McDonald's,Florida,26.13622732,-80.17381717999999,Fort Lauderdale,West Sunrise Boulevard,33311
+way,316341583,McDonald's,McDonald's,Florida,26.1943395,-80.25268988,Tamarac,Northwest 57th Street,33321
+way,316661748,McDonald's,McDonald's,Florida,26.14642996,-80.33147131999999,Sunrise,West Sunrise Boulevard,33323
+way,316900084,Steak 'n Shake,Steak 'n Shake,Florida,26.04785382,-80.2510806,,,33328
+way,316917024,McDonald's,McDonald's,Florida,26.0635672,-80.2837028,Cooper City,Griffin Road,33328
+way,316952345,McDonald's,McDonald's,Florida,26.706908939999998,-80.08911606,West Palm Beach,Okeechobee Boulevard,33409
+way,317323844,McDonald's,McDonald's,Florida,26.086408919999997,-80.22958304,Davie,Nova Drive,33317
+way,317323857,McDonald's,McDonald's,Florida,26.063840520000003,-80.20835561999999,,,
+way,317336468,McDonald's,McDonald's,Florida,26.011296440000002,-80.17297497999999,Hollywood,Hollywood Boulevard,33021
+way,317336525,McDonald's,McDonald's,Florida,26.010563780000002,-80.20501314,Hollywood,Hollywood Boulevard,33021
+way,317336570,McDonald's,McDonald's,Florida,25.984143339999996,-80.21118758,Miramar,Miramar Parkway,33023-3942
+way,317343452,McDonald's,McDonald's,Florida,26.16583842,-80.18545322,Oakland Park,West Oakland Park Boulevard,33311
+way,318011821,McDonald's,McDonald's,Florida,25.765565027272725,-80.21874180909091,Miami,Southwest 8th Street,33135
+way,322357831,McDonald's,McDonald's,Florida,28.811066085714288,-81.27367059999999,Sanford,French Avenue,32771
+way,322772798,Whataburger,Whataburger,Florida,30.428006159999995,-86.63971646000002,Fort Walton Beach,Mary Esther Cut Off,32548
+way,322780495,McDonald's,McDonald's,Florida,30.419313019999997,-86.6535547,Mary Esther,Mary Esther Boulevard,32569
+way,322924742,McDonald's,McDonald's,Florida,30.402090679999997,-86.86140314000001,Navarre,Navarre Parkway,32566-2163
+way,322997401,McDonald's,McDonald's,Florida,27.93844636,-82.25319626000001,Valrico,East State Route 60,33594
+way,323149022,McDonald's,McDonald's,Florida,27.337985418181823,-82.49894492727272,Sarasota,Fruitville Road,34237-9027
+way,323229320,McDonald's,McDonald's,Florida,30.370053455555553,-81.72336464444444,Jacksonville,New Kings Road,32209
+way,323645399,McDonald's,McDonald's,Florida,26.04776687777778,-80.15970095555555,Hollywood,Stirling Road,33024
+way,325325682,Steak 'n Shake,Steak 'n Shake,Florida,28.80747948,-81.33733562,Sanford,Towne Center Circle,32771
+way,325528111,McDonald's,McDonald's,Florida,28.81241680714286,-81.33468849285714,Sanford,Hickman Drive,32771
+way,326103922,Steak 'n Shake,Steak 'n Shake,Florida,29.869027080000002,-81.32193036,Saint Augustine,Dixie Highway,32084
+way,326126798,McDonald's,McDonald's,Florida,29.85351626,-81.32342554,,,
+way,326294325,McDonald's,McDonald's,Florida,29.917387259999998,-81.40877843999999,Saint Augustine,Charles Usinas Memorial Highway,32084
+way,329089370,Steak 'n Shake,Steak 'n Shake,Florida,30.462895119999995,-84.36050716,Tallahassee,Capital Circle Northwest,32303
+way,330565958,McDonald's,McDonald's,Florida,30.587511619999997,-84.59511282,,,
+way,330592388,Steak 'n Shake,Steak 'n Shake,Florida,28.20410176666667,-82.66571064444446,,,34655
+way,332610742,McDonald's,McDonald's,Florida,30.19434664,-84.37058508,,,
+way,333351644,Culver's,Culver's,Florida,26.49154908888888,-81.78423035555555,Fort Myers,University Plaza Drive,33913
+way,333619254,McDonald's,McDonald's,Florida,29.55421168,-81.21193678,Palm Coast,Old Kings Road,32137
+way,335467353,McDonald's,McDonald's,Florida,29.902859440000004,-81.32007708,,,
+way,336116461,McDonald's,McDonald's,Florida,24.571903433333333,-81.75688363333332,Key West,North Roosevelt Boulevard,33040
+way,343111471,McDonald's,McDonald's,Florida,30.232215168750002,-85.64953628125001,Lynn Haven,FL-77,32444
+way,343111542,McDonald's,McDonald's,Florida,27.105600388888888,-82.38527218888888,Venice,Commercial Court,34292
+way,343709632,McDonald's,McDonald's,Florida,25.9278734,-80.19593569999999,North Miami Beach,Northeast 167th Street,33162
+way,347735847,McDonald's,McDonald's,Florida,30.26078516,-81.52864026,Jacksonville,Town Center Parkway,32246
+way,349671519,McDonald's,McDonald's,Florida,30.615172930769226,-87.05225942307692,Milton,Caroline Street,32570
+way,350953827,Steak 'n Shake,Steak 'n Shake,Florida,28.6703368,-81.33892356,Casselberry,South Highway 17-92,32707
+way,352148000,McDonald's,McDonald's,Florida,29.8640379,-81.34277341428572,,Epic Boulevard,32086
+way,353326466,McDonald's,McDonald's,Florida,30.47175094,-87.20816338,Pensacola,Bayou Road,32503
+way,353965260,McDonald's,McDonald's,Florida,30.496419119999995,-87.18915782,Pensacola,North 9th Avenue,32504
+way,354176759,McDonald's,McDonald's,Florida,30.507693800000002,-87.22209615714287,Pensacola,North Davis Highway,32514
+way,354603137,McDonald's,McDonald's,Florida,30.48242348,-87.21278246,Pensacola,Airport Boulevard,32504
+way,354957180,McDonald's,McDonald's,Florida,30.42263322,-87.20738474,Pensacola,East Cervantes Street,32501
+way,359645018,McDonald's,McDonald's,Florida,30.317850125,-82.8055406375,White Springs,FL 136,32096
+way,360431145,McDonald's,McDonald's,Florida,30.179423766666666,-81.55364547777778,Jacksonville,South Phillips Highway,32217
+way,360432095,McDonald's,McDonald's,Florida,30.332690320000005,-81.6527231,Jacksonville,State Street East,32202
+way,361053321,McDonald's,McDonald's,Florida,29.19787874,-81.05518156000001,Daytona Beach,International Speedway Boulevard,32114
+way,361218158,Steak 'n Shake,Steak 'n Shake,Florida,29.203703340000004,-81.04058696,Daytona Beach,International Speedway Boulevard,32114
+way,361654189,Whataburger,Whataburger,Florida,30.3579537,-87.15721739411765,Gulf Breeze,Gulf Breeze Parkway,32561
+way,363328446,McDonald's,McDonald's,Florida,30.68789024,-86.12326704,Defuniak Springs,US Highway 331 South,32435
+way,363341585,McDonald's,McDonald's,Florida,30.22002102,-85.86585935999999,Panama City Beach,Panama City Beach Parkway,32413
+way,363386604,Five Guys,Five Guys,Florida,26.602956628571427,-81.97477621428571,Cape Coral,Santa Barbara Boulevard,33914
+way,364838316,McDonald's,McDonald's,Florida,30.3208868,-87.42122105714286,,,
+way,370587835,McDonald's,McDonald's,Florida,30.46664043076923,-84.28524896153847,Tallahassee,North Monroe Street,32303
+way,371614734,McDonald's,McDonald's,Florida,26.232044114285713,-80.10355258571428,,East Atlantic Boulevard,33060
+way,373416177,McDonald's,McDonald's,Florida,28.011544499999996,-81.95751867999999,Lakeland,South Florida Avenue,33803
+way,374993720,McDonald's,McDonald's,Florida,28.13820588666666,-80.58274701999999,Melbourne,Eau Gallie Causeway,32937
+way,377544761,McDonald's,McDonald's,Florida,28.03625404,-80.6647129,Melbourne,Palm Bay Road West,32904
+way,377590750,McDonald's,McDonald's,Florida,26.3689507,-80.0771061,Boca Raton,North Federal Highway,33431
+way,378068599,McDonald's,McDonald's,Florida,28.025631838461535,-81.73369943846154,Winter Haven,6th Street Northwest,33880
+way,379275923,Steak 'n Shake,Steak 'n Shake,Florida,28.23983821666667,-80.72883611666667,Viera,Colonnade Avenue,32940
+way,379468995,McDonald's,McDonald's,Florida,27.89327036666667,-82.27041170000001,Brandon,East Bloomingdale Avenue,33511
+way,380021605,McDonald's,McDonald's,Florida,26.72343814285714,-80.08427182857143,West Palm Beach,Palm Beach Lakes Boulevard,33401
+way,382146663,Whataburger,Whataburger,Florida,30.19923520909091,-85.81860392727273,Panama City Beach,Panama City Beach Parkway,32413
+way,383765997,McDonald's,McDonald's,Florida,26.273466042857144,-80.28192371428572,Coral Springs,West Sample Road,33065
+way,386114859,McDonald's,McDonald's,Florida,29.654401560000004,-82.4939557,,,
+way,386716001,McDonald's,McDonald's,Florida,30.360624744444447,-81.50224271111112,Jacksonville,Monument Road,32225
+way,388362391,McDonald's,McDonald's,Florida,28.5596834,-81.12926271428572,Orlando,East Colonial,32820
+way,389323162,McDonald's,McDonald's,Florida,27.588845554545458,-80.37775495454545,Vero Beach,South US 1,32962
+way,391203014,McDonald's,McDonald's,Florida,30.475711080000004,-84.23636794000001,Tallahassee,Capital Circle Northeast,32308
+way,391505421,McDonald's,McDonald's,Florida,27.21091708,-81.84564739999999,,East Oak Street,34266
+way,395925717,McDonald's,McDonald's,Florida,28.649937347619048,-81.26910912380951,Winter Springs,Tuskawilla Road,32708
+way,397009877,McDonald's,McDonald's,Florida,25.926637109090915,-80.15551888181818,North Miami Beach,West Dixie Highway,33160
+way,397550681,McDonald's,McDonald's,Florida,25.88341454,-80.21002273999999,Miami,Northwest 7th Avenue,33168
+way,398611318,McDonald's,McDonald's,Florida,25.958991460000004,-80.20536516000001,Miami Gardens,Northwest 2nd Avenue,33169
+way,398980642,McDonald's,McDonald's,Florida,29.385790484615377,-82.45642555384615,Williston,Noble Avenue,32696
+way,402808775,McDonald's,McDonald's,Florida,26.52550984,-81.87058204,Fort Myers,South Tamiami Trail,33912
+way,403351754,McDonald's,McDonald's,Florida,28.187808500000003,-82.54635096666668,Odessa,State Route 54,33556
+way,404071028,Steak 'n Shake,Steak 'n Shake,Florida,30.499622199999997,-84.24806655999998,Tallahassee,Capital Circle Northeast,32308
+way,405120750,McDonald's,McDonald's,Florida,30.2864323,-81.52725064,Jacksonville,Beach Boulevard,32246
+way,405255544,McDonald's,McDonald's,Florida,28.659810585714286,-81.41969848571429,Altamonte Springs,South State Road 434,32714
+way,406324418,Five Guys,Five Guys,Florida,28.51408888571429,-81.37658011428572,Orlando,South Orange Avenue,32806
+way,406324426,McDonald's,McDonald's,Florida,28.514521199999997,-81.37659140000001,Orlando,South Orange Avenue,32806
+way,407009720,McDonald's,McDonald's,Florida,28.450514653846156,-81.47139673076923,Orlando,International Drive,32819
+way,407353611,Shake Shack,Shake Shack,Florida,28.444039190909095,-81.47003143636364,,,
+way,407622287,McDonald's,McDonald's,Florida,26.318263563636364,-80.15692909090909,Deerfield Beach,West Hillsboro Boulevard,33442
+way,409571841,McDonald's,McDonald's,Florida,27.998629157894733,-80.67318445263157,Palm Bay,Malabar Road Southwest,32907-2943
+way,413747334,McDonald's,McDonald's,Florida,30.44519406,-84.2936244,Tallahassee,West Tennessee Street,32304-7934
+way,414542259,Freddy's,Freddy's,Florida,29.15265962222222,-82.18186476666668,Ocala,Southwest College Road,34474
+way,417124541,McDonald's,McDonald's,Florida,30.18373116,-82.63891407999999,Lake City,Southwest Main Boulevard,32025
+way,418196959,McDonald's,McDonald's,Florida,30.532439214285713,-87.26693602857144,Pensacola,East Nine Mile Road,32534
+way,430560590,McDonald's,McDonald's,Florida,30.26501344,-81.55720572,Jacksonville,Southside Boulevard,32246
+way,431704577,McDonald's,McDonald's,Florida,30.21574064,-81.51088012,Jacksonville,Baymeadows Road,32256
+way,433603836,Steak 'n Shake,Steak 'n Shake,Florida,26.531222523076924,-80.09383257692306,Boynton Beach,Old Boynton Road,33436
+way,433895801,McDonald's,McDonald's,Florida,26.6653439,-80.11207272,West Palm Beach,South Military Trail,33406
+way,434971736,McDonald's,McDonald's,Florida,30.287613619999995,-81.3912231,Jacksonville Beach,South 3rd Street,32250
+way,435234445,McDonald's,McDonald's,Florida,25.83196836470588,-80.26108031764706,Hialeah,East 10th Avenue,33010
+way,435261257,McDonald's,McDonald's,Florida,25.979347433333334,-80.24759983333333,Miramar,South University Drive,33025-3018
+way,435375798,McDonald's,McDonald's,Florida,25.579249835294114,-80.36726416470589,Cutler Bay,Caribbean Boulevard,33157
+way,435378385,McDonald's,McDonald's,Florida,25.592610617647058,-80.37917901764708,Miami,Quail Roost Drive,33157
+way,435389522,McDonald's,McDonald's,Florida,25.942684800000002,-80.34058001111111,Hialeah,Northwest 186th Street,33015
+way,435390160,Steak 'n Shake,Steak 'n Shake,Florida,25.68595294,-80.44556933999999,Miami,Southwest 157th Avenue,33193
+way,435520037,McDonald's,McDonald's,Florida,25.773341016666667,-80.21182775000001,Miami,West Flagler Street,33130
+way,435530236,McDonald's,McDonald's,Florida,25.777992283333337,-80.19019494999999,Miami,Northeast 2nd Avenue,33132
+way,435531667,McDonald's,McDonald's,Florida,25.76818089411765,-80.36668270000001,Miami,West Flagler Street,33174
+way,435566911,McDonald's,McDonald's,Florida,25.57803411333333,-80.33622009999999,Cutler Bay,Old Cutler Road,33189
+way,435574750,McDonald's,McDonald's,Florida,25.809054109090912,-80.23224386363637,Miami,Northwest 36th Street,33142
+way,435575322,McDonald's,McDonald's,Florida,25.652891076923083,-80.32950406153847,Pinecrest,South Dixie Highway,33156
+way,435583881,McDonald's,McDonald's,Florida,25.627985454545453,-80.376043,Miami,Southwest 152nd Street,33157-1101
+way,435587506,McDonald's,McDonald's,Florida,25.825418239999998,-80.32610038,Doral,Northwest 79th Avenue,33166
+way,435731890,McDonald's,McDonald's,Florida,25.763131638461537,-80.3129918153846,Miami,Southwest 8th Street,33144
+way,435732904,McDonald's,McDonald's,Florida,25.808405188888887,-80.27728154444443,Miami Springs,Northwest 36th Street,33166
+way,435736075,McDonald's,McDonald's,Florida,25.84754324,-80.24221517999999,Miami,Northwest 27th Avenue,33147
+way,435737696,McDonald's,McDonald's,Florida,25.664285839999998,-80.40730802,Miami,Southwest 134th Avenue,33186
+way,435744238,McDonald's,McDonald's,Florida,29.618952560000004,-82.38421684,Gainesville,Southwest 40th Boulevard,32608
+way,435745384,McDonald's,McDonald's,Florida,25.74471962,-80.39169753,Miami,Southwest 26th Street,33175
+way,435748081,McDonald's,McDonald's,Florida,25.748620959999993,-80.33605778,Miami,Southwest 87th Avenue,33165
+way,435847045,McDonald's,McDonald's,Florida,25.716722682352938,-80.34572193529414,Miami,Southwest 56th Street,33165
+way,435848404,McDonald's,McDonald's,Florida,25.86711348,-80.30522755333335,Hialeah,West 49th Street,33012
+way,435883215,McDonald's,McDonald's,Florida,25.733587099999998,-80.32370552222223,Miami,Southwest 40th Street,33155
+way,436031480,McDonald's,McDonald's,Florida,25.62581203846154,-80.4154664,Miami,Southwest 152nd Street,33177
+way,436034074,McDonald's,McDonald's,Florida,25.939361659999996,-80.27655899999999,Miami Gardens,Northwest 183rd Street,33055
+way,436034974,McDonald's,McDonald's,Florida,25.76118244,-80.3549287,Miami,Southwest 8th Street,33174
+way,436107574,McDonald's,McDonald's,Florida,25.55030152857143,-80.3715604,Miami,Southwest 112th Avenue,33032
+way,436108754,McDonald's,McDonald's,Florida,25.476973525000005,-80.43461325,Homestead,Northeast 8th Street,33033
+way,436121778,McDonald's,McDonald's,Florida,25.87223038,-80.24226483999999,Miami,Northwest 27th Avenue,33167
+way,436122744,McDonald's,McDonald's,Florida,25.847695520000002,-80.28858964,Hialeah,West 29th Street,33012-5708
+way,436124890,McDonald's,McDonald's,Florida,25.5193588,-80.42603336363635,Naranja,South Dixie Highway,33032
+way,436125405,McDonald's,McDonald's,Florida,25.70130883333333,-80.29268078888889,South Miami,South Dixie Highway,33143
+way,436134626,McDonald's,McDonald's,Florida,25.832817661538463,-80.20674492307693,Miami,Northwest 62nd Street,33150
+way,436635939,McDonald's,McDonald's,Florida,27.07080428571428,-82.20802524285715,North Port,Front Place,34287
+way,436722927,Whataburger,Whataburger,Florida,30.404637188888884,-86.61663332222223,Fort Walton Beach,Miracle Strip Parkway Southwest,32548
+way,443497862,McDonald's,McDonald's,Florida,30.507556055555558,-84.25029892222223,Tallahassee,Thomasville Road,32309-3424
+way,443647373,McDonald's,McDonald's,Florida,26.1172954,-80.33108150000001,Davie,State Route 84,33325
+way,449467125,McDonald's,McDonald's,Florida,27.636805199999998,-80.3895589142857,Vero Beach,8th Avenue,32960
+way,449866027,McDonald's,McDonald's,Florida,26.690032885714288,-80.05808238571429,West Palm Beach,Belvedere Road,33405
+way,450026324,Culver's,Culver's,Florida,27.439450763636366,-82.4576355090909,Bradenton,Ranch Lake Boulevard,34202
+way,452582860,McDonald's,McDonald's,Florida,28.88323754,-81.23962486,Deltona,East Normandy Boulevard,32725
+way,454417276,McDonald's,McDonald's,Florida,30.502318172727268,-84.32860750909093,Tallahassee,North Monroe Street,32303-2135
+way,457763850,Steak 'n Shake,Steak 'n Shake,Florida,28.91181358,-81.287703,Orange City,Saxon Boulevard,32763
+way,459257166,McDonald's,McDonald's,Florida,26.05243982,-80.20679376000001,Hollywood,South State Road 7,33314
+way,460849808,McDonald's,McDonald's,Florida,28.872952139999995,-81.28020944000001,Deltona,Deltona Boulevard,32725
+way,474095643,McDonald's,McDonald's,Florida,28.182445819999998,-82.35440202,Wesley Chapel,Bruce B Downs Boulevard,33544
+way,474815400,Culver's,Culver's,Florida,30.323641780000003,-81.54637388,Jacksonville,Monument Road,32225
+way,474815440,McDonald's,McDonald's,Florida,30.32279325714286,-81.54381077142857,Jacksonville,Atlantic Boulevard,32225
+way,475566565,Steak 'n Shake,Steak 'n Shake,Florida,26.67357692,-80.20347690000001,,,
+way,476409658,McDonald's,McDonald's,Florida,29.173322242857147,-81.03205157142858,Daytona Beach,Beville Road,32119-1604;32119
+way,476822016,McDonald's,McDonald's,Florida,28.488192971428568,-81.41685557142856,Orlando,South John Young Parkway,32839
+way,477014932,McDonald's,McDonald's,Florida,29.168502220000004,-81.08713345999999,Daytona Beach,US Highway 92,32124
+way,477060476,Five Guys,Five Guys,Florida,29.18036674,-81.08067608,Daytona Beach,International Speedway Boulevard,32114
+way,477191931,McDonald's,McDonald's,Florida,29.937582799999998,-82.11165857777777,Starke,Temple Avenue,32091
+way,478581083,McDonald's,McDonald's,Florida,28.661416909090907,-81.3916718,Altamonte Springs,West Fl-436,32714
+way,479192915,McDonald's,McDonald's,Florida,29.10445588571429,-81.03405315714285,Port Orange,Taylor Road,32124-6753
+way,479615103,McDonald's,McDonald's,Florida,30.5170065076923,-86.46859909999998,,,
+way,479918557,McDonald's,McDonald's,Florida,29.013690481818188,-80.94335244545454,New Smyrna Beach,State Road 44,32168
+way,480563435,McDonald's,McDonald's,Florida,27.977932399999997,-81.959248,Lakeland,South Florida Avenue,33813
+way,480967655,Steak 'n Shake,Steak 'n Shake,Florida,28.088275919999994,-81.97209558,,,33809
+way,481132831,McDonald's,McDonald's,Florida,26.349621480000003,-80.15559078,Boca Raton,Palmetto Park Road,33433
+way,482897305,Steak 'n Shake,Steak 'n Shake,Florida,27.01115318,-82.14872301999999,Port Charlotte,El Jobean Road,33948
+way,483088413,McDonald's,McDonald's,Florida,29.12624254,-81.00633222000002,Port Orange,South Nova Road,32127
+way,483350190,McDonald's,McDonald's,Florida,25.732618879999997,-80.37812088,Miami,Southwest 40th Street,33165
+way,485450831,McDonald's,McDonald's,Florida,26.70366914,-80.11165188,West Palm Beach,Military Trail,33409
+way,486481663,McDonald's,McDonald's,Florida,26.761287473333333,-81.43871467333334,LaBelle,West Hickpochee Avenue,33935
+way,487232595,Steak 'n Shake,Steak 'n Shake,Florida,29.552082419999998,-81.22598380000001,Palm Coast,Cypress Edge Drive,32164
+way,488791044,McDonald's,McDonald's,Florida,26.45940086,-80.12321538,Delray Beach,Military Trail,33445
+way,488891973,McDonald's,McDonald's,Florida,29.55060827142857,-81.23740828571428,Palm Coast,Belle Terre Parkway,32137
+way,490375702,McDonald's,McDonald's,Florida,27.298340685714287,-82.49306395714287,Sarasota,Bee Ridge Road,34231
+way,490435971,McDonald's,McDonald's,Florida,27.298298400000004,-82.450863,Sarasota,Cattlemen Road,34233-5001
+way,490995946,McDonald's,McDonald's,Florida,30.412250574999998,-84.28124040833332,Tallahassee,South Monroe Street,32301-6952
+way,493155640,McDonald's,McDonald's,Florida,26.58597052,-80.06731405999999,Lantana,West Lantana Road,33462
+way,493167896,McDonald's,McDonald's,Florida,26.09208697647059,-80.15723237058823,Fort Lauderdale,State Highway 84,33315
+way,494771482,McDonald's,McDonald's,Florida,28.441293542857142,-81.40283651428571,Orlando,South Orange Blossom Trail,32809
+way,497255299,McDonald's,McDonald's,Florida,28.43447466,-82.55035086000001,Hudson,County Line Road,34609
+way,497276873,Culver's,Culver's,Florida,27.389579171428572,-82.51799812857142,Sarasota,University Parkway,34243
+way,497276876,Culver's,Culver's,Florida,27.249551999999994,-82.51412171428572,Sarasota,South Tamiami Trail,34231
+way,497276892,Culver's,Culver's,Florida,26.431850200000003,-81.78546591428572,Estero,Corkscrew Road,33928
+way,497276893,Culver's,Culver's,Florida,26.56302611764706,-81.94317030882354,Cape Coral,Cape Coral Parkway East,33904
+way,497276894,Culver's,Culver's,Florida,27.91695847142857,-82.75064484285714,Largo,East Bay Drive,33771
+way,497276895,Culver's,Culver's,Florida,28.088291642857143,-82.45098038571427,Tampa,North Nebraska Avenue,33613
+way,497276896,Culver's,Culver's,Florida,28.52692201428572,-81.73141434285715,Clermont,Johns Lake Road,34711
+way,497276897,Culver's,Culver's,Florida,27.996166814285715,-82.57216622857143,Tampa,West Hillsborough Avenue,33615
+way,497678454,McDonald's,McDonald's,Florida,30.346702499999996,-81.66735185454544,Jacksonville,North Davis Street,32209
+way,498204447,McDonald's,McDonald's,Florida,30.371311881818187,-81.66437905454545,Jacksonville,Norwood Avenue,32208
+way,503484593,Steak 'n Shake,Steak 'n Shake,Florida,29.636110780000003,-82.33986372,Gainesville,Southwest 13th Street,32608
+way,504102770,Culver's,Culver's,Florida,30.473600600000005,-84.29241606000001,Tallahassee,North Monroe Street,32303
+way,506525763,McDonald's,McDonald's,Florida,27.638258511764704,-80.44823993529413,Vero Beach,20th Street,32966
+way,506757725,McDonald's,McDonald's,Florida,28.33095144,-82.69990365999999,Port Richey,US Highway 19,34668
+way,507071676,McDonald's,McDonald's,Florida,27.908170180000003,-81.84281186000001,,,
+way,507388230,McDonald's,McDonald's,Florida,28.048397239999996,-81.90748272,Lakeland,US Highway 92 East,33801
+way,515273191,McDonald's,McDonald's,Florida,26.008306960000006,-80.39493006000001,Pembroke Pines,Pines Boulevard,33029
+way,516249981,Freddy's,Freddy's,Florida,27.443606069230775,-82.46466352307692,Bradenton,52nd Place East,34203
+way,517435783,McDonald's,McDonald's,Florida,27.99910746666667,-80.63349821666667,Palm Bay,Malabar Road Northeast,32907
+way,520108266,McDonald's,McDonald's,Florida,30.30524236,-81.75293199999999,Jacksonville,Normandy Boulevard,32205
+way,521959242,McDonald's,McDonald's,Florida,30.439486972727273,-84.26260718181818,Tallahassee,South Magnolia Drive,32301
+way,522647777,McDonald's,McDonald's,Florida,27.996665214285713,-82.5172142,Tampa,West Hillsborough Avenue,33614
+way,522741220,McDonald's,McDonald's,Florida,27.74863564545454,-82.70235581818183,Gulfport,Gulfport Boulevard South,33707
+way,522766876,McDonald's,McDonald's,Florida,27.9970756,-82.56966109999999,Tampa,West Hillsborough Avenue,33635
+way,522850236,McDonald's,McDonald's,Florida,27.72681317142857,-82.67996071428571,Saint Petersburg,34 Street South,33711-4550
+way,522987814,Steak 'n Shake,Steak 'n Shake,Florida,27.995630371428568,-82.38778621428573,,,33610
+way,523046791,McDonald's,McDonald's,Florida,28.011495880000002,-82.39412546,Tampa,North 56th Street,33617
+way,523177697,McDonald's,McDonald's,Florida,28.079992700000002,-82.7384967,Palm Harbor,US 19,34684
+way,523221045,McDonald's,McDonald's,Florida,28.062414257142855,-82.70605655714284,Palm Harbor,East Lake Road,34685
+way,523234445,McDonald's,McDonald's,Florida,28.050494522222223,-82.78024821111111,Dunedin,Bayshore Boulevard,34683
+way,523398175,McDonald's,McDonald's,Florida,27.91092562,-82.50676152,,South Dale Mabry Highway,33629
+way,523440809,McDonald's,McDonald's,Florida,28.02539872,-82.56192459333333,Tampa,West Waters Avenue,33634
+way,523486761,McDonald's,McDonald's,Florida,27.990826522222225,-82.75521535555555,Clearwater,North Hercules Avenue,33763
+way,523627317,McDonald's,McDonald's,Florida,27.941769614285715,-82.74632910000001,Clearwater,South Belcher Road,33764
+way,523802906,McDonald's,McDonald's,Florida,28.045054419999996,-82.50535490000001,Tampa,North Dale Mabry Highway,33618
+way,523889955,Five Guys,Five Guys,Florida,27.990683100000002,-82.3578272,Tampa,Elm Fair Boulevard,33610
+way,524006675,Steak 'n Shake,Steak 'n Shake,Florida,28.05503172,-82.44323872,Tampa,E Fowler Ave,33612
+way,524020068,McDonald's,McDonald's,Florida,28.068732655555554,-82.43345728888887,Tampa,East Fletcher Avenue,33612
+way,524063076,Steak 'n Shake,Steak 'n Shake,Florida,27.923969820000003,-82.32225426,Brandon,Causeway Boulevard,33511
+way,524063079,McDonald's,McDonald's,Florida,27.92382067692308,-82.32331245384616,Brandon,Causeway Boulevard,33511
+way,524130038,McDonald's,McDonald's,Florida,27.95981054,-82.78708886000001,Clearwater,South Missouri Avenue,33756
+way,524162949,McDonald's,McDonald's,Florida,27.88092542307692,-82.83071991538462,Largo,Walsingham Road,33774
+way,524267425,McDonald's,McDonald's,Florida,27.890773760000002,-82.78759545999999,Largo,Seminole Boulevard,33778
+way,524291211,McDonald's,McDonald's,Florida,28.05538787142857,-82.39309767142858,Temple Terrace,North 56th Street,33617
+way,524342267,McDonald's,McDonald's,Florida,27.958969479999997,-82.50494384,Tampa,North Dale Mabry Highway,33607
+way,524344260,McDonald's,McDonald's,Florida,27.97479256,-82.48445063333334,Tampa,North Armenia,33607
+way,524724718,McDonald's,McDonald's,Florida,26.32749406,-81.80504108,Bonita Springs,South Tamiami Trail,34134
+way,524752168,McDonald's,McDonald's,Florida,26.3320345,-81.75301022,Bonita Springs,Oakland Drive,34135
+way,525028998,Whataburger,Whataburger,Florida,27.89410901428571,-82.77946392857143,Largo,Ulmerton Road,33771
+way,525275090,Culver's,Culver's,Florida,27.96099305714286,-82.75387842857141,Clearwater,Gulf to Bay Boulevard,33765
+way,526302542,McDonald's,McDonald's,Florida,28.290268654545457,-82.6763899909091,New Port Richey,Little Road,34654
+way,528941232,Steak 'n Shake,Steak 'n Shake,Florida,27.292848780000003,-82.45138333999999,Sarasota,Cattlemen Road,34233
+way,531814901,Culver's,Culver's,Florida,29.62571782222222,-82.38442372222222,Gainesville,Southwest 30th Place,32608
+way,533407316,McDonald's,McDonald's,Florida,27.050350857142856,-82.39182267142857,Venice,South Tamiami Trail,34293
+way,534034397,McDonald's,McDonald's,Florida,27.07093192,-82.42323872,Venice,South Tamiami Trail,34293
+way,534677783,McDonald's,McDonald's,Florida,30.142389560000005,-81.54548606,Jacksonville,Old Saint Augustine Road,32258
+way,535379369,McDonald's,McDonald's,Florida,26.29959936666667,-80.27833192222222,Coral Springs,Coral Ridge Drive,33065
+way,536747865,McDonald's,McDonald's,Florida,28.084577329411758,-80.62276770588237,Melbourne,West Hibiscus Boulevard,32901
+way,537301236,McDonald's,McDonald's,Florida,28.0958283,-82.50291152,Tampa,North Dale Mabry,33624
+way,537301242,Steak 'n Shake,Steak 'n Shake,Florida,28.09988596,-82.50169358,Tampa,North Dale Mabry Highway,33618
+way,537301801,McDonald's,McDonald's,Florida,28.12683612,-82.50175571999999,Lutz,North Dale Mabry,33548
+way,539766558,McDonald's,McDonald's,Florida,28.238181939999997,-82.35845220000002,Wesley Chapel,State Road 54 West,33543
+way,543018966,McDonald's,McDonald's,Florida,28.035603514285718,-82.65231397142858,Oldsmar,Tampa Road,34677
+way,543024631,McDonald's,McDonald's,Florida,28.05627126363636,-82.62617557272728,Tampa,West Linebaugh Avenue,33626
+way,544230107,McDonald's,McDonald's,Florida,25.712237837500002,-80.44762761250001,Miami,Southwest 157th Avenue,33193-3668
+way,545559036,McDonald's,McDonald's,Florida,28.68793197777778,-81.54148671111112,Blossom,West Orange,32712
+way,545619180,McDonald's,McDonald's,Florida,28.757524739999997,-81.28613402,Sanford,Orlando Drive,32773-5600
+way,546913098,McDonald's,McDonald's,Florida,28.78084845,-81.6237467375,Blossom,Orange Blossom Trail,32757
+way,547135388,McDonald's,McDonald's,Florida,30.483008545454542,-86.4148962,Niceville,John Sims Parkway,32578
+way,547672488,Steak 'n Shake,Steak 'n Shake,Florida,28.596894659999997,-81.21583711999999,Orlando,University Boulevard,32817
+way,547735701,McDonald's,McDonald's,Florida,29.962509285714283,-81.49043504285714,Saint Augustine,Tuscan Way,32092
+way,549337756,McDonald's,McDonald's,Florida,28.61916212,-81.26057599999999,,Clayton Crossing Way,32765
+way,550942723,McDonald's,McDonald's,Florida,27.689015800000004,-80.41170815999999,Vero Beach,US 1,32967
+way,551602100,Culver's,Culver's,Florida,28.341207728571426,-81.40426847142858,Kissimmee,North Orange Blossom Trail,34744
+way,552693313,Freddy's,Freddy's,Florida,30.165400377777775,-81.74820545555556,,Blanding boulevard,
+way,553176941,McDonald's,McDonald's,Florida,27.76695527272727,-80.54878639090909,Vero Beach,108th Avenue,32967
+way,553708515,McDonald's,McDonald's,Florida,27.510880320000002,-81.49311974,Sebring,US 27 North,33870
+way,553958367,McDonald's,McDonald's,Florida,27.470453580000004,-81.4424594,Sebring,US 27 South,33870
+way,553975557,McDonald's,McDonald's,Florida,27.293667300000003,-81.3577490076923,Lake Placid,US 27,33852
+way,554039172,McDonald's,McDonald's,Florida,28.259118585714283,-81.59341401428571,Davenport,Osceola Polk Line Road,33896
+way,554185227,McDonald's,McDonald's,Florida,26.754868400000003,-80.94501078,Clewiston,Sugarland Highway,33440
+way,554759478,Five Guys,Five Guys,Florida,28.331400719999998,-81.53309792,Celebration,Bronson Highway,34757
+way,555799731,McDonald's,McDonald's,Florida,26.106004919999997,-80.17816046,Fort Lauderdale,Davie Boulevard,33312
+way,556089337,McDonald's,McDonald's,Florida,29.26772914,-81.02906338000001,Daytona Beach,North Atlantic Avenue,32118
+way,556842624,Steak 'n Shake,Steak 'n Shake,Florida,28.655873879999994,-81.23872148,Oviedo,Red Bug Lake Road,32765
+way,557407415,Steak 'n Shake,Steak 'n Shake,Florida,30.187489879999998,-81.72497722,Orange Park,Wells Road,32073
+way,558293249,McDonald's,McDonald's,Florida,26.933925640000002,-80.13920224,Jupiter,Indiantown Road,33458-3978
+way,559270373,McDonald's,McDonald's,Florida,26.821593319999998,-80.08481502,Palm Beach Gardens,Florida,33410
+way,560804583,McDonald's,McDonald's,Florida,26.643797999999997,-80.05678573846154,Lake Worth,Dixie Highway,33460
+way,561377022,Steak 'n Shake,Steak 'n Shake,Florida,28.04239352,-82.67273043999998,Oldsmar,Tampa Road,34677
+way,564373652,McDonald's,McDonald's,Florida,26.0301203,-80.3596195,Fort Lauderdale,Sheridan Street,33321
+way,564454655,Steak 'n Shake,Steak 'n Shake,Florida,28.60254726,-81.3069291,,,32792
+way,564843000,McDonald's,McDonald's,Florida,30.205264220000004,-81.74023007999999,Jacksonville,Blanding Boulevard,32244
+way,565840186,McDonald's,McDonald's,Florida,29.49302847272727,-82.86459113636364,Chiefland,North Young Boulevard,32626
+way,568436037,McDonald's,McDonald's,Florida,30.792306739999997,-86.5587146,Crestview,North Ferdon Boulevard,32536
+way,568610020,McDonald's,McDonald's,Florida,26.188003639999998,-80.15601410000001,Fort Lauderdale,West Commercial Boulevard,33309
+way,569371500,Steak 'n Shake,Steak 'n Shake,Florida,28.566780339999998,-81.20227448,Orlando,East Colonial Drive,32826
+way,570156174,McDonald's,McDonald's,Florida,26.638141580000003,-82.03634092,Cape Coral,Southwest Pine Island Road,33991
+way,570527084,Steak 'n Shake,Steak 'n Shake,Florida,30.17915102,-82.68634696000001,Lake City,Southwest Commerce Drive,32025
+way,576914293,McDonald's,McDonald's,Florida,30.221822456250003,-85.887330325,Panama City Beach,Front Beach Road,32413
+way,577003266,McDonald's,McDonald's,Florida,26.69989134,-81.85088144,North Fort Myers,Bayshore Road North,33917
+way,580351971,McDonald's,McDonald's,Florida,27.536753980000004,-81.80897944,,,
+way,583483949,McDonald's,McDonald's,Florida,30.3294535,-81.6031697,Jacksonville,North University Boulevard,32211
+way,583852345,McDonald's,McDonald's,Florida,26.56220806,-82.00709192,Cape Coral,West Cape Coral Parkway,33914
+way,585216732,McDonald's,McDonald's,Florida,28.568841600000003,-81.28736855999999,Orlando,East Colonial Drive,32807
+way,586681204,McDonald's,McDonald's,Florida,28.63285302,-81.32023128,Casselberry,State Route 436,32707
+way,586973866,McDonald's,McDonald's,Florida,28.192826077777777,-82.46497673333332,Land O' Lakes,Land O' Lakes Boulevard,34639
+way,587311450,McDonald's,McDonald's,Florida,28.19332586666667,-82.39232546666668,Lutz,Creek Grass Way,33559
+way,587311477,Culver's,Culver's,Florida,28.191177076923076,-82.3949006,Lutz,Sun Vista Drive,33559
+way,588159483,McDonald's,McDonald's,Florida,28.079321220000004,-80.66175016000001,West Melbourne,West New Haven Avenue,32901
+way,589663852,McDonald's,McDonald's,Florida,25.789135711764708,-80.14096415882352,Miami Beach,Alton Road,33139
+way,595972028,McDonald's,McDonald's,Florida,30.328897039999998,-82.96482486,,,
+way,597903742,Culver's,Culver's,Florida,28.190823014285716,-82.60791441428572,Odessa,State Road 54,33556
+way,601183941,McDonald's,McDonald's,Florida,28.216037828571427,-80.67449797857144,Melbourne,North Wickham Road,32940
+way,610761389,McDonald's,McDonald's,Florida,28.57671216,-81.41568487999999,,North John Young Parkway,32804
+way,611713208,McDonald's,McDonald's,Florida,30.76299876,-86.57683069999999,Crestview,West James Lee Boulevard,32536-2636
+way,611935905,McDonald's,McDonald's,Florida,27.107645242857142,-82.43851634285714,Venice,North Venice By-Pass,34292
+way,617104135,McDonald's,McDonald's,Florida,27.73549628,-82.42948446,,,
+way,617137894,McDonald's,McDonald's,Florida,30.60378386,-87.11493984,Pace,Highway 90,32571
+way,617322240,McDonald's,McDonald's,Florida,27.062199985714283,-80.13725522857142,Hobe Sound,Southeast Federal Highway,33455
+way,618389718,McDonald's,McDonald's,Florida,28.262183880000002,-81.61865828,Davenport,ChampionsGate Boulevard,33896
+way,620763485,Culver's,Culver's,Florida,29.111238542857144,-81.02488191428571,Port Orange,Dunlawton Avenue,32127
+way,621644450,McDonald's,McDonald's,Florida,27.326469179999997,-80.31987136000001,Port Saint Lucie,South US Highway 1,34952
+way,622104921,McDonald's,McDonald's,Florida,27.953339319999998,-81.92543631999999,Lakeland,Highway 540a,33813
+way,622461169,McDonald's,McDonald's,Florida,30.192315960000002,-81.38087282000001,ponte vedra beach,Ponte Vedra boulevard,32082
+way,624535746,McDonald's,McDonald's,Florida,28.925233356249997,-81.18985336875001,Deltona,Howland Boulevard,32738
+way,624598206,McDonald's,McDonald's,Florida,27.27144864,-80.31888886,Port Saint Lucie,Southeast Port Saint Lucie Boulevard,34952
+way,628108665,Freddy's,Freddy's,Florida,28.386879371428574,-81.48760684285715,Orlando,,
+way,629541687,Culver's,Culver's,Florida,28.346200500000002,-81.6508774142857,Kissimmee,Bronson Highway,34747
+way,629541746,Culver's,Culver's,Florida,30.403727044444445,-86.85507867777777,Navarre,Navarre Parkway,32566
+way,629541747,Culver's,Culver's,Florida,30.1967013875,-85.814743525,Panama City Beach,Panama City Beach Parkway,32407
+way,629541750,Culver's,Culver's,Florida,27.263860349999998,-80.43429847499999,Port Saint Lucie,Tradition Parkway,34987
+way,629541752,Culver's,Culver's,Florida,28.280152899999997,-82.71838764285714,Port Richey,Highway 19,34668
+way,629541754,Culver's,Culver's,Florida,28.67555552857143,-81.33753188571428,Casselberry,Highway 17-92,32707
+way,629541755,Culver's,Culver's,Florida,28.551570414285713,-81.58582741428572,Winter Garden,West Colonial Drive,34787
+way,629541756,Culver's,Culver's,Florida,27.854917571428565,-82.6392594,Saint Petersburg,4th Street North,33702
+way,629541758,Culver's,Culver's,Florida,27.497547985714288,-82.5036128,Bradenton,State Road 64 East,34208
+way,629541759,Culver's,Culver's,Florida,27.462054828571432,-82.59757372857143,Bradenton,Cortez Road West,34210
+way,629541760,Culver's,Culver's,Florida,27.33610262857143,-82.45092615714285,Sarasota,Cattlemen Road,34232
+way,629541761,Culver's,Culver's,Florida,27.104992614285713,-82.38367178571427,Venice,Times Circle,34292
+way,629541762,Culver's,Culver's,Florida,27.04068266666667,-82.22533818888888,North Port,Tuscola Boulevard,34287
+way,629541763,Culver's,Culver's,Florida,27.010755528571433,-82.15061204285713,Port Charlotte,El Jobean Road,33948
+way,629541764,Culver's,Culver's,Florida,26.650288555555555,-81.98031134444444,Cape Coral,Southwest Pine Island Road,33991
+way,629541765,Culver's,Culver's,Florida,26.607342728571428,-81.81191414285715,Fort Myers,Six Mile Cypress Parkway,33966
+way,629541768,Culver's,Culver's,Florida,26.614428800000002,-81.66420409999999,Lehigh Acres,Lee Boulevard,33971
+way,629541770,Culver's,Culver's,Florida,26.920406914285714,-80.10273362857143,Jupiter,Military Trail,33458
+way,629554638,McDonald's,McDonald's,Florida,25.984530566666667,-80.16018308888889,Hallandale Beach,West Hallandale Beach Boulevard,33009
+way,634484631,McDonald's,McDonald's,Florida,30.1811268,-85.70839837777778,Panama City,West Highway 98,32405
+way,636666180,McDonald's,McDonald's,Florida,30.178539141666665,-85.80194829166668,Panama City Beach,Front Beach Road,32407
+way,637649226,McDonald's,McDonald's,Florida,30.18942022,-85.67695298,Panama City,West 23rd Street,32405
+way,643878562,McDonald's,McDonald's,Florida,27.445096666666664,-82.46966417777779,Bradenton,53rd Avenue E / E State Road 70,34203
+way,643897375,McDonald's,McDonald's,Florida,27.389644272727274,-82.50617246363636,Sarasota,Lockwood Ridge Road,34243
+way,645850784,McDonald's,McDonald's,Florida,30.24479592,-81.59745178,Jacksonville,Bonneval Road,32256
+way,648595112,McDonald's,McDonald's,Florida,28.056548900000003,-81.81590386,Auburndale,US Highway 92 West,33823
+way,648870064,Freddy's,Freddy's,Florida,30.2634229125,-81.5293017125,Jacksonville,Town Center Parkway,32246
+way,649739894,Steak 'n Shake,Steak 'n Shake,Florida,30.195039366666666,-81.56751523333334,Jacksonville,Philips Highway,32256
+way,664013282,Five Guys,Five Guys,Florida,30.14094965,-81.55111179000002,Jacksonville,Saint Augustine Road,32258
+way,665377670,Steak 'n Shake,Steak 'n Shake,Florida,30.184160122222224,-81.62772733333333,Jacksonville,San Jose Boulevard,32257
+way,666360489,McDonald's,McDonald's,Florida,30.172750885714287,-81.60423622857142,Jacksonville,Old Saint Augustine Road,32257
+way,668487829,McDonald's,McDonald's,Florida,28.139133993333335,-80.67223087999997,Melbourne,North Wickham Road,32925
+way,671072699,McDonald's,McDonald's,Florida,28.481609922222226,-81.30949486666665,Orlando,Semoran Boulevard,32822
+way,672434042,McDonald's,McDonald's,Florida,26.66086508181818,-80.26737132727274,Wellington,Greenview Shores Boulevard,33414
+way,676888655,McDonald's,McDonald's,Florida,27.86018599090909,-82.2026534,Lithia,Fishhawk Boulevard,33547
+way,677333229,Culver's,Culver's,Florida,26.799274885714283,-80.08442195714285,Lake Park,Congress Avenue,33403
+way,678303945,McDonald's,McDonald's,Florida,29.689674919999998,-82.44150850000001,Gainesville,Northwest 39th Avenue,32606
+way,680254958,McDonald's,McDonald's,Florida,30.389449091666673,-86.48074996666666,Destin,Harbor Boulevard,32541
+way,681121131,McDonald's,McDonald's,Florida,27.592467059999997,-81.51394234,Avon Park,US 27 South,33825
+way,686316926,Culver's,Culver's,Florida,30.46760142,-87.20502366,Pensacola,Bayou Boulevard,32503
+way,687255801,McDonald's,McDonald's,Florida,25.4992613,-80.41194668,Miami,Biscayne Drive,33033
+way,688188693,McDonald's,McDonald's,Florida,27.97788157777778,-81.66124393333332,Winter Haven,Cypress Gardens Boulevard,33884
+way,688499410,McDonald's,McDonald's,Florida,30.44201148571429,-86.58038709285712,Shalimar,Eglin Parkway,32579-1252
+way,690928106,McDonald's,McDonald's,Florida,27.894511453846157,-81.97237566153845,,,
+way,691318818,Culver's,Culver's,Florida,30.45647336,-86.6395376,Fort Walton Beach,Green Acres Road,32547
+way,697424875,Culver's,Culver's,Florida,28.494642588888887,-81.42201525555555,Orlando,Power Center Lane,32839
+way,698936639,McDonald's,McDonald's,Florida,30.518947911111113,-87.31392992222223,Pensacola,Pine Forest Road,32526
+way,700850342,McDonald's,McDonald's,Florida,26.121193500000004,-80.1744018,Fort Lauderdale,West Broward Boulevard,33312
+way,700942707,McDonald's,McDonald's,Florida,27.639916366666668,-80.51382722222222,Vero Beach,20th Street,32966
+way,701084110,McDonald's,McDonald's,Florida,26.10308564,-80.25056986,Plantation,South University Drive,33324
+way,710692564,McDonald's,McDonald's,Florida,28.592694777777783,-81.36666932222222,Winter Park,West Fairbanks Avenue,32789
+way,720020185,McDonald's,McDonald's,Florida,28.591570960000002,-81.75151783999999,Minneola,North US Highway 27,34715
+way,720981584,McDonald's,McDonald's,Florida,28.3493241,-81.23396846,Orlando,Narcoossee Road,32832
+way,727113565,McDonald's,McDonald's,Florida,28.484005619999998,-81.45944884000001,Orlando,South Kirkman Road,32819
+way,728196550,Shake Shack,Shake Shack,Florida,26.365429799999998,-80.10970662,Boca Raton,Glades Road,33431
+way,729795052,McDonald's,McDonald's,Florida,30.2203453,-81.57974184,Jacksonville,Baymeadows Road,32256
+way,741152549,McDonald's,McDonald's,Florida,26.332781793333332,-80.20215122666666,,Sandalfoot Plaza Drive,33428
+way,742252991,McDonald's,McDonald's,Florida,30.43045517142857,-81.66032868571428,Jacksonville,Dunn Avenue,32218
+way,742904966,McDonald's,McDonald's,Florida,30.71698938,-85.18468062,,,
+way,744110195,Culver's,Culver's,Florida,28.39066922857143,-81.24499919999998,Orlando,Narcoossee Road,32832
+way,744111394,Culver's,Culver's,Florida,28.19137776,-82.34047446,Wesley Chapel,State Road 56,33543
+way,744111546,Culver's,Culver's,Florida,28.65604448571429,-81.22266564285714,Oviedo,West Mitchell Hammock Road,32765
+way,744141379,Culver's,Culver's,Florida,30.385695942857147,-86.3813913,Destin,Emerald Coast Parkway West,32550
+way,747116460,McDonald's,McDonald's,Florida,26.045535953333335,-80.23180831333335,Hollywood,North Davie Road Extension,33024
+way,751287624,McDonald's,McDonald's,Florida,28.44685067272728,-81.42681261818183,Orlando,South John Young Parkway,32839
+way,751754310,Whataburger,Whataburger,Florida,30.221992618749997,-85.64862448125001,Lynn Haven,South Highway 77,32444
+way,753168521,McDonald's,McDonald's,Florida,30.480215871428573,-81.63577125714286,,,
+way,753843103,McDonald's,McDonald's,Florida,30.262033591666665,-81.62415008333333,Jacksonville,University Boulevard West,32217
+way,753945397,McDonald's,McDonald's,Florida,28.20105764615385,-82.7404918846154,Holiday,US Highway 19,34691
+way,754731359,McDonald's,McDonald's,Florida,28.899531760000002,-82.58766086,,,
+way,755287561,McDonald's,McDonald's,Florida,30.097604820000004,-83.58181854,,,
+way,755351812,McDonald's,McDonald's,Florida,28.10014161538462,-80.67215406923077,West Melbourne,South Wickham Road,32904
+way,757212948,McDonald's,McDonald's,Florida,29.659152239999997,-82.4072447,Gainesville,Newberry Road,32605
+way,758547162,Freddy's,Freddy's,Florida,27.38801952,-82.50305938000001,,,
+way,762584134,McDonald's,McDonald's,Florida,27.42259034,-80.32540133999998,Fort Pierce,US 1,34950
+way,764434109,McDonald's,McDonald's,Florida,30.18380252,-81.70239552000001,Orange Park,Park Avenue,32073
+way,772690417,Shake Shack,Shake Shack,Florida,26.155476119999996,-80.11764742,Fort Lauderdale,North Federal Highway,33305
+way,775606847,McDonald's,McDonald's,Florida,28.19441518,-82.63678334000001,Trinity,State Route 54,34655
+way,777610339,McDonald's,McDonald's,Florida,27.443939114285712,-80.34017838571428,Fort Pierce,Delaware Avenue,34950-3976
+way,778995133,McDonald's,McDonald's,Florida,27.454255519999997,-80.32757274,Fort Pierce,North Federal Highway,34950
+way,780548622,McDonald's,McDonald's,Florida,30.292685576923077,-81.78215853846153,Jacksonville,Normandy Boulevard,32221
+way,780740238,McDonald's,McDonald's,Florida,28.236194320000003,-82.72861164,New Port Richey,US Highway 19s,34652
+way,781181479,McDonald's,McDonald's,Florida,26.983624399999997,-82.10012866,Port Charlotte,Tamiami Trail,33952
+way,784534491,McDonald's,McDonald's,Florida,28.268256560000005,-80.73735190000001,Rockledge,Stadium Parkway,32955
+way,787260736,McDonald's,McDonald's,Florida,28.87248196,-82.09007548000001,Wildwood,FL 44,34785
+way,792773334,McDonald's,McDonald's,Florida,27.712881755555554,-82.33669444444445,Sun City Center,Sun City Center Boulevard,33573
+way,793295981,Steak 'n Shake,Steak 'n Shake,Florida,27.938222080000003,-82.304461,Brandon,West Brandon Boulevard,33510
+way,793348327,McDonald's,McDonald's,Florida,28.003649759999995,-81.71420778,Winter Haven,Cypress Gardens Boulevard,33884
+way,793654086,McDonald's,McDonald's,Florida,28.27407945454545,-82.62525618181819,New Port Richey,Ridge Road,34654
+way,793692454,McDonald's,McDonald's,Florida,28.49214566,-82.54054140000001,,Mariner Boulevard,34609
+way,794597745,McDonald's,McDonald's,Florida,28.319263815789483,-81.34015423684211,Kissimmee,Simpson Road,34744
+way,794606783,McDonald's,McDonald's,Florida,28.70703692,-81.44363510000001,Longwood,Wekiva Springs Road,32779
+way,794610289,McDonald's,McDonald's,Florida,28.784183360000004,-81.74820148,Tavares,State Road 19,32778
+way,795488278,McDonald's,McDonald's,Florida,29.27826348,-81.08374441999999,Ormond Beach,South Nova Road,32174
+way,796958660,McDonald's,McDonald's,Florida,27.03910314,-82.22076856000001,North Port,Tamiami Trail,34287
+way,797099820,McDonald's,McDonald's,Florida,26.65138124,-80.0896611,Palm Springs,Forest Hill Boulevard,33406
+way,797758593,McDonald's,McDonald's,Florida,28.235283683333336,-82.66651573333333,New Port Richey,Rancho Del Rio Drive,34655
+way,798162620,McDonald's,McDonald's,Florida,26.529169033333332,-80.12238253333334,,,33436
+way,802744144,McDonald's,McDonald's,Florida,28.546276773333336,-81.20266560666666,Orlando,Lake Underhill Road,32828
+way,805532089,McDonald's,McDonald's,Florida,30.411062800000003,-86.747553,Mary Esther,West Highway 98,32569
+way,806455863,McDonald's,McDonald's,Florida,30.248649461538466,-81.69729645384615,Jacksonville,Roosevelt Boulevard,32210
+way,806507447,McDonald's,McDonald's,Florida,29.013344142857143,-80.99276150000001,New Smyrna Beach,State Route 44,32168
+way,810321320,McDonald's,McDonald's,Florida,28.69757257142857,-81.36046857142857,Longwood,West State Road 434,32750-5193
+way,810821202,McDonald's,McDonald's,Florida,30.248792520000002,-81.76793176,Jacksonville,103rd Street,32221
+way,818018733,McDonald's,McDonald's,Florida,28.03467654,-80.62117610000001,Palm Bay,Babcock Street Northeast,32905
+way,821218440,McDonald's,McDonald's,Florida,26.4439171,-80.06912445999998,Delray Beach,Federal Highway,33486
+way,821919634,McDonald's,McDonald's,Florida,30.461498455555557,-87.30178742222223,Pensacola,Mobile Highway,32526
+way,824389710,McDonald's,McDonald's,Florida,28.509554877777777,-81.24171306666668,Orlando,Curry Ford Road,32829
+way,825293655,McDonald's,McDonald's,Florida,29.701201033333334,-82.38964166666668,Gainesville,Northwest 43rd Street,32606
+way,827228510,McDonald's,McDonald's,Florida,29.613744660000002,-82.8167847,,,
+way,827874185,McDonald's,McDonald's,Florida,30.445830620000002,-87.24138680000002,Pensacola,West Fairfield Drive,32505
+way,828558736,McDonald's,McDonald's,Florida,27.13688475714286,-82.41876185714285,Venice,Laurel Road East,34275
+way,830423898,McDonald's,McDonald's,Florida,28.216631600000003,-82.6945399090909,New Port Richey,State Road 54,34653
+way,832387542,Steak 'n Shake,Steak 'n Shake,Florida,28.5136638,-81.3109546,,,
+way,835408872,Culver's,Culver's,Florida,28.0036416,-81.71526700000001,Winter Haven,Cypress Gardens Boulevard,33880
+way,835587094,Whataburger,Whataburger,Florida,30.38579136363636,-87.09074878181818,Gulf Breeze,Gulf Breeze Parkway,
+way,843693140,McDonald's,McDonald's,Florida,28.412574777777778,-81.24236611111111,Orlando,Narcoossee Road,32832-6935
+way,844143391,Steak 'n Shake,Steak 'n Shake,Florida,28.289698699999995,-82.71099740000001,Port Richey,US Highway 19,34668
+way,845561835,McDonald's,McDonald's,Florida,28.473329142857146,-81.39707585714287,Orlando,South Orange Blossom Trail,32809
+way,845850344,McDonald's,McDonald's,Florida,28.577995477777776,-81.47473297777778,Orlando,Silver Star Road,32818
+way,849399371,McDonald's,McDonald's,Florida,28.196509119999995,-81.29332628,Saint Cloud,Canoe Creek Road,34772
+way,850313932,Whataburger,Whataburger,Florida,30.185110491666673,-81.62903518333334,Jacksonville,San Jose Boulevard West,32257
+way,854935830,Whataburger,Whataburger,Florida,30.4026925,-86.93387892000001,Navarre,Navarre Parkway,32566
+way,854986244,Whataburger,Whataburger,Florida,30.45440868,-84.27781946,Tallahassee,Thomasville Road,32303
+way,871803990,Shake Shack,Shake Shack,Florida,27.385757342857143,-82.45572391428571,,North Cattlemen Road,
+way,882118519,McDonald's,McDonald's,Florida,27.337310063636366,-82.45842057272728,Sarasota,Fruitville Road,34232
+way,891998329,McDonald's,McDonald's,Florida,28.303550133333328,-81.56494666666667,Celebration,Celebration Boulevard,34747
+way,895389449,McDonald's,McDonald's,Florida,27.44767614285714,-82.52120420000001,Bradenton,33rd Street East,34203-4330
+way,901445928,McDonald's,McDonald's,Florida,27.837451090909088,-80.48566844545454,Sebastian,US Highway 1,32958
+way,904169897,Culver's,Culver's,Florida,28.24632544,-80.72935452,Viera,Lake Andrew Drive,32940
+way,905540260,McDonald's,McDonald's,Florida,28.668149155555554,-82.13999421111112,,,
+way,918291504,McDonald's,McDonald's,Florida,30.180912720000002,-82.68369242,Lake City,West US Highway 90,32055
+way,920460063,Steak 'n Shake,Steak 'n Shake,Florida,28.651603599999998,-81.4679436,Apopka,South Orange Blossom Trail,32703
+way,929951796,McDonald's,McDonald's,Florida,30.385824669230768,-86.38497573846153,Miramar Beach,US Highway 98 West,32550
+way,931126780,Whataburger,Whataburger,Florida,30.37859104666667,-86.35365602,Destin;Miramar Beach,Emerald Coast Parkway West;US Highway 98 West,32550
+way,931664014,McDonald's,McDonald's,Florida,30.32111266,-81.73124084999999,Jacksonville,Cassat Avenue,32254
+way,934444776,McDonald's,McDonald's,Florida,29.22832812857143,-81.03156038571429,Holly Hill,North Ridgewood Avenue,32117
+way,935247519,McDonald's,McDonald's,Florida,30.192741828571428,-81.62425057142858,Jacksonville,San Jose Boulevard West,32257
+way,935419077,McDonald's,McDonald's,Florida,27.24405971428572,-80.82612085714285,,,
+way,936717445,Culver's,Culver's,Florida,28.033310700000005,-82.10559728000001,Plant City,North Park Road,33563
+way,939473953,McDonald's,McDonald's,Florida,26.667801259999997,-81.8268692,Fort Myers,Palm Beach Boulevard,33905
+way,940036138,McDonald's,McDonald's,Florida,29.25572804,-81.11802980000002,Ormond Beach,Interchange Boulevard,32174
+way,940045261,Steak 'n Shake,Steak 'n Shake,Florida,29.25558964,-81.11382188,Ormond Beach,Williamson Boulevard,32174
+way,940806266,Steak 'n Shake,Steak 'n Shake,Florida,27.937223,-82.2418492,Valrico,East State Road 60,33594
+way,940807527,Culver's,Culver's,Florida,27.938138040000002,-82.27800638,Brandon,East Brandon Boulevard,33511
+way,940820688,McDonald's,McDonald's,Florida,27.938227800000003,-82.2916906,Brandon,West Brandon Boulevard,33511
+way,941766537,McDonald's,McDonald's,Florida,27.52077268,-82.55804945999998,Palmetto,10th Street East,34221-4072
+way,942747747,McDonald's,McDonald's,Florida,29.65227544444444,-82.31266725555555,Gainesville,East University Avenue,32601
+way,943313014,McDonald's,McDonald's,Florida,28.82199212307692,-81.7846328,Leesburg,US Highway 441,34788
+way,943419245,McDonald's,McDonald's,Florida,28.827106883333332,-81.68591953333333,,,
+way,944323097,McDonald's,McDonald's,Florida,29.06031096,-82.45500868,,,
+way,947496702,McDonald's,McDonald's,Florida,28.7082998,-81.50872960000001,Apopka,Rock Springs Road,32712
+way,948243345,McDonald's,McDonald's,Florida,30.578713385714284,-87.29490775714285,Cantonment,South Highway 29,32533
+way,954458714,Shake Shack,Shake Shack,Florida,25.6440103,-80.33551296,,,
+way,956109346,McDonald's,McDonald's,Florida,26.959678969230772,-82.06916566923078,Port Charlotte,Tamiami Trail,33980
+way,960597751,McDonald's,McDonald's,Florida,28.328287680000006,-80.7198421,Rockledge,South US Highway 1,32955
+way,960860768,McDonald's,McDonald's,Florida,26.118346106249994,-80.39377809999999,Weston,Indian Trace,33326-2996
+way,962126655,Steak 'n Shake,Steak 'n Shake,Florida,29.62014886,-82.38526878,Gainesville,Southwest 42nd Street,32608
+way,962311097,McDonald's,McDonald's,Florida,30.187432480000002,-85.6506849,Panama City,Martin Luther King Jr Boulevard,32405
+way,976075612,McDonald's,McDonald's,Florida,26.618644909090907,-80.13877384545454,Greenacres,Lake Worth Road,33463
+way,994201946,McDonald's,McDonald's,Florida,26.40846002,-80.14574006000001,Boca Raton,Clint Moore Road,33496
+way,994981304,McDonald's,McDonald's,Florida,28.020968115384623,-82.2451761,Dover,McIntosh Road,33584-4132
+way,996171732,McDonald's,McDonald's,Florida,26.544218384210527,-80.09110785789474,Boynton Beach,North Congress Boulevard,33435
+way,1006610673,Steak 'n Shake,Steak 'n Shake,Florida,29.148234179999996,-82.18619132,Ocala,Southwest College Road,34474
+way,1006610675,McDonald's,McDonald's,Florida,29.14735622,-82.18719727999999,Ocala,Southwest 38th Court,34474
+way,1008759714,McDonald's,McDonald's,Florida,28.281588333333335,-82.71735697777778,Port Richey,US 19 North,34668
+way,1009205989,Culver's,Culver's,Florida,30.067532879999998,-81.49463297999999,Saint Johns,Fountains Way,32259
+way,1021259950,McDonald's,McDonald's,Florida,30.285983140000003,-81.98218426,Jacksonville,US 301 Highway South,32234
+way,1023451306,Culver's,Culver's,Florida,28.25043846666667,-82.18761824444445,Zephyrhills,Gall Boulevard,33542
+way,1024665830,McDonald's,McDonald's,Florida,29.64502994,-81.60539678,,,
+way,1028405710,McDonald's,McDonald's,Florida,28.72290911666667,-82.55356834999999,Homosassa,Suncoast Boulevard,34446
+way,1029093924,McDonald's,McDonald's,Florida,29.655301142857144,-81.657909,Palatka,Reid Street,32177
+way,1036040550,McDonald's,McDonald's,Florida,28.331667509090906,-82.65839437272726,Hudson,Saint Road 52,34669
+way,1036112850,Culver's,Culver's,Florida,27.92646769230769,-82.33739567692308,Tampa,South Falkenburg Road,33619
+way,1039843407,McDonald's,McDonald's,Florida,27.2059052,-80.8305971,,US Highway 491,34974
+way,1041783824,McDonald's,McDonald's,Florida,26.790975783333337,-80.05475679166666,Riviera Beach,Broadway,33404
+way,1043037524,McDonald's,McDonald's,Florida,26.638637257142857,-80.1131649142857,West Palm Beach,South Military Trail,33415
+way,1044239189,McDonald's,McDonald's,Florida,26.57116342857143,-80.11449314285714,West Palm Beach,Hypoluxo Road,33463
+way,1051982970,Culver's,Culver's,Florida,30.203812216666666,-81.75757308333333,Jacksonville,Parramore Road,32244
+way,1052128573,McDonald's,McDonald's,Florida,27.484723414285714,-82.43127815714286,Bradenton,State Route 64,34212
+way,1055128984,Culver's,Culver's,Florida,29.2201654,-81.09665427777776,Daytona Beach,Outlet Boulevard,32117
+way,1060402025,Culver's,Culver's,Florida,29.13440334,-82.20015026,Ocala,Southwest College Road,34471
+way,1064440844,McDonald's,McDonald's,Florida,28.273366020000005,-82.48072454000001,Land O'Lakes,Land O'Lake Boulevard,34638
+way,1064763727,McDonald's,McDonald's,Florida,29.117670959999998,-82.02743374,Ocala,Southeast Maricamp Road,34472
+way,1065387008,McDonald's,McDonald's,Florida,29.026014255555555,-82.1606429888889,,,
+way,1065682865,McDonald's,McDonald's,Florida,26.021717714285717,-80.24906128571429,,North University Drive,33024
+way,1066530925,McDonald's,McDonald's,Florida,29.1867772,-82.180685,Ocala,West Silver Springs Boulevard,34475
+way,1066825773,McDonald's,McDonald's,Florida,29.168513400000002,-82.13781159999999,Ocala,South Pine Street,34474
+way,1067632986,McDonald's,McDonald's,Florida,28.219389255555555,-82.24789457777779,Wesley Chapel,State Route 54,33545
+way,1070656395,Whataburger,Whataburger,Florida,30.42726038,-84.23838416,Tallahassee,Apalachee Parkway,32301
+way,1077121284,Culver's,Culver's,Florida,30.62868514285714,-81.55484471428572,Yulee,State Road 200,32097
+way,1084127569,McDonald's,McDonald's,Florida,27.992921961538464,-82.12212383846153,Plant City,James L Redman Parkway,33566
+way,1098642109,Culver's,Culver's,Florida,26.605054636363636,-81.99135578181819,Cape Coral,Skyline Boulevard,33914
+way,1098935279,McDonald's,McDonald's,Florida,26.272625819999995,-80.22916152,Coral Springs,Sample Road,33065
+way,1106679226,McDonald's,McDonald's,Florida,28.570380266666664,-81.23477863333335,Orlando,East Colonial Drive,32817
+way,1112394122,McDonald's,McDonald's,Florida,30.265524526666663,-82.12228314,Macclenny,South 6th Street,32063
+way,1117547990,McDonald's,McDonald's,Florida,30.782625700000004,-85.24662074285713,Marianna,Lafayette Street,32446
+way,1138145301,McDonald's,McDonald's,Florida,29.628303525,-81.88765229375001,,,
+way,1139097811,Culver's,Culver's,Florida,30.236122199999997,-81.51901047777778,Jacksonville,Gate Parkway,32256
+way,1146736396,Five Guys,Five Guys,Florida,28.65648448,-81.20219332,Oviedo,City Walk Lane,32765
+way,1151534743,McDonald's,McDonald's,Florida,27.808947735294115,-82.79319767058824,Madeira Beach,150th Avenue,33708
+way,1154087354,McDonald's,McDonald's,Florida,27.385777760000003,-82.43095176,Sarasota,University Parkway,34240
+way,1154283318,McDonald's,McDonald's,Florida,30.46104227777778,-81.63399516666666,Jacksonville,North Main Street,32218
+way,1155354028,McDonald's,McDonald's,Florida,26.60683165652174,-81.65048890869564,Lehigh Acres,Homestead Road North,33936
+way,1167189564,Culver's,Culver's,Florida,28.67226084,-81.48024794,Apopka,East Semoran Boulevard,32703
+way,1172062837,McDonald's,McDonald's,Florida,26.709512082352937,-81.71980594117646,,Fl-80,33905
+way,1188152469,Culver's,Culver's,Florida,28.27073855714286,-82.47969397142857,Land O' Lakes,Land O' Lakes Boulevard,34638
+way,1207785141,McDonald's,McDonald's,Florida,27.945326485714286,-82.5198454142857,Tampa,West Kennedy Boulevard,33607
+way,1208125313,McDonald's,McDonald's,Florida,30.28892881666667,-81.6325747,Jacksonville,Emerson Street,32221
+way,1208914987,Whataburger,Whataburger,Florida,29.965270818181818,-81.48809102727273,Saint Augustine,Village Commons Drive,32092
+way,1233863395,Whataburger,Whataburger,Florida,30.160862099999996,-85.59057218000001,Callaway,North Tyndall Parkway,32404
+way,1235506638,McDonald's,McDonald's,Florida,27.756324877777782,-81.53098208888888,,,
+way,1248783025,McDonald's,McDonald's,Florida,27.792967600000004,-82.37235524,Gibsonton,Big Bend Road,33534
+way,1248783976,McDonald's,McDonald's,Florida,26.939914772727274,-82.3492717090909,,South McCall Road,34223
+way,1248784099,McDonald's,McDonald's,Florida,26.93387337142857,-82.22599235714286,Port Charlotte,South Mccall Road,33981
+way,1249085711,McDonald's,McDonald's,Florida,30.563897760000003,-81.83054446,,US Highway 1,32011
+way,1255635853,McDonald's,McDonald's,Florida,26.512119611999992,-80.09102095999998,Boynton Beach,South Congress Avenue,33426
+way,1282143458,Culver's,Culver's,Florida,30.179870207692304,-82.6643746153846,Lake City,Northwest Commons Loop,32055
+way,1288792084,Whataburger,Whataburger,Florida,28.56615686153846,-81.19649716153846,Orlando,East Colonial Drive,32826
+way,1292774378,McDonald's,McDonald's,Florida,30.023652600000002,-82.34453638,,,
+way,1296103571,McDonald's,McDonald's,Florida,28.824345171428572,-81.88702561428572,Leesburg,North 14th Street,34748
+way,1307049248,McDonald's,McDonald's,Florida,27.754669340000003,-81.80112847999999,Fort Meade,North Charleston Avenue,33841
+way,1314249457,McDonald's,McDonald's,Florida,30.166430759999997,-81.74840137999999,Orange Park,Blanding Boulevard,32073
+way,1322752985,Culver's,Culver's,Florida,28.557332757142856,-80.83737957142856,Titusville,Cheney Highway,32780
+way,1328418391,McDonald's,McDonald's,Florida,29.163589860000002,-82.0941468,,Southeast Maricamp Road,34471
+way,1340670715,Culver's,Culver's,Florida,28.036185880000005,-80.66032427,West Melbourne,Norfolk Parkway,32904
+way,1374919922,Culver's,Culver's,Florida,28.224523276923076,-81.64424967692308,Davenport,,33837
+way,1380574681,Culver's,Culver's,Florida,30.46258677142857,-87.3011486857143,,,
+way,1431249326,McDonald's,McDonald's,Florida,29.44276716,-81.51057936,Crescent City,North Summit Street,32112
+way,1433567148,Whataburger,Whataburger,Florida,30.32238536,-81.49833831999999,Jacksonville,Atlantic Boulevard,32225
+way,1449552335,Shake Shack,Shake Shack,Florida,28.39540862,-81.48475792,,,
+way,1457194157,McDonald's,McDonald's,Florida,28.478861720000005,-81.24642054,Orlando,Lee Vista Boulevard,32829
+way,1458086426,McDonald's,McDonald's,Florida,26.49359298,-81.80032983999999,Fort Myers,Vintage Commerce Boulevard,33912
+way,1498663695,Culver's,Culver's,Florida,26.511475460000003,-80.12024957999999,Boynton Beach,Woolbright Road,33436
+way,1517873547,McDonald's,McDonald's,Florida,28.40452948,-81.50265116,Orlando,South Apopka Vineland Road,32836
+way,1531500464,Culver's,Culver's,Florida,28.183543871428572,-80.67127451428571,Melbourne,North Wickham Road,32935
+way,1536228484,Whataburger,Whataburger,Florida,30.197030480000002,-81.82269634,Jacksonville,Old Middleburg Road South,32222
+way,1547812323,McDonald's,McDonald's,Florida,27.897504085714285,-80.61912547142857,Palm Bay,Saint Johns Heritage Parkway Southeast,32909
+way,1547915637,McDonald's,McDonald's,Florida,30.23295928,-85.5855305,Panama City,County Rd 390,32404

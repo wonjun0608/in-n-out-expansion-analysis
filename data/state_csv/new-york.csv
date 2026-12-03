@@ -1,0 +1,698 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,349323821,Five Guys,Five Guys,New York,40.7625151,-73.9766897,New York,West 55th Street,10019
+node,356384665,McDonald's,McDonald's,New York,41.1541178,-73.9860549,New City,West Cavalry Drive,10956
+node,359997416,McDonald's,McDonald's,New York,41.0943362,-73.9371159,Nyack,Route 59,10960
+node,373067618,Five Guys,Five Guys,New York,42.6468649,-73.6999819,Rensselaer,North Greenbush Road,12144
+node,436766719,McDonald's,McDonald's,New York,42.7435925,-73.9184199,,,
+node,474741174,McDonald's,McDonald's,New York,40.8233844,-73.874704,Bronx,Bruckner Boulevard,10473
+node,474743493,McDonald's,McDonald's,New York,40.8262918,-73.8616069,Bronx,Bruckner Boulevard,10472
+node,622228254,McDonald's,McDonald's,New York,40.7220373,-73.9404458,Brooklyn,Meeker Avenue,11222
+node,631420620,Five Guys,Five Guys,New York,41.0938214,-74.0043351,Nanuet,Rockland Center,10954
+node,696703273,Shake Shack,Shake Shack,New York,42.4280363,-73.8055085,,,
+node,765328322,Five Guys,Five Guys,New York,42.6133583,-73.7881373,Glenmont,United States Highway 9W,12077
+node,773010680,Five Guys,Five Guys,New York,42.7749974,-73.8929,Niskayuna,Balltown Road,12304
+node,791992002,Five Guys,Five Guys,New York,42.7284094,-73.7607378,Latham,New Loudon Road,12110
+node,832002267,McDonald's,McDonald's,New York,40.5927159,-73.6574581,Long Beach,Long Beach Road,11561
+node,889485115,McDonald's,McDonald's,New York,40.7164652,-74.0108307,New York,Chambers Street,10013
+node,890364232,Shake Shack,Shake Shack,New York,41.1514141,-74.188304,,,
+node,929447343,McDonald's,McDonald's,New York,41.144452,-73.8619044,Ossining,South Highland Avenue,10562
+node,990134912,McDonald's,McDonald's,New York,43.0764455,-75.1033346,,,
+node,990280242,McDonald's,McDonald's,New York,43.0236342,-76.6708278,,,
+node,990415432,Shake Shack,Shake Shack,New York,42.9590724,-76.9179797,,,
+node,997401246,Five Guys,Five Guys,New York,43.2078143,-77.6796538,Rochester,West Ridge Road,14626
+node,1017437541,McDonald's,McDonald's,New York,42.9301595,-78.6976651,Depew,Transit Street,14043
+node,1263486132,Five Guys,Five Guys,New York,42.6799214,-73.7908357,Albany,Central Avenue,
+node,1277724415,McDonald's,McDonald's,New York,42.9127664,-78.8142185,Buffalo,Genessee Street,14211
+node,1377430469,McDonald's,McDonald's,New York,40.8063321,-73.9256662,Bronx,Bruckner Boulevard,10454
+node,1382390837,McDonald's,McDonald's,New York,43.2978293,-73.6809588,Queensbury,Corinth Road,12804
+node,1419714676,McDonald's,McDonald's,New York,40.9134159,-73.7734445,New Rochelle,Main Street,10801
+node,1426190404,McDonald's,McDonald's,New York,40.7514749,-73.9804635,,,
+node,1557243933,McDonald's,McDonald's,New York,42.1589068,-78.7441579,,,
+node,1609006981,Five Guys,Five Guys,New York,43.2095885,-77.4502113,Webster,Ridge Road,14580
+node,1705643614,McDonald's,McDonald's,New York,42.8941661,-78.5115107,,,
+node,1740694091,McDonald's,McDonald's,New York,40.7587753,-73.98472,,,
+node,1740694092,McDonald's,McDonald's,New York,40.762234,-73.98375,New York,BROADWAY,10019
+node,1740707014,McDonald's,McDonald's,New York,40.8122296,-73.9418363,New York,Lenox Avenue,10030
+node,1802297281,Shake Shack,Shake Shack,New York,40.8079748,-73.9642844,New York,Broadway,10025
+node,1884641657,Five Guys,Five Guys,New York,42.8621781,-73.784299,Clifton Park,Southside Drive,12065
+node,1888172061,Shake Shack,Shake Shack,New York,40.7808407,-73.9765216,,Columbus Avenue,10024
+node,1899033652,McDonald's,McDonald's,New York,40.7581196,-73.9889244,,,
+node,1899033656,Shake Shack,Shake Shack,New York,40.7584542,-73.9891712,,West 44th Street,10036
+node,1934501367,Shake Shack,Shake Shack,New York,40.7152683,-74.0148288,New York,Murray Street,10282
+node,2018701207,McDonald's,McDonald's,New York,40.633655,-74.027066,Brooklyn,3rd Avenue,11209
+node,2045635528,McDonald's,McDonald's,New York,40.7431278,-73.9839473,New York,Park Avenue South,10016
+node,2067404600,McDonald's,McDonald's,New York,40.760611,-73.9261864,Long Island City,31st Street,11106
+node,2104840655,Shake Shack,Shake Shack,New York,40.9643978,-73.8562579,,,
+node,2106261779,McDonald's,McDonald's,New York,43.1399542,-78.6962008,Lockport,South Transit Road,14094-6319
+node,2271255525,Shake Shack,Shake Shack,New York,42.9881937,-78.6963115,Buffalo,Transit Road,14221
+node,2275835633,McDonald's,McDonald's,New York,40.7594955,-73.9183791,Astoria,Steinway Street,11103
+node,2312065727,Five Guys,Five Guys,New York,40.8045972,-73.9667436,New York,Broadway,10025
+node,2348610315,McDonald's,McDonald's,New York,40.8651691,-73.9275289,New York,Dyckman Street,10034
+node,2351576867,Five Guys,Five Guys,New York,40.7525017,-73.9946509,New York,West 24th Street,10036
+node,2412364226,McDonald's,McDonald's,New York,40.7406342,-73.9878454,New York,East 23rd Street,10010
+node,2415506890,Five Guys,Five Guys,New York,43.3279532,-73.6696829,Queensbury,Upper Glen Street,12804
+node,2419956813,McDonald's,McDonald's,New York,44.2937389,-73.9953001,Lake Placid,Saranac Avenue,12946-1181
+node,2443892135,McDonald's,McDonald's,New York,40.7778959,-73.9825105,New York,Broadway,10023
+node,2477144568,McDonald's,McDonald's,New York,40.7035448,-73.8000747,Jamaica,Jamaica Avenue,11432
+node,2488911818,McDonald's,McDonald's,New York,40.7208443,-73.7610809,Hollis,Hillside Avenue,11423
+node,2509941160,Five Guys,Five Guys,New York,41.5274629,-73.8930841,Fishkill,Westage Drive,12524
+node,2541818218,Five Guys,Five Guys,New York,43.0470826,-76.2300292,Syracuse,West Genesee Street,13219
+node,2543498694,McDonald's,McDonald's,New York,40.6795479,-73.8617268,Queens,Liberty Avenue,11416
+node,2543691246,McDonald's,McDonald's,New York,40.6701055,-73.8603261,,Linden Boulevard,11208
+node,2545661854,McDonald's,McDonald's,New York,40.7454535,-73.7153732,Glen Oaks,Union Turnpike,11004
+node,2547121533,Five Guys,Five Guys,New York,40.7308433,-73.9857812,,2nd Avenue,10003
+node,2547218198,McDonald's,McDonald's,New York,40.7310359,-73.9822614,New York,East 14th Street,10009
+node,2550060368,Shake Shack,Shake Shack,New York,40.682703,-73.9767176,,Flatbush Avenue,11217
+node,2551686759,McDonald's,McDonald's,New York,40.7273963,-73.8124537,Flushing,Kissena Boulevard,11367
+node,2552912755,Five Guys,Five Guys,New York,40.7397903,-73.7864269,Fresh Meadows,188th Street,11365
+node,2562449629,McDonald's,McDonald's,New York,40.7288229,-74.0050824,New York,Varick Street,10014
+node,2562460443,Five Guys,Five Guys,New York,40.7323473,-74.0037762,New York,Bleecker Street,10014
+node,2569807532,McDonald's,McDonald's,New York,40.7200188,-73.8450575,Forest Hills,71st Avenue,11375
+node,2570353566,McDonald's,McDonald's,New York,42.3379037,-75.9761622,,,
+node,2588151831,McDonald's,McDonald's,New York,40.753027,-73.9802777,New York,East 42nd Street,10017
+node,2596227488,Shake Shack,Shake Shack,New York,40.6921442,-73.988647,,Fulton Street,11201
+node,2603955351,McDonald's,McDonald's,New York,40.8425888,-73.9390062,New York,Broadway,10033
+node,2622882764,McDonald's,McDonald's,New York,42.0960696,-76.0545967,Endicott,East Main Street,13760
+node,2629371831,Shake Shack,Shake Shack,New York,40.7589587,-73.9707946,New York,Lexington Avenue,10022
+node,2705961049,Five Guys,Five Guys,New York,43.0877513,-77.6078297,Rochester,Jefferson Road,14623
+node,2717355372,Shake Shack,Shake Shack,New York,40.7632595,-73.9821151,,7th Avenue,10019
+node,2723681306,McDonald's,McDonald's,New York,40.7659,-73.9571707,New York,1st Avenue,10021
+node,2765415612,McDonald's,McDonald's,New York,40.7985984,-73.9397679,New York,3rd Avenue,10035
+node,2767369780,Shake Shack,Shake Shack,New York,40.8066911,-73.9424929,New York,West 125th Street,10027
+node,2781182645,McDonald's,McDonald's,New York,40.7089178,-73.9589467,Brooklyn,Broadway,11211
+node,2796929069,McDonald's,McDonald's,New York,40.8352848,-73.9443185,New York,Broadway,10032
+node,2799146092,McDonald's,McDonald's,New York,43.2082469,-76.8133927,,,
+node,2826715678,Shake Shack,Shake Shack,New York,40.7194705,-73.9866762,New York,Rivington Street,10002
+node,2844942229,Shake Shack,Shake Shack,New York,40.7427919,-73.9179944,,Queens Boulevard,11377
+node,2846027235,McDonald's,McDonald's,New York,40.734768,-73.868785,Elmhurst,Queens Boulevard,11373
+node,2859500880,McDonald's,McDonald's,New York,40.7561935,-73.9777885,New York,East 47th Street,10017
+node,2884439236,McDonald's,McDonald's,New York,40.7688015,-73.7374993,Little Neck,Northern Boulevard,11363
+node,2902118048,McDonald's,McDonald's,New York,40.7578494,-73.7797234,Bayside,Northern Boulevard,11361
+node,2956616033,McDonald's,McDonald's,New York,40.6526958,-73.9232026,Brooklyn,Church Avenue,11203
+node,2956616333,McDonald's,McDonald's,New York,40.6445841,-73.9877106,Brooklyn,Fort Hamilton Parkway,11218
+node,2962731696,McDonald's,McDonald's,New York,43.1796334,-77.6311613,Rochester,Lake Avenue,14613
+node,3007933418,Five Guys,Five Guys,New York,43.1040333,-73.7412478,Saratoga Springs,Route 50,12866
+node,3089257904,McDonald's,McDonald's,New York,43.0953373,-77.5828132,Rochester,Winton Road South,14623
+node,3153601006,McDonald's,McDonald's,New York,40.7118439,-73.9431678,Brooklyn,Grand Street,11211
+node,3166903961,Five Guys,Five Guys,New York,40.7479403,-73.9926204,New York,7th Avenue,10001
+node,3166910720,Five Guys,Five Guys,New York,40.7369057,-73.9962778,New York,West 14th Street,10011
+node,3174844884,Shake Shack,Shake Shack,New York,40.703039,-73.9940577,Brooklyn,Old Fulton Street,11201
+node,3225926370,Five Guys,Five Guys,New York,41.6591896,-73.9312996,Poughkeepsie,South Road,12601
+node,3646915931,Five Guys,Five Guys,New York,42.9923345,-78.6975734,Buffalo,Transit Road,14221
+node,3674167025,Five Guys,Five Guys,New York,40.6685782,-73.9803757,Brooklyn,7th Avenue,11215
+node,3711195980,Five Guys,Five Guys,New York,40.8235479,-73.208658,Hauppauge,Veteran's Highway,11788
+node,3741239516,McDonald's,McDonald's,New York,44.2282997,-74.4625976,Tupper Lake,Demars Boulevard,12986-1402
+node,3762450051,McDonald's,McDonald's,New York,44.0351988,-75.8422989,Calcium,Route 11,13616
+node,3807812786,McDonald's,McDonald's,New York,40.6762519,-73.8907053,Brooklyn,Atlantic Avenue,11207
+node,3830892127,Shake Shack,Shake Shack,New York,40.7494619,-73.9756547,,3rd Avenue,10016
+node,3835810347,McDonald's,McDonald's,New York,40.7608498,-73.967355,New York,3rd Avenue,10022
+node,3965324474,McDonald's,McDonald's,New York,43.047998,-76.2279812,Syracuse,West Genesee Street,13219
+node,4004611395,McDonald's,McDonald's,New York,42.6077351,-76.1677644,Cortland,Clinton Avenue,13045
+node,4035588419,Shake Shack,Shake Shack,New York,40.7528125,-73.9775547,,,
+node,4076071347,McDonald's,McDonald's,New York,42.8827464,-78.7534596,Cheektowaga,Union Road,14227
+node,4092436129,McDonald's,McDonald's,New York,40.6805576,-73.9503295,Brooklyn,Fulton Steet,11216
+node,4109967906,Shake Shack,Shake Shack,New York,40.642438,-73.783269,,,
+node,4109967907,McDonald's,McDonald's,New York,40.6438842,-73.7810165,Jamaica,,11430
+node,4170675421,McDonald's,McDonald's,New York,42.0959933,-75.7565112,Windsor,North Road,13865
+node,4202805400,McDonald's,McDonald's,New York,40.7291001,-73.9932306,New York,Broadway,10003
+node,4300001394,Shake Shack,Shake Shack,New York,40.7513742,-73.9878729,New York,Broadway,10018
+node,4316575065,McDonald's,McDonald's,New York,43.0415874,-76.2704044,Camillus,West Genesee Street,13031
+node,4346153378,McDonald's,McDonald's,New York,43.8102162,-76.0330934,,,
+node,4388530060,McDonald's,McDonald's,New York,40.7188143,-73.9882731,New York,Delancey Street,10002
+node,4412656401,McDonald's,McDonald's,New York,40.6299339,-74.0763527,Staten Island,Bay Street,10304
+node,4491402189,Five Guys,Five Guys,New York,40.6935977,-73.985991,Brooklyn,Metrotech Center,11201
+node,4518421590,Five Guys,Five Guys,New York,40.5951581,-74.000144,Brooklyn,Shore Parkway,11214
+node,4629698285,Shake Shack,Shake Shack,New York,40.6380984,-73.7812228,,,
+node,4631577625,McDonald's,McDonald's,New York,43.0156724,-75.0343243,,,
+node,4644382441,McDonald's,McDonald's,New York,42.9191662,-76.5934748,Auburn,Genesee Street,13021
+node,4644382456,McDonald's,McDonald's,New York,42.9478202,-76.547638,Auburn,Grant Avenue,13021
+node,4708892893,Five Guys,Five Guys,New York,40.7571061,-73.9890903,New York,West 42nd Street,10036
+node,4799546753,McDonald's,McDonald's,New York,43.9669802,-75.8788646,Watertown,State Street,13601
+node,4875073021,McDonald's,McDonald's,New York,40.7576352,-73.9818383,New York,6th Avenue,10036
+node,4995853545,McDonald's,McDonald's,New York,40.8279618,-73.9253385,Bronx,East 161st Street,10451
+node,5088726754,McDonald's,McDonald's,New York,40.8543058,-73.9072167,Bronx,Jerome Avenue,10453
+node,5136637552,McDonald's,McDonald's,New York,40.8446346,-73.9150043,Bronx,West Mount Eden Avenue,10452
+node,5147602826,McDonald's,McDonald's,New York,40.7480546,-73.8838636,Jackson Heights,82nd Street,11372
+node,5179183767,McDonald's,McDonald's,New York,40.8927761,-73.8575146,Bronx,White Plains Road,10466
+node,5214031642,McDonald's,McDonald's,New York,40.7378693,-73.9967494,New York,6th Avenue,10011
+node,5234741021,McDonald's,McDonald's,New York,40.6864682,-73.823951,South Richmond Hill,Liberty Avenue,11419
+node,5235096698,McDonald's,McDonald's,New York,42.3000548,-75.4083074,,,
+node,5265745626,McDonald's,McDonald's,New York,40.7419301,-73.9932565,New York,6th Avenue,10010
+node,5348575619,Shake Shack,Shake Shack,New York,40.7541198,-73.6905355,,,
+node,5406247912,Five Guys,Five Guys,New York,40.7519709,-73.9097953,,Northern Boulevard,11377
+node,5423615843,McDonald's,McDonald's,New York,40.6051049,-73.7551144,Far Rockaway,Mott Avenue,11691
+node,5425891935,McDonald's,McDonald's,New York,40.6931997,-73.8537523,Woodhaven,Jamaica Avenue,11421
+node,5444219403,McDonald's,McDonald's,New York,40.6739069,-73.7288869,Rosedale,Merrick Boulevard,11422
+node,5491655523,McDonald's,McDonald's,New York,40.7806406,-73.8023433,Whitestone,Francis Lewis Boulevard,11357
+node,5532127441,McDonald's,McDonald's,New York,40.7185828,-74.0010744,New York,Canal Street,10013
+node,5538367713,McDonald's,McDonald's,New York,40.6889804,-73.980678,Brooklyn,Flatbush Avenue Extension,11201
+node,5546420105,McDonald's,McDonald's,New York,40.8284317,-73.8780463,Bronx,Westchester Avenue,10472
+node,5564315079,McDonald's,McDonald's,New York,40.8403893,-73.8768909,Bronx,East Tremont Avenue,10460
+node,5567489944,McDonald's,McDonald's,New York,40.69949,-73.9104947,Ridgewood,Myrtle Avenue,11385
+node,5616255180,McDonald's,McDonald's,New York,40.7128315,-73.9892273,,,
+node,5645773400,McDonald's,McDonald's,New York,43.0918137,-76.171641,Liverpool,North Street,13088
+node,5651985042,McDonald's,McDonald's,New York,42.2966939,-73.9897831,Cairo,Route 32,12413
+node,5673830851,McDonald's,McDonald's,New York,40.7133033,-73.9097256,Ridgewood,Metropolitan Avenue,11385
+node,5747387744,McDonald's,McDonald's,New York,40.677335,-73.9225457,Brooklyn,Atlantic Avenue,11207
+node,5799923766,McDonald's,McDonald's,New York,40.77777,-73.9545025,New York,3rd Avenue,10028
+node,5806989346,McDonald's,McDonald's,New York,40.6652506,-73.7561989,Springfield Gardens,So Conduit Avenue,11413
+node,5825531703,McDonald's,McDonald's,New York,42.2226392,-78.2788356,,,
+node,5840681935,McDonald's,McDonald's,New York,42.4959042,-76.2987432,,,
+node,5856271836,McDonald's,McDonald's,New York,40.73694,-73.9791955,New York,East 23rd Street,10010
+node,5872695466,McDonald's,McDonald's,New York,43.2135805,-77.7299186,Rochester,West Ridge Road,14626
+node,5891289418,McDonald's,McDonald's,New York,40.7574821,-73.9898808,New York,8th Avenue,10036
+node,5906982688,McDonald's,McDonald's,New York,40.6474147,-73.7913868,,,
+node,5925524829,McDonald's,McDonald's,New York,40.6797595,-73.8791391,Brooklyn,Atlantic Avenue,11208-1937
+node,5978556760,McDonald's,McDonald's,New York,40.7094918,-74.0100706,New York,Broadway,10038
+node,6030620305,McDonald's,McDonald's,New York,40.633137,-73.8898259,Brooklyn,Rockaway Parkway,11236
+node,6047027643,McDonald's,McDonald's,New York,40.8198106,-73.9270452,Bronx,Grand Concourse,10451
+node,6047297780,McDonald's,McDonald's,New York,40.686869,-73.6602761,West Hempstead,Hemp Stead Avenue,11552
+node,6107114930,Shake Shack,Shake Shack,New York,40.7741059,-73.8694316,,,
+node,6121853241,Shake Shack,Shake Shack,New York,40.7106146,-74.0090139,New York,Broadway,10038
+node,6196947016,Five Guys,Five Guys,New York,42.7109539,-73.8163554,Colonie,Colonie Center,12205
+node,6335981772,McDonald's,McDonald's,New York,44.8482681,-74.3135991,Malone,State Route 11,12953-4713
+node,6371366885,McDonald's,McDonald's,New York,40.7561694,-73.9707413,New York,Third Avenue,10022
+node,6437021178,Shake Shack,Shake Shack,New York,40.7292079,-74.0054593,,,
+node,6450869282,McDonald's,McDonald's,New York,42.2675445,-74.9222382,Delhi,Main Street,13753
+node,6595255521,McDonald's,McDonald's,New York,40.6547858,-73.9616933,Brooklyn,Parkside Avenue,11226
+node,6622063385,McDonald's,McDonald's,New York,40.7546612,-73.9881821,New York,7th Avenue,10018
+node,6624624084,Five Guys,Five Guys,New York,42.0918913,-75.9521631,Vestal,Vestal Parkway East,13850
+node,6677440689,Shake Shack,Shake Shack,New York,40.7300007,-73.9898144,New York,3rd Avenue,10003
+node,6744698202,McDonald's,McDonald's,New York,40.7751384,-73.9122143,Astoria,31st Street,11105
+node,6757633992,Shake Shack,Shake Shack,New York,41.3171699,-74.1283363,Central Valley,Niagara Lane,10917
+node,6758068431,Shake Shack,Shake Shack,New York,41.0302494,-73.7893684,Hartsdale,North Central Avenue,10530
+node,6775487653,McDonald's,McDonald's,New York,40.5596807,-74.1681833,Staten Island,Richmond Avenue,10312
+node,6876064497,Five Guys,Five Guys,New York,42.447301,-75.045766,Oneonta,State Highway 23,13820
+node,6933231463,McDonald's,McDonald's,New York,40.6913748,-73.9917168,Brooklyn,Court Street,11201
+node,6993941887,McDonald's,McDonald's,New York,40.7048235,-73.3724758,Lindenhurst,Sunrise Highway,11757
+node,7005075313,Shake Shack,Shake Shack,New York,40.6437718,-74.0758827,,,
+node,7024236396,McDonald's,McDonald's,New York,40.7943776,-73.9723549,New York,Broadway,10025
+node,7044912657,McDonald's,McDonald's,New York,41.0317897,-73.7882065,Hartsdale,North Central Park Avenue,10530
+node,7053561345,Five Guys,Five Guys,New York,43.9778675,-75.9463106,Watertown,Arsenal Road,13601
+node,7093921925,Five Guys,Five Guys,New York,40.7578848,-73.9798864,New York,West 48th Street,10036
+node,7141671732,McDonald's,McDonald's,New York,44.3129105,-74.1160414,Saranac Lake,Lake Flower Avenue,12983-2465
+node,7173087448,Five Guys,Five Guys,New York,43.1284059,-75.224531,Utica,Horatio Street,13502
+node,7178368887,McDonald's,McDonald's,New York,42.4508362,-79.3086572,,,
+node,7205095524,Five Guys,Five Guys,New York,42.7794695,-78.8117627,Hamburg,McKinley Parkway,14219
+node,7343651428,McDonald's,McDonald's,New York,40.83515,-73.9198904,Bronx,East 167th Street,10452
+node,7347746668,McDonald's,McDonald's,New York,43.1991631,-77.5750571,Rochester,East Ridge Road,14621
+node,7406954859,McDonald's,McDonald's,New York,42.992235,-73.8502498,Ballston Spa,Church Avenue,12020
+node,7486302989,McDonald's,McDonald's,New York,44.6914029,-75.4756307,,,
+node,7543205680,McDonald's,McDonald's,New York,40.9009364,-73.8272652,Mount Vernon,South Fulton Avenue,10550
+node,7961003285,Five Guys,Five Guys,New York,40.765033,-73.7258901,Little Neck,Horace Harding Expressway,11362
+node,7966597019,McDonald's,McDonald's,New York,42.1042126,-75.8770537,Binghamton,490th Court Street,13904
+node,8017443345,McDonald's,McDonald's,New York,43.2843359,-73.5861661,Fort Edward,Broadway,12828
+node,8021750146,Five Guys,Five Guys,New York,40.7632468,-73.3311474,Deer Park,Deer Park Avenue,11729
+node,8221630241,Shake Shack,Shake Shack,New York,40.8699513,-73.1285845,Lake Grove,Smith Haven Plaza,11755
+node,8253381591,Five Guys,Five Guys,New York,40.5764106,-74.1692861,Staten Island,Richmond Avenue,10314
+node,8266771712,McDonald's,McDonald's,New York,40.6292625,-74.1159529,Staten Island,Forest Avenue,10310
+node,8294559589,Five Guys,Five Guys,New York,42.9707661,-74.1867649,Amsterdam,State Highway 30,12010
+node,8358867632,McDonald's,McDonald's,New York,42.9619351,-78.7551154,Williamsville,Main Street,14221
+node,8398158858,Five Guys,Five Guys,New York,43.1831871,-76.2491048,Liverpool,Route 31 Liverpool,13090
+node,8401156587,McDonald's,McDonald's,New York,42.3754411,-73.831632,West Coxsackie,Route 9W,12192
+node,8405009571,Five Guys,Five Guys,New York,42.9712564,-73.7971757,Malta,Kelch Drive,12020
+node,8448060730,McDonald's,McDonald's,New York,41.7352247,-73.5800719,Dover Plains,Route 22,12522
+node,8448091903,McDonald's,McDonald's,New York,41.6723343,-73.801556,Lagrangeville,Route 55,12540
+node,8454750363,McDonald's,McDonald's,New York,42.9101333,-78.8669389,Buffalo,Main Street,14209
+node,8457971856,McDonald's,McDonald's,New York,42.8312645,-78.7540847,Buffalo,Union Road,14224
+node,8474048502,McDonald's,McDonald's,New York,42.0592274,-76.1414534,Apalachin,NY-434,13732
+node,8591735738,Five Guys,Five Guys,New York,43.019384,-77.4381097,Victor,Commerce Drive,14564
+node,8783489069,Five Guys,Five Guys,New York,40.6397673,-73.6408085,Oceanside,Atlantic Avenue,11572
+node,8784117607,McDonald's,McDonald's,New York,42.5199947,-75.522392,Norwich,South Broad Street,13815
+node,8786005173,McDonald's,McDonald's,New York,43.1698423,-77.6111827,Rochester,Upper Falls Boulevard,14605
+node,8786021374,Five Guys,Five Guys,New York,43.1267937,-77.5660153,Rochester,Monroe Avenue,14618
+node,8787440065,Five Guys,Five Guys,New York,43.0552125,-76.0741016,Syracuse,Erie Boulevard East,13214
+node,8788945512,McDonald's,McDonald's,New York,41.106968,-74.035484,Spring Valley,East Route 59,10977
+node,8789032362,McDonald's,McDonald's,New York,41.2029875,-73.983513,Haverstraw,North Route 9W,10927
+node,8791937849,McDonald's,McDonald's,New York,40.8596292,-73.1575906,Saint James,Middle Country Road,11780
+node,8795312900,Five Guys,Five Guys,New York,43.0961316,-75.3049753,New Hartford,Commercial Drive,13413
+node,8795316558,McDonald's,McDonald's,New York,42.5604628,-79.1219486,Irving,Route 5 and 20,14081
+node,8795323924,McDonald's,McDonald's,New York,42.0970743,-79.2916355,Jamestown,Fairmount Avenue,14701
+node,8805033202,McDonald's,McDonald's,New York,43.0789398,-75.6508787,Oneida,Genesee Street,13421
+node,8805920824,Shake Shack,Shake Shack,New York,40.9919618,-73.6747555,Port Chester,Boston Post Road,10573
+node,8805943002,McDonald's,McDonald's,New York,40.9646618,-73.871952,Yonkers,Nepperhan Avenue,10703
+node,8805954089,McDonald's,McDonald's,New York,41.227968,-73.7122344,Bedford Hills,Bedford Road,10507
+node,8839954636,McDonald's,McDonald's,New York,40.7505481,-73.2637193,Bay Shore,5th Avenue,11706
+node,8930858818,McDonald's,McDonald's,New York,40.8687074,-73.8306014,Bronx,Bartow Avenue,10470
+node,8996587937,Five Guys,Five Guys,New York,40.7464994,-73.9842154,New York,Madison Avenue,10016
+node,9014417821,McDonald's,McDonald's,New York,40.7904533,-73.2044195,Central Islip,West Suffolk Avenue,11722
+node,9077587176,Five Guys,Five Guys,New York,42.9555616,-78.8698959,Buffalo,Delaware Avenue,14216
+node,9181435423,McDonald's,McDonald's,New York,40.840374,-73.8435287,Bronx,Lane Avenue,10461
+node,9247618369,McDonald's,McDonald's,New York,40.8495387,-73.8447194,Bronx,Eastchester Road,10461
+node,9278818359,McDonald's,McDonald's,New York,40.7807152,-73.247234,Brentwood,Suffolk Avenue,11717
+node,9311390246,McDonald's,McDonald's,New York,40.8856356,-73.8269749,Bronx,Conner Street,10475
+node,9432512772,McDonald's,McDonald's,New York,42.1260153,-75.9078053,Binghamton,Front Street,13905
+node,9446370985,McDonald's,McDonald's,New York,40.9170771,-72.7095705,Riverhead,West Main Street,11901
+node,9535978862,Five Guys,Five Guys,New York,43.042069,-76.1365189,Syracuse,South Crouse Avenue,13210
+node,9545065099,McDonald's,McDonald's,New York,40.7495891,-73.8629906,Corona,National Street,11368
+node,9556947375,McDonald's,McDonald's,New York,40.6440015,-74.0112599,Brooklyn,5th Avenue,11220
+node,9597547158,Five Guys,Five Guys,New York,42.9969048,-78.822002,Buffalo,Niagara Falls Boulevard,14228
+node,9712311218,McDonald's,McDonald's,New York,41.1128937,-74.1305381,Montebello,Indian Rock,10901
+node,9716252318,McDonald's,McDonald's,New York,40.8640286,-73.8671015,Bronx,White Plains Road,10467
+node,9741552410,McDonald's,McDonald's,New York,40.7700922,-73.8345094,Flushing,Stratton Street,11354
+node,9753289207,Five Guys,Five Guys,New York,40.7071308,-74.0075294,New York,Maiden Lane,10038
+node,9845281852,McDonald's,McDonald's,New York,40.6048135,-73.9982672,Brooklyn,86th Street,11214
+node,9878194435,McDonald's,McDonald's,New York,42.9216979,-78.8297733,Buffalo,Grider Street,14215
+node,9950252833,Five Guys,Five Guys,New York,40.7540139,-73.4210945,Farmingdale,Broad Hollow Road,11735
+node,10012512728,McDonald's,McDonald's,New York,40.6840614,-73.3533061,Lindenhurst,East Montauk Highway,11757
+node,10040436222,Five Guys,Five Guys,New York,42.91541,-78.7617336,Buffalo,Walden Galleria Drive,14225
+node,10103169868,McDonald's,McDonald's,New York,40.7111893,-73.8544649,Forest Hills,Metropolitan Avenue,11375
+node,10186971206,Shake Shack,Shake Shack,New York,40.703826,-73.7985505,Jamaica,Jamaica Avenue,
+node,10272941315,Five Guys,Five Guys,New York,43.2135374,-77.4498348,Webster,Holt Road,14580
+node,10298056383,Five Guys,Five Guys,New York,42.4297901,-76.5074928,Ithaca,Elmira Road,14850
+node,10811909322,Shake Shack,Shake Shack,New York,40.7342255,-73.869395,,,
+node,10836117227,Shake Shack,Shake Shack,New York,40.7173725,-73.960548,Brooklyn,Berry Street,11249
+node,10837753886,McDonald's,McDonald's,New York,40.8202572,-73.8910655,Bronx,Hunts Point Avenue,10474
+node,10837792780,McDonald's,McDonald's,New York,40.8726787,-73.8522509,Bronx,East Gun Hill Road,10469
+node,10884438911,Shake Shack,Shake Shack,New York,40.7196883,-73.8437798,,,
+node,10909203310,Five Guys,Five Guys,New York,43.0970561,-78.9740097,Niagara Falls,Military Road,14304
+node,10931807792,McDonald's,McDonald's,New York,40.7365322,-73.6733369,New Hyde Park,Jericho Turnpike,11040
+node,10937065776,Five Guys,Five Guys,New York,40.7786413,-73.7790601,Bayside,26th Avenue,11360
+node,10960362935,Shake Shack,Shake Shack,New York,41.0974725,-74.0122535,Nanuet,Rockland Plaza,10954-2208
+node,10960870136,McDonald's,McDonald's,New York,40.7577347,-73.985331,New York,Broadway,10036
+node,10978042980,Five Guys,Five Guys,New York,42.869546,-73.9311237,Glenville,Saratoga Road,12302
+node,10995386321,Shake Shack,Shake Shack,New York,40.7539427,-74.0010401,,,
+node,10998186056,Shake Shack,Shake Shack,New York,40.6804576,-73.9530951,,Fulton Street,11238
+node,11048778405,Shake Shack,Shake Shack,New York,40.758167,-73.8456155,,,
+node,11056305193,McDonald's,McDonald's,New York,42.0573427,-76.7951833,Elmira,Cedar Street,14904
+node,11212727998,McDonald's,McDonald's,New York,42.696493,-73.8492546,Albany,Washington Avenue Extension,12205
+node,11244208102,Five Guys,Five Guys,New York,40.75179,-73.9739285,New York,3rd Avenue,10017
+node,11249065178,McDonald's,McDonald's,New York,42.0815339,-79.2301049,Jamestown,Foote Avenue,14701
+node,11252108160,McDonald's,McDonald's,New York,42.119108,-79.2418702,Jamestown,North Main Extension,14701
+node,11258364010,McDonald's,McDonald's,New York,40.7292429,-73.7443899,Queens,Springfield Boulevard,11427
+node,11259885906,Five Guys,Five Guys,New York,42.6822513,-73.842184,Albany,Western Avenue,12203
+node,11399372272,McDonald's,McDonald's,New York,40.750526,-73.990701,New York,7th Avenue,10001
+node,11618784874,Five Guys,Five Guys,New York,40.6540816,-73.8673409,Brooklyn,Erskine Street,11239
+node,11700067708,McDonald's,McDonald's,New York,44.0017664,-75.9216474,Watertown,Ny-12,13601
+node,11762030703,McDonald's,McDonald's,New York,40.8595581,-73.0726284,Centereach,Middle Country Road,11720
+node,11762066768,McDonald's,McDonald's,New York,40.752886,-73.1188141,Oakdale,Sunrise Highway,11769
+node,11762069286,McDonald's,McDonald's,New York,40.7195926,-73.307778,West Islip,Sunrise Highway,11795
+node,11842373513,Shake Shack,Shake Shack,New York,40.7397293,-74.0082119,New York,Washington Street,
+node,11872731412,Shake Shack,Shake Shack,New York,40.7547339,-73.9854024,New York,West 42nd Street,10036
+node,11986013351,McDonald's,McDonald's,New York,40.8565733,-73.8811507,,Southern Boulevard,10458
+node,12010174626,McDonald's,McDonald's,New York,40.5774429,-74.1021565,Staten Island,Hylan Boulevard,10306
+node,12093433080,McDonald's,McDonald's,New York,44.5973072,-75.1500847,,,
+node,12159804407,McDonald's,McDonald's,New York,41.3180466,-74.1254487,Central Valley,Red Apple Court,10917
+node,12159804412,Five Guys,Five Guys,New York,41.5052902,-74.0675826,Newburgh,Route 300 Suite,12550
+node,12180689406,McDonald's,McDonald's,New York,43.1143807,-75.2768684,,Oriskany Boulevard,13495
+node,12209989224,McDonald's,McDonald's,New York,40.8267303,-73.9506135,,,
+node,12286168493,McDonald's,McDonald's,New York,41.3124234,-73.8680635,,East Main Street,10547
+node,12286175354,McDonald's,McDonald's,New York,40.8274549,-73.8234986,,East Tremont Avenue,10465
+node,12286192790,McDonald's,McDonald's,New York,40.8355163,-73.8906406,,Boston Road,10460
+node,12286201163,McDonald's,McDonald's,New York,40.8179503,-73.9413546,,Adam Clayton Powell Jr. Boulevard,10030
+node,12286214120,McDonald's,McDonald's,New York,41.1264013,-73.7853134,,Marble Avenue,10594
+node,12286257792,McDonald's,McDonald's,New York,42.8590783,-74.998707,,,13439
+node,12286268521,McDonald's,McDonald's,New York,40.7262258,-73.9067201,,55th Road,11378
+node,12288345197,McDonald's,McDonald's,New York,40.6447402,-73.9216457,,Claredon Road,11203
+node,12288360768,McDonald's,McDonald's,New York,40.6320566,-73.9286446,,Utica Avenue,11234
+node,12288369748,McDonald's,McDonald's,New York,40.6150818,-73.9288996,,Flatbush Avenue,11226
+node,12288371980,McDonald's,McDonald's,New York,40.6801213,-73.7772399,,Baisley Boulevard,11434
+node,12288373950,McDonald's,McDonald's,New York,43.311202,-76.4014422,,South 4th Street,13069
+node,12288383393,McDonald's,McDonald's,New York,43.0468899,-77.1099157,,West Union Street,14513
+node,12288386705,McDonald's,McDonald's,New York,41.6645669,-73.9305787,,South Road,12601
+node,12288387883,McDonald's,McDonald's,New York,42.9039684,-76.8372323,,,13165
+node,12288389803,McDonald's,McDonald's,New York,43.0650946,-77.318131,,Pittsford-Palmyra Road,14502
+node,12288393452,McDonald's,McDonald's,New York,42.7279019,-77.8690538,,East State Street,14510
+node,12288394688,McDonald's,McDonald's,New York,42.5658116,-77.713017,,Maple Street,14437
+node,12288554253,McDonald's,McDonald's,New York,42.654626,-77.0581324,,Lake Street,14527
+node,12292471851,McDonald's,McDonald's,New York,43.240625,-78.1974019,,West Avenue,14411
+node,12292498829,McDonald's,McDonald's,New York,42.8309378,-78.8047264,,Abbott Road,14218
+node,12292512727,McDonald's,McDonald's,New York,42.8847846,-78.8543444,,William Street,14204
+node,12292516638,McDonald's,McDonald's,New York,42.6995559,-78.9849256,,Erie Road,14047
+node,12292516639,McDonald's,McDonald's,New York,42.473236,-78.9352977,,Buffalo Street,14070
+node,12368245466,McDonald's,McDonald's,New York,40.7265478,-73.9858376,New York,1st Avenue,
+node,12409427972,McDonald's,McDonald's,New York,40.7519122,-73.0399364,,,
+node,12536618634,McDonald's,McDonald's,New York,40.5176771,-74.2347277,Staten Island,Page Avenue,10307
+node,12585802959,McDonald's,McDonald's,New York,41.956239,-75.2907257,Hancock,West Main Street,13783
+node,12706096227,Shake Shack,Shake Shack,New York,42.6360352,-78.9888883,,,
+node,12817987159,McDonald's,McDonald's,New York,40.6077508,-74.1627466,Staten Island,Richmond Avenue,10314
+node,12842255814,McDonald's,McDonald's,New York,40.6681059,-73.9313326,,,
+node,12843434621,Shake Shack,Shake Shack,New York,42.995968,-78.8219806,Buffalo,Niagara Falls Boulevard,14228
+node,12950383088,Five Guys,Five Guys,New York,42.8778121,-78.697744,,,
+node,13073355757,McDonald's,McDonald's,New York,40.6486845,-73.9581195,Brooklyn,Flatbush Avenue,11226
+node,13230555305,Five Guys,Five Guys,New York,42.1277121,-75.9730481,Johnson City,Harry L drive,13790
+node,13285288815,Shake Shack,Shake Shack,New York,40.9285625,-73.8538859,Yonkers,Mall Walk,10704
+node,13324405038,McDonald's,McDonald's,New York,40.8159131,-73.9587349,,,
+node,13332221810,Shake Shack,Shake Shack,New York,42.6831285,-73.840067,,,
+node,13360795105,Shake Shack,Shake Shack,New York,40.7549317,-73.9852834,,,
+node,13387059711,McDonald's,McDonald's,New York,40.7510653,-73.8703706,,Junction Boulevard,
+node,13392048260,Five Guys,Five Guys,New York,41.2192428,-73.7163984,,,
+node,13395860833,Shake Shack,Shake Shack,New York,43.0506801,-76.0717206,DeWitt,Erie Boulevard East,13214
+node,13625909897,Shake Shack,Shake Shack,New York,40.7681635,-73.9827123,New York,Columbus Circle,10019
+node,13761070680,McDonald's,McDonald's,New York,40.8501152,-73.9361114,New York,Broadway,10033
+node,13869313669,Shake Shack,Shake Shack,New York,41.153684,-74.1898368,,,
+node,13898142352,Five Guys,Five Guys,New York,43.0161868,-78.2037473,,,
+node,13898909052,Five Guys,Five Guys,New York,43.1479299,-78.6977069,,,
+node,13926309921,Five Guys,Five Guys,New York,41.4566973,-74.3810649,Middletown,Route 211 East,10941
+node,14258923120,McDonalds,McDonald's,New York,40.7163371,-74.0107849,,,
+node,14300400501,McDonald's,McDonald's,New York,40.810737,-73.9530585,,,
+node,14333341846,McDonald's,McDonald's,New York,40.9125793,-73.8375031,,,
+node,14381797567,McDonald's,McDonald's,New York,40.8554615,-73.8674305,Bronx,White Plains Road,10462
+way,57716929,McDonald's,McDonald's,New York,42.727708846153845,-73.70078533076924,Watervliet,16th Street,12189
+way,58019890,McDonald's,McDonald's,New York,42.72987392,-73.84768806,Albany,Central Avenue,12205
+way,58153817,McDonald's,McDonald's,New York,42.6841828,-73.8485403,Albany,Western Avenue,12203
+way,58587682,Five Guys,Five Guys,New York,44.67276775,-74.98740608333334,Potsdam,Market Street,13676
+way,58729639,McDonald's,McDonald's,New York,42.696978314285715,-73.64676292857143,Wynantskill,Main Avenue,12198
+way,58741960,McDonald's,McDonald's,New York,42.601519579999994,-73.79323068,Glenmont,Feura Bush Road,12077
+way,58743484,McDonald's,McDonald's,New York,42.64524357777778,-73.69756348888887,Rensselaer,Troy Road,12144
+way,58866672,McDonald's,McDonald's,New York,42.80474459090909,-73.90345021818182,Schenectady,Union Street,12309
+way,59762000,McDonald's,McDonald's,New York,42.755076933333335,-73.75942697777776,Latham,Troy Schenectady Road,12110
+way,66210226,McDonald's,McDonald's,New York,42.76891215454546,-73.89181163636364,Schenectady,State Street,12304
+way,73140983,McDonald's,McDonald's,New York,42.71699038,-73.81004062000001,Albany,Wolf Road,12205
+way,81128992,McDonald's,McDonald's,New York,44.95004694,-74.84570612,Massena,State Route 37,13662
+way,84964758,McDonald's,McDonald's,New York,43.051920839999994,-78.87517814,North Tonawanda,Meadow Drive,14120
+way,88222868,McDonald's,McDonald's,New York,42.97544594285715,-77.22921883809526,Shortsville,State Route 96,14548
+way,88260340,McDonald's,McDonald's,New York,42.9748028,-77.35758898,Farmington,State Route 96,14425
+way,95658810,McDonald's,McDonald's,New York,42.83690848,-73.74060408,Clifton Park,Route 9,12065
+way,96356705,McDonald's,McDonald's,New York,41.52500028,-74.03352706000001,Newburgh,North Plank Road,12550
+way,106201557,McDonald's,McDonald's,New York,42.666976,-73.77457207142857,Albany,Central Avenue,12206
+way,107690591,McDonald's,McDonald's,New York,43.1458465,-77.55905734,Rochester,East Avenue,14610
+way,108822016,McDonald's,McDonald's,New York,42.782636079999996,-73.69613832,Waterford,Saratoga Avenue,12188
+way,110688039,McDonald's,McDonald's,New York,42.68344927777778,-73.79469745555555,Albany,Central Avenue,12205
+way,110694355,McDonald's,McDonald's,New York,42.706409942857135,-73.77537897142858,Loudonville,Osborne Road,12211
+way,112279541,McDonald's,McDonald's,New York,44.68300146,-74.98748424,,Market Street,13676
+way,116421820,McDonald's,McDonald's,New York,42.421921175,-76.51769992499999,Ithaca,Elmira Road,14850
+way,118261203,McDonald's,McDonald's,New York,42.78298862,-73.95004786,Schenectady,Altamont Avenue,12303
+way,119972812,McDonald's,McDonald's,New York,43.06961593999999,-77.44111538,Fairport,Palmyra Road,14450
+way,121032345,McDonald's,McDonald's,New York,43.085685044444446,-76.09064638888889,Syracuse,Thompson Road,13206
+way,125922730,McDonald's,McDonald's,New York,43.088403680000006,-77.63059496000001,Rochester,Jay Scutti Boulevard,14623
+way,126305924,Shake Shack,Shake Shack,New York,43.08667894,-77.61822362,Rochester,Jefferson Road,14623
+way,126453441,McDonald's,McDonald's,New York,42.798027,-73.92452530000001,Schenectady,State Street,12304
+way,136136692,McDonald's,McDonald's,New York,43.07430981428571,-73.7876886,Saratoga Springs,South Broadway,12866
+way,137339820,McDonald's,McDonald's,New York,43.24912225,-77.69713041666667,Rochester,Long Pond Road,14612
+way,140091736,McDonald's,McDonald's,New York,42.903524960000006,-73.68809874,Mechanicville,Park Plaza,12118
+way,151483048,McDonald's,McDonald's,New York,42.9431546875,-78.90706697499999,Buffalo,Niagara Street,14207
+way,156822847,McDonald's,McDonald's,New York,43.02955888000001,-76.0210605,Fayetteville,Towne Drive,13066
+way,158258264,McDonald's,McDonald's,New York,43.05190676666667,-76.07270216666667,DeWitt,Erie Boulevard East,13214
+way,161573876,McDonald's,McDonald's,New York,42.789687844444444,-73.97979222222222,Schenectady,Curry Road,12306
+way,161835301,McDonald's,McDonald's,New York,42.926074799999995,-75.84071010000001,Cazenovia,Nelson Street,13035
+way,162932371,McDonald's,McDonald's,New York,42.647243808333336,-73.77229903333331,Albany,Holland Avenue,12209
+way,164017226,McDonald's,McDonald's,New York,43.053090780000005,-76.1047438,Syracuse,Erie Boulevard East,13224
+way,170415485,McDonald's,McDonald's,New York,40.6732513,-73.51067778125,Wantagh,Wantagh Avenue,11793
+way,172391708,McDonald's,McDonald's,New York,43.07273642222222,-76.1223505,Syracuse,Teall Avenue,13206
+way,179677475,McDonald's,McDonald's,New York,43.0023928076923,-78.85704137692308,Tonawanda,Young Street,14150
+way,187355068,McDonald's,McDonald's,New York,41.34796321666666,-73.75553583333334,Mahopac,Route 6,10541
+way,188841881,McDonald's,McDonald's,New York,42.91231320000001,-74.57039071428572,Palatine Bridge,Dutchtown Plaza,13428
+way,190681344,McDonald's,McDonald's,New York,43.39450497142857,-73.26330947142857,Granville,State Route 22,12832
+way,200194238,McDonald's,McDonald's,New York,43.28610668,-76.12695738,Central Square,East Avenue,13036
+way,203013600,McDonald's,McDonald's,New York,40.85952861111111,-73.53505527777777,Oyster Bay,Pine Hollow Road,11771
+way,205214194,McDonald's,McDonald's,New York,43.23222355555556,-77.18472682222222,,,
+way,220661449,McDonald's,McDonald's,New York,42.42674814,-73.68847884,,,
+way,230848199,McDonald's,McDonald's,New York,42.87714536000001,-77.26796304,Canandaigua,Booth Street,14424
+way,231913041,McDonald's,McDonald's,New York,41.09270222857142,-74.00124288571429,Nanuet,East Route 59,10954
+way,233331191,McDonald's,McDonald's,New York,41.782518200000005,-74.72927904,Liberty,Sullivan Avenue,12754
+way,234067933,McDonald's,McDonald's,New York,42.08426355,-73.97089198,Saugerties,Route 212,12477
+way,240658883,McDonald's,McDonald's,New York,40.74982946666667,-73.61684770666668,Carle Place,Westbury Avenue,11514
+way,240714241,McDonald's,McDonald's,New York,40.74759677142857,-73.59099765714286,Westbury,Old Country Road,11590
+way,241836472,McDonald's,McDonald's,New York,40.76638351875,-73.93095663125,Long Island City,21st Street,11106
+way,241850111,McDonald's,McDonald's,New York,40.635782331250006,-73.96815880000001,Brooklyn,Coney Island Avenue,11218
+way,242649402,McDonald's,McDonald's,New York,44.696751320000004,-73.48151396,Plattsburgh,Cornelia Street,12901
+way,242649406,Five Guys,Five Guys,New York,44.69715998,-73.48904963999999,Plattsburgh,Route 3,12901
+way,245515936,McDonald's,McDonald's,New York,44.33556552,-75.46576841999999,Gouverneur,East Main Street,13642
+way,245515939,McDonald's,McDonald's,New York,43.77802544,-75.48520737999999,Lowville,Utica Boulevard,13367
+way,245725929,McDonald's,McDonald's,New York,43.04180074,-74.86163280000001,Little Falls,Albany Street,13365
+way,247310203,McDonald's,McDonald's,New York,40.625493666666664,-74.14934561666666,Staten Island,Forest Avenue,10303
+way,247443150,McDonald's,McDonald's,New York,40.65788687777777,-73.88964729444446,Brooklyn,Pennsylvania Avenue,11207
+way,247862597,McDonald's,McDonald's,New York,40.713589005555555,-73.78117776111111,Jamaica,Hillside Avenue,11432
+way,248144152,McDonald's,McDonald's,New York,40.74605383750001,-73.99101465000001,New York,6th Avenue,10001
+way,248167328,McDonald's,McDonald's,New York,40.67352415454545,-73.99909757272728,Brooklyn,Hamilton Avenue,11231
+way,248237392,McDonald's,McDonald's,New York,40.669765388888884,-73.98670254444446,Brooklyn,9th Street,11215
+way,248290433,McDonald's,McDonald's,New York,42.91077326666666,-77.73510088333333,Avon,East Main Street,14414
+way,248496464,McDonald's,McDonald's,New York,40.5772141,-73.98182516666667,Brooklyn,Mermaid Avenue,11224
+way,248499634,McDonald's,McDonald's,New York,40.57951513333333,-73.97510566666666,Brooklyn,Neptune Avenue,11224
+way,248507337,McDonald's,McDonald's,New York,40.62206136,-74.02776442,Brooklyn,86th Street,11209
+way,248770261,McDonald's,McDonald's,New York,43.15217172,-76.12523334,Cicero,Brewerton Road,13039
+way,248773555,McDonald's,McDonald's,New York,40.7370311,-73.99071168,New York,Union Square West,10003
+way,248878070,McDonald's,McDonald's,New York,40.59924470000001,-73.98895084444445,,86th Street,11214
+way,248932718,McDonald's,McDonald's,New York,40.61294976666667,-73.98281768333334,Brooklyn,Bay Parkway,11204
+way,249604538,McDonald's,McDonald's,New York,40.65374595714285,-74.00543364285714,Brooklyn,4th Avenue,11232
+way,249707150,McDonald's,McDonald's,New York,40.598079766666665,-73.9614557,Brooklyn,Coney Island Avenue,11223
+way,249730312,McDonald's,McDonald's,New York,40.59746979090909,-73.94163508181818,Brooklyn,Nostrand Avenue,11229
+way,249947103,McDonald's,McDonald's,New York,40.63379355,-73.91552391666667,Brooklyn,East 77th Street,11236
+way,249980086,McDonald's,McDonald's,New York,40.68904541,-73.92192748,Brooklyn,Broadway,11221
+way,250159585,McDonald's,McDonald's,New York,40.65614565384615,-73.93056072307692,Brooklyn,Utica Avenue,11203
+way,250226506,McDonald's,McDonald's,New York,40.66371406153846,-73.95997192307692,Brooklyn,Empire Boulevard,11225
+way,250372534,McDonald's,McDonald's,New York,40.68012558181818,-73.9401018181818,Brooklyn,Fulton Street,11216
+way,250994942,McDonald's,McDonald's,New York,40.701683975,-73.88026450833335,Glendale,Cooper Avenue,11385
+way,260957920,McDonald's,McDonald's,New York,42.095690830769236,-76.23125964615383,Owego,Hickories Park Road,13827
+way,261177151,McDonald's,McDonald's,New York,41.51375242222221,-74.20808746666665,Montgomery,State Route 208,12549
+way,262289102,McDonald's,McDonald's,New York,42.9531247,-78.87888041111111,Buffalo,Elmwood Avenue,14207
+way,263879293,McDonald's,McDonald's,New York,41.944464440000004,-73.9967761,Kingston,Albany Avenue,12401
+way,264330463,Five Guys,Five Guys,New York,41.965711999999996,-73.98891732,Kingston,Ulster Avenue,12401
+way,264332909,McDonald's,McDonald's,New York,41.967095944444445,-73.9885746888889,Kingston,Ulster Avenue,12401
+way,264635758,McDonald's,McDonald's,New York,43.05689736,-77.65238366,Henrietta,West Henrietta Road,14467
+way,265038907,Shake Shack,Shake Shack,New York,40.7415091,-73.98818296666668,New York,East 23rd Street,10010
+way,265151173,McDonald's,McDonald's,New York,40.76578874444445,-73.98309122222223,New York,8th Avenue,10019
+way,265262005,McDonald's,McDonald's,New York,40.74498285,-73.9790673125,New York,3rd Avenue,10016
+way,265277004,McDonald's,McDonald's,New York,40.752478033333325,-73.99277501666666,New York,8th Avenue,10001
+way,265732992,McDonald's,McDonald's,New York,40.6813592590909,-73.96693909545455,Brooklyn,Atlantic Avenue,11238
+way,265943487,McDonald's,McDonald's,New York,42.98293404,-76.14244102,Syracuse,South Salina Street,13205
+way,266921688,McDonald's,McDonald's,New York,40.78467542999999,-73.94708749000002,New York,2nd Avenue,10029
+way,268183173,McDonald's,McDonald's,New York,43.1651791625,-77.66260588749999,Rochester,Lyell Avenue,14606
+way,271219074,McDonald's,McDonald's,New York,40.79002269999999,-73.94621366666667,New York,3rd Avenue,10029
+way,275322921,McDonald's,McDonald's,New York,40.82516084444444,-73.90858186666668,Bronx,3rd Avenue,10456
+way,276024101,McDonald's,McDonald's,New York,40.84181489230769,-73.90471879230769,Bronx,Webster Avenue,10457
+way,276298514,McDonald's,McDonald's,New York,40.86695236666666,-73.89729305555555,Bronx,Jerome Avenue,10468
+way,276398664,McDonald's,McDonald's,New York,40.8791638,-73.87168641999999,Bronx,Webster Avenue,10467
+way,276414635,McDonald's,McDonald's,New York,40.884042300000004,-73.90170227777777,Bronx,Broadway,10463
+way,277800667,McDonald's,McDonald's,New York,40.902644086666655,-73.84945642,Bronx,East 241st Street,10466
+way,279622790,McDonald's,McDonald's,New York,40.70136200000001,-73.94353122307692,Brooklyn,Broadway,11206
+way,280137526,McDonald's,McDonald's,New York,40.730413671428565,-73.95407028571428,Brooklyn,Manhattan Avenue,11222
+way,280352262,McDonald's,McDonald's,New York,40.74351074285715,-73.92683564285713,Long Island City,38th Street;Queens Boulevard,11101
+way,280403706,McDonald's,McDonald's,New York,40.75342961764706,-73.9083765117647,Woodside,Northern Boulevard,11377
+way,281393947,McDonald's,McDonald's,New York,40.764321362500006,-73.8809272375,East Elmhurst,Astoria Boulevard,11369
+way,281835136,McDonald's,McDonald's,New York,40.84449609166666,-73.84660906666666,Bronx,Williamsbridge Road,10461
+way,281848790,McDonald's,McDonald's,New York,40.833198933333335,-73.85854195,Bronx,Westchester Avenue,10462
+way,282085389,McDonald's,McDonald's,New York,40.81695901874999,-73.89252374375,Bronx,Garrison Avenue,10474
+way,282936324,McDonald's,McDonald's,New York,40.660170706666676,-73.7738025,Jamaica,Rockaway Boulevard,11434
+way,283019477,McDonald's,McDonald's,New York,40.696595583333334,-73.74304428333333,Cambria Heights,Linden Boulevard,11411
+way,283173881,McDonald's,McDonald's,New York,40.70229948823529,-73.81427383529412,Jamaica,Jamiaca Avenue,11435
+way,284650356,McDonald's,McDonald's,New York,40.7820436,-73.82994569333333,College Point,20th Avenue,11356
+way,284894808,McDonald's,McDonald's,New York,40.677534200000004,-73.89776141428572,Brooklyn,Jamaica Avenue,11207
+way,285067349,McDonald's,McDonald's,New York,40.58899192727273,-73.81693763636365,Rockaway Beach,Beach Channel Drive,11693
+way,287808169,McDonald's,McDonald's,New York,41.66647698888889,-74.67452637777778,Monticello,State Route 42,12701
+way,288995438,McDonald's,McDonald's,New York,43.03371231999999,-76.19053492,Syracuse,Onondaga Boulevard,13219
+way,293604040,McDonald's,McDonald's,New York,43.07631397777778,-77.60700186666665,Rochester,East Henrietta Road,14623
+way,295124913,McDonald's,McDonald's,New York,42.095179844444445,-76.00100655555555,Vestal,Vestal Parkway East,13850
+way,295507518,McDonald's,McDonald's,New York,42.89353083333334,-76.11189802222223,LaFayette,Route 20,13084
+way,297671335,McDonald's,McDonald's,New York,43.31476465714286,-73.60947381428572,Queensbury,Dix Avenue,12804
+way,299918676,McDonald's,McDonald's,New York,42.82066213636363,-73.76475851818181,Clifton Park,Crescent Vischer Ferry Road,12065
+way,301097567,McDonald's,McDonald's,New York,42.103336760000005,-75.93100405999999,Binghamton,Main Street,13905
+way,302897036,McDonald's,McDonald's,New York,43.05919994117647,-74.32314727058824,Gloversville,Fifth Avenue,12078
+way,302897057,McDonald's,McDonald's,New York,43.01481076,-74.3605226,Johnstown,North Comrie Avenue,12095
+way,304857874,McDonald's,McDonald's,New York,41.72071292857142,-74.39314257142857,Ellenville,North Main Street,12428
+way,304908872,McDonald's,McDonald's,New York,41.74361853636363,-74.07113468181818,New Paltz,Main Street,12561
+way,304980956,McDonald's,McDonald's,New York,41.70283144,-73.96663713999999,Hyland,US Highway 9w,12528
+way,306152703,McDonald's,McDonald's,New York,43.130410899999994,-77.44066614545453,Penfield,Penfield Road,14526
+way,315996095,McDonald's,McDonald's,New York,42.86408503333333,-73.78402216666666,Clifton Park,Route 146,12065
+way,317044971,McDonald's,McDonald's,New York,43.20985848,-77.4451766,Webster,Ridge Road,14580
+way,317044972,McDonald's,McDonald's,New York,43.22669041538461,-77.32255099999999,Ontario,Route 104,14519
+way,317404992,McDonald's,McDonald's,New York,42.970399115384616,-73.79585342307692,Ballston Spa,Route 67,12020
+way,318382194,McDonald's,McDonald's,New York,43.088346040000005,-75.75139250000001,Canastota,North Peterboro Street,13032
+way,319050294,McDonald's,McDonald's,New York,43.22269768235293,-78.67642434705881,Lockport,Lockport Olcott Road,14094
+way,322038455,McDonald's,McDonald's,New York,42.25508104,-73.76785723999998,Hudson,Fairview Avenue,12534
+way,326603758,McDonald's,McDonald's,New York,41.35510802727271,-74.28189134090911,Chester,Brookside Avenue,10918
+way,330654912,McDonald's,McDonald's,New York,43.18593266,-76.24627228,Liverpool,State Route 31,13090
+way,331183775,McDonald's,McDonald's,New York,41.428684080000004,-73.57663701999999,Brewster,Route 22,10509
+way,331888347,McDonald's,McDonald's,New York,40.70431656666667,-73.6254894,Hempstead,Peninsula Boulevard,11550
+way,334773291,McDonald's,McDonald's,New York,41.72590626,-73.93145098,Poughkeepsie,North Road,12601
+way,340016690,McDonald's,McDonald's,New York,40.82632067777779,-73.1065066611111,Lake Ronkonkoma,Portion Road,11779
+way,340131753,McDonald's,McDonald's,New York,40.728296142857154,-73.22545644285715,Islip,Main Street,11751
+way,342357822,McDonald's,McDonald's,New York,42.74911968,-78.85339358,Hamburg,Camp Road,14075
+way,343116548,McDonald's,McDonald's,New York,40.862316376923076,-73.6228837,Glen Cove,Glen Street,11542
+way,346898764,McDonald's,McDonald's,New York,43.11894904285714,-76.14320332857143,North Syracuse,Brewerton Road,13212
+way,354417262,McDonald's,McDonald's,New York,43.182696286666676,-77.80580003333333,Spencerport,Nichols Street,14559
+way,358570043,McDonald's,McDonald's,New York,44.71461871428571,-73.44570557142858,Plattsburgh,Margaret Street,12901
+way,363809303,McDonald's,McDonald's,New York,43.044058793750004,-75.38509618124999,Clinton,Meadow Street,13323
+way,363809318,McDonald's,McDonald's,New York,43.07970944000001,-75.31846707999999,New Hartford,Seneca Turnpike,13413
+way,363809354,McDonald's,McDonald's,New York,43.0892391375,-75.2571625875,Utica,Genesee Street,13501
+way,363946676,McDonald's,McDonald's,New York,43.109972479999996,-75.21906582,Utica,North Genesee Street,13502
+way,368216564,McDonald's,McDonald's,New York,43.090220384615385,-78.96935663846153,Niagara Falls,Niagara Falls Boulevard,14304
+way,377472490,McDonald's,McDonald's,New York,42.795121211111116,-77.79452607777779,Geneseo,Lakeville Road,14454
+way,377657837,McDonald's,McDonald's,New York,43.09805278,-73.51052096,Greenwich,State Route 29,12834
+way,378394425,McDonald's,McDonald's,New York,40.92613051428572,-73.78911247142857,New Rochelle,North Avenue,10801
+way,388761422,McDonald's,McDonald's,New York,40.94630653,-72.93506615000001,Rocky Point,Route 25A,11778
+way,392296364,Five Guys,Five Guys,New York,41.03310835,-73.76471468333334,White Plains,Main Street,10601
+way,394167231,McDonald's,McDonald's,New York,40.726062580000004,-73.49416434,Levittown,Hempstead Turnpike,11756
+way,396852047,McDonald's,McDonald's,New York,43.03941411538461,-78.82486869230769,Amherst,Niagara Falls Boulevard,14228
+way,400345653,McDonald's,McDonald's,New York,41.60725728,-73.83561755,Wappingers Falls,Route 376,12590
+way,403548621,McDonald's,McDonald's,New York,42.738757742857146,-73.67546361428572,Troy,Hoosick Street,12180
+way,409327105,McDonald's,McDonald's,New York,41.595749971428575,-73.91114428571429,Wappingers Falls,Route 9,12590
+way,417744012,McDonald's,McDonald's,New York,41.6972114,-73.90602364,Poughkeepsie,Main Street,12603
+way,424571848,McDonald's,McDonald's,New York,40.74915502,-73.50248328,Hicksville,South Broadway,11801
+way,425418726,McDonald's,McDonald's,New York,42.93121427999999,-78.73061594,Buffalo,Genesee Street,14225
+way,428625636,McDonald's,McDonald's,New York,44.57640845714286,-73.51634748571429,,,
+way,430817232,McDonald's,McDonald's,New York,40.811504750000005,-73.49542998333334,Syosset,Jericho Turnpike,11791
+way,440834488,McDonald's,McDonald's,New York,42.62905808,-73.80893962,Delmar,Delaware Avenue,12054
+way,440870668,McDonald's,McDonald's,New York,43.095430414285715,-79.04040368571428,Niagara Falls,Pine Avenue,14301
+way,448420571,McDonald's,McDonald's,New York,43.1217475,-77.61861208,Rochester,Mount Hope Avenue,14620
+way,451750956,McDonald's,McDonald's,New York,40.627856279999996,-73.73742976,Lawrence,Rockaway Turnpike,11559
+way,459188238,McDonald's,McDonald's,New York,41.3748525076923,-73.96258093846154,Highland Falls,West Point Highway,10928
+way,459264491,McDonald's,McDonald's,New York,40.65920895714286,-73.70108649999999,Valley Stream,West Sunrise Highway,11581
+way,461644841,McDonald's,McDonald's,New York,40.97988835454546,-72.54316286363635,Mattituck,Main Road,11952
+way,464208411,McDonald's,McDonald's,New York,40.9225796,-73.05117835555558,Port Jefferson Station,Nesconset Highway,11776
+way,464234666,McDonald's,McDonald's,New York,40.87578202307692,-73.12095473846155,Stony Brook,Nesconset Highway,11790
+way,465810073,McDonald's,McDonald's,New York,40.84867714705882,-73.24406415882352,Smithtown,West Jericho Turnpike,11787
+way,465996709,McDonald's,McDonald's,New York,40.89874790909091,-73.33056163636364,Northport,Fort Salonga Road,11768
+way,466103246,McDonald's,McDonald's,New York,40.83895909230769,-73.32788864615385,East Northport,Jericho Turnpike,11731
+way,466661746,McDonald's,McDonald's,New York,40.91503415384615,-72.66122359999999,Riverhead,Flanders Road,11901
+way,466995810,McDonald's,McDonald's,New York,40.799777994117655,-72.80219984705882,Center Moriches,Main Street,11934
+way,467094568,McDonald's,McDonald's,New York,40.86883427368421,-72.79449669473685,Manorville,County Road 111,11949
+way,467360548,McDonald's,McDonald's,New York,40.80256864705883,-72.86162829411764,Shirley,Montauk Highway,11967
+way,468067962,McDonald's,McDonald's,New York,40.767962946666664,-72.9867463,East Patchogue,Montauk Highway,11772
+way,468538241,McDonald's,McDonald's,New York,40.799205609090905,-73.00609390909091,Medford,Route 112,11763
+way,468625779,McDonald's,McDonald's,New York,40.77602564736842,-73.03877423157894,North Patchogue,Sunrise Highway,11772
+way,469305167,McDonald's,McDonald's,New York,40.816163442857146,-73.292885,Commack,Vanderbilt Motor Parkway,11725
+way,469881573,McDonald's,McDonald's,New York,40.70262363333334,-73.4277488611111,Amityville,Broadway,11701
+way,470035587,McDonald's,McDonald's,New York,40.74931402222222,-73.32509154444445,North Babylon,Deer Park Avenue,11703
+way,470044333,McDonald's,McDonald's,New York,40.73890884000001,-73.32014806666666,North Babylon,Deer Park Avenue,11703
+way,470063580,McDonald's,McDonald's,New York,40.82844738888889,-73.42624881111111,West Hills,Jericho Turnpike,11743
+way,470066361,McDonald's,McDonald's,New York,40.8040828,-73.41166071428572,West Hills,Walt Whitman Road,11747
+way,470881211,McDonald's,McDonald's,New York,40.82746144761905,-73.0203197047619,Medford,North Ocean Avenue,11738
+way,470905730,McDonald's,McDonald's,New York,40.87044732,-72.99914852,Coram,Middle Country Road,11727
+way,471337122,McDonald's,McDonald's,New York,40.7844575625,-73.1107019875,Bohemia,Veterans Memorial Highway,11716
+way,471908984,McDonald's,McDonald's,New York,40.87370502307692,-72.53842764615385,Hampton Bays,West Montauk Highway,11946
+way,473186758,McDonald's,McDonald's,New York,40.89534693333333,-72.39834979333334,Southampton,North Sea Road,11968
+way,477966950,McDonald's,McDonald's,New York,42.76614726666667,-78.12684726666666,Warsaw,Route 19,14569
+way,488730391,McDonald's,McDonald's,New York,43.4605115,-76.23729665,Mexico,Main Street,13114
+way,499771507,McDonald's,McDonald's,New York,43.20848636666667,-77.69080883333334,Rochester,Ridge Road West,14626
+way,533077336,McDonald's,McDonald's,New York,44.98144326,-73.46015462,Champlain,Route 11,12919
+way,542680034,McDonald's,McDonald's,New York,43.97717861428571,-75.93287192857144,Watertown,Arsenal Street,13601
+way,543590362,McDonald's,McDonald's,New York,42.85823659230769,-76.99584098461538,,,
+way,543942368,McDonald's,McDonald's,New York,42.14291273333333,-77.05779175,,Denison Parkway West,
+way,544645608,McDonald's,McDonald's,New York,43.052296636363636,-75.27166089090909,New Hartford,Oneida Street,13413
+way,545067945,McDonald's,McDonald's,New York,42.48484144,-76.48691752,Ithaca,North Triphammer Road,14850
+way,545806345,Shake Shack,Shake Shack,New York,40.74424534,-73.60693069333334,Garden City,Old Country Road,11530
+way,547858979,McDonald's,McDonald's,New York,43.13288948333334,-76.22183513333333,Liverpool,Oswego Road,13090
+way,548206183,McDonald's,McDonald's,New York,42.16094032857143,-76.87876202857142,Horseheads,Chambers Road,14845
+way,550480701,McDonald's,McDonald's,New York,43.55636484,-76.11643906,Pulaski,Rome Road,13142
+way,551011816,McDonald's,McDonald's,New York,40.8922153,-73.01601502,,,
+way,552006140,McDonald's,McDonald's,New York,42.5322093,-78.4493911,Arcade,West Main Street,14009
+way,552620237,McDonald's,McDonald's,New York,42.159113059999996,-77.08979444,Painted Post,East High Street,14870
+way,554593443,McDonald's,McDonald's,New York,42.680219466666664,-76.81931935,,,
+way,555011031,McDonald's,McDonald's,New York,40.77383022222222,-73.48331855555556,Plainview,Old Country Road,11803
+way,556133453,McDonald's,McDonald's,New York,42.12698962,-77.96716482000001,,,
+way,556583190,McDonald's,McDonald's,New York,43.1024016,-77.75502632857142,Rochester,Chili Avenue,14624
+way,556821345,McDonald's,McDonald's,New York,43.09099444444445,-75.22228784444445,Utica,Mohawk Street,13501
+way,557517064,McDonald's,McDonald's,New York,40.778014415384604,-73.53080578461538,Hicksville,North Broadway,11801
+way,558646367,Shake Shack,Shake Shack,New York,40.80015224545455,-73.41300254545455,Melville,Walt Whitman Road,11747
+way,559971347,McDonald's,McDonald's,New York,40.725403071428566,-73.5484108142857,East Meadow,Hempstead Turnpike,11554
+way,560432781,McDonald's,McDonald's,New York,40.72825215714285,-73.44601694285714,Farmingdale,Fulton Street,11735
+way,561013337,McDonald's,McDonald's,New York,40.6794485375,-73.590268075,Roosevelt,Nassau Road,11575
+way,561031808,McDonald's,McDonald's,New York,40.92829201428571,-73.89665898571427,Yonkers,South Broadway,10701
+way,561658782,McDonald's,McDonald's,New York,40.77958486923077,-73.55997072307693,Westbury,Jericho Turnpike,11590
+way,562153281,McDonald's,McDonald's,New York,40.75061746153846,-73.63790610769232,Mineola,West Jericho Turnpike,11501
+way,567132408,McDonald's,McDonald's,New York,41.290099138461535,-73.83545931538461,Yorktown Heights,Crompond Road,10598
+way,568005053,McDonald's,McDonald's,New York,40.677359830769234,-73.43674093846155,Massapequa,Sunrise Highway,11758
+way,569181736,McDonald's,McDonald's,New York,42.79204962222223,-78.81157846666667,Buffalo,McKinley Parkway,14219
+way,577528948,McDonald's,McDonald's,New York,41.60431388,-74.29363651999999,Pine Bush,State Highway 52,12566
+way,577864114,McDonald's,McDonald's,New York,40.65261576666667,-73.58726180000001,Freeport,West Merrick Road,11520
+way,585003698,McDonald's,McDonald's,New York,40.65390698181818,-73.55566172727274,Merrick,Merrick Road,11566
+way,588250589,McDonald's,McDonald's,New York,40.6566093,-73.62895144,Rockville Centre,Sunrise Highway,11570
+way,588499539,McDonald's,McDonald's,New York,40.71728136,-73.59376764,Uniondale,State Road 24,11553
+way,589878918,McDonald's,McDonald's,New York,43.104483159999994,-77.53909091999999,Rochester,Monroe Avenue,14618
+way,600419146,McDonald's,McDonald's,New York,43.19555178,-77.60054904,Rochester,East Ridge Road,14621
+way,600466220,McDonald's,McDonald's,New York,42.0774362909091,-78.45955284545454,Olean,West State Street,14760
+way,603742910,McDonald's,McDonald's,New York,40.68616272,-73.79337582,Jamaica,Sutphin Boulevard,11434
+way,603939826,McDonald's,McDonald's,New York,40.65865982,-73.66214584,Lynbrook,Merrick Road,11563
+way,608177546,McDonald's,McDonald's,New York,40.6389291,-73.64129246923078,Oceanside,Atlantic Avenue,11572
+way,608762093,McDonald's,McDonald's,New York,41.079880076470594,-73.86407084705881,Tarrytown,Wildey Street,10591
+way,609067374,McDonald's,McDonald's,New York,40.705489344444445,-73.65325662222222,West Hempstead,Hempstead Turnpike,11552
+way,609097511,McDonald's,McDonald's,New York,40.70779173636363,-73.69356719090909,Elmont,Hempstead Turnpike,11003
+way,610130174,McDonald's,McDonald's,New York,40.709401719999995,-73.59117158000001,Uniondale,Front Street,11553
+way,613961081,McDonald's,McDonald's,New York,40.692528971428565,-73.68361738571427,Franklin Square,Franklin Avenue,11010
+way,616212392,McDonald's,McDonald's,New York,40.67974284615385,-73.61437456923078,Baldwin,Grand Avenue,11510
+way,616822062,McDonald's,McDonald's,New York,41.51818002857143,-74.06938594285714,Newburgh,Route 300,12550
+way,617240171,McDonald's,McDonald's,New York,40.732455655555555,-73.61032885555555,Garden City,Stewart Avenue,11530
+way,618190323,McDonald's,McDonald's,New York,42.09254231999999,-76.80928245999999,Elmira,North Main Street,14901
+way,628895712,McDonald's,McDonald's,New York,42.998186940000004,-78.50340109999999,Akron,Main Road,14001
+way,629327970,McDonald's,McDonald's,New York,42.50248446,-78.68906508,Springville,South Cascade Drive,14141
+way,633886043,McDonald's,McDonald's,New York,43.02258724285714,-74.99377785714286,Herkimer,North Caroline Street,13350
+way,634017827,McDonald's,McDonald's,New York,43.23882052857142,-77.64629882857143,Rochester,Dewey Avenue,14616
+way,634019366,McDonald's,McDonald's,New York,43.13161827142858,-77.68626370000001,Rochester,Chili Avenue,14624
+way,634433390,McDonald's,McDonald's,New York,42.88346332,-78.69638192,Depew,Transit Road,14043
+way,634443810,McDonald's,McDonald's,New York,42.983340340000005,-78.69618232,Buffalo,Transit Road,14221
+way,637012840,McDonald's,McDonald's,New York,42.94979427142857,-78.785719,Buffalo,Kensington Avenue,14215
+way,643079131,McDonald's,McDonald's,New York,41.319269760000005,-74.17778732000001,Monroe,State Route 17M,10950
+way,651652780,Shake Shack,Shake Shack,New York,40.77891981538461,-73.95493916153846,,East 86th Street,10028
+way,661583066,McDonald's,McDonald's,New York,43.1650896125,-77.692657325,Rochester,Spencerport Road,14606
+way,671347338,McDonald's,McDonald's,New York,42.99181472,-78.82194792,Buffalo,Niagara Falls Boulevard,14226
+way,681874572,McDonald's,McDonald's,New York,44.92129225714286,-74.89017357142858,Massena,South Main Street,13662
+way,692278217,McDonald's,McDonald's,New York,43.46076695714286,-76.48325595714286,Oswego,State Route 104,13126
+way,695705425,McDonald's,McDonald's,New York,43.45350554666666,-76.52726828666667,Oswego,West Bridge Street,13126
+way,697442095,McDonald's,McDonald's,New York,41.43053762,-74.42338437999999,Middletown,Dolson Avenue,10940
+way,732278206,McDonald's,McDonald's,New York,42.650653219999995,-74.96375472000001,Cooperstown,Commons Drive,13326
+way,732423942,McDonald's,McDonald's,New York,41.500500939999995,-74.0238362,Newburgh,Broadway,12550
+way,743542421,McDonald's,McDonald's,New York,43.231104020000004,-75.43982408000001,Rome,Black River Boulevard,13440
+way,743751017,McDonald's,McDonald's,New York,40.994629036363634,-73.67349877878787,Port Chester,Boston Post Road,10573
+way,744205053,McDonald's,McDonald's,New York,42.90176578888889,-78.68376551111112,Depew,Broadway,14086
+way,771788186,McDonald's,McDonald's,New York,42.73051472,-78.82629564,Hamburg,South Park Avenue,14075
+way,783155961,McDonald's,McDonald's,New York,42.83437738,-75.54969772000001,Hamilton,Utica Street,13346
+way,791850867,McDonald's,McDonald's,New York,42.94409424444444,-74.18751136666668,Amsterdam,Market Street,12010
+way,793576503,McDonald's,McDonald's,New York,41.51857312380952,-73.89020739047618,Fishkill,Route 9,12524
+way,796554834,McDonald's,McDonald's,New York,43.85817864285714,-73.43729535714286,Ticonderoga,Wicker Street,12883
+way,800128293,McDonald's,McDonald's,New York,43.1761743,-76.1130306,Cicero,Route 31,13039
+way,800153045,McDonald's,McDonald's,New York,42.57287322,-76.21880275999999,Cortland,State Route 13,13045
+way,801768032,McDonald's,McDonald's,New York,42.11617268,-75.96060478,Johnson City,Main Street,13790
+way,808986822,McDonald's,McDonald's,New York,43.9673932,-75.6230466,Carthage,Bridge Street,13619
+way,816214633,McDonald's,McDonald's,New York,42.97903642,-78.74162314,Buffalo,Sheridan Drive,14221
+way,817028567,McDonald's,McDonald's,New York,43.2998586,-73.635288,South Glens Falls,Main Street,12803
+way,817060022,McDonald's,McDonald's,New York,43.098331400000006,-73.74830568,Saratoga Springs,Route 50;Ny 50,12866
+way,820047753,McDonald's,McDonald's,New York,42.3234285,-79.57501022,Westfield,East Main Street,14787
+way,827714890,McDonald's,McDonald's,New York,42.83322774999999,-77.695396875,Lakeville,Big Tree Road,14480
+way,829018129,McDonald's,McDonald's,New York,43.0602556,-76.9937422,,,
+way,830027920,McDonald's,McDonald's,New York,42.97714785714286,-77.99145257142857,LeRoy,Main Street,14482
+way,830055672,McDonald's,McDonald's,New York,43.00559249999999,-78.2080812,Batavia,West Main Street Road,14020
+way,830128975,McDonald's,McDonald's,New York,43.20730168,-78.39887014,Medina,Maple Ridge Road,14103
+way,830867297,McDonald's,McDonald's,New York,40.938632863636364,-73.74459878181818,Mamaroneck,West Boston Post Road,10543
+way,839469918,McDonald's,McDonald's,New York,40.73837102857143,-73.88303322857142,New York,Queens Boulevard,11373
+way,848799838,McDonald's,McDonald's,New York,40.953189300000005,-73.85734928,Yonkers,Tuckahoe Road,10710
+way,864701249,McDonald's,McDonald's,New York,43.160049766666674,-77.56581237777779,Rochester,Culver Road,14609
+way,881264836,McDonald's,McDonald's,New York,41.45747235555555,-74.38030178888889,Middletown,State Route 211 East,10940
+way,900590733,McDonald's,McDonald's,New York,42.958747333333335,-78.81698041111112,Buffalo,Main Street,14226
+way,904302552,Shake Shack,Shake Shack,New York,40.5817581875,-74.16767343749999,Staten Island,Richmond Avenue,10314
+way,909195927,McDonald's,McDonald's,New York,42.98038808571429,-78.80724635714286,Amherst,Sheridan Drive,14226
+way,910341463,McDonald's,McDonald's,New York,42.15611898333333,-76.82057011666666,Horseheads,Grand Central Avenue,14845
+way,910341500,Five Guys,Five Guys,New York,42.15433091428571,-76.87085671428572,Elmira,County Route 64,14903
+way,921070455,McDonald's,McDonald's,New York,42.94876658,-74.36123411999999,Fultonville,Riverside Drive,12072
+way,954767448,McDonald's,McDonald's,New York,42.74759076666667,-73.6377442111111,Troy,Hoosick Road,12180
+way,958546537,McDonald's,McDonald's,New York,43.15107638181818,-76.3520367,Baldwinsville,Downer Street,13027
+way,995239308,McDonald's,McDonald's,New York,42.907961414285715,-78.77299247142857,Buffalo,Walden Avenue,14225
+way,1000321001,McDonald's,McDonald's,New York,40.65785221111111,-73.83997032222221,Queens,Cross Bay Boulevard,11414
+way,1012961116,McDonald's,McDonald's,New York,43.225018899999995,-75.48563228,Rome,Erie Boulevard West,13440
+way,1019189467,McDonald's,McDonald's,New York,43.020090919999994,-77.44143526,Victor,Victor-Pittsford Road,14564
+way,1021800673,McDonald's,McDonald's,New York,42.21753692941177,-73.87566150588235,Catskill,Maple Avenue,12414
+way,1022448507,McDonald's,McDonald's,New York,42.16847147272728,-75.13286351818182,Walton,Delaware Street,13856
+way,1022449667,McDonald's,McDonald's,New York,42.447241379999994,-75.04991190000001,Oneonta,State Highway 23,13820
+way,1030581193,McDonald's,McDonald's,New York,40.93657461428571,-72.65468641428572,Riverhead,Old Country Road,11901
+way,1040392499,McDonald's,McDonald's,New York,40.913599516666665,-73.85398973333334,Yonkers,Yonkers Avenue,10704
+way,1040653902,McDonald's,McDonald's,New York,42.98041415384615,-78.87268147692308,Buffalo,Delaware Avenue,14217
+way,1057440250,McDonald's,McDonald's,New York,43.232789531578945,-76.14023716842105,Brewerton,Brewerton Road,13029
+way,1086504857,McDonald's,McDonald's,New York,42.76769005555556,-78.62995841111112,East Aurora,Ernst Place,14052
+way,1104789766,McDonald's,McDonald's,New York,42.91825402,-78.75352054,Buffalo,Union Road,14225
+way,1113492148,McDonald's,McDonald's,New York,43.28511729259258,-77.79088447407409,Hilton,South Avenue,14468
+way,1126363938,McDonald's,McDonald's,New York,42.34202227142857,-77.33658584285715,Bath,West Morris Street,14810
+way,1133349449,McDonald's,McDonald's,New York,43.19876822857143,-77.94186564285714,Brockport,Brockport Spencerport Road,14420
+way,1137316530,McDonald's,McDonald's,New York,43.02265739999999,-78.96289495,Grand Island,Grand Island Boulevard,14072
+way,1138420584,McDonald's,McDonald's,New York,40.94102842857143,-72.9885902,Miller Place,Route 25A,11764
+way,1148911629,McDonald's,McDonald's,New York,43.488016613333336,-73.75857900666666,Lake George,United States Route 9,12845
+way,1148913895,McDonald's,McDonald's,New York,42.123734955555555,-75.97052963333333,Johnson City,Harry L Drive,13790
+way,1156327769,McDonald's,McDonald's,New York,41.744328519999996,-73.82253649999998,Pleasant Valley,Main Street,12569
+way,1160245234,McDonald's,McDonald's,New York,42.87194031111111,-78.79375408888889,Buffalo,Clinton Street,14206
+way,1161234961,McDonald's,McDonald's,New York,41.95221194285715,-73.50158189999999,Millerton,Route 44,12546
+way,1175375876,McDonald's,McDonald's,New York,43.33078447999999,-73.67612112,Queensbury,United States Route 9,12804
+way,1182116846,McDonald's,McDonald's,New York,42.86796317142857,-73.93337492857144,Glenville,Saratoga Road,12302
+way,1200929034,McDonald's,McDonald's,New York,41.45336078,-74.05778244000001,New Windsor,NY-32;State Route 32,12553
+way,1205642294,McDonald's,McDonald's,New York,41.78269076153846,-73.93209583076923,Hyde Park,Albany Post Road,12538
+way,1216448619,McDonald's,McDonald's,New York,42.857939363636355,-78.82506599999999,Buffalo,McKinley Parkway;Mc Kinley Parkway,14220
+way,1217208816,McDonald's,McDonald's,New York,42.89444755714285,-78.88636542857144,Buffalo,Niagara Street,14201
+way,1245905894,McDonald's,McDonald's,New York,42.797064214285705,-78.75231762857143,Orchard Park,Orchard Park Road,14127
+way,1251569160,McDonald's,McDonald's,New York,40.8865148,-72.92391418,Middle Island,Middle Country Road,11953
+way,1289750422,McDonald's,McDonald's,New York,43.190323080000006,-77.50269028000001,Webster,Empire Boulevard,14580
+way,1301621760,McDonald's,McDonald's,New York,42.99554473333333,-78.16547163333333,Batavia,East Main Street,14020
+way,1309906438,McDonald's,McDonald's,New York,41.27059065384616,-73.9366998076923,Peekskill,Welcher Avenue,10566
+way,1327966639,McDonald's,McDonald's,New York,42.678916720000004,-74.47770574,Cobleskill,East Main Street,12043
+way,1328183116,McDonald's,McDonald's,New York,41.41190769999999,-73.66639182,Carmel,Route 6,10512
+way,1385622592,McDonald's,McDonald's,New York,41.3154487,-74.13629888,,,
+way,1485124120,McDonald's,McDonald's,New York,43.04697710000001,-73.85080652,Ballston Spa,Trieble Avenue,12020
+way,1546122780,McDonald's,McDonald's,New York,43.14779654,-77.59523748,Rochester,Monroe Avenue,14607

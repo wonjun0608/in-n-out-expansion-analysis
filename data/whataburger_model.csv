@@ -1,0 +1,2016 @@
+city_state,state_fips,place_geoid,population,median_household_income,competitor_count,has_brand
+"Alabaster city, Alabama",01,0100820,33917.0,91357.0,2,1
+"Albertville city, Alabama",01,0100988,22813.0,56099.0,2,1
+"Alexander City city, Alabama",01,0101132,14606.0,47022.0,1,0
+"Andalusia city, Alabama",01,0101708,8766.0,42611.0,1,0
+"Anniston city, Alabama",01,0101852,21271.0,46668.0,3,0
+"Arab city, Alabama",01,0102116,8679.0,64333.0,1,0
+"Athens city, Alabama",01,0102956,29002.0,69922.0,2,0
+"Atmore city, Alabama",01,0103004,8334.0,38862.0,2,0
+"Attalla city, Alabama",01,0103028,5775.0,59215.0,1,1
+"Auburn city, Alabama",01,0103076,80594.0,63668.0,4,0
+"Bay Minette city, Alabama",01,0104660,8295.0,44523.0,1,0
+"Bessemer city, Alabama",01,0105980,25400.0,39613.0,4,0
+"Birmingham city, Alabama",01,0107000,198173.0,46051.0,12,1
+"Boaz city, Alabama",01,0107912,10814.0,49846.0,1,0
+"Brewton city, Alabama",01,0109208,5186.0,50721.0,1,1
+"Brook Highland CDP, Alabama",01,0109500,8146.0,79904.0,0,0
+"Calera city, Alabama",01,0111416,17714.0,87194.0,1,0
+"Center Point city, Alabama",01,0113264,15914.0,56417.0,1,0
+"Chelsea city, Alabama",01,0114104,16260.0,115337.0,1,0
+"Chickasaw city, Alabama",01,0114392,6332.0,46559.0,0,1
+"Clanton city, Alabama",01,0115136,8958.0,47520.0,1,1
+"Clay city, Alabama",01,0115256,10273.0,81920.0,0,0
+"Cullman city, Alabama",01,0118976,19319.0,61224.0,2,1
+"Daphne city, Alabama",01,0119648,29453.0,87250.0,3,1
+"Decatur city, Alabama",01,0120104,57361.0,61563.0,9,1
+"Demopolis city, Alabama",01,0120296,6908.0,34802.0,1,0
+"Dothan city, Alabama",01,0121184,71514.0,55792.0,11,0
+"Enterprise city, Alabama",01,0124184,29505.0,73125.0,1,0
+"Eufaula city, Alabama",01,0124568,12584.0,47392.0,1,0
+"Fairfield city, Alabama",01,0125120,9728.0,48456.0,0,0
+"Fairhope city, Alabama",01,0125240,24190.0,94274.0,1,0
+"Florence city, Alabama",01,0126896,41701.0,52174.0,6,0
+"Foley city, Alabama",01,0126992,24026.0,66336.0,4,1
+"Forestdale CDP, Alabama",01,0127088,9742.0,66569.0,1,0
+"Fort Payne city, Alabama",01,0127616,14927.0,47479.0,1,0
+"Fultondale city, Alabama",01,0128552,9384.0,73575.0,2,1
+"Gadsden city, Alabama",01,0128696,33374.0,40345.0,3,1
+"Gardendale city, Alabama",01,0129056,16534.0,82192.0,1,0
+"Glencoe city, Alabama",01,0129992,5353.0,68517.0,1,0
+"Grayson Valley CDP, Alabama",01,0131348,6077.0,64597.0,0,0
+"Greenville city, Alabama",01,0131912,7163.0,40822.0,1,0
+"Gulf Shores city, Alabama",01,0132272,16401.0,78188.0,1,0
+"Guntersville city, Alabama",01,0132416,8916.0,67929.0,1,0
+"Hamilton city, Alabama",01,0132848,6922.0,54871.0,1,0
+"Hartselle city, Alabama",01,0133448,15847.0,76290.0,1,0
+"Harvest CDP, Alabama",01,0133472,5955.0,101910.0,0,0
+"Headland city, Alabama",01,0133856,5217.0,79063.0,0,0
+"Helena city, Alabama",01,0134024,21769.0,115139.0,2,0
+"Highland Lakes CDP, Alabama",01,0134490,5866.0,169361.0,0,0
+"Holtville CDP, Alabama",01,0135752,5158.0,76652.0,0,0
+"Homewood city, Alabama",01,0135800,27829.0,94485.0,2,1
+"Hoover city, Alabama",01,0135896,92642.0,109253.0,9,1
+"Hueytown city, Alabama",01,0136448,16414.0,62784.0,1,0
+"Huntsville city, Alabama",01,0137000,222791.0,74714.0,18,1
+"Irondale city, Alabama",01,0137864,13464.0,72343.0,1,0
+"Jacksonville city, Alabama",01,0138272,14437.0,51814.0,1,0
+"Jasper city, Alabama",01,0138416,14442.0,66238.0,2,0
+"Lanett city, Alabama",01,0141296,6814.0,42357.0,0,0
+"Leeds city, Alabama",01,0141968,12028.0,69737.0,1,1
+"Lincoln city, Alabama",01,0143120,7305.0,57145.0,1,0
+"McCalla CDP, Alabama",01,0145040,13253.0,87468.0,0,0
+"Madison city, Alabama",01,0145784,60106.0,134655.0,5,1
+"Margaret city, Alabama",01,0146696,5877.0,101802.0,0,0
+"Meadowbrook CDP, Alabama",01,0147740,9117.0,141862.0,0,0
+"Meridianville CDP, Alabama",01,0148112,11150.0,97434.0,1,0
+"Midfield city, Alabama",01,0148376,5045.0,52755.0,1,0
+"Millbrook city, Alabama",01,0148712,17189.0,70313.0,1,0
+"Mobile city, Alabama",01,0150000,203416.0,53558.0,22,1
+"Monroeville city, Alabama",01,0150192,5802.0,32513.0,1,0
+"Montevallo city, Alabama",01,0150312,7556.0,56626.0,1,0
+"Montgomery city, Alabama",01,0151000,197494.0,56811.0,12,1
+"Moody city, Alabama",01,0151096,13488.0,86627.0,1,0
+"Moores Mill CDP, Alabama",01,0151216,6378.0,96774.0,0,0
+"Mountain Brook city, Alabama",01,0151696,22029.0,201479.0,0,0
+"Muscle Shoals city, Alabama",01,0153016,16951.0,75894.0,1,0
+"Northport city, Alabama",01,0155200,31218.0,80913.0,2,0
+"Odenville city, Alabama",01,0156400,5197.0,70296.0,0,0
+"Oneonta city, Alabama",01,0157000,6971.0,53980.0,1,0
+"Opelika city, Alabama",01,0157048,32820.0,65004.0,4,1
+"Opp city, Alabama",01,0157120,6709.0,41347.0,0,0
+"Orange Beach city, Alabama",01,0157144,8407.0,97736.0,2,0
+"Oxford city, Alabama",01,0157576,22063.0,74268.0,2,0
+"Ozark city, Alabama",01,0157648,14327.0,48944.0,1,0
+"Pelham city, Alabama",01,0158848,24827.0,101094.0,1,1
+"Pell City city, Alabama",01,0158896,13587.0,68638.0,1,0
+"Phenix City city, Alabama",01,0159472,38499.0,50053.0,4,0
+"Pike Road city, Alabama",01,0159760,10574.0,117091.0,0,0
+"Pinson city, Alabama",01,0160648,7832.0,76410.0,1,0
+"Pleasant Grove city, Alabama",01,0161008,9442.0,70317.0,0,0
+"Prattville city, Alabama",01,0162328,39482.0,81337.0,4,1
+"Prichard city, Alabama",01,0162496,18961.0,36588.0,1,0
+"Rainbow City city, Alabama",01,0163288,10284.0,56398.0,0,0
+"Rainsville city, Alabama",01,0163336,5702.0,74046.0,1,0
+"Roanoke city, Alabama",01,0165040,5336.0,47105.0,1,0
+"Robertsdale city, Alabama",01,0165208,7194.0,59152.0,1,0
+"Russellville city, Alabama",01,0167056,10799.0,58231.0,1,0
+"Saks CDP, Alabama",01,0167608,10681.0,49753.0,0,0
+"Saraland city, Alabama",01,0168160,16404.0,61509.0,2,1
+"Satsuma city, Alabama",01,0168352,6822.0,101042.0,1,0
+"Scottsboro city, Alabama",01,0168736,15712.0,53929.0,1,0
+"Selma city, Alabama",01,0169120,17057.0,33197.0,1,0
+"Semmes city, Alabama",01,0169240,5626.0,66417.0,1,0
+"Sheffield city, Alabama",01,0169648,9340.0,39733.0,1,0
+"Smiths Station city, Alabama",01,0171190,5496.0,64669.0,0,0
+"Southside city, Alabama",01,0171832,9483.0,76487.0,1,0
+"Spanish Fort city, Alabama",01,0171976,10662.0,99346.0,1,0
+"Springville city, Alabama",01,0172600,5081.0,84231.0,1,0
+"Sylacauga city, Alabama",01,0174352,12309.0,50017.0,1,0
+"Talladega city, Alabama",01,0174592,14760.0,44198.0,1,0
+"Tallassee city, Alabama",01,0174688,5134.0,66752.0,1,0
+"Tarrant city, Alabama",01,0174976,5925.0,42070.0,1,0
+"Tillmans Corner CDP, Alabama",01,0176320,17677.0,60837.0,1,0
+"Troy city, Alabama",01,0176920,17716.0,50717.0,2,0
+"Trussville city, Alabama",01,0176944,26673.0,123275.0,3,0
+"Tuscaloosa city, Alabama",01,0177256,111038.0,51464.0,9,1
+"Tuscumbia city, Alabama",01,0177280,9115.0,59143.0,1,0
+"Tuskegee city, Alabama",01,0177304,8938.0,38000.0,1,0
+"Valley city, Alabama",01,0178204,10277.0,51661.0,1,0
+"Vestavia Hills city, Alabama",01,0178552,38616.0,134369.0,2,0
+"Wetumpka city, Alabama",01,0181720,7437.0,57763.0,1,0
+"Anthem CDP, Arizona",04,0402430,22584.0,120613.0,2,0
+"Apache Junction city, Arizona",04,0402830,41058.0,60975.0,1,0
+"Arizona City CDP, Arizona",04,0403530,9543.0,66420.0,0,0
+"Avondale city, Arizona",04,0404720,92477.0,86123.0,6,1
+"Avra Valley CDP, Arizona",04,0404880,6277.0,54132.0,0,0
+"Benson city, Arizona",04,0405770,5417.0,49346.0,1,0
+"Buckeye city, Arizona",04,0407940,104923.0,99486.0,7,0
+"Bullhead City city, Arizona",04,0408220,42496.0,50556.0,3,0
+"Camp Verde town, Arizona",04,0409690,12521.0,69203.0,1,0
+"Casa Grande city, Arizona",04,0410530,60905.0,69983.0,5,1
+"Casas Adobes CDP, Arizona",04,0410670,72059.0,83683.0,1,1
+"Catalina CDP, Arizona",04,0411160,6489.0,78207.0,1,0
+"Catalina Foothills CDP, Arizona",04,0411230,52593.0,115304.0,1,0
+"Cave Creek town, Arizona",04,0411300,5091.0,107067.0,0,0
+"Chandler city, Arizona",04,0412000,280136.0,108095.0,18,1
+"Chino Valley town, Arizona",04,0412840,13602.0,61237.0,1,0
+"Citrus Park CDP, Arizona",04,0413820,5115.0,141026.0,0,0
+"Coolidge city, Arizona",04,0415500,16636.0,67023.0,1,0
+"Corona de Tucson CDP, Arizona",04,0416030,9566.0,132568.0,0,0
+"Cottonwood city, Arizona",04,0416410,12580.0,48448.0,1,0
+"Doney Park CDP, Arizona",04,0419740,6253.0,104967.0,0,0
+"Douglas city, Arizona",04,0420050,15981.0,42019.0,1,0
+"Drexel Heights CDP, Arizona",04,0420540,27675.0,73508.0,2,0
+"El Mirage city, Arizona",04,0422220,36088.0,78050.0,0,0
+"Eloy city, Arizona",04,0422360,17433.0,55736.0,1,0
+"Flagstaff city, Arizona",04,0423620,76445.0,71512.0,7,0
+"Florence town, Arizona",04,0423760,25570.0,79644.0,2,0
+"Flowing Wells CDP, Arizona",04,0423960,16559.0,39774.0,0,0
+"Fort Mohave CDP, Arizona",04,0424895,15715.0,64815.0,1,0
+"Fortuna Foothills CDP, Arizona",04,0425030,28896.0,60474.0,2,0
+"Fountain Hills town, Arizona",04,0425300,23789.0,112654.0,1,0
+"Gilbert town, Arizona",04,0427400,280262.0,122551.0,18,1
+"Glendale city, Arizona",04,0427820,252833.0,73530.0,13,0
+"Globe city, Arizona",04,0428030,7195.0,69170.0,1,0
+"Gold Canyon CDP, Arizona",04,0428140,13107.0,93377.0,1,0
+"Golden Valley CDP, Arizona",04,0428195,8567.0,42585.0,0,0
+"Goodyear city, Arizona",04,0428380,107645.0,103319.0,11,1
+"Green Valley CDP, Arizona",04,0429710,22114.0,62063.0,1,0
+"Guadalupe town, Arizona",04,0430270,5272.0,51354.0,0,0
+"Kingman city, Arizona",04,0437620,34375.0,61792.0,4,0
+"Lake Havasu City city, Arizona",04,0439370,58359.0,70148.0,4,0
+"Litchfield Park city, Arizona",04,0441330,6916.0,126250.0,1,0
+"Marana town, Arizona",04,0444270,56938.0,112606.0,9,0
+"Maricopa city, Arizona",04,0444410,67163.0,96391.0,4,0
+"Mesa city, Arizona",04,0446000,511764.0,82752.0,36,1
+"New Kingman-Butler CDP, Arizona",04,0449270,13993.0,40949.0,0,0
+"New River CDP, Arizona",04,0449360,18240.0,134289.0,0,0
+"Nogales city, Arizona",04,0449640,19841.0,43214.0,2,0
+"Oro Valley town, Arizona",04,0451600,48162.0,107117.0,4,0
+"Page city, Arizona",04,0451810,7345.0,88826.0,1,0
+"Paradise Valley town, Arizona",04,0452930,12611.0,247159.0,0,0
+"Payson town, Arizona",04,0453700,16622.0,67710.0,2,0
+"Peoria city, Arizona",04,0454050,196906.0,95815.0,16,1
+"Phoenix city, Arizona",04,0455000,1642323.0,81332.0,88,1
+"Picture Rocks CDP, Arizona",04,0455300,9448.0,61634.0,0,0
+"Prescott city, Arizona",04,0457380,47400.0,70874.0,6,0
+"Prescott Valley town, Arizona",04,0457450,49179.0,74569.0,3,0
+"Queen Creek town, Arizona",04,0458150,71867.0,141978.0,9,1
+"Rincon Valley CDP, Arizona",04,0460120,6512.0,132098.0,0,0
+"Rio Rico CDP, Arizona",04,0460180,22017.0,61348.0,0,0
+"Saddlebrooke CDP, Arizona",04,0461940,13085.0,88686.0,0,0
+"Safford city, Arizona",04,0462000,10239.0,65647.0,1,0
+"Sahuarita town, Arizona",04,0462140,35862.0,104680.0,2,0
+"San Luis city, Arizona",04,0463470,37337.0,59400.0,1,0
+"San Tan Valley CDP, Arizona",04,0464210,109189.0,96713.0,6,0
+"Scottsdale city, Arizona",04,0465000,243821.0,110886.0,14,1
+"Sedona city, Arizona",04,0465350,9777.0,73738.0,1,0
+"Show Low city, Arizona",04,0466470,12102.0,60368.0,2,0
+"Sierra Vista city, Arizona",04,0466820,45155.0,70291.0,3,0
+"Sierra Vista Southeast CDP, Arizona",04,0466845,14330.0,75417.0,0,0
+"Snowflake town, Arizona",04,0467800,6444.0,76174.0,1,0
+"Somerton city, Arizona",04,0468080,14574.0,74015.0,1,0
+"Sun City CDP, Arizona",04,0470320,37486.0,54586.0,1,0
+"Sun City West CDP, Arizona",04,0470355,27425.0,63685.0,0,0
+"Sun Lakes CDP, Arizona",04,0470530,13924.0,67853.0,1,0
+"Surprise city, Arizona",04,0471510,154948.0,96711.0,17,1
+"Tanque Verde CDP, Arizona",04,0472000,15866.0,121599.0,0,0
+"Tempe city, Arizona",04,0473000,188065.0,79663.0,16,0
+"Thatcher town, Arizona",04,0473420,5439.0,82917.0,0,0
+"Three Points CDP, Arizona",04,0473700,5254.0,56898.0,0,0
+"Tolleson city, Arizona",04,0474190,7668.0,59626.0,2,0
+"Tuba City CDP, Arizona",04,0476010,7960.0,61338.0,1,0
+"Tucson city, Arizona",04,0477000,547073.0,57073.0,39,1
+"Tucson Estates CDP, Arizona",04,0477035,12136.0,66582.0,0,0
+"Tucson Mountains CDP, Arizona",04,0477179,11353.0,134474.0,0,0
+"Vail CDP, Arizona",04,0478540,16315.0,130904.0,0,0
+"Valencia West CDP, Arizona",04,0478760,14728.0,99884.0,0,0
+"Verde Village CDP, Arizona",04,0479830,11930.0,69331.0,0,0
+"Village of Oak Creek (Big Park) CDP, Arizona",04,0480095,6356.0,80878.0,0,0
+"Wickenburg town, Arizona",04,0482740,8059.0,67600.0,1,0
+"Williamson CDP, Arizona",04,0483388,6310.0,89398.0,0,0
+"Winslow city, Arizona",04,0483930,8773.0,58346.0,1,0
+"Youngtown town, Arizona",04,0485400,7015.0,68321.0,0,0
+"Yuma city, Arizona",04,0485540,100139.0,65482.0,6,0
+"Alma city, Arkansas",05,0500970,5906.0,68562.0,1,0
+"Arkadelphia city, Arkansas",05,0501870,10099.0,48657.0,1,0
+"Barling city, Arkansas",05,0503640,5007.0,54387.0,0,0
+"Batesville city, Arkansas",05,0504030,11445.0,51856.0,2,0
+"Beebe city, Arkansas",05,0504600,8707.0,59476.0,1,0
+"Bella Vista city, Arkansas",05,0504840,31697.0,88055.0,0,0
+"Benton city, Arkansas",05,0505290,36595.0,72876.0,3,0
+"Bentonville city, Arkansas",05,0505320,58249.0,112792.0,7,1
+"Berryville city, Arkansas",05,0505560,5707.0,42283.0,1,0
+"Blytheville city, Arkansas",05,0507330,12790.0,47865.0,2,0
+"Bryant city, Arkansas",05,0509460,21504.0,83024.0,1,0
+"Cabot city, Arkansas",05,0510300,26960.0,75000.0,3,0
+"Camden city, Arkansas",05,0510720,10307.0,49361.0,1,0
+"Cave Springs city, Arkansas",05,0512340,6008.0,146473.0,0,0
+"Centerton city, Arkansas",05,0512820,21920.0,115713.0,1,0
+"Cherokee Village city, Arkansas",05,0513450,5046.0,37326.0,0,0
+"Clarksville city, Arkansas",05,0514140,9526.0,37373.0,1,1
+"Conway city, Arkansas",05,0515190,67642.0,63004.0,6,0
+"De Queen city, Arkansas",05,0518490,6058.0,52522.0,1,0
+"East End CDP, Arkansas",05,0520470,6912.0,87936.0,0,0
+"El Dorado city, Arkansas",05,0521070,17115.0,49244.0,2,0
+"Farmington city, Arkansas",05,0523170,9094.0,90469.0,1,0
+"Fayetteville city, Arkansas",05,0523290,99319.0,62695.0,8,1
+"Forrest City city, Arkansas",05,0524430,12646.0,35689.0,2,0
+"Fort Smith city, Arkansas",05,0524550,89805.0,54816.0,9,1
+"Greenbrier city, Arkansas",05,0528510,6018.0,57214.0,1,0
+"Greenwood city, Arkansas",05,0528780,9616.0,66844.0,1,0
+"Harrison city, Arkansas",05,0530460,13350.0,44056.0,2,0
+"Heber Springs city, Arkansas",05,0531090,7161.0,50636.0,1,1
+"Helena-West Helena city, Arkansas",05,0531190,8935.0,36019.0,1,0
+"Hope city, Arkansas",05,0533190,8671.0,37500.0,1,0
+"Hot Springs city, Arkansas",05,0533400,37920.0,47760.0,6,0
+"Hot Springs Village CDP, Arkansas",05,0533482,16327.0,75370.0,0,0
+"Jacksonville city, Arkansas",05,0534750,29221.0,49666.0,2,1
+"Jonesboro city, Arkansas",05,0535710,80137.0,55424.0,7,1
+"Little Rock city, Arkansas",05,0541000,203436.0,63003.0,14,1
+"Lowell city, Arkansas",05,0541720,10849.0,95527.0,1,0
+"Magnolia city, Arkansas",05,0543460,10894.0,56127.0,1,0
+"Malvern city, Arkansas",05,0543610,10953.0,46250.0,2,0
+"Marion city, Arkansas",05,0544180,13623.0,78330.0,2,0
+"Maumelle city, Arkansas",05,0544600,19373.0,103333.0,1,0
+"Mena city, Arkansas",05,0545170,5582.0,47428.0,1,0
+"Monticello city, Arkansas",05,0546580,8257.0,27238.0,1,0
+"Morrilton city, Arkansas",05,0546970,7080.0,47572.0,1,0
+"Mountain Home city, Arkansas",05,0547390,13108.0,41274.0,2,0
+"Newport city, Arkansas",05,0549580,8024.0,34764.0,1,0
+"North Little Rock city, Arkansas",05,0550450,64538.0,52707.0,9,1
+"Osceola city, Arkansas",05,0552580,6688.0,46202.0,2,0
+"Paragould city, Arkansas",05,0553390,30215.0,56980.0,3,0
+"Pea Ridge city, Arkansas",05,0554200,8108.0,95521.0,1,0
+"Pine Bluff city, Arkansas",05,0555310,39743.0,42718.0,4,0
+"Pocahontas city, Arkansas",05,0556540,7538.0,44216.0,1,0
+"Prairie Grove city, Arkansas",05,0557170,7798.0,70701.0,0,0
+"Rogers city, Arkansas",05,0560410,72981.0,86728.0,7,1
+"Russellville city, Arkansas",05,0561670,29162.0,50877.0,3,0
+"Searcy city, Arkansas",05,0563020,23340.0,52170.0,3,0
+"Sheridan city, Arkansas",05,0563710,5165.0,62453.0,1,0
+"Sherwood city, Arkansas",05,0563800,33070.0,81328.0,2,0
+"Siloam Springs city, Arkansas",05,0564370,18699.0,72065.0,3,1
+"Springdale city, Arkansas",05,0566080,88160.0,69787.0,5,1
+"Stuttgart city, Arkansas",05,0567490,7903.0,49399.0,1,0
+"Texarkana city, Arkansas",05,0568810,29177.0,45835.0,1,0
+"Tontitown city, Arkansas",05,0569740,6425.0,85603.0,1,0
+"Trumann city, Arkansas",05,0570010,7410.0,38881.0,1,0
+"Van Buren city, Arkansas",05,0571480,23763.0,61149.0,3,1
+"Walnut Ridge city, Arkansas",05,0572890,5434.0,45027.0,1,0
+"Ward city, Arkansas",05,0573130,6573.0,72734.0,0,0
+"Warren city, Arkansas",05,0573310,5353.0,36788.0,1,0
+"West Memphis city, Arkansas",05,0574540,23929.0,42674.0,2,0
+"White Hall city, Arkansas",05,0575170,5512.0,78092.0,1,0
+"Wynne city, Arkansas",05,0577090,8120.0,43250.0,1,0
+"Alachua city, Florida",12,1200375,10743.0,83464.0,1,0
+"Alafaya CDP, Florida",12,1200410,92449.0,100950.0,6,0
+"Altamonte Springs city, Florida",12,1200950,46116.0,64070.0,4,0
+"Apollo Beach CDP, Florida",12,1201675,33355.0,127617.0,0,0
+"Apopka city, Florida",12,1201700,58232.0,96884.0,5,0
+"Arcadia city, Florida",12,1201750,7707.0,39677.0,1,0
+"Asbury Lake CDP, Florida",12,1202187,14458.0,100949.0,1,0
+"Atlantic Beach city, Florida",12,1202400,13363.0,118935.0,1,0
+"Auburndale city, Florida",12,1202550,18530.0,77911.0,2,0
+"Ave Maria CDP, Florida",12,1202677,8258.0,102949.0,0,0
+"Aventura city, Florida",12,1202681,39885.0,89274.0,2,0
+"Avon Park city, Florida",12,1202750,10057.0,36485.0,2,0
+"Azalea Park CDP, Florida",12,1202850,16180.0,63490.0,0,0
+"Balm CDP, Florida",12,1203375,7181.0,114659.0,0,0
+"Bardmoor CDP, Florida",12,1203480,10292.0,89400.0,0,0
+"Bartow city, Florida",12,1203675,20438.0,68178.0,1,0
+"Bay Harbor Islands town, Florida",12,1203975,5847.0,89663.0,0,0
+"Bayonet Point CDP, Florida",12,1204162,23822.0,42524.0,0,0
+"Bayshore Gardens CDP, Florida",12,1204350,18131.0,44958.0,0,0
+"Beacon Square CDP, Florida",12,1204650,7895.0,56650.0,0,0
+"Bee Ridge CDP, Florida",12,1204925,10334.0,75906.0,0,0
+"Bellair-Meadowbrook Terrace CDP, Florida",12,1205025,14755.0,59388.0,3,1
+"Belle Glade city, Florida",12,1205200,16972.0,48001.0,1,0
+"Belle Isle city, Florida",12,1205300,7444.0,104559.0,0,0
+"Belleview city, Florida",12,1205375,5805.0,57813.0,1,0
+"Bellview CDP, Florida",12,1205462,26488.0,69890.0,3,1
+"Beverly Hills CDP, Florida",12,1206125,9650.0,46488.0,0,0
+"Biscayne Gardens CDP, Florida",12,1206575,35472.0,55165.0,2,0
+"Bithlo CDP, Florida",12,1206625,10486.0,92441.0,1,0
+"Bloomingdale CDP, Florida",12,1206875,23827.0,104547.0,1,0
+"Boca Raton city, Florida",12,1207300,100234.0,106273.0,6,0
+"Bonita Springs city, Florida",12,1207525,55904.0,95210.0,4,0
+"Boynton Beach city, Florida",12,1207875,81435.0,70074.0,6,0
+"Bradenton city, Florida",12,1207950,57014.0,60822.0,1,0
+"Bradfordville CDP, Florida",12,1208075,18953.0,133359.0,0,0
+"Brandon CDP, Florida",12,1208150,119767.0,79685.0,8,0
+"Brent CDP, Florida",12,1208300,23813.0,49167.0,2,1
+"Broadview Park CDP, Florida",12,1208650,7119.0,73786.0,0,0
+"Brooksville city, Florida",12,1208800,9457.0,54926.0,3,0
+"Brownsville CDP, Florida",12,1209000,16936.0,40795.0,0,0
+"Buenaventura Lakes CDP, Florida",12,1209415,32682.0,68887.0,0,0
+"Callaway city, Florida",12,1209725,13496.0,65609.0,1,1
+"Cape Canaveral city, Florida",12,1210250,10006.0,67276.0,1,0
+"Cape Coral city, Florida",12,1210275,215536.0,78104.0,14,0
+"Carrollwood CDP, Florida",12,1210825,36725.0,81959.0,3,0
+"Casselberry city, Florida",12,1211050,30135.0,62447.0,4,0
+"Celebration CDP, Florida",12,1211285,13667.0,96242.0,2,0
+"Cheval CDP, Florida",12,1211912,13969.0,101907.0,0,0
+"Citrus Hills CDP, Florida",12,1212412,9304.0,85837.0,0,0
+"Citrus Park CDP, Florida",12,1212425,28804.0,93457.0,2,0
+"Citrus Springs CDP, Florida",12,1212450,12215.0,68011.0,0,0
+"Clearwater city, Florida",12,1212875,117247.0,66381.0,8,0
+"Clermont city, Florida",12,1212925,46853.0,82306.0,6,0
+"Clewiston city, Florida",12,1213000,7348.0,57222.0,2,0
+"Cocoa city, Florida",12,1213150,19554.0,63105.0,2,0
+"Cocoa Beach city, Florida",12,1213175,11377.0,87990.0,1,0
+"Cocoa West CDP, Florida",12,1213225,5923.0,34126.0,0,0
+"Coconut Creek city, Florida",12,1213275,58330.0,75014.0,3,0
+"Combee Settlement CDP, Florida",12,1213775,5242.0,40384.0,1,0
+"Connerton CDP, Florida",12,1213965,7650.0,123540.0,1,0
+"Conway CDP, Florida",12,1214050,12928.0,87405.0,1,0
+"Cooper City city, Florida",12,1214125,34660.0,132319.0,3,0
+"Coral Gables city, Florida",12,1214250,49802.0,134216.0,3,0
+"Coral Springs city, Florida",12,1214400,136103.0,93602.0,6,0
+"Coral Terrace CDP, Florida",12,1214412,24895.0,80353.0,0,0
+"Cortez CDP, Florida",12,1214700,5205.0,79895.0,0,0
+"Country Club CDP, Florida",12,1214895,51296.0,75212.0,2,0
+"Country Walk CDP, Florida",12,1215055,19291.0,124540.0,0,0
+"Crawfordville CDP, Florida",12,1215300,5732.0,82656.0,1,0
+"Crestview city, Florida",12,1215475,28773.0,65480.0,3,1
+"Crystal Lake CDP, Florida",12,1215725,5451.0,49424.0,0,0
+"Cutler Bay town, Florida",12,1215968,45070.0,89244.0,2,0
+"Cypress Gardens CDP, Florida",12,1216050,10077.0,75483.0,0,0
+"Cypress Lake CDP, Florida",12,1216062,13032.0,62590.0,1,0
+"Dade City city, Florida",12,1216125,8152.0,70107.0,1,0
+"Dania Beach city, Florida",12,1216335,32180.0,52748.0,1,0
+"Davenport city, Florida",12,1216450,13238.0,73685.0,0,0
+"Davie town, Florida",12,1216475,108346.0,87250.0,7,0
+"Daytona Beach city, Florida",12,1216525,78992.0,52058.0,6,0
+"Daytona Beach Shores city, Florida",12,1216550,5188.0,74392.0,0,0
+"DeBary city, Florida",12,1216675,22869.0,88569.0,0,0
+"Deerfield Beach city, Florida",12,1216725,88093.0,59730.0,3,0
+"DeFuniak Springs city, Florida",12,1216800,6532.0,54512.0,1,1
+"DeLand city, Florida",12,1216875,41611.0,71863.0,3,0
+"Delray Beach city, Florida",12,1217100,67979.0,82041.0,5,0
+"Deltona city, Florida",12,1217200,97334.0,76924.0,6,0
+"Destin city, Florida",12,1217325,14077.0,89011.0,1,1
+"Doctor Phillips CDP, Florida",12,1217725,12984.0,103950.0,1,0
+"Doral city, Florida",12,1217935,79216.0,94164.0,8,0
+"Dundee town, Florida",12,1218550,5863.0,48668.0,1,0
+"Dunedin city, Florida",12,1218575,36062.0,74477.0,2,0
+"East Lake CDP, Florida",12,1219206,33283.0,99333.0,2,0
+"East Lake-Orient Park CDP, Florida",12,1219212,29213.0,56573.0,4,0
+"East Milton CDP, Florida",12,1219275,14783.0,64904.0,0,0
+"Edgewater city, Florida",12,1219825,23627.0,60977.0,0,0
+"Egypt Lake-Leto CDP, Florida",12,1220108,35873.0,54032.0,1,0
+"Elfers CDP, Florida",12,1220275,15006.0,56054.0,0,0
+"Ellenton CDP, Florida",12,1220375,5133.0,71402.0,0,0
+"Englewood CDP, Florida",12,1220825,20091.0,69222.0,1,0
+"Ensley CDP, Florida",12,1220925,23760.0,59084.0,2,1
+"Estero village, Florida",12,1221150,37858.0,104102.0,4,0
+"Eustis city, Florida",12,1221350,24119.0,65373.0,1,0
+"Fairview Shores CDP, Florida",12,1221750,11844.0,62414.0,1,0
+"Fernandina Beach city, Florida",12,1222175,13420.0,97903.0,1,0
+"Fern Park CDP, Florida",12,1222250,7981.0,59428.0,0,0
+"Ferry Pass CDP, Florida",12,1222275,30053.0,61689.0,1,0
+"Fish Hawk CDP, Florida",12,1222387,26186.0,135271.0,1,0
+"Flagler Beach city, Florida",12,1222550,5373.0,84632.0,0,0
+"Fleming Island CDP, Florida",12,1222660,29766.0,116611.0,1,0
+"Floral City CDP, Florida",12,1222775,5437.0,62025.0,0,0
+"Florida City city, Florida",12,1222975,12943.0,47482.0,2,0
+"Florida Ridge CDP, Florida",12,1223050,20889.0,66625.0,1,0
+"Forest City CDP, Florida",12,1223375,15312.0,85606.0,1,0
+"Fort Lauderdale city, Florida",12,1224000,185604.0,83130.0,15,0
+"Fort Meade city, Florida",12,1224100,5225.0,36657.0,1,0
+"Fort Myers city, Florida",12,1224125,95051.0,63732.0,9,0
+"Fort Myers Beach town, Florida",12,1224150,5513.0,91291.0,0,0
+"Fort Myers Shores CDP, Florida",12,1224175,5946.0,72955.0,0,0
+"Fort Pierce city, Florida",12,1224300,49082.0,47072.0,5,0
+"Fort Pierce North CDP, Florida",12,1224337,7224.0,40228.0,0,0
+"Fort Pierce South CDP, Florida",12,1224387,5028.0,50503.0,0,0
+"Fort Walton Beach city, Florida",12,1224475,21025.0,68538.0,2,1
+"Fountainebleau CDP, Florida",12,1224562,55665.0,64908.0,1,0
+"Four Corners CDP, Florida",12,1224581,65048.0,72879.0,6,0
+"Freeport city, Florida",12,1224825,6689.0,91985.0,1,0
+"Fruit Cove CDP, Florida",12,1224925,35877.0,141863.0,1,0
+"Fruitland Park city, Florida",12,1224975,8740.0,82656.0,0,0
+"Fruitville CDP, Florida",12,1225000,15172.0,82246.0,3,0
+"Fuller Heights CDP, Florida",12,1225025,10083.0,82006.0,0,0
+"Fussels Corner CDP, Florida",12,1225125,5682.0,56091.0,0,0
+"Gainesville city, Florida",12,1225175,145702.0,46195.0,12,0
+"Gateway CDP, Florida",12,1225655,11176.0,107484.0,0,0
+"Gibsonton CDP, Florida",12,1225900,18754.0,83875.0,1,0
+"Gladeview CDP, Florida",12,1225987,16655.0,47469.0,0,0
+"Glenvar Heights CDP, Florida",12,1226100,19395.0,72118.0,1,0
+"Golden Gate CDP, Florida",12,1226300,29234.0,68475.0,1,0
+"Goldenrod CDP, Florida",12,1226475,12878.0,67563.0,0,0
+"Gonzalez CDP, Florida",12,1226700,14458.0,82062.0,1,1
+"Goulds CDP, Florida",12,1226950,14425.0,61735.0,0,0
+"Greenacres city, Florida",12,1227322,44373.0,70491.0,2,0
+"Green Cove Springs city, Florida",12,1227400,10044.0,75142.0,1,0
+"Groveland city, Florida",12,1227800,22012.0,100226.0,1,0
+"Gulf Breeze city, Florida",12,1228000,6660.0,104050.0,1,1
+"Gulf Gate CDP, Florida",12,1228045,7998.0,61379.0,1,0
+"Gulfport city, Florida",12,1228175,11734.0,71203.0,1,0
+"Haines City city, Florida",12,1228400,34234.0,65975.0,3,0
+"Hallandale Beach city, Florida",12,1228452,41854.0,52340.0,3,0
+"Heathrow CDP, Florida",12,1229320,6769.0,126250.0,0,0
+"Hernando CDP, Florida",12,1229425,9299.0,43076.0,0,0
+"Hialeah city, Florida",12,1230000,226165.0,55594.0,11,0
+"Hialeah Gardens city, Florida",12,1230025,22915.0,65439.0,0,0
+"Highland City CDP, Florida",12,1230225,13276.0,90947.0,2,0
+"High Springs city, Florida",12,1230525,6544.0,94421.0,0,0
+"Hobe Sound CDP, Florida",12,1230975,13817.0,63484.0,1,0
+"Holiday CDP, Florida",12,1231075,22785.0,48186.0,1,0
+"Holly Hill city, Florida",12,1231350,13084.0,55412.0,1,0
+"Hollywood city, Florida",12,1232000,155082.0,67203.0,6,0
+"Homestead city, Florida",12,1232275,82807.0,65423.0,1,0
+"Homosassa Springs CDP, Florida",12,1232400,15701.0,48049.0,0,0
+"Horizon West CDP, Florida",12,1232610,67416.0,127335.0,2,0
+"Hudson CDP, Florida",12,1232825,11254.0,51513.0,0,0
+"Hunters Creek CDP, Florida",12,1232967,22819.0,99195.0,1,0
+"Immokalee CDP, Florida",12,1233250,26361.0,48144.0,1,0
+"Indian Harbour Beach city, Florida",12,1233450,9025.0,97254.0,0,0
+"Indian River Estates CDP, Florida",12,1233585,7685.0,64063.0,0,0
+"Indiantown village, Florida",12,1233700,6695.0,55520.0,1,0
+"Inverness city, Florida",12,1233950,7770.0,43523.0,2,0
+"Inverness Highlands South CDP, Florida",12,1233966,7449.0,60750.0,0,0
+"Inwood CDP, Florida",12,1234000,7556.0,55540.0,0,0
+"Iona CDP, Florida",12,1234012,13631.0,66827.0,1,0
+"Islamorada, Village of Islands village, Florida",12,1234132,7068.0,87222.0,0,0
+"Ives Estates CDP, Florida",12,1234400,28506.0,72239.0,0,0
+"Jacksonville city, Florida",12,1235000,977670.0,69872.0,59,1
+"Jacksonville Beach city, Florida",12,1235050,23654.0,120698.0,2,0
+"Jan Phyl Village CDP, Florida",12,1235300,5708.0,53571.0,0,0
+"Jasmine Estates CDP, Florida",12,1235350,23571.0,50718.0,2,0
+"Jensen Beach CDP, Florida",12,1235550,12531.0,70884.0,1,0
+"Jupiter town, Florida",12,1235875,61883.0,110240.0,4,0
+"Jupiter Farms CDP, Florida",12,1235890,12945.0,138191.0,1,0
+"Kathleen CDP, Florida",12,1235950,7201.0,57097.0,0,0
+"Kendale Lakes CDP, Florida",12,1236062,52622.0,71621.0,2,0
+"Kendall CDP, Florida",12,1236100,79562.0,87325.0,4,0
+"Kendall West CDP, Florida",12,1236121,35912.0,69554.0,1,0
+"Kenneth City town, Florida",12,1236175,5012.0,49347.0,0,0
+"Key Biscayne village, Florida",12,1236300,14791.0,181505.0,0,0
+"Key Largo CDP, Florida",12,1236375,13026.0,85778.0,1,0
+"Keystone CDP, Florida",12,1236462,25858.0,161056.0,1,0
+"Key West city, Florida",12,1236550,25720.0,87037.0,3,0
+"Kissimmee city, Florida",12,1236950,81479.0,53758.0,5,0
+"LaBelle city, Florida",12,1237225,5184.0,53309.0,2,0
+"Lady Lake town, Florida",12,1237375,16675.0,46074.0,1,0
+"Lake Alfred city, Florida",12,1237525,7277.0,67202.0,0,0
+"Lake Butler CDP, Florida",12,1237648,17125.0,182500.0,0,0
+"Lake City city, Florida",12,1237775,12515.0,56472.0,5,0
+"Lakeland city, Florida",12,1238250,119961.0,64185.0,14,0
+"Lakeland Highlands CDP, Florida",12,1238262,12102.0,108263.0,2,0
+"Lake Lorraine CDP, Florida",12,1238287,6903.0,104105.0,1,0
+"Lake Magdalene CDP, Florida",12,1238350,32083.0,75594.0,3,0
+"Lake Mary city, Florida",12,1238425,16860.0,109173.0,1,0
+"Lake Park town, Florida",12,1238600,9081.0,70954.0,1,0
+"Lakeside CDP, Florida",12,1238813,32105.0,81684.0,1,0
+"Lake Wales city, Florida",12,1238950,16785.0,56347.0,4,0
+"Lakewood Park CDP, Florida",12,1239062,13866.0,64023.0,1,0
+"Lakewood Ranch CDP, Florida",12,1239067,43945.0,122925.0,3,0
+"Lake Worth Beach city, Florida",12,1239081,43365.0,61200.0,1,0
+"Land O' Lakes CDP, Florida",12,1239200,38910.0,98568.0,2,0
+"Lantana town, Florida",12,1239375,12256.0,70012.0,1,0
+"Largo city, Florida",12,1239425,82617.0,62096.0,10,1
+"Lauderdale-by-the-Sea town, Florida",12,1239475,6232.0,81655.0,0,0
+"Lauderdale Lakes city, Florida",12,1239525,36404.0,50006.0,1,0
+"Lauderhill city, Florida",12,1239550,74896.0,51165.0,2,0
+"Laurel CDP, Florida",12,1239600,11741.0,92340.0,0,0
+"Lealman CDP, Florida",12,1239775,20567.0,45308.0,1,0
+"Lecanto CDP, Florida",12,1239825,7398.0,56215.0,2,0
+"Leesburg city, Florida",12,1239875,30807.0,52880.0,4,0
+"Lehigh Acres CDP, Florida",12,1239925,132353.0,66890.0,2,0
+"Leisure City CDP, Florida",12,1239950,27808.0,41977.0,1,0
+"Lely Resort CDP, Florida",12,1240037,8582.0,93750.0,2,0
+"Liberty Triangle CDP, Florida",12,1240387,24888.0,64943.0,1,0
+"Lighthouse Point city, Florida",12,1240450,10600.0,92135.0,1,0
+"Live Oak city, Florida",12,1240875,6985.0,59375.0,0,0
+"Lochmoor Waterway Estates CDP, Florida",12,1240985,6511.0,97667.0,0,0
+"Lockhart CDP, Florida",12,1241025,15371.0,69602.0,1,0
+"Longboat Key town, Florida",12,1241150,7539.0,158030.0,0,0
+"Longwood city, Florida",12,1241250,16337.0,78548.0,2,0
+"Loughman CDP, Florida",12,1241400,7591.0,66273.0,0,0
+"Lutz CDP, Florida",12,1241775,27106.0,120031.0,2,0
+"Lynn Haven city, Florida",12,1241825,20081.0,80973.0,1,1
+"Macclenny city, Florida",12,1241950,7748.0,73942.0,1,0
+"McGregor CDP, Florida",12,1242090,8490.0,104788.0,0,0
+"Maitland city, Florida",12,1242575,19469.0,97150.0,1,0
+"Mango CDP, Florida",12,1242850,13242.0,52524.0,0,0
+"Marathon city, Florida",12,1243000,9914.0,89355.0,1,0
+"Marco Island city, Florida",12,1243083,16205.0,101523.0,1,0
+"Margate city, Florida",12,1243125,59198.0,62450.0,2,0
+"Marianna city, Florida",12,1243175,7150.0,40414.0,1,0
+"Marion Oaks CDP, Florida",12,1243300,23972.0,72392.0,1,0
+"Mascotte city, Florida",12,1243425,7949.0,83878.0,0,0
+"Meadow Woods CDP, Florida",12,1243800,42852.0,82744.0,1,0
+"Medulla CDP, Florida",12,1243925,10985.0,70802.0,1,0
+"Melbourne city, Florida",12,1243975,86576.0,66991.0,5,0
+"Memphis CDP, Florida",12,1244175,9185.0,74839.0,0,0
+"Merritt Island CDP, Florida",12,1244275,34992.0,94012.0,3,0
+"Miami city, Florida",12,1245000,459745.0,62462.0,16,0
+"Miami Beach city, Florida",12,1245025,82031.0,72856.0,4,0
+"Miami Gardens city, Florida",12,1245060,113177.0,63627.0,3,0
+"Miami Lakes town, Florida",12,1245100,31553.0,101557.0,1,0
+"Miami Shores village, Florida",12,1245175,11752.0,144050.0,0,0
+"Miami Springs city, Florida",12,1245200,13726.0,87099.0,1,0
+"Micco CDP, Florida",12,1245275,8896.0,45794.0,0,0
+"Middleburg CDP, Florida",12,1245350,11644.0,74634.0,1,0
+"Midway CDP (Santa Rosa County), Florida",12,1245465,21317.0,96041.0,1,0
+"Milton city, Florida",12,1245750,10733.0,76301.0,2,1
+"Mims CDP, Florida",12,1245775,7610.0,59005.0,1,0
+"Minneola city, Florida",12,1245900,16598.0,110902.0,2,0
+"Miramar city, Florida",12,1245975,138600.0,89125.0,5,0
+"Miramar Beach CDP, Florida",12,1246000,8902.0,103250.0,3,1
+"Mount Dora city, Florida",12,1247050,17278.0,74537.0,3,0
+"Myrtle Grove CDP, Florida",12,1247550,15595.0,67647.0,0,0
+"Naples city, Florida",12,1247625,19704.0,153182.0,1,0
+"Naples Manor CDP, Florida",12,1247650,5501.0,64937.0,0,0
+"Naples Park CDP, Florida",12,1247675,5122.0,80039.0,0,0
+"Naranja CDP, Florida",12,1247700,15796.0,53984.0,1,0
+"Navarre CDP, Florida",12,1248050,39838.0,105265.0,2,1
+"Neptune Beach city, Florida",12,1248100,7168.0,119294.0,0,1
+"Newberry city, Florida",12,1248200,7865.0,89552.0,0,0
+"New Port Richey city, Florida",12,1248500,17425.0,47606.0,1,0
+"New Port Richey East CDP, Florida",12,1248525,11939.0,46641.0,0,0
+"New Smyrna Beach city, Florida",12,1248625,31974.0,83865.0,4,0
+"Niceville city, Florida",12,1248750,16544.0,102409.0,1,0
+"Nocatee CDP, Florida",12,1248850,27442.0,141868.0,0,0
+"North Bay Village city, Florida",12,1249225,8118.0,84405.0,0,0
+"Northdale CDP, Florida",12,1249260,25710.0,94926.0,2,0
+"North Fort Myers CDP, Florida",12,1249350,44993.0,56261.0,3,0
+"North Lauderdale city, Florida",12,1249425,45234.0,63326.0,2,0
+"North Merritt Island CDP, Florida",12,1249435,9025.0,104878.0,0,0
+"North Miami city, Florida",12,1249450,60344.0,57188.0,3,0
+"North Miami Beach city, Florida",12,1249475,43898.0,63280.0,1,0
+"North Palm Beach village, Florida",12,1249600,13238.0,90049.0,0,0
+"North Port city, Florida",12,1249675,84605.0,84049.0,4,0
+"North Weeki Wachee CDP, Florida",12,1249905,8979.0,64891.0,0,0
+"Oakland Park city, Florida",12,1250575,44682.0,72708.0,3,0
+"Oakleaf Plantation CDP, Florida",12,1250630,32070.0,108543.0,1,0
+"Oak Ridge CDP, Florida",12,1250638,23364.0,54685.0,1,0
+"Ocala city, Florida",12,1250750,66584.0,56376.0,13,0
+"Ocean City CDP, Florida",12,1250925,5941.0,59039.0,0,0
+"Ocoee city, Florida",12,1251075,49033.0,98911.0,5,0
+"Odessa CDP, Florida",12,1251100,8381.0,117806.0,1,0
+"Ojus CDP, Florida",12,1251125,19198.0,68644.0,1,0
+"Okeechobee city, Florida",12,1251200,5479.0,57044.0,1,0
+"Oldsmar city, Florida",12,1251350,14904.0,88333.0,2,0
+"Olympia Heights CDP, Florida",12,1251475,12399.0,108958.0,1,0
+"On Top of the World CDP, Florida",12,1251587,16007.0,60670.0,0,0
+"Opa-locka city, Florida",12,1251650,16282.0,37532.0,1,0
+"Orange City city, Florida",12,1251825,14372.0,57800.0,3,0
+"Orange Park town, Florida",12,1252125,9055.0,77106.0,1,0
+"Orangetree CDP, Florida",12,1252162,6084.0,112857.0,0,0
+"Orlando city, Florida",12,1253000,319758.0,72336.0,32,0
+"Orlovista CDP, Florida",12,1253100,6890.0,46938.0,0,0
+"Ormond Beach city, Florida",12,1253150,43976.0,69177.0,5,0
+"Ormond-by-the-Sea CDP, Florida",12,1253200,7146.0,79120.0,0,0
+"Osprey CDP, Florida",12,1253425,5943.0,103516.0,0,0
+"Oviedo city, Florida",12,1253575,40599.0,117070.0,3,0
+"Pace CDP, Florida",12,1253725,26282.0,80701.0,2,1
+"Pahokee city, Florida",12,1253800,5609.0,53359.0,0,0
+"Palatka city, Florida",12,1253875,10650.0,32021.0,1,0
+"Palm Bay city, Florida",12,1254000,130132.0,72614.0,6,0
+"Palm Beach town, Florida",12,1254025,9348.0,168403.0,0,0
+"Palm Beach Gardens city, Florida",12,1254075,60959.0,106947.0,3,0
+"Palm City CDP, Florida",12,1254175,26371.0,125820.0,1,0
+"Palm Coast city, Florida",12,1254200,98258.0,77350.0,6,0
+"Palmer Ranch CDP, Florida",12,1254238,16867.0,102838.0,0,0
+"Palmetto city, Florida",12,1254250,13588.0,62621.0,2,0
+"Palmetto Bay village, Florida",12,1254275,24639.0,142447.0,2,0
+"Palmetto Estates CDP, Florida",12,1254300,16129.0,82064.0,0,0
+"Palm Harbor CDP, Florida",12,1254350,61512.0,78935.0,1,0
+"Palm River-Clair Mel CDP, Florida",12,1254387,27844.0,71787.0,2,0
+"Palm Springs village, Florida",12,1254450,27356.0,61739.0,2,0
+"Palm Springs North CDP, Florida",12,1254500,5410.0,99438.0,0,0
+"Palm Valley CDP, Florida",12,1254525,19796.0,116625.0,1,0
+"Panama City city, Florida",12,1254700,34979.0,62265.0,5,0
+"Panama City Beach city, Florida",12,1254725,18971.0,80941.0,5,1
+"Parkland city, Florida",12,1255125,37178.0,198669.0,0,0
+"Pasadena Hills CDP, Florida",12,1255305,13505.0,84821.0,0,0
+"Pebble Creek CDP, Florida",12,1255540,10447.0,110085.0,0,0
+"Pelican Bay CDP, Florida",12,1255650,6159.0,163520.0,0,0
+"Pembroke Park town, Florida",12,1255750,6360.0,52928.0,0,0
+"Pembroke Pines city, Florida",12,1255775,173194.0,85104.0,6,0
+"Pensacola city, Florida",12,1255925,54036.0,74212.0,7,1
+"Pensacola Station CDP, Florida",12,1256004,5281.0,71607.0,0,0
+"Perry city, Florida",12,1256150,7068.0,40898.0,1,0
+"Pine Castle CDP, Florida",12,1256500,10371.0,49761.0,1,0
+"Pinecrest village, Florida",12,1256625,18462.0,206417.0,2,0
+"Pine Hills CDP, Florida",12,1256825,80105.0,58673.0,4,0
+"Pinellas Park city, Florida",12,1256975,53560.0,63432.0,6,0
+"Pine Ridge CDP (Citrus County), Florida",12,1257058,10762.0,71014.0,0,0
+"Pinewood CDP, Florida",12,1257250,18114.0,59410.0,1,0
+"Plantation city, Florida",12,1257425,96293.0,92541.0,2,0
+"Plant City city, Florida",12,1257550,40887.0,67439.0,3,0
+"Poinciana CDP, Florida",12,1257900,75068.0,68015.0,1,0
+"Pompano Beach city, Florida",12,1258050,114147.0,67195.0,6,0
+"Port Charlotte CDP, Florida",12,1258350,66133.0,63844.0,5,0
+"Port LaBelle CDP, Florida",12,1258420,7923.0,75231.0,0,0
+"Port Orange city, Florida",12,1258575,64767.0,74426.0,4,0
+"Port St. John CDP, Florida",12,1258700,25120.0,87736.0,1,0
+"Port St. Lucie city, Florida",12,1258715,232491.0,80648.0,8,0
+"Port Salerno CDP, Florida",12,1258727,11184.0,67436.0,0,0
+"Princeton CDP, Florida",12,1258975,42625.0,83426.0,1,0
+"Progress Village CDP, Florida",12,1259050,10450.0,88694.0,0,0
+"Punta Gorda city, Florida",12,1259200,20278.0,85779.0,0,0
+"Quincy city, Florida",12,1259325,7942.0,32125.0,1,0
+"Rainbow Springs CDP, Florida",12,1259470,6082.0,57161.0,0,0
+"Richmond Heights CDP, Florida",12,1260225,9992.0,67606.0,1,0
+"Richmond West CDP, Florida",12,1260230,35593.0,101970.0,2,0
+"Ridge Wood Heights CDP, Florida",12,1260475,5366.0,69894.0,0,0
+"River Park CDP, Florida",12,1260785,5714.0,55437.0,0,0
+"River Ridge CDP, Florida",12,1260835,5149.0,102798.0,0,0
+"Riverview CDP, Florida",12,1260950,113697.0,100438.0,6,0
+"Riviera Beach city, Florida",12,1260975,38657.0,68060.0,2,0
+"Rockledge city, Florida",12,1261500,29133.0,84255.0,2,0
+"Rotonda CDP, Florida",12,1261937,10352.0,74573.0,0,0
+"Royal Palm Beach village, Florida",12,1262100,40344.0,96027.0,2,0
+"Ruskin CDP, Florida",12,1262275,29834.0,79235.0,2,0
+"Safety Harbor city, Florida",12,1262425,17033.0,106830.0,1,0
+"St. Augustine city, Florida",12,1262500,15351.0,78151.0,1,0
+"St. Augustine Beach city, Florida",12,1262525,6860.0,100802.0,0,0
+"St. Augustine Shores CDP, Florida",12,1262550,9462.0,73688.0,0,0
+"St. Cloud city, Florida",12,1262625,65130.0,83174.0,4,0
+"St. Pete Beach city, Florida",12,1262885,8805.0,114583.0,1,0
+"St. Petersburg city, Florida",12,1263000,262732.0,75192.0,12,0
+"Samoset CDP, Florida",12,1263225,5284.0,51976.0,0,0
+"San Carlos Park CDP, Florida",12,1263425,19159.0,85952.0,1,0
+"Sanford city, Florida",12,1263650,63730.0,66891.0,4,0
+"Sanibel city, Florida",12,1263700,6418.0,108644.0,0,0
+"Sarasota city, Florida",12,1264175,56970.0,72105.0,3,0
+"Sarasota Springs CDP, Florida",12,1264325,12611.0,95688.0,0,0
+"Satellite Beach city, Florida",12,1264400,11313.0,119134.0,1,0
+"Sebastian city, Florida",12,1264825,26262.0,69409.0,0,0
+"Sebring city, Florida",12,1264875,11382.0,44184.0,4,0
+"Seffner CDP, Florida",12,1264925,8885.0,93333.0,1,0
+"Seminole city, Florida",12,1264975,19396.0,75774.0,4,0
+"Shady Hills CDP, Florida",12,1265385,11983.0,68409.0,1,0
+"Siesta Key CDP, Florida",12,1266000,5525.0,115854.0,0,0
+"Silver Springs Shores CDP, Florida",12,1266175,28537.0,63611.0,1,0
+"Sky Lake CDP, Florida",12,1266425,8116.0,70203.0,0,0
+"South Apopka CDP, Florida",12,1267163,7300.0,61151.0,0,0
+"South Bay city, Florida",12,1267175,5102.0,51417.0,0,0
+"South Bradenton CDP, Florida",12,1267258,25990.0,48315.0,3,0
+"South Brooksville CDP, Florida",12,1267266,5099.0,61196.0,0,0
+"Southchase CDP, Florida",12,1267270,13981.0,92431.0,0,0
+"South Daytona city, Florida",12,1267325,13543.0,56579.0,0,0
+"Southeast Arcadia CDP, Florida",12,1267355,7555.0,60169.0,1,0
+"Southgate CDP, Florida",12,1267425,5772.0,80133.0,0,0
+"South Gate Ridge CDP, Florida",12,1267450,5310.0,70469.0,1,0
+"South Miami city, Florida",12,1267550,12277.0,94507.0,1,0
+"South Miami Heights CDP, Florida",12,1267575,38766.0,65417.0,1,0
+"South Pasadena city, Florida",12,1267675,5320.0,53075.0,0,0
+"South Patrick Shores CDP, Florida",12,1267725,7030.0,85660.0,0,0
+"South Venice CDP, Florida",12,1268100,17484.0,77097.0,1,0
+"Southwest Ranches town, Florida",12,1268135,7656.0,161051.0,1,0
+"Springfield city, Florida",12,1268275,8230.0,54462.0,0,0
+"Spring Hill CDP, Florida",12,1268350,119983.0,68432.0,6,0
+"Starke city, Florida",12,1268525,5877.0,52258.0,1,0
+"Stuart city, Florida",12,1268875,18520.0,60225.0,3,0
+"Sugarmill Woods CDP, Florida",12,1268950,10782.0,71426.0,0,0
+"Sun City Center CDP, Florida",12,1269250,33548.0,73528.0,1,0
+"Sunny Isles Beach city, Florida",12,1269555,22437.0,61921.0,1,0
+"Sunrise city, Florida",12,1269700,97918.0,77652.0,10,0
+"Sunset CDP, Florida",12,1269812,13535.0,109401.0,1,0
+"Surfside town, Florida",12,1270075,5631.0,100208.0,0,0
+"Sweetwater city, Florida",12,1270345,20085.0,54967.0,1,0
+"Tallahassee city, Florida",12,1270600,201875.0,57409.0,16,1
+"Tamarac city, Florida",12,1270675,73019.0,61718.0,3,0
+"Tamiami CDP, Florida",12,1270700,49752.0,78353.0,2,0
+"Tampa city, Florida",12,1271000,401618.0,75475.0,24,0
+"Tarpon Springs city, Florida",12,1271150,25791.0,79529.0,1,0
+"Tavares city, Florida",12,1271225,20463.0,58886.0,1,0
+"Temple Terrace city, Florida",12,1271400,27275.0,69252.0,1,0
+"Tequesta village, Florida",12,1271525,6193.0,98271.0,0,0
+"The Acreage CDP, Florida",12,1271564,40843.0,109032.0,1,0
+"The Crossings CDP, Florida",12,1271567,22963.0,91012.0,1,0
+"The Hammocks CDP, Florida",12,1271569,58838.0,85628.0,1,0
+"The Meadows CDP, Florida",12,1271580,5492.0,69774.0,0,0
+"The Villages CDP, Florida",12,1271625,83498.0,77622.0,3,0
+"Thonotosassa CDP, Florida",12,1271725,15764.0,71272.0,0,0
+"Three Lakes CDP, Florida",12,1271741,16888.0,102306.0,1,0
+"Three Oaks CDP, Florida",12,1271758,6144.0,107417.0,0,0
+"Timber Pines CDP, Florida",12,1271867,5007.0,59185.0,1,0
+"Titusville city, Florida",12,1271900,49385.0,66192.0,4,0
+"Town 'n' Country CDP, Florida",12,1272145,85928.0,73538.0,3,0
+"Treasure Island city, Florida",12,1272325,6553.0,87107.0,0,0
+"Trinity CDP, Florida",12,1272442,18907.0,113580.0,2,0
+"Union Park CDP, Florida",12,1273075,10615.0,70000.0,1,0
+"University CDP (Hillsborough County), Florida",12,1273163,48127.0,37207.0,2,0
+"University CDP (Orange County), Florida",12,1273172,41902.0,59852.0,5,1
+"Upper Grand Lagoon CDP, Florida",12,1273312,17232.0,82157.0,1,0
+"Valrico CDP, Florida",12,1273700,40239.0,104839.0,1,0
+"Venice city, Florida",12,1273900,27479.0,76755.0,2,0
+"Vero Beach city, Florida",12,1274150,17042.0,69758.0,1,0
+"Vero Beach South CDP, Florida",12,1274200,30344.0,73420.0,0,0
+"Vero Lake Estates CDP, Florida",12,1274225,6559.0,83199.0,0,0
+"Viera East CDP, Florida",12,1274368,12570.0,92467.0,1,0
+"Viera West CDP, Florida",12,1274370,17984.0,109170.0,4,0
+"Villas CDP, Florida",12,1274512,13644.0,58413.0,3,0
+"Warrington CDP, Florida",12,1275200,15918.0,61861.0,0,0
+"Wedgefield CDP, Florida",12,1275612,8851.0,120156.0,0,0
+"Wekiwa Springs CDP, Florida",12,1275725,23915.0,116596.0,1,0
+"Wellington village, Florida",12,1275812,62146.0,115632.0,2,0
+"Wesley Chapel CDP, Florida",12,1275875,76011.0,107504.0,4,0
+"Westchase CDP, Florida",12,1276062,24885.0,124434.0,1,0
+"Westchester CDP, Florida",12,1276075,52032.0,72262.0,5,0
+"Westgate CDP, Florida",12,1276290,8151.0,51604.0,0,0
+"West Lealman CDP, Florida",12,1276481,14944.0,51589.0,1,0
+"West Little River CDP, Florida",12,1276487,33890.0,56436.0,1,0
+"West Melbourne city, Florida",12,1276500,28795.0,92986.0,6,0
+"West Miami city, Florida",12,1276525,7162.0,61274.0,0,0
+"Weston city, Florida",12,1276582,68837.0,139825.0,2,0
+"West Palm Beach city, Florida",12,1276600,122290.0,73446.0,5,0
+"West Park city, Florida",12,1276658,15249.0,65952.0,0,0
+"West Pensacola CDP, Florida",12,1276675,20665.0,40511.0,1,1
+"West Perrine CDP, Florida",12,1276700,11162.0,66997.0,0,0
+"West Samoset CDP, Florida",12,1276740,7429.0,54352.0,0,0
+"West Vero Corridor CDP, Florida",12,1276937,10461.0,61927.0,2,0
+"Westview CDP, Florida",12,1276950,12107.0,57563.0,1,0
+"Westwood Lakes CDP, Florida",12,1277075,10553.0,86040.0,0,0
+"Whiskey Creek CDP, Florida",12,1277137,5371.0,104476.0,0,0
+"White City CDP, Florida",12,1277275,5744.0,117720.0,0,0
+"Wildwood city, Florida",12,1277675,17608.0,76552.0,4,0
+"Williamsburg CDP, Florida",12,1277735,9063.0,89191.0,1,0
+"Willow Oak CDP, Florida",12,1277862,7454.0,65688.0,0,0
+"Wilton Manors city, Florida",12,1278000,11511.0,85392.0,0,0
+"Wimauma CDP, Florida",12,1278025,15266.0,68274.0,0,0
+"Winter Garden city, Florida",12,1278250,47872.0,106495.0,4,0
+"Winter Haven city, Florida",12,1278275,55200.0,59648.0,6,0
+"Winter Park city, Florida",12,1278300,30274.0,105724.0,4,0
+"Winter Springs city, Florida",12,1278325,38951.0,92574.0,1,0
+"World Golf Village CDP, Florida",12,1278740,26077.0,117212.0,1,1
+"Wright CDP, Florida",12,1278800,27927.0,70195.0,2,1
+"Yulee CDP, Florida",12,1279175,16648.0,85247.0,2,1
+"Zephyrhills city, Florida",12,1279225,19668.0,52108.0,3,0
+"Zephyrhills South CDP, Florida",12,1279237,5008.0,42454.0,0,0
+"Zephyrhills West CDP, Florida",12,1279243,5980.0,51992.0,0,0
+"Acworth city, Georgia",13,1300408,22473.0,83539.0,3,0
+"Adel city, Georgia",13,1300576,5641.0,43618.0,1,0
+"Albany city, Georgia",13,1301052,67224.0,47240.0,6,0
+"Alpharetta city, Georgia",13,1301696,66855.0,147612.0,3,0
+"Americus city, Georgia",13,1302116,15813.0,39176.0,2,0
+"Athens-Clarke County unified government (balance), Georgia",13,1303440,127345.0,52974.0,7,1
+"Atlanta city, Georgia",13,1304000,505268.0,85652.0,19,0
+"Auburn city, Georgia",13,1304140,8711.0,77034.0,1,0
+"Augusta-Richmond County consolidated government (balance), Georgia",13,1304204,201528.0,55485.0,12,0
+"Austell city, Georgia",13,1304252,8447.0,72938.0,0,0
+"Bainbridge city, Georgia",13,1304896,14404.0,45422.0,1,0
+"Barnesville city, Georgia",13,1305344,6121.0,57411.0,1,0
+"Belvedere Park CDP, Georgia",13,1306884,14181.0,65462.0,1,0
+"Bemiss CDP, Georgia",13,1306968,9201.0,92842.0,0,0
+"Blakely city, Georgia",13,1308536,5238.0,49821.0,1,0
+"Braselton town, Georgia",13,1310076,15178.0,120984.0,3,0
+"Bremen city, Georgia",13,1310132,7488.0,93780.0,1,0
+"Brookhaven city, Georgia",13,1310944,57855.0,117663.0,5,0
+"Brunswick city, Georgia",13,1311560,15307.0,40288.0,2,0
+"Buford city, Georgia",13,1311784,17997.0,69471.0,3,0
+"Byron city, Georgia",13,1312260,5971.0,85596.0,1,0
+"Cairo city, Georgia",13,1312400,10055.0,40920.0,1,0
+"Calhoun city, Georgia",13,1312456,18183.0,58750.0,2,0
+"Camilla city, Georgia",13,1312624,5124.0,38137.0,1,0
+"Candler-McAfee CDP, Georgia",13,1312834,20905.0,64699.0,1,0
+"Canton city, Georgia",13,1312988,35741.0,80091.0,4,0
+"Carrollton city, Georgia",13,1313492,27392.0,54379.0,5,1
+"Cartersville city, Georgia",13,1313688,24074.0,84437.0,7,0
+"Cedartown city, Georgia",13,1314500,10227.0,34754.0,2,0
+"Centerville city, Georgia",13,1314920,8505.0,68922.0,0,0
+"Chamblee city, Georgia",13,1315172,30895.0,84452.0,2,0
+"Clarkston city, Georgia",13,1316544,14557.0,48564.0,0,0
+"College Park city, Georgia",13,1317776,14712.0,51635.0,3,0
+"Columbus city, Georgia",13,1319000,203711.0,58073.0,13,0
+"Commerce city, Georgia",13,1319112,8013.0,60961.0,0,0
+"Conley CDP, Georgia",13,1319280,5822.0,44056.0,0,0
+"Conyers city, Georgia",13,1319336,18512.0,63140.0,3,0
+"Cordele city, Georgia",13,1319616,9994.0,33800.0,1,0
+"Country Club Estates CDP, Georgia",13,1319830,8780.0,52500.0,0,0
+"Covington city, Georgia",13,1320064,14584.0,58810.0,3,1
+"Cumming city, Georgia",13,1320932,8469.0,85868.0,2,0
+"Cusseta-Chattahoochee County unified government, Georgia",13,1321017,8887.0,61042.0,0,0
+"Dacula city, Georgia",13,1321184,7444.0,100821.0,2,0
+"Dahlonega city, Georgia",13,1321240,7299.0,77516.0,1,0
+"Dallas city, Georgia",13,1321324,14714.0,75545.0,0,0
+"Dalton city, Georgia",13,1321380,34538.0,63577.0,4,0
+"Decatur city, Georgia",13,1322052,24518.0,139397.0,1,0
+"Dock Junction CDP, Georgia",13,1323200,8147.0,41258.0,1,0
+"Doraville city, Georgia",13,1323536,11134.0,67235.0,1,0
+"Douglas city, Georgia",13,1323872,11749.0,34408.0,1,0
+"Douglasville city, Georgia",13,1323900,37536.0,79107.0,5,0
+"Druid Hills CDP, Georgia",13,1324264,8169.0,130139.0,0,0
+"Dublin city, Georgia",13,1324376,16136.0,42988.0,2,0
+"Duluth city, Georgia",13,1324600,32426.0,95331.0,3,0
+"Dunwoody city, Georgia",13,1324768,51758.0,121903.0,4,0
+"Eastman city, Georgia",13,1325552,5584.0,52394.0,1,0
+"East Point city, Georgia",13,1325720,38335.0,68598.0,3,0
+"Eatonton city, Georgia",13,1326084,6515.0,56250.0,1,1
+"Evans CDP, Georgia",13,1328044,36998.0,125098.0,3,0
+"Fairburn city, Georgia",13,1328380,16831.0,91897.0,1,1
+"Fairfield Plantation CDP, Georgia",13,1328440,6172.0,102984.0,0,0
+"Fair Oaks CDP, Georgia",13,1328520,9014.0,62996.0,1,0
+"Fairview CDP, Georgia",13,1328632,5302.0,64050.0,0,0
+"Fayetteville city, Georgia",13,1328968,19719.0,82188.0,2,0
+"Fitzgerald city, Georgia",13,1329528,8918.0,37323.0,1,0
+"Flowery Branch city, Georgia",13,1330340,10925.0,103942.0,1,0
+"Forest Park city, Georgia",13,1330536,19504.0,41211.0,2,0
+"Fort Oglethorpe city, Georgia",13,1330956,10416.0,51867.0,3,0
+"Fort Stewart CDP, Georgia",13,1331068,9285.0,53500.0,0,0
+"Fort Valley city, Georgia",13,1331096,8858.0,50283.0,1,0
+"Gainesville city, Georgia",13,1331908,45032.0,66974.0,5,0
+"Garden City city, Georgia",13,1332048,10426.0,47814.0,1,0
+"Georgetown CDP, Georgia",13,1332482,11158.0,74256.0,0,0
+"Glennville city, Georgia",13,1333336,5179.0,52844.0,1,0
+"Gresham Park CDP, Georgia",13,1335240,6935.0,71042.0,0,0
+"Griffin city, Georgia",13,1335324,23761.0,43632.0,2,0
+"Grovetown city, Georgia",13,1335716,17014.0,85660.0,1,0
+"Hampton city, Georgia",13,1336276,8687.0,75052.0,0,0
+"Hapeville city, Georgia",13,1336472,6630.0,95714.0,1,0
+"Hinesville city, Georgia",13,1338964,35679.0,60028.0,3,0
+"Hiram city, Georgia",13,1339076,5231.0,85119.0,1,0
+"Holly Springs city, Georgia",13,1339524,18627.0,113992.0,0,1
+"Irondale CDP, Georgia",13,1341347,9185.0,55030.0,0,0
+"Jackson city, Georgia",13,1341596,5741.0,46191.0,1,0
+"Jefferson city, Georgia",13,1341988,14990.0,109828.0,1,0
+"Jesup city, Georgia",13,1342268,9942.0,46974.0,1,0
+"Johns Creek city, Georgia",13,1342425,81988.0,160093.0,1,1
+"Jonesboro city, Georgia",13,1342604,6143.0,50843.0,0,0
+"Kennesaw city, Georgia",13,1343192,34605.0,83356.0,4,0
+"Kingsland city, Georgia",13,1343640,19627.0,77944.0,1,0
+"LaFayette city, Georgia",13,1344312,6967.0,46018.0,1,0
+"LaGrange city, Georgia",13,1344340,32078.0,43708.0,5,0
+"Lawrenceville city, Georgia",13,1345488,30954.0,61561.0,3,0
+"Lilburn city, Georgia",13,1346356,15390.0,63581.0,1,0
+"Lithia Springs CDP, Georgia",13,1346832,16875.0,62417.0,1,0
+"Locust Grove city, Georgia",13,1347140,10532.0,75083.0,2,0
+"Loganville city, Georgia",13,1347196,15527.0,83605.0,1,0
+"Lovejoy city, Georgia",13,1347616,11508.0,71612.0,1,0
+"Mableton city, Georgia",13,1348288,77678.0,77980.0,5,0
+"McDonough city, Georgia",13,1348624,30947.0,75343.0,5,0
+"Macon-Bibb County, Georgia",13,1349008,156578.0,51234.0,11,0
+"McRae-Helena city, Georgia",13,1349100,6030.0,43618.0,1,0
+"Marietta city, Georgia",13,1349756,62263.0,72725.0,5,0
+"Martinez CDP, Georgia",13,1350036,33750.0,81602.0,2,0
+"Milledgeville city, Georgia",13,1351492,16748.0,41616.0,3,0
+"Milton city, Georgia",13,1351670,41546.0,171295.0,2,0
+"Monroe city, Georgia",13,1352192,15648.0,44656.0,1,1
+"Morrow city, Georgia",13,1353004,6364.0,73693.0,1,0
+"Moultrie city, Georgia",13,1353060,14588.0,43670.0,1,0
+"Mountain Park CDP, Georgia",13,1353186,12850.0,96166.0,1,0
+"Newnan city, Georgia",13,1355020,44235.0,82292.0,6,0
+"Norcross city, Georgia",13,1355776,18007.0,75266.0,2,0
+"North Decatur CDP, Georgia",13,1356112,18442.0,110871.0,2,0
+"North Druid Hills CDP, Georgia",13,1356168,17997.0,102742.0,1,0
+"Oakwood city, Georgia",13,1357260,5862.0,67917.0,1,1
+"Panthersville CDP, Georgia",13,1359080,9053.0,52236.0,1,0
+"Peachtree City city, Georgia",13,1359724,39576.0,113987.0,4,0
+"Peachtree Corners city, Georgia",13,1359735,42373.0,82139.0,1,0
+"Perry city, Georgia",13,1360340,23001.0,76909.0,2,0
+"Pooler city, Georgia",13,1362104,28466.0,91766.0,5,0
+"Port Wentworth city, Georgia",13,1362328,12892.0,79731.0,1,0
+"Powder Springs city, Georgia",13,1362524,18009.0,105070.0,1,0
+"Redan CDP, Georgia",13,1363952,31017.0,65227.0,1,0
+"Richmond Hill city, Georgia",13,1365044,18181.0,92824.0,3,0
+"Rincon city, Georgia",13,1365296,11332.0,74417.0,1,0
+"Riverdale city, Georgia",13,1365464,14792.0,63455.0,1,0
+"Rockmart city, Georgia",13,1366276,5204.0,56828.0,2,0
+"Rome city, Georgia",13,1366668,38189.0,54435.0,3,0
+"Roswell city, Georgia",13,1367284,92621.0,128654.0,6,0
+"St. Marys city, Georgia",13,1367984,19166.0,74288.0,0,0
+"St. Simons CDP, Georgia",13,1368040,16228.0,108771.0,1,0
+"Sandersville city, Georgia",13,1368208,5601.0,49833.0,1,0
+"Sandy Springs city, Georgia",13,1368516,107087.0,104340.0,4,0
+"Savannah city, Georgia",13,1369000,147898.0,57137.0,11,0
+"Scottdale CDP, Georgia",13,1369392,10542.0,85610.0,0,0
+"Senoia city, Georgia",13,1369672,5589.0,124964.0,1,0
+"Skidaway Island CDP, Georgia",13,1371184,9315.0,136156.0,0,0
+"Smyrna city, Georgia",13,1371492,56633.0,100061.0,4,0
+"Snellville city, Georgia",13,1371604,21620.0,89896.0,5,1
+"Social Circle city, Georgia",13,1371660,5217.0,88591.0,0,0
+"South Fulton city, Georgia",13,1372122,110471.0,82324.0,4,0
+"Statesboro city, Georgia",13,1373256,34149.0,44737.0,2,0
+"Stockbridge city, Georgia",13,1373704,35737.0,70136.0,4,1
+"Stonecrest city, Georgia",13,1373784,60501.0,64591.0,4,0
+"Stone Mountain city, Georgia",13,1373816,6623.0,46973.0,0,0
+"Sugar Hill city, Georgia",13,1374180,26128.0,107389.0,2,0
+"Suwanee city, Georgia",13,1374936,22349.0,103260.0,2,1
+"Swainsboro city, Georgia",13,1374964,7571.0,49750.0,1,0
+"Sylvester city, Georgia",13,1375188,5489.0,58417.0,1,0
+"Temple city, Georgia",13,1375832,5901.0,91180.0,1,0
+"Thomaston city, Georgia",13,1376168,9831.0,38917.0,1,0
+"Thomasville city, Georgia",13,1376224,18666.0,49673.0,0,0
+"Thomson city, Georgia",13,1376280,6821.0,42180.0,0,0
+"Tifton city, Georgia",13,1376476,17210.0,45298.0,3,0
+"Toccoa city, Georgia",13,1376756,9238.0,48438.0,1,0
+"Tucker city, Georgia",13,1377652,37123.0,80317.0,5,0
+"Tyrone town, Georgia",13,1378044,7896.0,135691.0,0,0
+"Union City city, Georgia",13,1378324,27728.0,49549.0,2,0
+"Valdosta city, Georgia",13,1378800,55252.0,45925.0,8,0
+"Vidalia city, Georgia",13,1379388,10752.0,49370.0,1,0
+"Villa Rica city, Georgia",13,1379528,18551.0,87803.0,2,0
+"Vinings CDP, Georgia",13,1379612,14390.0,94982.0,0,0
+"Warner Robins city, Georgia",13,1380508,82990.0,66970.0,9,0
+"Waycross city, Georgia",13,1380956,13756.0,38301.0,2,0
+"Waynesboro city, Georgia",13,1380984,5644.0,41620.0,1,0
+"Whitemarsh Island CDP, Georgia",13,1382636,6886.0,101729.0,1,0
+"Wilmington Island CDP, Georgia",13,1383168,13905.0,93924.0,1,0
+"Winder city, Georgia",13,1383420,19437.0,63779.0,1,0
+"Woodstock city, Georgia",13,1384176,37381.0,103496.0,6,1
+"Abbeville city, Louisiana",22,2200100,11003.0,33015.0,1,0
+"Addis town, Louisiana",22,2200415,7252.0,108041.0,0,0
+"Alexandria city, Louisiana",22,2200975,44060.0,47113.0,4,1
+"Baker city, Louisiana",22,2203985,12253.0,54750.0,1,0
+"Bastrop city, Louisiana",22,2204685,9232.0,32605.0,1,0
+"Baton Rouge city, Louisiana",22,2205000,222771.0,49994.0,18,1
+"Bayou Blue CDP, Louisiana",22,2205175,12218.0,63958.0,0,0
+"Bayou Cane CDP, Louisiana",22,2205210,21253.0,74350.0,2,0
+"Belle Chasse CDP, Louisiana",22,2206120,10934.0,115012.0,1,0
+"Bogalusa city, Louisiana",22,2208150,10468.0,30749.0,1,0
+"Bossier City city, Louisiana",22,2208920,62901.0,55819.0,4,1
+"Breaux Bridge city, Louisiana",22,2209340,7501.0,47806.0,1,0
+"Bridge City CDP, Louisiana",22,2209480,7297.0,57031.0,0,0
+"Broussard city, Louisiana",22,2210075,14322.0,116179.0,1,0
+"Carencro city, Louisiana",22,2212665,11619.0,63401.0,1,0
+"Central city, Louisiana",22,2213960,29783.0,89554.0,1,0
+"Chackbay CDP, Louisiana",22,2214100,5436.0,65968.0,0,0
+"Chalmette CDP, Louisiana",22,2214135,22616.0,54904.0,2,0
+"Claiborne CDP, Louisiana",22,2215605,13308.0,72420.0,1,0
+"Covington city, Louisiana",22,2218125,11658.0,75851.0,2,0
+"Crowley city, Louisiana",22,2218650,11422.0,28642.0,1,0
+"Cut Off CDP, Louisiana",22,2218930,5398.0,67941.0,0,0
+"Denham Springs city, Louisiana",22,2220435,9323.0,71569.0,2,0
+"DeRidder city, Louisiana",22,2220610,9763.0,59801.0,1,0
+"Destrehan CDP, Louisiana",22,2220820,11619.0,90509.0,1,0
+"Donaldsonville city, Louisiana",22,2221240,6831.0,23618.0,1,0
+"Eden Isle CDP, Louisiana",22,2222722,7683.0,78426.0,0,0
+"Elmwood CDP, Louisiana",22,2223567,6077.0,89430.0,2,0
+"Estelle CDP, Louisiana",22,2224390,16341.0,78869.0,1,0
+"Eunice city, Louisiana",22,2224565,9239.0,35436.0,1,0
+"Fort Polk South CDP, Louisiana",22,2226757,7869.0,63800.0,0,0
+"Franklin city, Louisiana",22,2227155,6461.0,39518.0,1,0
+"Galliano CDP, Louisiana",22,2228065,5906.0,49918.0,1,0
+"Gardere CDP, Louisiana",22,2228275,12223.0,55409.0,0,0
+"Gonzales city, Louisiana",22,2229850,13108.0,75451.0,2,1
+"Gray CDP, Louisiana",22,2231180,5154.0,54559.0,1,0
+"Gretna city, Louisiana",22,2231915,17389.0,43110.0,2,0
+"Hammond city, Louisiana",22,2232755,21539.0,48166.0,3,0
+"Harahan city, Louisiana",22,2232930,8904.0,79516.0,0,0
+"Harvey CDP, Louisiana",22,2233245,20915.0,48774.0,1,0
+"Houma city, Louisiana",22,2236255,32392.0,58194.0,2,0
+"Inniswold CDP, Louisiana",22,2237270,6357.0,102337.0,1,0
+"Jefferson CDP, Louisiana",22,2238145,9703.0,57235.0,1,0
+"Jennings city, Louisiana",22,2238355,9553.0,48558.0,1,0
+"Kenner city, Louisiana",22,2239475,64904.0,64020.0,6,0
+"Lacombe CDP, Louisiana",22,2240665,6310.0,72813.0,0,0
+"Lafayette city, Louisiana",22,2240735,121715.0,61915.0,11,1
+"Lake Charles city, Louisiana",22,2241155,81143.0,59235.0,4,1
+"Laplace CDP, Louisiana",22,2242030,28343.0,69030.0,2,0
+"Larose CDP, Louisiana",22,2242135,5515.0,80577.0,1,0
+"Leesville city, Louisiana",22,2243010,5495.0,37500.0,2,0
+"Luling CDP, Louisiana",22,2246615,13960.0,76539.0,1,0
+"Mandeville city, Louisiana",22,2248225,12946.0,94405.0,2,0
+"Marrero CDP, Louisiana",22,2248785,32540.0,41402.0,1,0
+"Meraux CDP, Louisiana",22,2249800,7918.0,76021.0,1,0
+"Merrydale CDP, Louisiana",22,2249940,9490.0,41500.0,0,0
+"Metairie CDP, Louisiana",22,2250115,139729.0,73042.0,9,0
+"Minden city, Louisiana",22,2250885,11455.0,34294.0,1,0
+"Monroe city, Louisiana",22,2251410,47004.0,40505.0,4,1
+"Morgan City city, Louisiana",22,2252040,11064.0,56474.0,1,0
+"Moss Bluff CDP, Louisiana",22,2252425,12482.0,92036.0,1,0
+"Natchitoches city, Louisiana",22,2253545,17577.0,37133.0,3,1
+"New Iberia city, Louisiana",22,2254035,27571.0,47087.0,4,0
+"New Orleans city, Louisiana",22,2255000,371853.0,56631.0,14,0
+"Oakdale city, Louisiana",22,2256540,6546.0,42540.0,1,0
+"Oak Hills Place CDP, Louisiana",22,2256855,9038.0,92306.0,1,0
+"Old Jefferson CDP, Louisiana",22,2257705,7860.0,92075.0,0,0
+"Opelousas city, Louisiana",22,2258045,15495.0,32964.0,1,0
+"Patterson city, Louisiana",22,2259340,5744.0,49886.0,0,0
+"Pineville city, Louisiana",22,2260530,14160.0,49774.0,2,1
+"Plaquemine city, Louisiana",22,2260880,6075.0,69366.0,1,0
+"Ponchatoula city, Louisiana",22,2261615,7808.0,51161.0,1,0
+"Prairieville CDP, Louisiana",22,2262385,35238.0,104923.0,2,0
+"Prien CDP, Louisiana",22,2262647,7119.0,87292.0,0,0
+"Raceland CDP, Louisiana",22,2263155,9585.0,60286.0,0,0
+"Rayne city, Louisiana",22,2263645,7105.0,42151.0,1,0
+"Red Chute CDP, Louisiana",22,2263855,6526.0,86124.0,1,0
+"Reserve CDP, Louisiana",22,2264310,7791.0,55450.0,0,0
+"River Ridge CDP, Louisiana",22,2265150,13312.0,84336.0,1,0
+"Ruston city, Louisiana",22,2266655,22284.0,31120.0,5,1
+"St. Gabriel city, Louisiana",22,2267250,6639.0,74688.0,0,0
+"St. Martinville city, Louisiana",22,2267600,5297.0,36130.0,1,0
+"St. Rose CDP, Louisiana",22,2267740,7644.0,74075.0,0,0
+"Schriever CDP, Louisiana",22,2268300,6690.0,66571.0,0,0
+"Scott city, Louisiana",22,2268475,8609.0,56299.0,1,0
+"Shenandoah CDP, Louisiana",22,2269225,17998.0,107021.0,1,0
+"Shreveport city, Louisiana",22,2270000,180982.0,48699.0,13,1
+"Slidell city, Louisiana",22,2270805,28561.0,70497.0,4,0
+"Sulphur city, Louisiana",22,2273640,20775.0,61760.0,2,1
+"Tallulah city, Louisiana",22,2274690,5969.0,33419.0,1,0
+"Terrytown CDP, Louisiana",22,2275180,24726.0,51718.0,1,0
+"Thibodaux city, Louisiana",22,2275425,15732.0,52072.0,3,0
+"Timberlane CDP, Louisiana",22,2275740,10886.0,65901.0,1,0
+"Village St. George CDP, Louisiana",22,2278680,8273.0,96364.0,0,0
+"Ville Platte city, Louisiana",22,2278715,6253.0,28361.0,1,0
+"Waggaman CDP, Louisiana",22,2279100,11330.0,68374.0,0,0
+"Walker town, Louisiana",22,2279240,6390.0,80707.0,1,0
+"West Monroe city, Louisiana",22,2280955,12729.0,49386.0,3,0
+"Westwego city, Louisiana",22,2281165,8335.0,46261.0,1,0
+"Woodmere CDP, Louisiana",22,2283002,11879.0,75828.0,1,0
+"Youngsville city, Louisiana",22,2283335,17427.0,105876.0,1,0
+"Zachary city, Louisiana",22,2283405,19952.0,84480.0,1,0
+"Amory city, Mississippi",28,2801260,6500.0,52901.0,1,0
+"Batesville city, Mississippi",28,2803620,7387.0,51727.0,2,1
+"Bay St. Louis city, Mississippi",28,2803980,10188.0,67442.0,0,0
+"Biloxi city, Mississippi",28,2806220,48861.0,57204.0,4,0
+"Booneville city, Mississippi",28,2807780,9246.0,50879.0,1,0
+"Brandon city, Mississippi",28,2808300,25542.0,92783.0,1,0
+"Brookhaven city, Mississippi",28,2808820,11650.0,36685.0,1,0
+"Byram city, Mississippi",28,2810140,12799.0,70445.0,1,0
+"Canton city, Mississippi",28,2811100,10811.0,38337.0,1,0
+"Clarksdale city, Mississippi",28,2813820,14231.0,36382.0,1,0
+"Cleveland city, Mississippi",28,2814260,10623.0,44074.0,1,0
+"Clinton city, Mississippi",28,2814420,27195.0,74745.0,1,0
+"Columbia city, Mississippi",28,2815340,6632.0,38507.0,1,0
+"Columbus city, Mississippi",28,2815380,23348.0,42235.0,2,0
+"Corinth city, Mississippi",28,2815700,14323.0,44226.0,1,0
+"Diamondhead city, Mississippi",28,2819100,9338.0,87407.0,0,0
+"D'Iberville city, Mississippi",28,2819180,13203.0,66016.0,2,1
+"Flowood city, Mississippi",28,2825100,10587.0,83880.0,2,1
+"Forest city, Mississippi",28,2825340,5357.0,49724.0,1,0
+"Gautier city, Mississippi",28,2826860,19046.0,61926.0,1,0
+"Greenville city, Mississippi",28,2829180,28166.0,40083.0,2,0
+"Greenwood city, Mississippi",28,2829340,14086.0,35473.0,2,0
+"Grenada city, Mississippi",28,2829460,12375.0,46303.0,1,0
+"Gulf Hills CDP, Mississippi",28,2829620,8451.0,72839.0,0,0
+"Gulf Park Estates CDP, Mississippi",28,2829660,6264.0,65556.0,0,0
+"Gulfport city, Mississippi",28,2829700,73003.0,49919.0,6,1
+"Hattiesburg city, Mississippi",28,2831020,48619.0,46342.0,7,0
+"Hernando city, Mississippi",28,2831780,17949.0,76950.0,1,0
+"Holly Springs city, Mississippi",28,2833100,6704.0,45462.0,1,0
+"Horn Lake city, Mississippi",28,2833700,26647.0,53311.0,2,0
+"Indianola city, Mississippi",28,2834740,9062.0,41708.0,1,0
+"Jackson city, Mississippi",28,2836000,146631.0,42071.0,9,1
+"Kosciusko city, Mississippi",28,2838320,6933.0,40085.0,1,0
+"Latimer CDP, Mississippi",28,2839520,6756.0,70237.0,0,0
+"Laurel city, Mississippi",28,2839640,17679.0,47661.0,2,0
+"Long Beach city, Mississippi",28,2841680,17009.0,70332.0,1,0
+"Louisville city, Mississippi",28,2842280,5983.0,36985.0,1,0
+"McComb city, Mississippi",28,2843280,12049.0,40707.0,2,0
+"Madison city, Mississippi",28,2844520,27946.0,119338.0,1,0
+"Meridian city, Mississippi",28,2846640,34137.0,36562.0,4,0
+"Moss Point city, Mississippi",28,2849240,11957.0,44296.0,1,0
+"Natchez city, Mississippi",28,2850440,14192.0,36735.0,2,0
+"New Albany city, Mississippi",28,2851000,7663.0,51332.0,1,0
+"Ocean Springs city, Mississippi",28,2853520,18646.0,79712.0,2,1
+"Olive Branch city, Mississippi",28,2854040,47019.0,100606.0,3,0
+"Oxford city, Mississippi",28,2854840,26411.0,64451.0,3,0
+"Pascagoula city, Mississippi",28,2855360,21710.0,52222.0,2,0
+"Pass Christian city, Mississippi",28,2855400,6097.0,78212.0,0,0
+"Pearl city, Mississippi",28,2855760,27737.0,61695.0,2,0
+"Petal city, Mississippi",28,2856800,11294.0,74750.0,2,0
+"Philadelphia city, Mississippi",28,2856960,6996.0,50788.0,1,0
+"Picayune city, Mississippi",28,2857160,11900.0,41213.0,3,0
+"Pontotoc city, Mississippi",28,2859160,5806.0,46167.0,1,0
+"Richland city, Mississippi",28,2862400,7346.0,66558.0,1,1
+"Ridgeland city, Mississippi",28,2862520,24587.0,66038.0,3,1
+"Ripley city, Mississippi",28,2862600,5377.0,55444.0,1,0
+"St. Martin CDP, Mississippi",28,2864680,8139.0,55000.0,1,0
+"Senatobia city, Mississippi",28,2866440,8380.0,54167.0,2,0
+"Southaven city, Mississippi",28,2869280,56226.0,78483.0,4,0
+"Starkville city, Mississippi",28,2870240,25721.0,42125.0,1,0
+"Tupelo city, Mississippi",28,2874840,37791.0,66257.0,8,0
+"Vancleave CDP, Mississippi",28,2876200,5078.0,70313.0,0,0
+"Vicksburg city, Mississippi",28,2876720,20589.0,45781.0,3,1
+"Waveland city, Mississippi",28,2878200,7062.0,68693.0,1,0
+"West Hattiesburg CDP, Mississippi",28,2878890,6715.0,39366.0,0,0
+"West Point city, Mississippi",28,2879120,9900.0,38064.0,1,0
+"Yazoo City city, Mississippi",28,2881520,10219.0,28157.0,1,0
+"Affton CDP, Missouri",29,2900280,19052.0,79539.0,0,0
+"Arnold city, Missouri",29,2901972,20956.0,78370.0,4,0
+"Aurora city, Missouri",29,2902548,7397.0,49848.0,1,0
+"Ballwin city, Missouri",29,2903160,31279.0,124626.0,1,0
+"Barnhart CDP, Missouri",29,2903394,5785.0,95811.0,0,0
+"Battlefield city, Missouri",29,2903592,6165.0,94542.0,1,0
+"Bellefontaine Neighbors city, Missouri",29,2904222,10498.0,49170.0,0,0
+"Belton city, Missouri",29,2904384,25008.0,69226.0,3,0
+"Berkeley city, Missouri",29,2904906,8123.0,44265.0,1,0
+"Black Jack city, Missouri",29,2906004,6589.0,78331.0,0,0
+"Blue Springs city, Missouri",29,2906652,59965.0,88920.0,6,1
+"Bolivar city, Missouri",29,2906976,11170.0,49622.0,2,0
+"Bonne Terre city, Missouri",29,2907102,6683.0,46179.0,0,0
+"Boonville city, Missouri",29,2907318,7689.0,56429.0,1,0
+"Branson city, Missouri",29,2907966,12817.0,51978.0,8,1
+"Brentwood city, Missouri",29,2908236,8144.0,99719.0,1,0
+"Bridgeton city, Missouri",29,2908398,11369.0,72005.0,2,0
+"Cameron city, Missouri",29,2910828,8519.0,61791.0,1,0
+"Cape Girardeau city, Missouri",29,2911242,40344.0,55658.0,4,0
+"Carl Junction city, Missouri",29,2911368,8339.0,82879.0,0,0
+"Carthage city, Missouri",29,2911656,15574.0,51328.0,2,0
+"Caruthersville city, Missouri",29,2911692,5326.0,34652.0,0,0
+"Chesterfield city, Missouri",29,2913600,49574.0,133037.0,4,0
+"Chillicothe city, Missouri",29,2913690,8923.0,54493.0,1,0
+"Clayton city, Missouri",29,2914572,17380.0,123000.0,0,0
+"Clinton city, Missouri",29,2914986,9065.0,51250.0,1,0
+"Columbia city, Missouri",29,2915670,128548.0,66498.0,14,0
+"Concord CDP, Missouri",29,2916030,18368.0,89038.0,3,0
+"Cottleville city, Missouri",29,2916678,5937.0,131310.0,1,0
+"Crestwood city, Missouri",29,2917218,12295.0,107169.0,2,0
+"Creve Coeur city, Missouri",29,2917272,18643.0,127188.0,3,0
+"Dardenne Prairie city, Missouri",29,2918253,13503.0,152500.0,0,0
+"De Soto city, Missouri",29,2919252,6470.0,52500.0,1,0
+"Des Peres city, Missouri",29,2919270,9170.0,224327.0,1,0
+"Dexter city, Missouri",29,2919396,7891.0,51701.0,1,0
+"Ellisville city, Missouri",29,2921898,10002.0,113309.0,3,0
+"Eureka city, Missouri",29,2922834,13081.0,108394.0,4,0
+"Excelsior Springs city, Missouri",29,2923086,10484.0,72609.0,1,0
+"Farmington city, Missouri",29,2923752,18282.0,53729.0,3,0
+"Ferguson city, Missouri",29,2923986,18213.0,47524.0,3,0
+"Festus city, Missouri",29,2924094,13201.0,73532.0,3,0
+"Florissant city, Missouri",29,2924778,51773.0,65318.0,6,0
+"Fort Leonard Wood CDP, Missouri",29,2925264,15432.0,67772.0,0,0
+"Fulton city, Missouri",29,2926182,12617.0,51429.0,1,0
+"Gladstone city, Missouri",29,2927190,27207.0,79271.0,2,0
+"Glasgow Village CDP, Missouri",29,2927226,5504.0,29530.0,0,0
+"Glendale city, Missouri",29,2927334,6114.0,170700.0,0,0
+"Grain Valley city, Missouri",29,2928090,16271.0,89649.0,2,0
+"Grandview city, Missouri",29,2928324,26527.0,53447.0,1,0
+"Greenwood city, Missouri",29,2929494,6013.0,107250.0,0,0
+"Hannibal city, Missouri",29,2930214,16771.0,53721.0,1,0
+"Harrisonville city, Missouri",29,2930610,9970.0,62473.0,3,0
+"Hazelwood city, Missouri",29,2931276,25114.0,55908.0,3,0
+"Herculaneum city, Missouri",29,2931708,5071.0,93438.0,0,0
+"Imperial CDP, Missouri",29,2934354,5488.0,90028.0,0,0
+"Independence city, Missouri",29,2935000,121740.0,60339.0,11,1
+"Jackson city, Missouri",29,2935648,15659.0,77105.0,1,0
+"Jefferson City city, Missouri",29,2937000,42488.0,66371.0,7,0
+"Jennings city, Missouri",29,2937178,12918.0,38984.0,1,0
+"Joplin city, Missouri",29,2937592,52593.0,52097.0,8,0
+"Kansas City city, Missouri",29,2938000,510612.0,69166.0,38,1
+"Kearney city, Missouri",29,2938072,10885.0,103622.0,1,0
+"Kennett city, Missouri",29,2938306,10196.0,52500.0,1,0
+"Kirksville city, Missouri",29,2939026,17563.0,50071.0,2,0
+"Kirkwood city, Missouri",29,2939044,29363.0,121270.0,1,0
+"Ladue city, Missouri",29,2939656,8940.0,250001.0,1,0
+"Lake St. Louis city, Missouri",29,2940043,18066.0,125693.0,4,0
+"Lebanon city, Missouri",29,2941168,15270.0,48359.0,2,0
+"Lee's Summit city, Missouri",29,2941348,103656.0,102531.0,10,1
+"Lemay CDP, Missouri",29,2941438,16228.0,60399.0,2,0
+"Liberty city, Missouri",29,2942032,30689.0,88542.0,3,0
+"Macon city, Missouri",29,2945326,5466.0,61642.0,1,0
+"Manchester city, Missouri",29,2945668,18160.0,97801.0,1,0
+"Maplewood city, Missouri",29,2945830,8156.0,65125.0,0,0
+"Marshall city, Missouri",29,2946316,13739.0,54437.0,1,0
+"Marshfield city, Missouri",29,2946388,7696.0,67642.0,1,0
+"Maryland Heights city, Missouri",29,2946586,27880.0,86436.0,2,0
+"Maryville city, Missouri",29,2946640,10428.0,53352.0,1,0
+"Mehlville CDP, Missouri",29,2947180,29805.0,67071.0,2,0
+"Mexico city, Missouri",29,2947648,11477.0,50873.0,1,0
+"Moberly city, Missouri",29,2949034,13526.0,44145.0,1,0
+"Monett city, Missouri",29,2949196,9873.0,49390.0,1,0
+"Murphy CDP, Missouri",29,2950834,8285.0,72233.0,2,0
+"Neosho city, Missouri",29,2951572,13224.0,57891.0,2,0
+"Nevada city, Missouri",29,2951644,7925.0,42813.0,1,0
+"Nixa city, Missouri",29,2952616,24836.0,83385.0,1,0
+"Oak Grove city, Missouri",29,2953624,8538.0,75102.0,1,0
+"Oakville CDP, Missouri",29,2953876,35333.0,106362.0,1,0
+"Odessa city, Missouri",29,2954038,5620.0,100022.0,1,0
+"O'Fallon city, Missouri",29,2954074,93801.0,110443.0,7,0
+"Old Jamestown CDP, Missouri",29,2954352,20651.0,99521.0,0,0
+"Olivette city, Missouri",29,2954650,8645.0,111660.0,1,0
+"Overland city, Missouri",29,2955550,15695.0,61773.0,2,0
+"Ozark city, Missouri",29,2955766,22417.0,74182.0,3,1
+"Pacific city, Missouri",29,2955910,7475.0,62860.0,1,0
+"Park Hills city, Missouri",29,2956272,8678.0,52563.0,0,0
+"Parkville city, Missouri",29,2956288,8366.0,171271.0,0,0
+"Peculiar city, Missouri",29,2956756,5958.0,94519.0,0,0
+"Perryville city, Missouri",29,2957116,8536.0,51897.0,1,0
+"Pevely city, Missouri",29,2957278,6055.0,56000.0,1,0
+"Pleasant Hill city, Missouri",29,2958394,8847.0,95602.0,1,0
+"Poplar Bluff city, Missouri",29,2959096,16254.0,41941.0,3,0
+"Raymore city, Missouri",29,2960752,24526.0,104447.0,2,1
+"Raytown city, Missouri",29,2960788,29445.0,68840.0,3,0
+"Republic city, Missouri",29,2961238,19829.0,65729.0,2,0
+"Richmond city, Missouri",29,2961670,5959.0,59556.0,1,0
+"Richmond Heights city, Missouri",29,2961706,9153.0,94460.0,1,0
+"Rolla city, Missouri",29,2962912,20287.0,46204.0,3,0
+"St. Ann city, Missouri",29,2963956,12811.0,52323.0,1,0
+"St. Charles city, Missouri",29,2964082,71508.0,85937.0,4,0
+"Ste. Genevieve city, Missouri",29,2964180,5010.0,48097.0,1,0
+"St. John city, Missouri",29,2964478,6527.0,53755.0,1,0
+"St. Joseph city, Missouri",29,2964550,71236.0,57956.0,9,0
+"St. Louis city, Missouri",29,2965000,288512.0,56160.0,12,0
+"St. Peters city, Missouri",29,2965126,59092.0,91637.0,7,0
+"St. Robert city, Missouri",29,2965144,5356.0,62641.0,3,0
+"Sappington CDP, Missouri",29,2965954,7367.0,77650.0,0,0
+"Savannah city, Missouri",29,2966044,5053.0,62535.0,0,0
+"Sedalia city, Missouri",29,2966440,22003.0,50990.0,4,0
+"Shrewsbury city, Missouri",29,2967700,6316.0,80757.0,1,0
+"Sikeston city, Missouri",29,2967790,16320.0,58915.0,1,0
+"Smithville city, Missouri",29,2968420,10705.0,101165.0,1,0
+"Spanish Lake CDP, Missouri",29,2969266,17873.0,55920.0,2,0
+"Springfield city, Missouri",29,2970000,169954.0,49311.0,30,1
+"Sullivan city, Missouri",29,2971440,6310.0,63370.0,1,0
+"Sunset Hills city, Missouri",29,2971746,9112.0,138144.0,2,0
+"Town and Country city, Missouri",29,2973618,11607.0,232534.0,1,0
+"Trenton city, Missouri",29,2973816,5536.0,50015.0,1,0
+"Troy city, Missouri",29,2973942,13947.0,79012.0,1,0
+"Union city, Missouri",29,2974626,12781.0,73435.0,1,0
+"University City city, Missouri",29,2975220,34685.0,80694.0,1,0
+"Valley Park city, Missouri",29,2975472,6795.0,67898.0,1,0
+"Warrensburg city, Missouri",29,2977092,19582.0,57067.0,2,0
+"Warrenton city, Missouri",29,2977128,9066.0,61031.0,1,0
+"Washington city, Missouri",29,2977416,15130.0,79173.0,2,0
+"Waynesville city, Missouri",29,2977992,5442.0,56836.0,1,0
+"Webb City city, Missouri",29,2978118,13221.0,65469.0,2,0
+"Webster Groves city, Missouri",29,2978154,23712.0,115227.0,2,0
+"Weldon Spring city, Missouri",29,2978314,5310.0,158548.0,0,0
+"Wentzville city, Missouri",29,2978442,47061.0,112394.0,5,0
+"West Plains city, Missouri",29,2978928,12441.0,44002.0,3,0
+"Wildwood city, Missouri",29,2979820,35133.0,161060.0,0,0
+"Willard city, Missouri",29,2979882,6488.0,84600.0,1,0
+"Wright City city, Missouri",29,2981124,5240.0,80152.0,1,0
+"Alamogordo city, New Mexico",35,3501780,31307.0,55952.0,2,0
+"Albuquerque city, New Mexico",35,3502000,562218.0,68317.0,39,1
+"Anthony city, New Mexico",35,3503820,8767.0,38132.0,0,0
+"Artesia city, New Mexico",35,3505220,12576.0,74915.0,2,0
+"Aztec city, New Mexico",35,3505780,6150.0,41977.0,1,0
+"Belen city, New Mexico",35,3506480,7450.0,42627.0,1,0
+"Bernalillo town, New Mexico",35,3506970,9086.0,63880.0,1,0
+"Bloomfield city, New Mexico",35,3507880,7395.0,48472.0,1,0
+"Carlsbad city, New Mexico",35,3512150,31746.0,72306.0,2,0
+"Chaparral CDP, New Mexico",35,3514250,18186.0,46017.0,0,0
+"Clovis city, New Mexico",35,3516420,37942.0,54820.0,3,0
+"Corrales village, New Mexico",35,3517960,8555.0,102307.0,0,0
+"Deming city, New Mexico",35,3520270,15221.0,34165.0,1,0
+"Edgewood town, New Mexico",35,3522380,6124.0,84761.0,1,0
+"El Cerro Mission CDP, New Mexico",35,3522582,5323.0,49470.0,0,0
+"Eldorado at Santa Fe CDP, New Mexico",35,3522625,5619.0,106633.0,0,0
+"Española city, New Mexico",35,3525170,10473.0,47667.0,2,0
+"Farmington city, New Mexico",35,3525800,46314.0,68784.0,5,1
+"Gallup city, New Mexico",35,3528460,21023.0,58303.0,3,0
+"Grants city, New Mexico",35,3530490,8951.0,47183.0,1,0
+"Hobbs city, New Mexico",35,3532520,40252.0,64021.0,3,0
+"Las Cruces city, New Mexico",35,3539380,114197.0,55422.0,9,1
+"Las Vegas city, New Mexico",35,3539940,13000.0,45125.0,1,0
+"Los Alamos CDP, New Mexico",35,3542320,13317.0,141018.0,0,0
+"Los Lunas village, New Mexico",35,3543370,18618.0,62330.0,3,0
+"Los Ranchos de Albuquerque village, New Mexico",35,3543930,5857.0,72992.0,0,0
+"Lovington city, New Mexico",35,3544490,11498.0,68821.0,1,0
+"North Hobbs CDP, New Mexico",35,3552500,6034.0,82554.0,0,0
+"North Valley CDP, New Mexico",35,3552750,10455.0,61498.0,0,0
+"Portales city, New Mexico",35,3559260,11968.0,50555.0,1,0
+"Raton city, New Mexico",35,3562060,6026.0,52641.0,1,0
+"Rio Rancho city, New Mexico",35,3563460,108515.0,89596.0,6,1
+"Roswell city, New Mexico",35,3564930,47638.0,51583.0,4,1
+"Ruidoso village, New Mexico",35,3565210,7699.0,52736.0,1,0
+"Santa Fe city, New Mexico",35,3570500,89019.0,73482.0,6,1
+"Santa Teresa CDP, New Mexico",35,3570700,6041.0,63161.0,0,0
+"Shiprock CDP, New Mexico",35,3572770,7610.0,35900.0,1,0
+"Silver City town, New Mexico",35,3573260,9536.0,38711.0,1,0
+"Socorro city, New Mexico",35,3573540,8481.0,39375.0,1,0
+"South Valley CDP, New Mexico",35,3574520,37120.0,58224.0,3,1
+"Sunland Park city, New Mexico",35,3575640,17463.0,62814.0,0,0
+"Taos town, New Mexico",35,3576200,6458.0,47304.0,1,1
+"Truth or Consequences city, New Mexico",35,3579840,6019.0,33788.0,1,0
+"Tucumcari city, New Mexico",35,3579910,5160.0,31844.0,1,0
+"White Rock CDP, New Mexico",35,3584740,5716.0,156639.0,0,0
+"Zuni Pueblo CDP, New Mexico",35,3586595,5864.0,45724.0,0,0
+"Ada city, Oklahoma",40,4000200,16575.0,53507.0,1,0
+"Altus city, Oklahoma",40,4001700,18646.0,55295.0,1,1
+"Anadarko city, Oklahoma",40,4002050,5572.0,43105.0,1,0
+"Ardmore city, Oklahoma",40,4002600,24877.0,53900.0,3,1
+"Bartlesville city, Oklahoma",40,4004450,37878.0,58869.0,3,0
+"Bethany city, Oklahoma",40,4005700,20560.0,56591.0,1,0
+"Bixby city, Oklahoma",40,4006400,30155.0,104404.0,3,1
+"Blackwell city, Oklahoma",40,4006600,6042.0,53435.0,1,0
+"Blanchard city, Oklahoma",40,4006700,9215.0,91473.0,0,0
+"Broken Arrow city, Oklahoma",40,4009050,118180.0,86765.0,10,1
+"Catoosa city, Oklahoma",40,4012900,7496.0,72467.0,2,0
+"Chickasha city, Oklahoma",40,4013950,16539.0,54111.0,2,0
+"Choctaw city, Oklahoma",40,4014200,12303.0,100574.0,1,0
+"Claremore city, Oklahoma",40,4014700,20166.0,58685.0,2,1
+"Clinton city, Oklahoma",40,4015400,8388.0,58207.0,1,0
+"Collinsville city, Oklahoma",40,4016350,8878.0,90570.0,0,0
+"Coweta city, Oklahoma",40,4017800,10433.0,67519.0,1,0
+"Cushing city, Oklahoma",40,4018850,8367.0,44136.0,1,0
+"Del City city, Oklahoma",40,4019900,21494.0,46925.0,1,0
+"Duncan city, Oklahoma",40,4021900,22958.0,58054.0,1,0
+"Durant city, Oklahoma",40,4022050,19746.0,46812.0,2,1
+"Edmond city, Oklahoma",40,4023200,96825.0,103183.0,6,1
+"Elk City city, Oklahoma",40,4023500,11361.0,51272.0,1,0
+"El Reno city, Oklahoma",40,4023700,18557.0,56219.0,1,0
+"Enid city, Oklahoma",40,4023950,50653.0,62125.0,4,1
+"Glenpool city, Oklahoma",40,4029600,14151.0,79525.0,2,1
+"Grove city, Oklahoma",40,4031600,7176.0,58941.0,1,0
+"Guthrie city, Oklahoma",40,4031700,11243.0,53457.0,1,0
+"Guymon city, Oklahoma",40,4031750,12539.0,60075.0,1,0
+"Harrah city, Oklahoma",40,4032750,6684.0,84375.0,1,0
+"Henryetta city, Oklahoma",40,4033750,5608.0,45259.0,1,0
+"Holdenville city, Oklahoma",40,4035400,5902.0,46250.0,1,0
+"Hugo city, Oklahoma",40,4036300,5182.0,33917.0,1,0
+"Idabel city, Oklahoma",40,4036750,6987.0,43295.0,1,0
+"Jenks city, Oklahoma",40,4037800,27102.0,111004.0,1,0
+"Kingfisher city, Oklahoma",40,4039850,5026.0,64271.0,1,0
+"Lawton city, Oklahoma",40,4041850,90595.0,54433.0,7,1
+"Lone Grove city, Oklahoma",40,4043750,5125.0,74265.0,0,0
+"McAlester city, Oklahoma",40,4044800,18111.0,51930.0,2,0
+"Miami city, Oklahoma",40,4048000,12926.0,46410.0,1,0
+"Midwest City city, Oklahoma",40,4048350,58297.0,57520.0,4,1
+"Moore city, Oklahoma",40,4049200,63420.0,80420.0,6,1
+"Muskogee city, Oklahoma",40,4050050,36758.0,50213.0,4,1
+"Mustang city, Oklahoma",40,4050100,22192.0,87844.0,1,1
+"Newcastle city, Oklahoma",40,4051150,13001.0,93398.0,1,0
+"Noble city, Oklahoma",40,4052150,7493.0,81739.0,1,0
+"Norman city, Oklahoma",40,4052500,129672.0,67704.0,8,1
+"Oklahoma City city, Oklahoma",40,4055000,697125.0,68656.0,42,1
+"Okmulgee city, Oklahoma",40,4055150,11348.0,41848.0,1,0
+"Owasso city, Oklahoma",40,4056650,40151.0,79036.0,3,1
+"Pauls Valley city, Oklahoma",40,4057550,6062.0,50357.0,1,0
+"Piedmont city, Oklahoma",40,4058700,8342.0,104441.0,0,0
+"Ponca City city, Oklahoma",40,4059850,24326.0,55941.0,1,0
+"Poteau city, Oklahoma",40,4060350,8959.0,50511.0,1,0
+"Pryor Creek city, Oklahoma",40,4061000,9569.0,44839.0,1,0
+"Purcell city, Oklahoma",40,4061150,6803.0,63457.0,1,0
+"Sallisaw city, Oklahoma",40,4065000,8605.0,48036.0,1,1
+"Sand Springs city, Oklahoma",40,4065300,20117.0,75645.0,1,0
+"Sapulpa city, Oklahoma",40,4065400,22570.0,63817.0,2,1
+"Seminole city, Oklahoma",40,4066350,7194.0,39121.0,1,0
+"Shawnee city, Oklahoma",40,4066800,31671.0,55815.0,3,1
+"Skiatook city, Oklahoma",40,4067850,8632.0,57480.0,1,0
+"Stillwater city, Oklahoma",40,4070300,49269.0,43700.0,4,1
+"Tahlequah city, Oklahoma",40,4072100,16935.0,49581.0,1,1
+"Tecumseh city, Oklahoma",40,4072650,6332.0,48573.0,1,0
+"The Village city, Oklahoma",40,4073250,9447.0,77108.0,1,0
+"Tulsa city, Oklahoma",40,4075000,413794.0,59838.0,25,1
+"Tuttle city, Oklahoma",40,4075450,8040.0,103994.0,0,0
+"Verdigris town, Oklahoma",40,4077050,5637.0,84259.0,0,0
+"Vinita city, Oklahoma",40,4077550,5300.0,47025.0,2,0
+"Wagoner city, Oklahoma",40,4077850,8082.0,57917.0,1,0
+"Warr Acres city, Oklahoma",40,4078500,10466.0,53273.0,2,1
+"Weatherford city, Oklahoma",40,4079450,12004.0,54704.0,1,0
+"Woodward city, Oklahoma",40,4082150,11882.0,54463.0,1,0
+"Yukon city, Oklahoma",40,4082950,25529.0,75273.0,2,0
+"Aiken city, South Carolina",45,4500550,32521.0,76746.0,4,0
+"Anderson city, South Carolina",45,4501360,30051.0,46933.0,3,1
+"Beaufort city, South Carolina",45,4504690,13747.0,61220.0,2,0
+"Belvedere CDP, South Carolina",45,4505410,5180.0,53021.0,0,0
+"Bennettsville city, South Carolina",45,4505680,7751.0,37115.0,1,0
+"Berea CDP, South Carolina",45,4505770,16862.0,49829.0,0,0
+"Bluffton town, South Carolina",45,4507210,33157.0,111281.0,1,0
+"Blythewood town, South Carolina",45,4507255,5731.0,94167.0,1,0
+"Boiling Springs CDP, South Carolina",45,4507345,12936.0,72068.0,2,1
+"Burton CDP, South Carolina",45,4510360,6912.0,68063.0,0,0
+"Camden city, South Carolina",45,4510855,8267.0,63576.0,2,0
+"Carolina Forest CDP, South Carolina",45,4511833,26263.0,74436.0,2,0
+"Cayce city, South Carolina",45,4512655,13741.0,62045.0,2,0
+"Centerville CDP, South Carolina",45,4512965,7049.0,64380.0,0,0
+"Central town, South Carolina",45,4513015,5320.0,60258.0,0,0
+"Charleston city, South Carolina",45,4513330,154338.0,92414.0,8,0
+"Chester city, South Carolina",45,4514095,5218.0,46138.0,0,0
+"Clemson city, South Carolina",45,4514950,18072.0,49520.0,1,0
+"Clinton city, South Carolina",45,4515295,7676.0,44522.0,2,0
+"Clover town, South Carolina",45,4515355,7234.0,85450.0,1,0
+"Columbia city, South Carolina",45,4516000,139643.0,55529.0,8,1
+"Conway city, South Carolina",45,4516405,27263.0,56650.0,1,0
+"Darlington city, South Carolina",45,4518565,6120.0,33952.0,1,0
+"Dentsville CDP, South Carolina",45,4519285,15209.0,45473.0,1,0
+"Dillon city, South Carolina",45,4519420,6354.0,35891.0,1,0
+"Easley city, South Carolina",45,4521985,24841.0,66299.0,3,1
+"Five Forks CDP, South Carolina",45,4525540,18656.0,141786.0,0,0
+"Florence city, South Carolina",45,4525810,40408.0,56143.0,5,0
+"Forest Acres city, South Carolina",45,4526305,10530.0,78306.0,1,0
+"Forestbrook CDP, South Carolina",45,4526372,7479.0,81286.0,0,0
+"Fort Mill town, South Carolina",45,4526890,30775.0,121823.0,0,0
+"Fountain Inn city, South Carolina",45,4527070,12020.0,73585.0,1,0
+"Gaffney city, South Carolina",45,4528060,12596.0,41089.0,2,0
+"Gantt CDP, South Carolina",45,4528375,15401.0,47316.0,1,0
+"Garden City CDP, South Carolina",45,4528455,11591.0,47249.0,1,0
+"Georgetown city, South Carolina",45,4528870,8565.0,56981.0,1,0
+"Goose Creek city, South Carolina",45,4529815,48078.0,88178.0,2,0
+"Greenville city, South Carolina",45,4530850,72935.0,71472.0,7,1
+"Greenwood city, South Carolina",45,4530895,22536.0,41150.0,3,0
+"Greer city, South Carolina",45,4530985,41536.0,82626.0,5,0
+"Hanahan city, South Carolina",45,4532065,21452.0,87984.0,0,0
+"Hardeeville city, South Carolina",45,4532245,10871.0,78365.0,0,0
+"Hartsville city, South Carolina",45,4532560,7419.0,49272.0,1,0
+"Hilton Head Island town, South Carolina",45,4534045,37911.0,94657.0,3,0
+"Hollywood town, South Carolina",45,4534495,5382.0,73693.0,0,0
+"Homeland Park CDP, South Carolina",45,4534720,6632.0,40218.0,1,0
+"Irmo town, South Carolina",45,4535890,11813.0,80489.0,2,0
+"James Island town, South Carolina",45,4536430,12198.0,104217.0,0,0
+"Ladson CDP, South Carolina",45,4539220,16140.0,78760.0,1,0
+"Lake City city, South Carolina",45,4539310,5988.0,33600.0,1,0
+"Lake Murray of Richland CDP, South Carolina",45,4539475,7023.0,119107.0,0,0
+"Lake Wylie CDP, South Carolina",45,4539785,16006.0,112097.0,0,0
+"Lancaster city, South Carolina",45,4539895,8921.0,46311.0,1,0
+"Laurel Bay CDP, South Carolina",45,4540525,5882.0,54345.0,0,0
+"Laurens city, South Carolina",45,4540615,9336.0,49246.0,1,0
+"Lexington town, South Carolina",45,4541335,24585.0,87126.0,4,1
+"Litchfield Beach CDP, South Carolina",45,4541830,9044.0,76351.0,0,0
+"Little River CDP, South Carolina",45,4542010,11771.0,65786.0,1,0
+"Lugoff CDP, South Carolina",45,4543000,9786.0,69485.0,1,0
+"Lyman town, South Carolina",45,4543315,6547.0,75653.0,0,0
+"Marion city, South Carolina",45,4544575,6206.0,30662.0,1,0
+"Mauldin city, South Carolina",45,4545115,27055.0,82331.0,1,1
+"Moncks Corner town, South Carolina",45,4547275,15485.0,91500.0,2,0
+"Mount Pleasant town, South Carolina",45,4548535,93993.0,124755.0,3,0
+"Murrells Inlet CDP, South Carolina",45,4548985,10044.0,77438.0,0,0
+"Myrtle Beach city, South Carolina",45,4549075,38371.0,60394.0,5,0
+"Newberry city, South Carolina",45,4549570,10790.0,51260.0,2,0
+"North Augusta city, South Carolina",45,4550695,25653.0,86092.0,3,0
+"North Charleston city, South Carolina",45,4550875,119913.0,62956.0,10,0
+"North Myrtle Beach city, South Carolina",45,4551280,19855.0,72722.0,3,0
+"Oak Grove CDP, South Carolina",45,4551720,12256.0,74554.0,1,0
+"Orangeburg city, South Carolina",45,4553080,13253.0,38635.0,2,0
+"Parker CDP, South Carolina",45,4554535,12898.0,40043.0,1,0
+"Piedmont CDP, South Carolina",45,4556365,5462.0,52764.0,0,0
+"Port Royal town, South Carolina",45,4558030,15579.0,74870.0,1,0
+"Powdersville CDP, South Carolina",45,4558170,10771.0,84910.0,1,0
+"Red Bank CDP, South Carolina",45,4559110,11314.0,68004.0,2,1
+"Red Hill CDP, South Carolina",45,4559190,15920.0,68250.0,1,0
+"Rock Hill city, South Carolina",45,4561405,75259.0,68771.0,9,1
+"St. Andrews CDP, South Carolina",45,4562395,19868.0,46511.0,1,0
+"Sangaree CDP, South Carolina",45,4563665,8681.0,77673.0,0,0
+"Sans Souci CDP, South Carolina",45,4563700,7665.0,45069.0,1,0
+"Seneca city, South Carolina",45,4565095,8993.0,52022.0,0,0
+"Seven Oaks CDP, South Carolina",45,4565207,15921.0,62955.0,1,0
+"Simpsonville city, South Carolina",45,4566580,26144.0,82457.0,4,1
+"Socastee CDP, South Carolina",45,4567390,23796.0,62257.0,1,0
+"Spartanburg city, South Carolina",45,4568290,38910.0,51964.0,5,1
+"Summerville town, South Carolina",45,4570270,51654.0,81046.0,5,0
+"Sumter city, South Carolina",45,4570405,43053.0,55592.0,4,0
+"Taylors CDP, South Carolina",45,4571395,24505.0,77144.0,0,0
+"Tega Cay city, South Carolina",45,4571417,13615.0,142000.0,0,0
+"Travelers Rest city, South Carolina",45,4572430,8370.0,54583.0,1,0
+"Union city, South Carolina",45,4573105,8079.0,31914.0,1,0
+"Valley Falls CDP, South Carolina",45,4573465,8239.0,55661.0,2,0
+"Wade Hampton CDP, South Carolina",45,4573870,20898.0,77449.0,2,0
+"Walterboro city, South Carolina",45,4574275,5480.0,56457.0,2,0
+"Welcome CDP, South Carolina",45,4575535,6527.0,66094.0,0,0
+"West Columbia city, South Carolina",45,4575850,17963.0,56912.0,3,0
+"White Knoll CDP, South Carolina",45,4577042,8310.0,80246.0,0,0
+"Woodfield CDP, South Carolina",45,4578820,9465.0,45526.0,1,0
+"York city, South Carolina",45,4579630,8969.0,56176.0,1,0
+"Alcoa city, Tennessee",47,4700540,12222.0,65714.0,7,0
+"Arlington town, Tennessee",47,4701740,15205.0,135105.0,1,1
+"Ashland City town, Tennessee",47,4702180,5424.0,79231.0,1,0
+"Athens city, Tennessee",47,4702320,14471.0,53929.0,1,0
+"Atoka town, Tennessee",47,4702340,10385.0,89663.0,0,0
+"Bartlett city, Tennessee",47,4703440,56876.0,102070.0,5,0
+"Bloomingdale CDP, Tennessee",47,4706640,9292.0,52317.0,0,0
+"Bolivar city, Tennessee",47,4707180,5144.0,39028.0,1,0
+"Brentwood city, Tennessee",47,4708280,45556.0,182088.0,2,0
+"Bristol city, Tennessee",47,4708540,27636.0,58162.0,5,0
+"Brownsville city, Tennessee",47,4708920,9622.0,43494.0,1,0
+"Chattanooga city, Tennessee",47,4714000,185783.0,64523.0,15,1
+"Church Hill city, Tennessee",47,4714980,7139.0,65526.0,1,0
+"Clarksville city, Tennessee",47,4715160,176456.0,69303.0,13,1
+"Cleveland city, Tennessee",47,4715400,48829.0,58559.0,9,0
+"Clinton city, Tennessee",47,4715580,10239.0,68882.0,2,0
+"Collegedale city, Tennessee",47,4716300,11330.0,70246.0,0,0
+"Collierville town, Tennessee",47,4716420,51515.0,138598.0,4,0
+"Columbia city, Tennessee",47,4716540,45441.0,63719.0,3,0
+"Cookeville city, Tennessee",47,4716920,36088.0,51375.0,5,0
+"Covington city, Tennessee",47,4717680,8587.0,42254.0,1,0
+"Crossville city, Tennessee",47,4718540,12428.0,48802.0,2,0
+"Dayton city, Tennessee",47,4719700,7625.0,49719.0,1,0
+"Dickson city, Tennessee",47,4720620,16424.0,69678.0,2,0
+"Dunlap city, Tennessee",47,4722000,5678.0,45589.0,1,0
+"Dyersburg city, Tennessee",47,4722200,15979.0,52064.0,1,0
+"Eagleton Village CDP, Tennessee",47,4722340,5598.0,71875.0,0,0
+"East Ridge city, Tennessee",47,4722720,22070.0,62247.0,1,1
+"Elizabethton city, Tennessee",47,4723500,14374.0,46975.0,2,0
+"Erwin town, Tennessee",47,4724360,5988.0,47487.0,1,0
+"Fairfield Glade CDP, Tennessee",47,4724980,9487.0,71682.0,0,0
+"Fairview city, Tennessee",47,4725440,10009.0,91131.0,1,0
+"Farragut town, Tennessee",47,4725760,24634.0,142093.0,1,0
+"Fayetteville city, Tennessee",47,4725920,7057.0,49223.0,1,0
+"Franklin city, Tennessee",47,4727740,87133.0,119528.0,10,1
+"Gallatin city, Tennessee",47,4728540,48532.0,77518.0,2,0
+"Germantown city, Tennessee",47,4728960,40673.0,149920.0,1,0
+"Goodlettsville city, Tennessee",47,4729920,17597.0,70758.0,1,0
+"Greenbrier town, Tennessee",47,4730960,6971.0,85174.0,0,0
+"Greeneville town, Tennessee",47,4730980,15646.0,49889.0,3,0
+"Green Hill CDP, Tennessee",47,4731100,6866.0,91818.0,0,0
+"Halls CDP, Tennessee",47,4731810,10272.0,90933.0,1,0
+"Harriman city, Tennessee",47,4732520,6090.0,44653.0,1,0
+"Harrison CDP, Tennessee",47,4732600,8011.0,89395.0,0,0
+"Hartsville/Trousdale County, Tennessee",47,4732742,11957.0,72747.0,1,0
+"Henderson city, Tennessee",47,4733260,6411.0,45938.0,1,0
+"Hendersonville city, Tennessee",47,4733280,63091.0,97200.0,6,1
+"Humboldt city, Tennessee",47,4736460,7787.0,52917.0,1,0
+"Jackson city, Tennessee",47,4737640,68435.0,53032.0,7,0
+"Jefferson City city, Tennessee",47,4737960,8579.0,60638.0,1,0
+"Johnson City city, Tennessee",47,4738320,72222.0,57254.0,9,0
+"Jonesborough town, Tennessee",47,4738540,6232.0,74015.0,1,0
+"Kingsport city, Tennessee",47,4739560,56262.0,52490.0,9,0
+"Kingston city, Tennessee",47,4739620,6224.0,71675.0,1,0
+"Knoxville city, Tennessee",47,4740000,195185.0,54039.0,24,1
+"Lafayette city, Tennessee",47,4740160,5727.0,51736.0,1,0
+"La Follette city, Tennessee",47,4740180,7273.0,37581.0,0,0
+"Lakeland city, Tennessee",47,4740350,14192.0,116250.0,1,0
+"La Vergne city, Tennessee",47,4741200,40243.0,81313.0,2,0
+"Lawrenceburg city, Tennessee",47,4741340,11844.0,42343.0,1,0
+"Lebanon city, Tennessee",47,4741520,44788.0,72848.0,4,1
+"Lenoir City city, Tennessee",47,4741760,11110.0,67259.0,2,0
+"Lewisburg city, Tennessee",47,4741860,12861.0,48341.0,1,0
+"Lexington city, Tennessee",47,4741980,7962.0,49057.0,1,0
+"Loudon city, Tennessee",47,4743780,6432.0,53650.0,1,0
+"Lynchburg, Moore County metropolitan government, Tennessee",47,4744382,6674.0,66469.0,0,0
+"McKenzie city, Tennessee",47,4744940,5631.0,37236.0,1,0
+"McMinnville city, Tennessee",47,4745100,13844.0,47179.0,1,0
+"Madisonville city, Tennessee",47,4745320,5241.0,39878.0,1,0
+"Manchester city, Tennessee",47,4745500,12944.0,57500.0,1,0
+"Martin city, Tennessee",47,4746240,10915.0,43381.0,1,0
+"Maryville city, Tennessee",47,4746380,32392.0,81963.0,2,0
+"Medina city, Tennessee",47,4747000,5407.0,107807.0,1,0
+"Memphis city, Tennessee",47,4748000,618980.0,51736.0,37,1
+"Middle Valley CDP, Tennessee",47,4748360,12187.0,95000.0,0,0
+"Milan city, Tennessee",47,4748660,8244.0,43886.0,1,0
+"Millersville city, Tennessee",47,4748980,5836.0,71789.0,0,0
+"Millington city, Tennessee",47,4749060,11289.0,49979.0,1,0
+"Morristown city, Tennessee",47,4750280,31527.0,47917.0,6,0
+"Mount Carmel town, Tennessee",47,4750580,5472.0,68866.0,0,0
+"Mount Juliet city, Tennessee",47,4750780,42073.0,107068.0,4,1
+"Munford city, Tennessee",47,4751540,6588.0,89531.0,1,0
+"Murfreesboro city, Tennessee",47,4751560,161445.0,80108.0,16,1
+"Nashville-Davidson metropolitan government (balance), Tennessee",47,4752006,690130.0,77371.0,40,1
+"Newport city, Tennessee",47,4753000,6881.0,31250.0,1,0
+"Nolensville town, Tennessee",47,4753460,15074.0,177148.0,0,0
+"Oakland town, Tennessee",47,4754920,9979.0,97798.0,1,0
+"Oak Ridge city, Tennessee",47,4755120,32693.0,72311.0,3,0
+"Paris city, Tennessee",47,4756720,10338.0,41012.0,2,0
+"Pigeon Forge city, Tennessee",47,4758080,6375.0,53261.0,3,0
+"Pleasant View city, Tennessee",47,4759560,5276.0,109213.0,0,0
+"Portland city, Tennessee",47,4760280,13449.0,72647.0,1,0
+"Powell CDP, Tennessee",47,4760480,13739.0,82434.0,0,0
+"Pulaski city, Tennessee",47,4761040,8285.0,48538.0,1,0
+"Red Bank city, Tennessee",47,4761960,12010.0,63983.0,1,0
+"Ripley city, Tennessee",47,4763340,7658.0,37432.0,1,0
+"Rockwood city, Tennessee",47,4764440,5566.0,47791.0,1,0
+"Savannah city, Tennessee",47,4766720,7412.0,39712.0,1,0
+"Sevierville city, Tennessee",47,4767120,18397.0,52421.0,6,1
+"Seymour CDP, Tennessee",47,4767200,16216.0,82855.0,1,0
+"Shelbyville city, Tennessee",47,4767760,24661.0,55073.0,2,0
+"Signal Mountain town, Tennessee",47,4768540,8860.0,141008.0,0,0
+"Smithville city, Tennessee",47,4769320,5288.0,33192.0,1,0
+"Smyrna town, Tennessee",47,4769420,56692.0,81926.0,5,1
+"Soddy-Daisy city, Tennessee",47,4769560,13231.0,75113.0,1,0
+"South Cleveland CDP, Tennessee",47,4769740,7452.0,66601.0,0,0
+"Springfield city, Tennessee",47,4770500,19255.0,59465.0,1,0
+"Spring Hill city, Tennessee",47,4770580,55765.0,112013.0,5,0
+"Sweetwater city, Tennessee",47,4772540,6532.0,45451.0,1,0
+"Tellico Village CDP, Tennessee",47,4773270,7414.0,106875.0,0,0
+"Thompson's Station town, Tennessee",47,4773900,8294.0,132647.0,0,0
+"Tullahoma city, Tennessee",47,4775320,21103.0,60979.0,1,0
+"Union City city, Tennessee",47,4775940,10982.0,50870.0,1,0
+"White House city, Tennessee",47,4780200,14631.0,90019.0,1,0
+"Winchester city, Tennessee",47,4781080,9799.0,62782.0,1,0
+"Abilene city, Texas",48,4801000,128053.0,62648.0,4,1
+"Addison town, Texas",48,4801240,17290.0,73854.0,2,0
+"Alamo city, Texas",48,4801576,20255.0,57096.0,0,1
+"Alamo Heights city, Texas",48,4801600,7492.0,183088.0,1,0
+"Aldine CDP, Texas",48,4801696,17167.0,44455.0,1,0
+"Aledo city, Texas",48,4801744,5825.0,163231.0,0,0
+"Alice city, Texas",48,4801852,17707.0,48676.0,2,1
+"Allen city, Texas",48,4801924,110265.0,130901.0,4,1
+"Alpine city, Texas",48,4802104,6014.0,60139.0,1,0
+"Alton city, Texas",48,4802212,20214.0,52715.0,0,0
+"Alvarado city, Texas",48,4802260,6307.0,80523.0,1,1
+"Alvin city, Texas",48,4802272,28333.0,71477.0,2,1
+"Amarillo city, Texas",48,4803000,201885.0,65912.0,13,1
+"Andrews city, Texas",48,4803216,13468.0,73690.0,0,0
+"Angleton city, Texas",48,4803264,19972.0,86712.0,1,1
+"Anna city, Texas",48,4803300,24330.0,105593.0,1,1
+"Aransas Pass city, Texas",48,4803600,8972.0,63021.0,1,1
+"Argyle city, Texas",48,4803768,5371.0,181352.0,0,0
+"Arlington city, Texas",48,4804000,397742.0,75171.0,15,1
+"Atascocita CDP, Texas",48,4804462,99354.0,118226.0,2,1
+"Athens city, Texas",48,4804504,13200.0,67984.0,2,1
+"Atlanta city, Texas",48,4804516,5439.0,60259.0,1,1
+"Aubrey city, Texas",48,4804600,7396.0,101574.0,0,0
+"Austin city, Texas",48,4805000,979539.0,93658.0,39,1
+"Azle city, Texas",48,4805168,14126.0,68514.0,1,1
+"Bacliff CDP, Texas",48,4805180,9541.0,51458.0,0,0
+"Balch Springs city, Texas",48,4805372,27255.0,66942.0,2,1
+"Bastrop city, Texas",48,4805864,11156.0,81551.0,1,1
+"Bay City city, Texas",48,4805984,17730.0,53840.0,1,1
+"Baytown city, Texas",48,4806128,85205.0,59910.0,7,1
+"Beaumont city, Texas",48,4807000,113279.0,56997.0,9,1
+"Bedford city, Texas",48,4807132,49085.0,83971.0,2,0
+"Bee Cave city, Texas",48,4807156,8862.0,111172.0,1,0
+"Beeville city, Texas",48,4807192,13412.0,50784.0,1,1
+"Bellaire city, Texas",48,4807300,17206.0,244015.0,0,0
+"Bellmead city, Texas",48,4807408,10566.0,52075.0,0,1
+"Belterra CDP, Texas",48,4807486,6978.0,219727.0,0,0
+"Belton city, Texas",48,4807492,24356.0,59130.0,1,1
+"Benbrook city, Texas",48,4807552,24557.0,86292.0,1,1
+"Big Spring city, Texas",48,4808236,23975.0,67581.0,2,1
+"Boerne city, Texas",48,4809160,20518.0,84541.0,0,1
+"Bonham city, Texas",48,4809328,10697.0,57681.0,1,0
+"Borger city, Texas",48,4809556,12226.0,61583.0,1,0
+"Bowie city, Texas",48,4809640,5770.0,57488.0,1,0
+"Brady city, Texas",48,4809916,5230.0,46250.0,1,0
+"Breckenridge city, Texas",48,4810132,5170.0,48000.0,1,0
+"Brenham city, Texas",48,4810156,18641.0,65112.0,2,1
+"Briar CDP, Texas",48,4810192,7228.0,104238.0,0,0
+"Bridge City city, Texas",48,4810252,9640.0,88958.0,1,1
+"Bridgeport city, Texas",48,4810264,6331.0,96037.0,1,1
+"Brookshire city, Texas",48,4810636,5495.0,65934.0,1,0
+"Brownfield city, Texas",48,4810720,8738.0,42150.0,1,0
+"Brownsville city, Texas",48,4810768,189177.0,52130.0,10,1
+"Brownwood city, Texas",48,4810780,18777.0,48981.0,2,1
+"Brushy Creek CDP, Texas",48,4810897,19576.0,138589.0,0,0
+"Bryan city, Texas",48,4810912,87939.0,59289.0,6,1
+"Buda city, Texas",48,4811080,15859.0,123766.0,4,1
+"Bulverde city, Texas",48,4811224,6486.0,112188.0,1,1
+"Burkburnett city, Texas",48,4811368,11059.0,66308.0,1,1
+"Burleson city, Texas",48,4811428,52918.0,93928.0,3,1
+"Burnet city, Texas",48,4811464,6732.0,87587.0,1,1
+"Cameron city, Texas",48,4812040,5416.0,62443.0,0,0
+"Cameron Park CDP, Texas",48,4812045,5955.0,36089.0,0,0
+"Camp Swift CDP, Texas",48,4812334,8239.0,63944.0,0,0
+"Canutillo CDP, Texas",48,4812508,5962.0,40682.0,0,0
+"Canyon city, Texas",48,4812532,15723.0,69772.0,1,1
+"Canyon Lake CDP, Texas",48,4812580,33883.0,97301.0,1,0
+"Carrollton city, Texas",48,4813024,133740.0,101396.0,6,1
+"Carthage city, Texas",48,4813108,6601.0,51250.0,1,1
+"Cedar Hill city, Texas",48,4813492,48879.0,101909.0,2,1
+"Cedar Park city, Texas",48,4813552,78301.0,129545.0,5,1
+"Celina city, Texas",48,4813684,34268.0,170894.0,2,1
+"Center city, Texas",48,4813732,5271.0,48293.0,1,1
+"Channelview CDP, Texas",48,4814236,43605.0,64422.0,1,1
+"Childress city, Texas",48,4814668,5834.0,57644.0,1,0
+"Cibolo city, Texas",48,4814920,35109.0,122365.0,0,0
+"Cinco Ranch CDP, Texas",48,4814929,18611.0,161972.0,1,0
+"Cleburne city, Texas",48,4815364,34344.0,70656.0,2,1
+"Cleveland city, Texas",48,4815436,8984.0,54519.0,1,1
+"Cloverleaf CDP, Texas",48,4815628,24063.0,54994.0,1,0
+"Clute city, Texas",48,4815652,10715.0,70208.0,1,1
+"College Station city, Texas",48,4815976,124570.0,50900.0,7,1
+"Colleyville city, Texas",48,4815988,26012.0,218328.0,1,0
+"Commerce city, Texas",48,4816240,9383.0,44386.0,1,1
+"Conroe city, Texas",48,4816432,102360.0,76206.0,10,1
+"Converse city, Texas",48,4816468,29607.0,94222.0,2,0
+"Coppell city, Texas",48,4816612,42154.0,146235.0,2,1
+"Copperas Cove city, Texas",48,4816624,37947.0,71225.0,1,1
+"Corinth city, Texas",48,4816696,23385.0,120580.0,0,0
+"Corpus Christi city, Texas",48,4817000,317419.0,67394.0,17,1
+"Corsicana city, Texas",48,4817060,25511.0,57212.0,2,1
+"Crockett city, Texas",48,4817744,6364.0,38869.0,1,1
+"Crowley city, Texas",48,4817960,19532.0,95030.0,1,0
+"Crystal City city, Texas",48,4818020,6159.0,36328.0,0,0
+"Cuero city, Texas",48,4818092,8165.0,56480.0,1,1
+"Dalhart city, Texas",48,4818524,7902.0,71630.0,1,0
+"Dallas city, Texas",48,4819000,1307930.0,70518.0,62,1
+"Dayton city, Texas",48,4819432,9058.0,59691.0,1,0
+"Decatur city, Texas",48,4819528,7426.0,73179.0,1,1
+"Deer Park city, Texas",48,4819624,33967.0,100382.0,4,1
+"Del Rio city, Texas",48,4819792,34668.0,66158.0,2,1
+"Denison city, Texas",48,4819900,25778.0,67365.0,3,1
+"Denton city, Texas",48,4819972,152866.0,76019.0,8,1
+"DeSoto city, Texas",48,4820092,56211.0,82782.0,2,1
+"Dickinson city, Texas",48,4820344,21753.0,91779.0,1,0
+"Doffing CDP, Texas",48,4820734,5004.0,32318.0,0,0
+"Donna city, Texas",48,4820884,16833.0,40438.0,1,1
+"Doolittle CDP, Texas",48,4820926,6203.0,36109.0,0,0
+"Dripping Springs city, Texas",48,4821424,7405.0,109364.0,1,1
+"Dumas city, Texas",48,4821556,14452.0,63788.0,1,1
+"Duncanville city, Texas",48,4821628,39683.0,76457.0,2,1
+"Eagle Pass city, Texas",48,4821892,28339.0,57207.0,3,1
+"Edinburg city, Texas",48,4822660,104550.0,59466.0,3,1
+"Edna city, Texas",48,4822720,6027.0,59600.0,1,1
+"Eidson Road CDP, Texas",48,4822810,9684.0,33839.0,0,0
+"El Campo city, Texas",48,4822864,12202.0,67017.0,1,1
+"Elgin city, Texas",48,4823044,11563.0,91114.0,1,1
+"El Paso city, Texas",48,4824000,680130.0,59745.0,39,1
+"Elsa city, Texas",48,4824036,5697.0,42439.0,1,1
+"Ennis city, Texas",48,4824348,22588.0,75074.0,2,1
+"Euless city, Texas",48,4824768,60421.0,82167.0,3,1
+"Everman city, Texas",48,4824912,6106.0,68311.0,0,0
+"Fair Oaks Ranch city, Texas",48,4825168,10728.0,174327.0,0,0
+"Fairview town, Texas",48,4825224,10783.0,109347.0,0,0
+"Farmers Branch city, Texas",48,4825452,36645.0,91186.0,2,0
+"Fate city, Texas",48,4825572,22884.0,132752.0,1,1
+"Floresville city, Texas",48,4826160,8007.0,65270.0,1,1
+"Flower Mound town, Texas",48,4826232,78389.0,161235.0,3,1
+"Forest Hill city, Texas",48,4826544,14062.0,68457.0,1,0
+"Forney city, Texas",48,4826604,31532.0,104112.0,3,1
+"Fort Bliss CDP, Texas",48,4826664,11460.0,57111.0,0,0
+"Fort Hood CDP, Texas",48,4826736,26814.0,62835.0,0,0
+"Fort Stockton city, Texas",48,4826808,8278.0,84784.0,1,0
+"Fort Worth city, Texas",48,4827000,963194.0,79507.0,52,1
+"Four Corners CDP, Texas",48,4827102,11692.0,76452.0,0,0
+"Fredericksburg city, Texas",48,4827348,11419.0,64534.0,1,1
+"Freeport city, Texas",48,4827420,10621.0,61134.0,1,0
+"Fresno CDP, Texas",48,4827540,24560.0,91264.0,0,0
+"Friendswood city, Texas",48,4827648,41030.0,126508.0,2,1
+"Frisco city, Texas",48,4827684,219304.0,150212.0,11,1
+"Fulshear city, Texas",48,4827876,34868.0,187035.0,2,0
+"Gainesville city, Texas",48,4827984,17883.0,58809.0,2,1
+"Galena Park city, Texas",48,4827996,10487.0,51220.0,1,0
+"Galveston city, Texas",48,4828068,53424.0,55631.0,4,1
+"Garland city, Texas",48,4829000,246844.0,76320.0,9,1
+"Gatesville city, Texas",48,4829168,16228.0,57217.0,1,0
+"Georgetown city, Texas",48,4829336,85999.0,95062.0,6,1
+"Giddings city, Texas",48,4829432,5151.0,72913.0,1,1
+"Gilmer city, Texas",48,4829564,5025.0,44316.0,1,1
+"Gladewater city, Texas",48,4829660,6227.0,58810.0,1,0
+"Glenn Heights city, Texas",48,4829840,18096.0,81718.0,0,1
+"Gonzales city, Texas",48,4830116,7200.0,51929.0,1,1
+"Graham city, Texas",48,4830392,8792.0,63587.0,1,1
+"Granbury city, Texas",48,4830416,12136.0,73516.0,2,1
+"Grand Prairie city, Texas",48,4830464,201883.0,81619.0,7,1
+"Granite Shoals city, Texas",48,4830584,5328.0,78042.0,0,0
+"Grapevine city, Texas",48,4830644,51139.0,111376.0,9,1
+"Greenville city, Texas",48,4830920,31222.0,62781.0,3,1
+"Groves city, Texas",48,4831328,16976.0,73710.0,1,1
+"Gun Barrel City city, Texas",48,4831592,6570.0,71310.0,1,1
+"Haltom City city, Texas",48,4831928,45767.0,59057.0,2,0
+"Harker Heights city, Texas",48,4832312,34128.0,81190.0,5,1
+"Harlingen city, Texas",48,4832372,72087.0,53645.0,4,1
+"Heartland CDP, Texas",48,4832978,10607.0,92996.0,0,0
+"Heath city, Texas",48,4832984,10777.0,220828.0,0,0
+"Helotes city, Texas",48,4833146,9630.0,132675.0,0,0
+"Hempstead city, Texas",48,4833200,6137.0,60041.0,2,0
+"Henderson city, Texas",48,4833212,13385.0,61285.0,1,1
+"Hereford city, Texas",48,4833320,14840.0,56868.0,1,0
+"Hewitt city, Texas",48,4833428,16432.0,83511.0,0,0
+"Hickory Creek town, Texas",48,4833476,5611.0,148852.0,1,1
+"Hidalgo city, Texas",48,4833560,14498.0,59441.0,0,1
+"Highland Park town, Texas",48,4833824,8773.0,250001.0,0,0
+"Highlands CDP, Texas",48,4833836,6335.0,52167.0,0,0
+"Highland Village city, Texas",48,4833848,16101.0,159828.0,2,1
+"Hillsboro city, Texas",48,4834088,8506.0,56083.0,1,1
+"Hitchcock city, Texas",48,4834220,7563.0,74157.0,0,0
+"Homestead Meadows North CDP, Texas",48,4834671,5795.0,63088.0,0,0
+"Homestead Meadows South CDP, Texas",48,4834673,6660.0,49327.0,0,0
+"Hondo city, Texas",48,4834676,8713.0,62032.0,1,1
+"Horizon City city, Texas",48,4834832,23668.0,65737.0,1,1
+"Hornsby Bend CDP, Texas",48,4834856,12367.0,89614.0,0,0
+"Houston city, Texas",48,4835000,2328253.0,64813.0,169,1
+"Hudson city, Texas",48,4835228,5104.0,46406.0,0,0
+"Humble city, Texas",48,4835348,16521.0,57011.0,2,1
+"Huntsville city, Texas",48,4835528,47864.0,47529.0,3,1
+"Hurst city, Texas",48,4835576,39861.0,72210.0,5,1
+"Hutchins city, Texas",48,4835612,7496.0,47829.0,1,1
+"Hutto city, Texas",48,4835624,35483.0,118834.0,1,0
+"Ingleside city, Texas",48,4836008,9997.0,69464.0,0,1
+"Iowa Colony village, Texas",48,4836092,12891.0,144092.0,0,0
+"Iowa Park city, Texas",48,4836104,6578.0,66622.0,1,0
+"Irving city, Texas",48,4837000,256492.0,81830.0,15,1
+"Jacinto City city, Texas",48,4837156,9432.0,47318.0,0,0
+"Jacksonville city, Texas",48,4837216,14325.0,51375.0,1,1
+"Jasper city, Texas",48,4837420,7299.0,45078.0,1,1
+"Jersey Village city, Texas",48,4837612,7817.0,79750.0,0,1
+"Josephine city, Texas",48,4838068,5842.0,91000.0,0,0
+"Joshua city, Texas",48,4838080,8550.0,68117.0,1,0
+"Justin city, Texas",48,4838332,5447.0,114157.0,0,0
+"Katy city, Texas",48,4838476,25184.0,114912.0,2,1
+"Kaufman city, Texas",48,4838488,8538.0,62931.0,1,1
+"Keene city, Texas",48,4838548,6691.0,51695.0,0,0
+"Keller city, Texas",48,4838632,45976.0,174950.0,3,1
+"Kennedale city, Texas",48,4838896,9439.0,118794.0,1,0
+"Kermit city, Texas",48,4839004,5689.0,81170.0,0,0
+"Kerrville city, Texas",48,4839040,24755.0,62102.0,5,1
+"Kilgore city, Texas",48,4839124,13470.0,66295.0,1,1
+"Killeen city, Texas",48,4839148,158159.0,60977.0,8,1
+"Kingsland CDP, Texas",48,4839304,7330.0,57268.0,0,0
+"Kingsville city, Texas",48,4839352,24994.0,58148.0,2,1
+"Kirby city, Texas",48,4839448,8117.0,55532.0,0,0
+"Krum city, Texas",48,4839928,6189.0,124405.0,0,0
+"Kyle city, Texas",48,4839952,56823.0,90323.0,3,1
+"Lackland AFB CDP, Texas",48,4840036,6785.0,73646.0,0,0
+"Lacy-Lakeview city, Texas",48,4840168,7274.0,56924.0,1,0
+"La Feria city, Texas",48,4840204,6891.0,45081.0,1,1
+"Lago Vista city, Texas",48,4840264,9650.0,113457.0,0,0
+"La Homa CDP, Texas",48,4840342,11285.0,36895.0,0,0
+"Lake Dallas city, Texas",48,4840516,7822.0,76879.0,0,0
+"Lakehills CDP, Texas",48,4840576,6130.0,90110.0,0,0
+"Lake Jackson city, Texas",48,4840588,27974.0,90938.0,1,1
+"Lakeway city, Texas",48,4840984,19307.0,190060.0,0,1
+"La Marque city, Texas",48,4841116,19268.0,71102.0,1,1
+"Lamesa city, Texas",48,4841164,8393.0,49007.0,1,0
+"Lampasas city, Texas",48,4841188,7671.0,67229.0,1,1
+"Lancaster city, Texas",48,4841212,40820.0,68302.0,2,1
+"Lantana CDP, Texas",48,4841404,12766.0,199489.0,0,0
+"La Porte city, Texas",48,4841440,36730.0,80753.0,1,1
+"Laredo city, Texas",48,4841464,257619.0,63915.0,14,1
+"Lavon city, Texas",48,4841800,6498.0,131303.0,0,0
+"League City city, Texas",48,4841980,116215.0,121099.0,6,1
+"Leander city, Texas",48,4842016,74067.0,139048.0,3,1
+"Leon Valley city, Texas",48,4842388,11446.0,59481.0,0,1
+"Levelland city, Texas",48,4842448,12466.0,58000.0,1,1
+"Lewisville city, Texas",48,4842508,131080.0,89233.0,9,1
+"Liberty city, Texas",48,4842568,8650.0,53833.0,1,1
+"Liberty Hill city, Texas",48,4842664,8371.0,115096.0,1,0
+"Lindale city, Texas",48,4842820,6644.0,83249.0,1,1
+"Little Elm city, Texas",48,4843012,54820.0,119219.0,2,0
+"Littlefield city, Texas",48,4843024,5822.0,60636.0,1,0
+"Live Oak city, Texas",48,4843096,15984.0,79696.0,1,1
+"Livingston town, Texas",48,4843132,5718.0,48841.0,1,1
+"Lockhart city, Texas",48,4843240,15326.0,68400.0,1,1
+"Longview city, Texas",48,4843888,82923.0,63340.0,5,1
+"Los Fresnos city, Texas",48,4844116,8291.0,61938.0,1,1
+"Lubbock city, Texas",48,4845000,264814.0,60895.0,19,1
+"Lucas city, Texas",48,4845012,8351.0,221364.0,0,0
+"Lufkin city, Texas",48,4845072,34251.0,57048.0,5,1
+"Luling city, Texas",48,4845096,5531.0,54818.0,0,0
+"Lumberton city, Texas",48,4845120,13963.0,107623.0,1,1
+"Mabank town, Texas",48,4845324,5187.0,54889.0,1,0
+"McAllen city, Texas",48,4845384,145385.0,61579.0,8,1
+"McGregor city, Texas",48,4845672,5761.0,72750.0,0,0
+"McKinney city, Texas",48,4845744,210600.0,124215.0,14,1
+"Manor city, Texas",48,4846440,18603.0,84529.0,1,1
+"Mansfield city, Texas",48,4846452,77510.0,121126.0,4,1
+"Manvel city, Texas",48,4846500,14758.0,118808.0,2,1
+"Marble Falls city, Texas",48,4846584,7752.0,57925.0,1,1
+"Marlin city, Texas",48,4846740,5516.0,36426.0,1,0
+"Marshall city, Texas",48,4846776,23825.0,55089.0,2,1
+"Melissa city, Texas",48,4847496,20136.0,138763.0,1,0
+"Mercedes city, Texas",48,4847700,16733.0,46904.0,0,1
+"Mesquite city, Texas",48,4847892,149299.0,72537.0,9,1
+"Mexia city, Texas",48,4847916,6859.0,42222.0,1,1
+"Midland city, Texas",48,4848072,136640.0,89585.0,4,1
+"Midlothian city, Texas",48,4848096,39356.0,126641.0,2,1
+"Mila Doce CDP, Texas",48,4848320,7731.0,50921.0,0,0
+"Mineola city, Texas",48,4848648,5068.0,53000.0,1,1
+"Mineral Wells city, Texas",48,4848684,15244.0,55929.0,1,1
+"Mission city, Texas",48,4848768,87038.0,60767.0,1,1
+"Mission Bend CDP, Texas",48,4848772,36586.0,67282.0,0,0
+"Missouri City city, Texas",48,4848804,76558.0,94390.0,4,1
+"Monahans city, Texas",48,4848936,7452.0,70677.0,1,0
+"Mont Belvieu city, Texas",48,4849068,9020.0,132781.0,2,0
+"Mount Pleasant city, Texas",48,4849800,16136.0,50515.0,2,1
+"Muleshoe city, Texas",48,4849968,5667.0,69097.0,1,0
+"Murillo CDP, Texas",48,4850092,8883.0,70609.0,0,0
+"Murphy city, Texas",48,4850100,21188.0,175699.0,1,1
+"Nacogdoches city, Texas",48,4850256,32197.0,39281.0,3,1
+"Nassau Bay city, Texas",48,4850376,5230.0,71696.0,2,0
+"Navasota city, Texas",48,4850472,8542.0,51276.0,1,0
+"Nederland city, Texas",48,4850580,18381.0,77570.0,1,1
+"New Braunfels city, Texas",48,4850820,104643.0,86021.0,7,1
+"Nolanville city, Texas",48,4851708,6690.0,72480.0,0,0
+"Northlake town, Texas",48,4852212,8283.0,123469.0,0,0
+"North Richland Hills city, Texas",48,4852356,70780.0,97305.0,3,1
+"Oak Point city, Texas",48,4853130,5887.0,126290.0,0,0
+"Odessa city, Texas",48,4853388,115322.0,73472.0,8,1
+"Olivarez CDP, Texas",48,4853934,6326.0,64599.0,0,0
+"Orange city, Texas",48,4854132,19177.0,62891.0,3,1
+"Palestine city, Texas",48,4854708,19136.0,44981.0,1,1
+"Palmview city, Texas",48,4854804,15921.0,43963.0,0,1
+"Paloma Creek South CDP, Texas",48,4854872,8860.0,121747.0,0,0
+"Pampa city, Texas",48,4854912,16659.0,56626.0,1,0
+"Paris city, Texas",48,4855080,24775.0,47239.0,1,1
+"Parker city, Texas",48,4855152,5999.0,229080.0,0,0
+"Pasadena city, Texas",48,4856000,149433.0,64927.0,8,1
+"Pearland city, Texas",48,4856348,127514.0,118842.0,4,1
+"Pearsall city, Texas",48,4856384,9045.0,49198.0,1,1
+"Pecan Grove CDP, Texas",48,4856482,24272.0,131937.0,1,0
+"Pecan Plantation CDP, Texas",48,4856498,6452.0,104993.0,0,0
+"Penitas city, Texas",48,4856696,6444.0,48993.0,0,0
+"Perryton city, Texas",48,4856912,8585.0,69514.0,1,0
+"Pflugerville city, Texas",48,4857176,65971.0,117799.0,4,1
+"Pharr city, Texas",48,4857200,80333.0,52814.0,4,1
+"Pilot Point city, Texas",48,4857476,5332.0,97933.0,1,0
+"Plainview city, Texas",48,4857980,19711.0,44768.0,1,0
+"Plano city, Texas",48,4858016,290594.0,112253.0,20,1
+"Pleasanton city, Texas",48,4858280,11011.0,65034.0,1,1
+"Port Arthur city, Texas",48,4858820,55828.0,46354.0,1,0
+"Port Isabel city, Texas",48,4858892,5111.0,32222.0,0,1
+"Portland city, Texas",48,4858904,20543.0,83865.0,1,1
+"Port Lavaca city, Texas",48,4858916,11358.0,70123.0,1,1
+"Port Neches city, Texas",48,4858940,13664.0,81637.0,0,0
+"Prairie View city, Texas",48,4859336,8431.0,21060.0,0,0
+"Primera town, Texas",48,4859540,5344.0,80116.0,1,0
+"Princeton city, Texas",48,4859576,25229.0,105200.0,1,1
+"Prosper town, Texas",48,4859696,37869.0,195281.0,2,1
+"Providence Village town, Texas",48,4859748,8721.0,110430.0,0,0
+"Raymondville city, Texas",48,4860836,10185.0,51442.0,1,1
+"Red Oak city, Texas",48,4861196,17077.0,104561.0,1,1
+"Rendon CDP, Texas",48,4861568,14632.0,117888.0,0,0
+"Richardson city, Texas",48,4861796,118731.0,98111.0,6,1
+"Richland Hills city, Texas",48,4861844,8493.0,66721.0,1,0
+"Richmond city, Texas",48,4861892,12582.0,50337.0,1,1
+"Rio Grande City city, Texas",48,4862168,15396.0,44577.0,1,1
+"River Oaks city, Texas",48,4862384,7584.0,63500.0,0,0
+"Roanoke city, Texas",48,4862504,10286.0,97295.0,1,1
+"Robinson city, Texas",48,4862588,12800.0,99289.0,2,0
+"Robstown city, Texas",48,4862600,10236.0,34436.0,1,1
+"Rockdale city, Texas",48,4862672,5523.0,60590.0,1,0
+"Rockport city, Texas",48,4862804,10683.0,72174.0,1,1
+"Rockwall city, Texas",48,4862828,51168.0,115580.0,7,1
+"Roma city, Texas",48,4863020,11545.0,24579.0,1,1
+"Rosenberg city, Texas",48,4863284,40646.0,65668.0,3,1
+"Round Rock city, Texas",48,4863500,127786.0,99287.0,9,1
+"Rowlett city, Texas",48,4863572,65463.0,112081.0,3,1
+"Royse City city, Texas",48,4863668,20037.0,116660.0,1,1
+"Rusk city, Texas",48,4863848,5477.0,53438.0,1,1
+"Sachse city, Texas",48,4864064,30491.0,131808.0,1,1
+"Saginaw city, Texas",48,4864112,24970.0,97276.0,2,1
+"Salida del Sol Estates CDP, Texas",48,4864307,7766.0,36097.0,0,0
+"San Angelo city, Texas",48,4864472,99674.0,65864.0,4,1
+"San Antonio city, Texas",48,4865000,1479835.0,65056.0,87,1
+"San Benito city, Texas",48,4865036,24709.0,43639.0,2,1
+"Sandy Oaks city, Texas",48,4865344,5396.0,50806.0,0,0
+"San Elizario city, Texas",48,4865360,10116.0,49977.0,0,0
+"Sanger city, Texas",48,4865408,9641.0,91075.0,1,0
+"San Juan city, Texas",48,4865516,36149.0,56562.0,0,0
+"San Leon CDP, Texas",48,4865564,6458.0,75446.0,0,0
+"San Marcos city, Texas",48,4865600,70897.0,51281.0,7,1
+"Sansom Park city, Texas",48,4865660,5392.0,42257.0,0,0
+"Santa Fe city, Texas",48,4865726,12901.0,99190.0,1,0
+"Santa Rita Ranch CDP, Texas",48,4865762,6586.0,160592.0,0,0
+"Savannah CDP, Texas",48,4866000,6469.0,142868.0,0,0
+"Scenic Oaks CDP, Texas",48,4866089,10569.0,174962.0,0,0
+"Schertz city, Texas",48,4866128,44050.0,99948.0,2,1
+"Seabrook city, Texas",48,4866392,13768.0,102726.0,1,0
+"Seagoville city, Texas",48,4866428,19352.0,66743.0,1,1
+"Sealy city, Texas",48,4866464,7053.0,56514.0,1,1
+"Seguin city, Texas",48,4866644,33754.0,64861.0,2,1
+"Selma city, Texas",48,4866704,11503.0,97066.0,1,0
+"Seminole city, Texas",48,4866764,7184.0,60390.0,1,0
+"Shady Hollow CDP, Texas",48,4867082,5709.0,170217.0,0,0
+"Sherman city, Texas",48,4867496,46397.0,58859.0,2,1
+"Sienna CDP, Texas",48,4867763,24992.0,177837.0,0,0
+"Silsbee city, Texas",48,4867832,6842.0,59907.0,1,1
+"Sinton city, Texas",48,4868036,5584.0,51701.0,1,1
+"Slaton city, Texas",48,4868180,5761.0,56676.0,1,0
+"Snyder city, Texas",48,4868624,11241.0,57902.0,1,1
+"Socorro city, Texas",48,4868636,37123.0,54744.0,2,1
+"Sonterra CDP, Texas",48,4868762,10563.0,92319.0,1,0
+"South Houston city, Texas",48,4869020,16033.0,53497.0,1,0
+"Southlake city, Texas",48,4869032,31137.0,250001.0,2,0
+"Spring CDP, Texas",48,4869596,68580.0,88997.0,1,0
+"Stafford city, Texas",48,4869908,17401.0,87432.0,2,1
+"Steiner Ranch CDP, Texas",48,4870154,18619.0,190523.0,0,0
+"Stephenville city, Texas",48,4870208,21682.0,53015.0,2,1
+"Sugar Land city, Texas",48,4870808,110016.0,136217.0,5,1
+"Sulphur Springs city, Texas",48,4870904,16401.0,62397.0,1,1
+"Sunnyvale town, Texas",48,4871156,8336.0,170348.0,0,1
+"Sweetwater city, Texas",48,4871540,10385.0,44892.0,1,1
+"Taylor city, Texas",48,4871948,17136.0,75508.0,1,1
+"Temple city, Texas",48,4872176,89602.0,68204.0,5,1
+"Terrell city, Texas",48,4872284,20366.0,65842.0,3,1
+"Terrell Hills city, Texas",48,4872296,5070.0,186400.0,0,0
+"Texarkana city, Texas",48,4872368,35992.0,50573.0,5,1
+"Texas City city, Texas",48,4872392,55364.0,68776.0,2,1
+"The Colony city, Texas",48,4872530,45454.0,114511.0,1,1
+"The Woodlands CDP, Texas",48,4872656,121002.0,140701.0,6,1
+"Timberwood Park CDP, Texas",48,4873057,35413.0,157100.0,0,0
+"Tomball city, Texas",48,4873316,13655.0,78562.0,2,1
+"Town of Pecos city, Texas",48,4873493,10926.0,60943.0,1,0
+"Travis Ranch CDP, Texas",48,4873562,9025.0,83801.0,0,0
+"Trophy Club town, Texas",48,4873710,13733.0,201054.0,0,0
+"Tyler city, Texas",48,4874144,109215.0,67486.0,9,1
+"Universal City city, Texas",48,4874408,20189.0,74811.0,1,1
+"University Park city, Texas",48,4874492,25155.0,250001.0,0,0
+"Uvalde city, Texas",48,4874588,15417.0,51141.0,1,1
+"Van Alstyne city, Texas",48,4874924,5952.0,102469.0,1,0
+"Venus town, Texas",48,4875236,6745.0,106023.0,0,1
+"Vernon city, Texas",48,4875308,9848.0,51114.0,1,0
+"Victoria city, Texas",48,4875428,65625.0,67226.0,4,1
+"Vidor city, Texas",48,4875476,9708.0,62192.0,1,1
+"Waco city, Texas",48,4876000,143570.0,54365.0,11,1
+"Wake Village city, Texas",48,4876096,5867.0,71574.0,0,0
+"Watauga city, Texas",48,4876672,23233.0,91171.0,1,1
+"Waxahachie city, Texas",48,4876816,45347.0,85723.0,3,1
+"Weatherford city, Texas",48,4876864,35788.0,81516.0,1,1
+"Webster city, Texas",48,4876948,12366.0,61264.0,0,1
+"Wells Branch CDP, Texas",48,4877196,13523.0,66656.0,0,1
+"Weslaco city, Texas",48,4877272,42229.0,59551.0,2,1
+"West Livingston CDP, Texas",48,4877662,8199.0,61943.0,0,0
+"West Odessa CDP, Texas",48,4877728,32594.0,65234.0,0,0
+"West University Place city, Texas",48,4877956,14982.0,250001.0,0,0
+"Wharton city, Texas",48,4878136,8724.0,58212.0,1,1
+"Whitehouse city, Texas",48,4878388,9122.0,99458.0,1,0
+"White Oak city, Texas",48,4878436,6235.0,101027.0,1,1
+"White Settlement city, Texas",48,4878544,18150.0,56784.0,1,0
+"Wichita Falls city, Texas",48,4879000,102581.0,60177.0,5,1
+"Willis city, Texas",48,4879408,6878.0,68632.0,1,1
+"Willow Park city, Texas",48,4879492,5874.0,132045.0,1,1
+"Wilmer city, Texas",48,4879576,6391.0,59626.0,0,0
+"Windcrest city, Texas",48,4879672,5820.0,89844.0,1,1
+"Wolfforth city, Texas",48,4879972,6701.0,106250.0,0,0
+"Woodway city, Texas",48,4880224,9570.0,115108.0,0,0
+"Wylie city, Texas",48,4880356,60334.0,119522.0,2,1
+"Yoakum city, Texas",48,4880560,5846.0,46810.0,0,0

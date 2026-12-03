@@ -1,0 +1,311 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,259306269,McDonald's,McDonald's,Kentucky,38.0518639,-85.5384207,Mount Washington,Oakbrook Drive,40047-7552
+node,666530645,McDonald's,McDonald's,Kentucky,38.227423,-84.5361107,Georgetown,Connector Road,40324-9729
+node,687627313,McDonald's,McDonald's,Kentucky,37.8973901,-84.5664213,Nicholasville,Imperial Highway,40356-2502
+node,1560801656,Freddy's,Freddy's,Kentucky,37.7321918,-84.2813124,Richmond,Eastern Bypass,40475
+node,1586515849,Five Guys,Five Guys,Kentucky,38.0017859,-84.5204016,Lexington,Nicholasville Road,40503
+node,1619118549,McDonald's,McDonald's,Kentucky,36.8805373,-87.7381864,,,
+node,1693366456,McDonald's,McDonald's,Kentucky,37.7522089,-87.0582501,Owensboro,Highway 54,42303
+node,1715657088,McDonald's,McDonald's,Kentucky,37.8720608,-84.5982367,Nicholasville,South Hendren Way,40356
+node,2294894555,Five Guys,Five Guys,Kentucky,38.306275,-85.5777458,Louisville,Summit Plaza Drive,40241
+node,2294940813,McDonald's,McDonald's,Kentucky,37.7570609,-87.1466408,Owensboro,Parrish Avenue,42301-2688
+node,2345181323,McDonald's,McDonald's,Kentucky,37.6970799,-83.9876495,,,
+node,2439686046,McDonald's,McDonald's,Kentucky,36.9253924,-88.342535,,,
+node,2677459095,McDonald's,McDonald's,Kentucky,37.5854158,-84.284389,,,
+node,2727971894,McDonald's,McDonald's,Kentucky,37.8272049,-85.7234921,,,
+node,2767117709,McDonald's,McDonald's,Kentucky,38.0529278,-84.7153624,,,
+node,3011055080,McDonald's,McDonald's,Kentucky,37.0802031,-88.6773932,Paducah,Hinkleville Road,42001
+node,3091989120,McDonald's,McDonald's,Kentucky,37.7515264,-84.8446295,,,
+node,3152422737,McDonald's,McDonald's,Kentucky,36.8511832,-86.8912094,,,
+node,3159605296,McDonald's,McDonald's,Kentucky,36.6116127,-88.3157718,,,
+node,3181997804,McDonald's,McDonald's,Kentucky,37.037367,-84.6260178,,,
+node,3204404864,McDonald's,McDonald's,Kentucky,38.495659,-82.6724702,Ashland,Russell Road,41101-7192
+node,3219165174,McDonald's,McDonald's,Kentucky,38.1513505,-85.0696071,,,
+node,3237929026,McDonald's,McDonald's,Kentucky,37.0931828,-85.3041026,Columbia,Jamestown Street,42728
+node,3301630627,McDonald's,McDonald's,Kentucky,37.2732013,-85.4956806,,,
+node,3301694608,McDonald's,McDonald's,Kentucky,37.3446351,-85.3400481,,,
+node,3301835510,McDonald's,McDonald's,Kentucky,37.8058397,-85.4520296,,,
+node,3364361406,Five Guys,Five Guys,Kentucky,38.2430461,-85.5085644,Middletown,Shelbyville Road,40223
+node,3420360693,McDonald's,McDonald's,Kentucky,38.5276787,-84.8313631,Owenton,South Main Street,40359
+node,3452841307,Five Guys,Five Guys,Kentucky,38.138599,-85.6680614,Louisville,Outer Loop,40219
+node,3864348459,McDonald's,McDonald's,Kentucky,37.4688683,-86.2939263,,,
+node,3873510786,McDonald's,McDonald's,Kentucky,37.1133963,-87.9001569,,,
+node,3897610490,McDonald's,McDonald's,Kentucky,36.6965688,-87.4524285,Oak Grove,Auburn Street,42262
+node,4072529948,McDonald's,McDonald's,Kentucky,36.942102,-86.4207395,Bowling Green,Scottsville Road,42101
+node,4526851078,McDonald's,McDonald's,Kentucky,38.2017079,-85.2680902,,,
+node,4526886772,McDonald's,McDonald's,Kentucky,37.8982398,-83.2841094,,,
+node,4578539810,McDonald's,McDonald's,Kentucky,37.473153,-82.5280407,,,
+node,4799560667,McDonald's,McDonald's,Kentucky,37.4111741,-87.7342544,,,
+node,4849851307,McDonald's,McDonald's,Kentucky,38.1863684,-85.6375555,Louisville,Bardstown Road,40220
+node,5239963573,McDonald's,McDonald's,Kentucky,38.1889383,-85.565692,Louisville,Ruckriegel Parkway,40299
+node,5267025315,McDonald's,McDonald's,Kentucky,37.5654954,-85.2625256,,,
+node,5789706653,McDonald's,McDonald's,Kentucky,37.779587,-87.0824873,Owensboro,East 4th Street,42303
+node,6146622428,McDonald's,McDonald's,Kentucky,38.1923381,-84.2771275,,,
+node,6668977597,Five Guys,Five Guys,Kentucky,39.0944881,-84.4966248,Newport,Levee Way,41071
+node,7177108646,McDonald's,McDonald's,Kentucky,37.1106581,-82.8037749,,,
+node,7367861291,McDonald's,McDonald's,Kentucky,37.3672406,-84.3370424,,,
+node,7983185895,McDonald's,McDonald's,Kentucky,37.1390724,-84.0977454,,,
+node,8033157332,McDonald's,McDonald's,Kentucky,37.6478978,-84.8039523,,,
+node,9343524887,McDonald's,McDonald's,Kentucky,38.4025135,-82.6012451,Catlettsburg,Louisa Road,41129
+node,9343532374,McDonald's,McDonald's,Kentucky,38.4358454,-82.6914733,Ashland,US Route 60,41101
+node,9418294908,McDonald's,McDonald's,Kentucky,37.2014074,-85.9354055,,,
+node,9448504168,McDonald's,McDonald's,Kentucky,37.1064599,-84.072794,,,
+node,9469530072,McDonald's,McDonald's,Kentucky,38.0872219,-84.5118686,Lexington,Georgetown Road,40511
+node,9695382572,Steak 'n Shake,Steak 'n Shake,Kentucky,36.984812,-86.4570695,,,42101
+node,10075465226,McDonald's,McDonald's,Kentucky,38.2060923,-85.3487276,,,
+node,10232218089,McDonald's,McDonald's,Kentucky,38.0860147,-83.8988481,,,
+node,11367184551,Freddy's,Freddy's,Kentucky,36.827073,-87.4718258,,,
+node,11409863866,Five Guys,Five Guys,Kentucky,37.7307745,-85.8845066,Elizabethtown,North Dixie Highway,42701
+node,11599347637,McDonald's,McDonald's,Kentucky,36.7643497,-83.7046221,Bell County,Kentucky Avenue,40977
+node,11653033000,McDonald's,McDonald's,Kentucky,36.7406419,-84.4728119,,,
+node,11748939442,McDonald's,McDonald's,Kentucky,36.9751155,-84.1079336,,,40701
+node,11748950005,McDonald's,McDonald's,Kentucky,37.9623377,-84.3869586,Lexington,Athens Boonesboro Road,40509
+node,11748950018,McDonald's,McDonald's,Kentucky,38.0407137,-84.4761745,Lexington,Winchester Road,40508
+node,11748963900,McDonald's,McDonald's,Kentucky,38.2765356,-84.5597531,Georgetown,Cherry Blossom Way,40324
+node,11748970005,McDonald's,McDonald's,Kentucky,38.4574092,-85.2992337,,Pendleton Road,40055
+node,11980061500,Five Guys,Five Guys,Kentucky,38.1249979,-85.8531598,Louisville,Dixie Highway 104,40258
+node,11982836627,Five Guys,Five Guys,Kentucky,38.9991375,-84.6528621,Florence,Mall Road,41042
+node,12087435069,Five Guys,Five Guys,Kentucky,38.2322993,-84.5369806,,,40324
+node,12271195094,McDonald's,McDonald's,Kentucky,37.6820333,-82.7780844,,North Lake Drive,41653
+node,12271218441,McDonald's,McDonald's,Kentucky,37.7627672,-86.4414212,,,40143
+node,12271222675,McDonald's,McDonald's,Kentucky,37.5177433,-82.5660963,,North Mayo Trail,41501
+node,12271246950,McDonald's,McDonald's,Kentucky,38.3717495,-82.7042,,State Route 180,41102
+node,12271251514,McDonald's,McDonald's,Kentucky,36.960634,-86.4684318,,Nashville Road,42101
+node,12271251515,McDonald's,McDonald's,Kentucky,36.9785598,-86.4693245,,Russellville Road,42101-3754
+node,12271256906,McDonald's,McDonald's,Kentucky,38.0880641,-83.1238563,,Ky 7,41171
+node,12271268719,McDonald's,McDonald's,Kentucky,38.6935143,-84.9386411,,Loves Drive,41083
+node,12271280874,McDonald's,McDonald's,Kentucky,37.5955865,-85.865114,,Glendale Hodgenville Road,42740
+node,12271280875,McDonald's,McDonald's,Kentucky,36.9515397,-86.438666,,Campbell Lane,42104
+node,12292374257,McDonald's,McDonald's,Kentucky,37.0490123,-88.5638218,,Clarks River Road,42001
+node,12292381630,McDonald's,McDonald's,Kentucky,37.0691458,-88.6261788,,Jackson Street,42001
+node,12292440261,McDonald's,McDonald's,Kentucky,37.2271712,-87.1675498,,North Main Street,42345-1774
+node,12292462003,McDonald's,McDonald's,Kentucky,36.6784903,-87.4048158,,Pembroke Oak Grove Road,42262
+node,12678183701,Freddy's Frozen Custard & Steakburgers,Freddy's,Kentucky,38.1554439,-85.5892919,,Bardstown Road,40291
+node,13260944854,Freddy's,Freddy's,Kentucky,37.7201594,-85.8994935,Elizabethtown,Ring Road,42701
+node,13310012128,Steak 'n Shake,Steak 'n Shake,Kentucky,37.9491424,-84.5413235,Nicholasville,Bethel Harvest Dr,40356
+node,14334437887,Five Guys,Five Guys,Kentucky,39.03835,-84.4546405,,,
+node,14374060124,Freddy's,Freddy's,Kentucky,37.996298,-85.7076285,,,
+way,24657155,McDonald's,McDonald's,Kentucky,38.21502044,-85.75476816,Louisville,Warnock Street,40208
+way,28501357,McDonald's,McDonald's,Kentucky,38.070837387500006,-84.47795918749999,Lexington,Russell Cave Road,40511
+way,42049911,McDonald's,McDonald's,Kentucky,39.01693185714286,-84.50933382857144,Taylor Mill,Old Taylor Mill Road,41015
+way,42267413,Steak 'n Shake,Steak 'n Shake,Kentucky,39.01626642,-84.63570161999999,Florence,Foltz Drive,41042
+way,42507018,McDonald's,McDonald's,Kentucky,38.98825984,-84.64181352,Florence,Dream Street,41042-1801
+way,60255725,McDonald's,McDonald's,Kentucky,39.04770567999999,-84.57700759999999,Crescent Springs,Hazlewood Drive,41017
+way,74841462,McDonald's,McDonald's,Kentucky,38.01947049411765,-84.4154361529412,Lexington,Plaudit Place,40509
+way,80307649,McDonald's,McDonald's,Kentucky,39.08731642,-84.51949318000001,Covington,Philadelphia Street,41011-1236
+way,102923763,Culver's,Culver's,Kentucky,37.7553096,-87.06828929999999,Owensboro,Highland Pointe Drive,42303
+way,102923772,McDonald's,McDonald's,Kentucky,38.97458445454545,-84.66144496363636,Union,US Highway 42,41042
+way,116755758,McDonald's,McDonald's,Kentucky,39.01047916,-84.46949299999999,Wilder,Saint Johns Lane,41076
+way,118408341,McDonald's,McDonald's,Kentucky,39.02488505714286,-84.53535769999999,Edgewood,Sperti Drive,41017
+way,138389601,McDonald's,McDonald's,Kentucky,39.015221440000005,-84.67504306,Florence,Centennial Circle,41042
+way,147580002,McDonald's,McDonald's,Kentucky,37.003884722222224,-88.3283184888889,,,
+way,148941847,McDonald's,McDonald's,Kentucky,39.09787996,-84.48287486000001,Bellevue,Donnermeyer Drive,41073-1301
+way,159137827,McDonald's,McDonald's,Kentucky,38.64313847142857,-83.77890072857143,,,
+way,159487022,McDonald's,McDonald's,Kentucky,37.34815958571429,-87.49771217142857,,,
+way,160709694,McDonald's,McDonald's,Kentucky,39.02167572857143,-84.5885893,Erlanger,Dixie Highway,41018-1826
+way,176919669,McDonald's,McDonald's,Kentucky,39.078602728571425,-84.48055768571429,Newport,Monmouth Street,41071
+way,184697288,McDonald's,McDonald's,Kentucky,37.844821360000005,-84.32601525999999,,,
+way,184698454,Steak 'n Shake,Steak 'n Shake,Kentucky,37.7358249,-84.32692924,Richmond,Colby Taylor Drive,40475
+way,184698460,McDonald's,McDonald's,Kentucky,37.736936459999995,-84.31087679999999,Richmond,Eastern By-Pass,40475
+way,196629328,McDonald's,McDonald's,Kentucky,39.004639757142854,-84.62117860000001,Florence,Dixie Highway,41042-2108
+way,202640359,McDonald's,McDonald's,Kentucky,38.858552540000005,-84.61871398,Walton,Mary Grubb'S Highway,41094
+way,208654638,McDonald's,McDonald's,Kentucky,39.04561306666667,-84.50487075,Covington,Winston Avenue,41015-1706
+way,225408618,Steak 'n Shake,Steak 'n Shake,Kentucky,38.95684164,-84.63111547999999,Florence,Mount Zion Road,41042
+way,227067726,McDonald's,McDonald's,Kentucky,38.91634665714286,-84.6336547,Walton,Richwood Road,41094-9521
+way,227968822,McDonald's,McDonald's,Kentucky,37.68740178,-87.91358746,,North Morgan Street,42437
+way,233447404,McDonald's,McDonald's,Kentucky,38.65091494,-85.12502878000001,,,
+way,242120423,McDonald's,McDonald's,Kentucky,38.04251056,-84.42411336,Lexington,Elkhorn Road,40509
+way,242210049,McDonald's,McDonald's,Kentucky,38.928881511111115,-84.54525166666667,Independence,Declaration Drive,41051
+way,242461470,McDonald's,McDonald's,Kentucky,39.06660755714286,-84.70237158571429,Hebron,Petersburg Road,41048
+way,243421917,McDonald's,McDonald's,Kentucky,38.00735457777778,-84.21235432222223,,,
+way,243532667,McDonald's,McDonald's,Kentucky,38.67774253,-84.34399784,Falmouth,Ridgeway Avenue,41040
+way,243610809,McDonald's,McDonald's,Kentucky,38.005427114285716,-84.57302235714285,Lexington,Palomar Centre Drive,40513
+way,243998308,Culver's,Culver's,Kentucky,37.994383553846156,-84.53152143076923,Lexington,Meijer Way,40503
+way,247922387,Culver's,Culver's,Kentucky,38.973419357142866,-84.66285915714286,Florence,U.S. Highway 42,41042
+way,249043241,McDonald's,McDonald's,Kentucky,37.796829744444445,-85.91515597777779,Radcliff,South Dixie Boulevard,40160
+way,255220403,McDonald's,McDonald's,Kentucky,37.1345735,-85.97128891999999,,,
+way,257413382,McDonald's,McDonald's,Kentucky,37.56744338,-84.31197238,Berea,Brenwood Street,40403
+way,257711553,McDonald's,McDonald's,Kentucky,38.04242362,-84.50289615999999,Lexington,South Limestone,40508
+way,290393667,McDonald's,McDonald's,Kentucky,36.91751934285714,-84.12781344285715,Corbin,Cumberland Falls Highway,40701
+way,315996542,McDonald's,McDonald's,Kentucky,38.472059619999996,-82.62722572,Ashland,Winchester Avenue,41101-7838
+way,316105404,Freddy's,Freddy's,Kentucky,38.0084616,-84.5184039,Lexington,Nicholasville Road,
+way,316428811,McDonald's,McDonald's,Kentucky,38.15782584,-84.67654428,Midway,Green Gable Drive,40347
+way,316464681,McDonald's,McDonald's,Kentucky,38.379507600000004,-84.3086322857143,,,
+way,317288764,Steak 'n Shake,Steak 'n Shake,Kentucky,38.161761260000006,-84.89619356,Frankfort,Leonardwood Drive,40601
+way,317385523,McDonald's,McDonald's,Kentucky,38.02567416666667,-84.5356113,Lexington,Harrodsburg Road,40503
+way,318032250,McDonald's,McDonald's,Kentucky,38.0011669,-84.52079212000002,Lexington,Nicholasville Road,40503
+way,329388223,McDonald's,McDonald's,Kentucky,38.22347764166667,-85.68463954999999,Louisville,Taylorsville Road,40205
+way,329509359,McDonald's,McDonald's,Kentucky,38.28282657272727,-85.62896190000001,Louisville,Brownsboro Road,40222-6438
+way,329542803,McDonald's,McDonald's,Kentucky,38.29015431538461,-85.5110779076923,Louisville,La Grange Road,40245
+way,329544755,McDonald's,McDonald's,Kentucky,38.258167461111114,-85.70272693333334,Louisville,Brownsboro Road,40206
+way,329551044,McDonald's,McDonald's,Kentucky,38.246862908695654,-85.52630272608697,Middletown,Shelbyville Road,40243
+way,329933252,McDonald's,McDonald's,Kentucky,38.23664186363636,-85.71726557272727,Louisville,Bardstown Road,40204
+way,330402473,McDonald's,McDonald's,Kentucky,38.20645958947368,-85.66790326315791,Louisville,Bardstown Road,40218
+way,330532715,McDonald's,McDonald's,Kentucky,38.267338782352944,-85.78353567058824,Louisville,North 22nd Street,40203
+way,330976158,McDonald's,McDonald's,Kentucky,38.246289181818184,-85.75549614545456,Louisville,West Broadway,40202
+way,331282657,McDonald's,McDonald's,Kentucky,38.25351526470589,-85.74527050588236,Louisville,East Market Street,40202
+way,332312550,McDonald's,McDonald's,Kentucky,38.21444693529412,-85.79668564705884,Shively,Dixie Highway,40216-5202
+way,332420212,McDonald's,McDonald's,Kentucky,38.339135999999996,-85.62051222,Prospect,Timber Ridge Drive,40059
+way,334690602,McDonald's,McDonald's,Kentucky,38.13631219411765,-85.7120082352941,Louisville,Outer Loop,40219
+way,336419478,McDonald's,McDonald's,Kentucky,38.15800764705882,-85.66059108235295,Louisville,Shepherdsville Road,40228
+way,336481892,McDonald's,McDonald's,Kentucky,38.15761669444444,-85.70837887222221,Louisville,Fern Valley Road,40213
+way,336682483,Steak 'n Shake,Steak 'n Shake,Kentucky,38.29702636666667,-85.5529515,Louisville,Fischer Park Drive,40241
+way,337083572,McDonald's,McDonald's,Kentucky,38.24889466923077,-85.79792185384616,Louisville,West Broadway,40211
+way,337104532,McDonald's,McDonald's,Kentucky,38.21139711818182,-85.7208904272727,Louisville,Poplar Level Road,40213
+way,337112646,McDonald's,McDonald's,Kentucky,38.197818365,-85.732211325,Louisville,Preston Highway,40213-1359
+way,337122285,McDonald's,McDonald's,Kentucky,38.28553410000001,-85.57857269090908,Rolling Hills,Westport Road,40242
+way,337130912,McDonald's,McDonald's,Kentucky,38.25859345882354,-85.63938505882352,St Matthews,North Hubbards Lane,40207
+way,337188515,McDonald's,McDonald's,Kentucky,38.25067237333334,-85.62161228,St Matthews,Shelbyville Road,40207
+way,337275393,McDonald's,McDonald's,Kentucky,38.24722253333333,-85.77211996666665,Louisville,West Broadway,40203
+way,337494373,McDonald's,McDonald's,Kentucky,38.20039627999999,-85.78300529999999,Louisville,Taylor Boulevard,40215
+way,337501555,McDonald's,McDonald's,Kentucky,38.26399818,-85.56838658,Lyndon,Ormsby Station Road,40223
+way,337607798,McDonald's,McDonald's,Kentucky,38.2116100882353,-85.59757013529412,Jeffersontown,Citadel Way,40220
+way,337607802,Steak 'n Shake,Steak 'n Shake,Kentucky,38.21171253999999,-85.5948257,Louisville,South Hurstbourne Parkway,40220
+way,337707580,McDonald's,McDonald's,Kentucky,38.219077666666664,-85.62881324444444,Louisville,Breckenridge Lane,40220
+way,337711910,McDonald's,McDonald's,Kentucky,38.2309156,-85.64062742000002,St Matthews,Breckenridge Lane,40207
+way,337714718,Five Guys,Five Guys,Kentucky,38.250818620000004,-85.63764431999999,St Matthews,Shelbyville Road,40207
+way,337833528,Culver's,Culver's,Kentucky,38.18374400769231,-85.60754285384616,Louisville,South Hurstbourne Parkway,40299
+way,338206990,McDonald's,McDonald's,Kentucky,38.168379699999996,-85.70687910000001,Louisville,Preston Highway,40219
+way,338215079,Steak 'n Shake,Steak 'n Shake,Kentucky,38.13851541818181,-85.67832361818184,Louisville,Outer Loop,40219
+way,338229199,McDonald's,McDonald's,Kentucky,38.13293315294118,-85.68417932352943,Louisville,Preston Highway,40219
+way,338405625,McDonald's,McDonald's,Kentucky,38.16323717272727,-85.59733279999999,Louisville,Bardstown Road,40291-1912
+way,338411488,Culver's,Culver's,Kentucky,38.095743854545454,-85.67208142727272,Louisville,Interchange Drive,40229
+way,338932377,McDonald's,McDonald's,Kentucky,37.61712268,-84.77139928,,,
+way,339054847,McDonald's,McDonald's,Kentucky,38.17439895238095,-85.76700075714285,Louisville,South 3rd Street,40214
+way,339223324,McDonald's,McDonald's,Kentucky,38.195475439999996,-85.8416955,Louisville,Cane Run Road,40216
+way,339234542,McDonald's,McDonald's,Kentucky,38.144813489473684,-85.77722969473683,Louisville,3rd Street Road,40214
+way,339254317,McDonald's,McDonald's,Kentucky,38.10335686923077,-85.86890023846155,Louisville,Dixie Highway,40272
+way,339255616,McDonald's,McDonald's,Kentucky,38.12794756923077,-85.85042153846153,Louisville,Dixie Highway,40258
+way,339259012,McDonald's,McDonald's,Kentucky,38.15252694736842,-85.83562058421053,Louisville,Dixie Highway,40258
+way,339264096,McDonald's,McDonald's,Kentucky,38.177332752941176,-85.8209669,Shively,Dixie Highway,40216
+way,339647459,McDonald's,McDonald's,Kentucky,38.14427084,-85.87136507999999,Louisville,Greenwood Road,40258
+way,343474657,McDonald's,McDonald's,Kentucky,38.22832745833333,-85.57820935833335,Hurstbourne,South Hurstbourne Parkway,40222
+way,343716084,McDonald's,McDonald's,Kentucky,38.216517142857136,-85.53970100714287,Jeffersontown,Bluegrass Parkway,40299
+way,359917492,McDonald's,McDonald's,Kentucky,37.14859373846154,-84.11405955384615,,West Daniel Boone Parkway,
+way,365726446,McDonald's,McDonald's,Kentucky,37.866275745454544,-87.57343109090908,Henderson,US Highway 41 North,42420
+way,375245314,McDonald's,McDonald's,Kentucky,38.074742328571425,-83.94931837142857,Mount Sterling,Northview Drive,40353
+way,375245388,McDonald's,McDonald's,Kentucky,36.6685447,-86.55867714,,,
+way,375247538,McDonald's,McDonald's,Kentucky,37.854422119999995,-82.51540054,,,
+way,381412613,McDonald's,McDonald's,Kentucky,37.62744644,-84.57974732,,,
+way,381413130,McDonald's,McDonald's,Kentucky,37.54183648,-84.65552056,,,
+way,383656758,McDonald's,McDonald's,Kentucky,37.28808725555556,-83.21020255555555,,,
+way,389391157,McDonald's,McDonald's,Kentucky,38.06849464285715,-84.91870008571428,Lawrenceburg,Commerce Way,40342
+way,390929203,McDonald's,McDonald's,Kentucky,37.956165080000005,-84.53799212,Nicholasville,East Brannon Road,40356
+way,392190055,McDonald's,McDonald's,Kentucky,37.656103692307695,-82.27295504615384,,,
+way,398887139,McDonald's,McDonald's,Kentucky,38.04004545714287,-85.34097272857143,Taylorsville,Taylorsville Road,40071
+way,401806600,Steak 'n Shake,Steak 'n Shake,Kentucky,38.01823661818182,-84.41916895454546,Lexington,Alysheba Way,40509
+way,401808055,Culver's,Culver's,Kentucky,38.02067298461539,-84.4216058846154,Lexington,Paul Jones Way,40509-2220
+way,401890347,McDonald's,McDonald's,Kentucky,38.04740014347826,-84.55317555652174,Lexington,Versailles Road,40504-1605
+way,402559102,McDonald's,McDonald's,Kentucky,37.985541655555565,-84.4602105,Lexington,Pimlico Parkway,40517-4028
+way,402577139,McDonald's,McDonald's,Kentucky,37.97738115454546,-84.53013929999999,Lexington,Marketplace Drive,40513
+way,402994069,McDonald's,McDonald's,Kentucky,38.06690914615385,-84.52662,Lexington,Leestown Road,40510
+way,403400306,McDonald's,McDonald's,Kentucky,38.03399303,-84.45419719,Lexington,East New Circle Road,40505-4137
+way,403529390,McDonald's,McDonald's,Kentucky,38.170254820000004,-84.89812182,Frankfort,Limestone Lane,40601-4314
+way,403762661,McDonald's,McDonald's,Kentucky,37.969535005882356,-84.50010145882354,Lexington,Tates Creek Centre Drive,40517
+way,412531389,Steak 'n Shake,Steak 'n Shake,Kentucky,38.22708860000001,-84.53497946,Georgetown,Magnolia Drive,40324
+way,438321532,McDonald's,McDonald's,Kentucky,37.043301577777775,-86.21047577777777,Smiths Grove,Smiths Grove- Scottsville Road,42171
+way,460200351,McDonald's,McDonald's,Kentucky,38.98658353846154,-84.40292233076924,Alexandria,Alexandria Pike,41001
+way,474079194,McDonald's,McDonald's,Kentucky,38.40095773846154,-85.37608732307693,La Grange,West Crystal Drive,40031
+way,540023375,McDonald's,McDonald's,Kentucky,38.2099967,-85.20457176,,,
+way,543977747,McDonald's,McDonald's,Kentucky,38.34103712857143,-82.94363321428571,,,
+way,546663441,McDonald's,McDonald's,Kentucky,37.7236599,-87.12451847999999,Owensboro,Frederica Street,42301
+way,548272428,McDonald's,McDonald's,Kentucky,37.74894502,-87.11379498,Owensboro,Frederica Street,42301
+way,554599318,McDonald's,McDonald's,Kentucky,37.04588556,-88.65527824,Paducah,Lone Oak Road,42001
+way,567649808,McDonald's,McDonald's,Kentucky,37.28946472857143,-87.11943745714287,,,
+way,589082641,McDonald's,McDonald's,Kentucky,38.42079841818182,-83.75418551818181,,,
+way,589218300,McDonald's,McDonald's,Kentucky,37.56211765454545,-82.76275666363637,Martin,Main Street,41649
+way,589226662,McDonald's,McDonald's,Kentucky,37.32388743076923,-84.9251114,,,
+way,602182833,McDonald's,McDonald's,Kentucky,38.52015713846154,-82.72069084615386,Flatwoods,Argillite Road,41139
+way,615369343,McDonald's,McDonald's,Kentucky,37.50483718,-82.53534366,Pikeville,Cassidy Boulevard,41501
+way,629541686,Culver's,Culver's,Kentucky,36.928355339999996,-86.41286622,Bowling Green,Scottsville Road,42104
+way,629541713,Culver's,Culver's,Kentucky,37.08412227142857,-84.61769031428571,Somerset,South Highway 27,42501
+way,629541714,Culver's,Culver's,Kentucky,38.22138384285714,-84.53964962857142,Georgetown,Cherry Blossom Way,40324
+way,629541722,Culver's,Culver's,Kentucky,37.73690884285714,-84.33068967142857,Richmond,Lantern Ridge Drive,40475
+way,629541774,Culver's,Culver's,Kentucky,36.62704563999999,-88.31324832,Murray,North 12th Street,42071
+way,642760276,McDonald's,McDonald's,Kentucky,37.65619852857143,-82.78314115714285,,,
+way,642829786,McDonald's,McDonald's,Kentucky,36.85775598181818,-83.87040469090908,,,
+way,643104197,McDonald's,McDonald's,Kentucky,36.81722006363637,-83.31656119090908,Harlan,US 421,40831
+way,644706348,McDonald's,McDonald's,Kentucky,37.06233473333334,-85.07138557777778,,,
+way,648795494,McDonald's,McDonald's,Kentucky,36.725903966666664,-84.16617517777777,,,
+way,656865435,McDonald's,McDonald's,Kentucky,37.73179433846154,-84.2759409076923,,,
+way,670296574,McDonald's,McDonald's,Kentucky,38.78671832857143,-84.60476727142859,Crittenden,Spears Lane,41030
+way,674165284,McDonald's,McDonald's,Kentucky,37.00817056000001,-85.92214952000002,,West Cherry Street,
+way,674165294,Freddy's,Freddy's,Kentucky,37.006742079999995,-85.92489077999998,,,
+way,681399628,McDonald's,McDonald's,Kentucky,38.18369095714286,-84.55623674285714,Georgetown,Southgate Drive,40324
+way,682738351,McDonald's,McDonald's,Kentucky,37.08681566,-88.08896006,,,
+way,689959571,Steak 'n Shake,Steak 'n Shake,Kentucky,37.731874312500004,-85.88495915,Elizabethtown,North Dixie Highway,42701
+way,698529382,McDonald's,McDonald's,Kentucky,36.849023980000005,-84.83576680000002,,,
+way,698770504,McDonald's,McDonald's,Kentucky,38.591703100000004,-83.32653228000001,,,
+way,733045342,McDonald's,McDonald's,Kentucky,37.09222140000001,-84.61877135714285,,,
+way,737711930,McDonald's,McDonald's,Kentucky,39.02598418,-84.44792995999998,Cold Spring,Alexandria Pike,41076
+way,741765292,Steak 'n Shake,Steak 'n Shake,Kentucky,37.0770754,-88.68811264,Paducah,Hinkleville Road,42001
+way,742358635,Freddy's,Freddy's,Kentucky,37.07830394285714,-88.68329612857144,,,
+way,742360219,Culver's,Culver's,Kentucky,37.07106848571429,-88.70381254285715,Paducah,US 60,42001
+way,744417754,McDonald's,McDonald's,Kentucky,38.3042601,-83.16172238,,,
+way,744660351,McDonald's,McDonald's,Kentucky,38.065259000000005,-85.69404695714286,Shepherdsville,Centre Drive,40165
+way,762891815,McDonald's,McDonald's,Kentucky,36.95804584,-84.07433438000001,Corbin,Master Street,40701
+way,764686766,McDonald's,McDonald's,Kentucky,38.180410018181824,-83.44400411818184,,,
+way,765284133,McDonald's,McDonald's,Kentucky,38.18968392,-83.4766484,,,
+way,771094025,McDonald's,McDonald's,Kentucky,37.701706442857144,-85.86788007142857,Elizabethtown,Dixie Highway West,42701
+way,775714488,McDonald's,McDonald's,Kentucky,36.51325262,-88.89047423999999,,,
+way,793369628,McDonald's,McDonald's,Kentucky,38.68318791428572,-84.60014338571429,,,
+way,866671688,McDonald's,McDonald's,Kentucky,37.327537559999996,-87.47997288,,,
+way,891732832,Freddy's,Freddy's,Kentucky,37.724784420000006,-87.12293517999998,Owensboro,Frederica Street,42301
+way,894060797,McDonald's,McDonald's,Kentucky,37.840003880000005,-85.93744527999999,Radcliff,South Dixie Boulevard,40160
+way,894786560,McDonald's,McDonald's,Kentucky,37.67271282222222,-85.91103333333332,Elizabethtown,Leitchfield Road,42724
+way,894866129,McDonald's,McDonald's,Kentucky,37.731365781818184,-85.88632137272728,Elizabethtown,North Dixie Highway,42701
+way,909394614,McDonald's,McDonald's,Kentucky,37.212182559999995,-86.69484196,,,
+way,916879074,McDonald's,McDonald's,Kentucky,37.26116182222222,-83.19978123333334,,,
+way,923598508,McDonald's,McDonald's,Kentucky,37.822203566666666,-82.81776156666666,,,
+way,924406832,McDonald's,McDonald's,Kentucky,36.613017027272726,-83.70383738181819,Middlesboro,North 12th Street,40965
+way,927796186,Freddy's,Freddy's,Kentucky,38.02680524,-84.40914733999999,Lexington,Polo Club Boulevard,40509
+way,936361123,McDonald's,McDonald's,Kentucky,36.7287548,-88.63143509999999,,,
+way,946782684,McDonald's,McDonald's,Kentucky,37.334070345454535,-88.08157205454546,,,
+way,964181261,Steak 'n Shake,Steak 'n Shake,Kentucky,38.48707098888889,-82.65273421111111,Ashland,Armco Road,41101
+way,968633913,Culver's,Culver's,Kentucky,37.71425512222223,-85.83093857777777,Elizabethtown,The Loop,42701
+way,970054811,McDonald's,McDonald's,Kentucky,37.552484172727276,-85.73486166363637,,,
+way,981068030,Shake Shack,Shake Shack,Kentucky,37.97674334,-84.52608572,Lexington,Summit at Fritz Farm,40517
+way,985514373,McDonald's,McDonald's,Kentucky,38.01626272,-84.46145176,Lexington,Richmond Road,40502
+way,1000616998,McDonald's,McDonald's,Kentucky,38.188322459999995,-85.51661311999999,Louisville,Taylorsville Road,40299
+way,1011257797,McDonald's,McDonald's,Kentucky,36.86498546666667,-88.35589264666666,,,
+way,1011679985,McDonald's,McDonald's,Kentucky,36.99021265384616,-86.42798053076923,Bowling Green,31 West Bypass,42103
+way,1012083704,McDonald's,McDonald's,Kentucky,36.73496162222222,-86.57751747777779,,,
+way,1012610622,Culver's,Culver's,Kentucky,37.72718166666667,-85.88286935555556,Elizabethtown,North Dixie Highway,42701
+way,1013764348,McDonald's,McDonald's,Kentucky,36.75121485454545,-86.19318479090909,,,
+way,1014032863,Culver's,Culver's,Kentucky,37.896484715384624,-84.5668478846154,Nicholasville,North Main Street,40356
+way,1014264076,McDonald's,McDonald's,Kentucky,36.703317444444444,-85.68989297777779,,,
+way,1016681065,McDonald's,McDonald's,Kentucky,36.988243419999996,-85.6390085,,,
+way,1017989220,McDonald's,McDonald's,Kentucky,36.69660283333334,-85.13578923333333,,,
+way,1020503091,McDonald's,McDonald's,Kentucky,37.28890462,-85.90312232,,,
+way,1041353963,Freddy's,Freddy's,Kentucky,37.835953664705876,-85.93542774117645,Radcliff,South Dixie Boulevard,40160
+way,1083431644,McDonald's,McDonald's,Kentucky,37.71462506,-85.83064148000001,Elizabethtown,The Loop,42701
+way,1089198658,McDonald's,McDonald's,Kentucky,38.567761888235296,-82.82760092941177,,,
+way,1116171979,McDonald's,McDonald's,Kentucky,38.32975798571429,-85.4652453857143,,,
+way,1124020471,Five Guys,Five Guys,Kentucky,37.0782744,-88.68381106000001,Paducah,Hinkleville Road,42001
+way,1132588858,McDonald's,McDonald's,Kentucky,37.74084585714286,-83.04740934285714,Salyersville,East Mountain Parkway,41465
+way,1168877378,McDonald's,McDonald's,Kentucky,38.102023620000004,-84.48421332,Lexington,Stanton Way,40511-1350
+way,1190671173,McDonald's,McDonald's,Kentucky,37.9908395625,-85.70817419999999,,,
+way,1226598887,Steak 'n Shake,Steak 'n Shake,Kentucky,37.29887634285715,-83.2004778,Hazard,Commodore Street,41701
+way,1229643618,McDonald's,McDonald's,Kentucky,37.98077145714285,-86.1633392142857,,,
+way,1229702726,McDonald's,McDonald's,Kentucky,37.433668340000004,-86.88592034,,N Main Street,
+way,1246870674,McDonald's,McDonald's,Kentucky,36.871522320000004,-87.498648,Hopkinsville,North Drive,42240
+way,1246870692,McDonald's,McDonald's,Kentucky,36.84432418,-87.48398699999998,Hopkinsville,Fort Campbell Boulevard,42240-4939
+way,1264631560,McDonald's,McDonald's,Kentucky,37.139454060000006,-83.76886299999998,,Muddy Gap Road,40962
+way,1264632177,McDonald's,McDonald's,Kentucky,37.77610167142858,-84.3203483,Richmond,Brandy Lane,40475
+way,1264633206,McDonald's,McDonald's,Kentucky,38.198037979999995,-84.83006616,Frankfort,Versailles Road,40601-3634
+way,1264633388,McDonald's,McDonald's,Kentucky,38.0202704,-84.90842656,,,40342-1365
+way,1264633502,McDonald's,McDonald's,Kentucky,38.3703317,-85.1794307,,North Main Street,40019
+way,1264636035,McDonald's,McDonald's,Kentucky,38.13429958,-85.58050484,Louisville,Bardstown Road,40291
+way,1264636206,McDonald's,McDonald's,Kentucky,38.083336071428576,-85.66837818571427,Hillview,Old Preston Highway North,40229
+way,1265283801,McDonald's,McDonald's,Kentucky,37.00740126,-86.37559272,Bowling Green,Hennessy Way,42101
+way,1284852183,McDonald's,McDonald's,Kentucky,37.83976886,-83.85799802,,Furnace Road,40380
+way,1290088721,McDonald's,McDonald's,Kentucky,37.69169708,-85.23319359999999,,Bardstown Road,40069
+way,1290763988,McDonald's,McDonald's,Kentucky,38.12539818,-82.62742005999999,,Old US Hwy 23,41230
+way,1301859435,McDonald's,McDonald's,Kentucky,37.56130802222222,-83.3986568,Jackson,KY-15,
+way,1352439858,Culver's,Culver's,Kentucky,38.20458053333333,-85.34904335555558,Simpsonville,,40067
+way,1383329562,McDonald's,McDonald's,Kentucky,37.835598455555555,-87.59073392222223,Henderson,South Green Street,42420-3539
+way,1390847515,Freddy's,Freddy's,Kentucky,36.67080428,-87.44394417999999,,,
+way,1502226033,McDonald's,McDonald's,Kentucky,36.604769999999995,-83.74047086666667,Middlesboro,West Cumberland Avenue,40965
+way,1524440310,McDonald's,McDonald's,Kentucky,38.38135876,-85.42801138,La Grange,Commerce Parkway,40031
+way,1543242180,Freddy's,Freddy's,Kentucky,38.39135746000001,-85.36488025999999,,,
+way,1573422803,Freddy's,Freddy's,Kentucky,37.83039052,-85.47653182,,,

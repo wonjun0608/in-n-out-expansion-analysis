@@ -1,0 +1,279 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,1057352003,McDonald's,McDonald's,Louisiana,30.4741184,-90.8638843,,,
+node,1155474707,McDonald's,McDonald's,Louisiana,29.9415782,-90.095291,New Orleans,South Claiborne Avenue,70125
+node,1507009094,McDonald's,McDonald's,Louisiana,29.802066,-90.8496025,,,
+node,1851661346,McDonald's,McDonald's,Louisiana,29.8819187,-90.0231041,Gretna,Lapalco Boulevard,70053
+node,2454220562,McDonald's,McDonald's,Louisiana,29.989545,-90.0578603,New Orleans,Elysian Fields Avenue,70122-3626
+node,3340434115,McDonald's,McDonald's,Louisiana,30.1088784,-92.0169538,Youngsville,East Milton Avenue,70592
+node,3446999932,McDonald's,McDonald's,Louisiana,30.3024747,-89.8253668,Slidell,Gause Boulevard West,70460
+node,3447034868,McDonald's,McDonald's,Louisiana,30.284353,-89.7536575,Slidell,Gause Road,70458-2209
+node,3447102851,McDonald's,McDonald's,Louisiana,30.4120472,-90.0416088,,,
+node,3484408693,McDonald's,McDonald's,Louisiana,30.3592907,-89.7500827,Pearl River,Highway 1090,70452
+node,3511066933,McDonald's,McDonald's,Louisiana,31.1261057,-93.2679944,,,
+node,4434642896,McDonald's,McDonald's,Louisiana,30.0732854,-90.4971439,La Place,West Airline Highway,70068-3331
+node,4576630458,McDonald's,McDonald's,Louisiana,30.0052322,-90.1721453,Metairie,Cleary Avenue,70002-5607
+node,4739719856,McDonald's,McDonald's,Louisiana,30.500414,-90.1082246,,,
+node,4808823734,McDonald's,McDonald's,Louisiana,32.9926274,-93.4619017,,,
+node,4814472290,McDonald's,McDonald's,Louisiana,30.2410362,-92.662935,,,
+node,5016880293,McDonald's,McDonald's,Louisiana,30.7856262,-91.370465,,,
+node,5188940822,Five Guys,Five Guys,Louisiana,29.9775752,-90.0978289,New Orleans,North Carrollton Avenue,70119
+node,5302934684,McDonald's,McDonald's,Louisiana,30.0619824,-90.6993145,,,
+node,5330395354,McDonald's,McDonald's,Louisiana,29.8765435,-90.4357991,Paradis,US-90,70080
+node,5629635960,McDonald's,McDonald's,Louisiana,30.4824249,-90.4151094,Hammond,South Airport Road,70403
+node,5969478756,McDonald's,McDonald's,Louisiana,29.986198,-91.8159908,New Iberia,East Admiral Doyle Drive,70560
+node,6109550110,McDonald's,McDonald's,Louisiana,32.804303,-93.0551987,,,
+node,6119230145,McDonald's,McDonald's,Louisiana,32.0870147,-92.0895106,,,
+node,6199857233,Five Guys,Five Guys,Louisiana,29.9598789,-90.1851682,Harahan,South Clearview Parkway,70123
+node,6656016068,Five Guys,Five Guys,Louisiana,29.8014219,-90.8177789,Thibodaux,North Canal Boulevard,70301
+node,6959268669,McDonald's,McDonald's,Louisiana,31.0545091,-93.2368416,,,
+node,6959287982,McDonald's,McDonald's,Louisiana,30.6820349,-91.4628044,,,
+node,6959296263,McDonald's,McDonald's,Louisiana,30.150064,-92.0935258,Lafayette,Johnston Street,70503
+node,6959296264,McDonald's,McDonald's,Louisiana,30.2677837,-90.9860846,Geismar,Highway 73,70734
+node,6982097539,McDonald's,McDonald's,Louisiana,32.7786976,-91.8895707,,,
+node,6982113264,McDonald's,McDonald's,Louisiana,30.2538833,-92.0384762,Lafayette,North University Avenue,70507
+node,6982127920,McDonald's,McDonald's,Louisiana,30.4673979,-90.1838681,Covington,Highway 1077,70433
+node,6982131346,McDonald's,McDonald's,Louisiana,30.0313004,-91.8415055,New Iberia,West Old Spanish Trail,70560
+node,6982134830,McDonald's,McDonald's,Louisiana,30.4381117,-90.453634,Ponchatoula,West Pine Street,70454
+node,6982137564,McDonald's,McDonald's,Louisiana,29.9694684,-90.0496584,New Orleans,Saint Claude Avenue,70117-7248
+node,7113343392,Shake Shack,Shake Shack,Louisiana,29.9955314,-90.2559895,,,
+node,7161387596,McDonald's,McDonald's,Louisiana,30.2813831,-91.2285962,,,
+node,7810783334,Five Guys,Five Guys,Louisiana,30.3615228,-91.0128012,Baton Rouge,Village Market Street,70817
+node,8519179234,McDonald's,McDonald's,Louisiana,29.9082985,-90.361812,Luling,Highway 90,70070
+node,8789865065,McDonald's,McDonald's,Louisiana,32.4891299,-93.7044419,Shreveport,Shreveport Barksdale Highway,71105-2408
+node,9102574921,McDonald's,McDonald's,Louisiana,32.4576023,-91.7579767,,,
+node,9778494979,McDonald's,McDonald's,Louisiana,29.8945441,-90.1134713,Marrero,Westbank Expressway,70072-2803
+node,9780024207,McDonald's,McDonald's,Louisiana,29.879603,-90.0981506,Marrero,Barataria Boulevard,70072
+node,9840497177,McDonald's,McDonald's,Louisiana,29.4681114,-90.3236139,,,
+node,10577209419,Five Guys,Five Guys,Louisiana,30.0203417,-90.2574223,Kenner,West Esplanade Avenue,70065
+node,10925649868,McDonald's,McDonald's,Louisiana,30.1696002,-90.8775328,,,
+node,10961348415,Whataburger,Whataburger,Louisiana,31.2638052,-92.4503391,Alexandria,South MacArthur Drive,71301
+node,11061618849,McDonald's,McDonald's,Louisiana,30.8460252,-91.0013251,,,
+node,11062776213,McDonald's,McDonald's,Louisiana,30.4945035,-92.4379405,,,
+node,11068211785,McDonald's,McDonald's,Louisiana,30.3904931,-91.161626,Baton Rouge,Creek Centre Drive,70820
+node,11068211801,Whataburger,Whataburger,Louisiana,30.3892626,-91.1597146,Baton Rouge,Creek Centre Drive,70820
+node,11073516261,McDonald's,McDonald's,Louisiana,30.3543233,-91.1088692,Baton Rouge,Burbank Drive,70810
+node,11075381169,Five Guys,Five Guys,Louisiana,30.1590177,-92.0521096,Lafayette,Ambassador Caffery Parkway,70508
+node,11265572270,McDonald's,McDonald's,Louisiana,30.8438306,-90.1593745,,,
+node,11599305317,McDonald's,McDonald's,Louisiana,29.699154,-91.1971316,Saint Mary Parish,,70380
+node,11770351080,McDonald's,McDonald's,Louisiana,29.9830298,-92.1306736,Abbeville,Veterans Memorial Drive,70510
+node,11829038886,Five Guys,Five Guys,Louisiana,30.431164,-91.112586,Baton Rouge,Corporate Boulevard,70809
+node,11978943156,Shake Shack,Shake Shack,Louisiana,29.9513199,-90.0658033,New Orleans,Canal Street,70130
+node,11990912591,McDonald's,McDonald's,Louisiana,30.2643616,-91.9931086,,Louisiana Avenue,70501
+node,11990936574,McDonald's,McDonald's,Louisiana,29.8694832,-90.0768067,,Lapalco Boulevard,70058
+node,12006104669,McDonald's,McDonald's,Louisiana,29.6831901,-91.2625685,,,70380
+node,12042605070,McDonald's,McDonald's,Louisiana,30.4821355,-90.5789399,,,70711
+node,12103737140,McDonald's,McDonald's,Louisiana,30.2140824,-92.022589,,Johnston Street,70503
+node,12103761600,McDonald's,McDonald's,Louisiana,29.9633554,-90.1119169,,South Carrollton Avenue,70118
+node,12271336469,McDonald's,McDonald's,Louisiana,31.2759649,-92.4813406,,Jackson Street,71303-2506
+node,12271337935,McDonald's,McDonald's,Louisiana,31.3447184,-92.5194835,,Old Boyce Highway,71303
+node,12271337940,McDonald's,McDonald's,Louisiana,31.1038462,-92.0613813,,Slim Lemoine Road,71350
+node,12271351954,McDonald's,McDonald's,Louisiana,31.2620915,-92.447779,,South Macarthur Drive,71302
+node,12271373425,McDonald's,McDonald's,Louisiana,30.6872306,-92.2643023,,Tate Cove Road,70586
+node,12271375252,McDonald's,McDonald's,Louisiana,30.5186514,-92.0722332,,Cresswell Lane,70570-7813
+node,12288654632,McDonald's,McDonald's,Louisiana,30.1985983,-93.2122408,,East Prien Lake Road,70601-8611
+node,12288678976,McDonald's,McDonald's,Louisiana,32.4029077,-93.8150821,,West Bert Kouns Industrial Loop,71118-2924
+node,12288678977,McDonald's,McDonald's,Louisiana,30.1801154,-93.2189211,,Ryan Street,70605
+node,12288678988,McDonald's,McDonald's,Louisiana,30.5458123,-91.9642949,,,70577
+node,12288679072,McDonald's,McDonald's,Louisiana,30.814269,-92.6653642,,,71463-2812
+node,12288679399,McDonald's,McDonald's,Louisiana,30.85188,-93.289576,,North Pine Street,70634
+node,12288694944,McDonald's,McDonald's,Louisiana,32.4535255,-93.7464228,,Line Avenue,71106-2038
+node,12288700867,McDonald's,McDonald's,Louisiana,32.0374706,-93.6975904,,Polk Street,71052
+node,12288713177,McDonald's,McDonald's,Louisiana,30.4866864,-92.8491673,,,70648
+node,12288713183,McDonald's,McDonald's,Louisiana,30.5584017,-91.1337828,,Plank Road,70811
+node,12288713385,McDonald's,McDonald's,Louisiana,32.441481,-93.7818577,,Mansfield Road,71108-5202
+node,12288713386,McDonald's,McDonald's,Louisiana,30.2840866,-91.9070905,,East Mills Avenue,70517
+node,12288718177,McDonald's,McDonald's,Louisiana,30.189081,-92.062721,,Johnston Street,70503
+node,12288725309,McDonald's,McDonald's,Louisiana,30.450558,-93.431098,,East 4th Street,70633
+node,12288729266,McDonald's,McDonald's,Louisiana,30.2435612,-92.0109674,,Northeast Evangeline Thruway,70501
+node,12288729335,McDonald's,McDonald's,Louisiana,30.5202161,-91.177258,,Harding Boulevard,70807-5440
+node,12288729922,McDonald's,McDonald's,Louisiana,30.2534503,-92.2689572,,Church Point Highway,70578
+node,12288729923,McDonald's,McDonald's,Louisiana,30.1403531,-91.9416249,,St Nazaire Road,70518
+node,12288730243,McDonald's,McDonald's,Louisiana,30.5762398,-91.1699538,,Main Street,70714
+node,12288731631,McDonald's,McDonald's,Louisiana,29.996376,-92.2804,,East 1st Street,70548-5012
+node,12288737204,McDonald's,McDonald's,Louisiana,30.4167336,-92.0520739,,,70541
+node,12288737466,McDonald's,McDonald's,Louisiana,30.6875928,-91.466146,,Hospital Road,70760
+node,12290517597,McDonald's,McDonald's,Louisiana,32.3959667,-91.1987541,,,71282-4808
+node,12292521552,McDonald's,McDonald's,Louisiana,30.5040527,-90.4964638,,,70401
+node,12292521574,McDonald's,McDonald's,Louisiana,31.571115,-91.4423961,,Carter Street,71373
+node,12292521575,McDonald's,McDonald's,Louisiana,30.4430981,-91.1832974,,Government Street,70802-6027
+node,12292521577,McDonald's,McDonald's,Louisiana,29.6266226,-90.751801,,West Park Avenue,70364
+node,12292528639,McDonald's,McDonald's,Louisiana,30.3952062,-90.0902656,,,70471
+node,12292528641,McDonald's,McDonald's,Louisiana,29.9336646,-90.0077508,,General Meyer Avenue,70131
+node,12292530219,McDonald's,McDonald's,Louisiana,30.5186384,-90.4832691,,North Morrison Boulevard,70401
+node,12292530220,McDonald's,McDonald's,Louisiana,30.0383527,-89.975647,,,70127-2719
+node,12292547482,McDonald's,McDonald's,Louisiana,30.4526481,-91.1053335,,Florida Boulevard,70806
+node,12292550555,McDonald's,McDonald's,Louisiana,29.8944813,-90.0596655,,Manhattan Boulevard,70058
+node,12292569177,McDonald's,McDonald's,Louisiana,30.5728746,-90.9562925,,,70706
+node,12292569192,McDonald's,McDonald's,Louisiana,29.5484135,-90.3443228,,West Main Street,70345
+node,12292570105,McDonald's,McDonald's,Louisiana,30.4851793,-91.0825372,,Greenwell Springs Road,70814-2911
+node,12292576369,McDonald's,McDonald's,Louisiana,29.7807373,-90.8079225,,South Acadia Road,70301
+node,12292577476,McDonald's,McDonald's,Louisiana,29.6933814,-90.5525431,,Highway 1,70394
+node,12292579109,McDonald's,McDonald's,Louisiana,30.2589362,-89.7876769,,Pontchartrain Drive,70458
+node,12292580403,McDonald's,McDonald's,Louisiana,32.8535678,-91.3922926,,Constitution Avenue,71263
+node,12292581486,McDonald's,McDonald's,Louisiana,29.9288395,-90.0909079,,Saint Charles Avenue,70115-4533
+node,12292614111,McDonald's,McDonald's,Louisiana,30.6473789,-91.1488247,,Main Street,70791-3952
+node,12292614430,McDonald's,McDonald's,Louisiana,29.5716988,-90.6835427,,Grand Caillou Road,70363
+node,12869375749,Steak 'n Shake,Steak 'n Shake,Louisiana,31.7503233,-93.0971439,,,
+node,13409682095,McDonald's,McDonald's,Louisiana,30.4692297,-90.9193928,,,
+node,13993277095,Freddy's,Freddy's,Louisiana,31.357535,-92.4190157,,,
+node,14220041720,Five Guys,Five Guys,Louisiana,30.4532231,-90.1362818,Covington,Highway 21,70433
+node,14266170601,McDonald’s,McDonald's,Louisiana,30.9359495,-90.5209892,,Avenue G,70444
+way,56454416,McDonald's,McDonald's,Louisiana,31.36209642,-92.41385118000001,Pineville,Monroe Highway,71360-4106
+way,134096260,McDonald's,McDonald's,Louisiana,31.333619199999998,-92.40732752,Pineville,Highway 28 East,71360-5712
+way,148348622,Whataburger,Whataburger,Louisiana,30.25323322,-92.0379559,Lafayette,North University Avenue,70507
+way,171168232,McDonald's,McDonald's,Louisiana,29.990339359999997,-91.83270672,New Iberia,Center Street,70560
+way,187807636,McDonald's,McDonald's,Louisiana,31.754083714285713,-93.08118029999999,Natchitoches,Keyser Ave,
+way,199125683,McDonald's,McDonald's,Louisiana,32.53695316000001,-93.77125714,Shreveport,North Market Street,71107
+way,200584460,McDonald's,McDonald's,Louisiana,31.925508606666664,-92.65230084666665,Winnfield,,
+way,234509001,McDonald's,McDonald's,Louisiana,30.38404572,-91.06572498,Baton Rouge,Siegen Lane,70809-4533
+way,235760472,Whataburger,Whataburger,Louisiana,30.387776499999994,-91.06213401818182,Baton Rouge,Siegen Lane,70809
+way,261724934,Whataburger,Whataburger,Louisiana,32.51838592,-93.71501038,Bossier City,Benton Spur,71111
+way,261725256,Whataburger,Whataburger,Louisiana,30.23875802,-90.91337096,Gonzales,North Airline Highway,70737
+way,261725348,Whataburger,Whataburger,Louisiana,30.183803520000005,-92.07556043999999,Lafayette,Ambassador Caffery Parkway,70506
+way,261733684,Whataburger,Whataburger,Louisiana,32.5410808,-92.62811453846153,Ruston,North Service Road East,71270
+way,261733849,Whataburger,Whataburger,Louisiana,32.47410888,-93.79764675999999,Shreveport,Jewella Avenue,71109
+way,261734222,Whataburger,Whataburger,Louisiana,32.557105840000006,-93.78232618000001,Shreveport,North Market Street,71107
+way,261734992,Whataburger,Whataburger,Louisiana,32.40254016,-93.80072940000001,Shreveport,West Bert Kouns Industrial Loop,71118
+way,261738990,Whataburger,Whataburger,Louisiana,32.43150025999999,-93.71380179999998,Shreveport,East Bert Kouns Industrial Loop,71105
+way,261777144,Whataburger,Whataburger,Louisiana,32.447243660000005,-93.86331162,Shreveport,Pines Road,71129
+way,321377157,McDonald's,McDonald's,Louisiana,30.1777646,-92.00331301818181,Lafayette,West Pinhook,70508
+way,321758418,Whataburger,Whataburger,Louisiana,30.189709620000002,-92.0144487,Lafayette,West Pinhook Road,70508
+way,324736864,McDonald's,McDonald's,Louisiana,29.95043114,-89.9591631,Chalmette,Paris Road,70043
+way,326713131,McDonald's,McDonald's,Louisiana,30.043750152941183,-89.95831355294116,New Orleans,Bullard Avenue,70128
+way,329355113,McDonald's,McDonald's,Louisiana,29.966854419999997,-90.0881584,New Orleans,Canal Street,70119-5501
+way,332071145,McDonald's,McDonald's,Louisiana,32.24131516,-92.71181090000002,Jonesboro,East Main Street,71251
+way,343330416,McDonald's,McDonald's,Louisiana,29.9261552,-90.02260667777779,New Orleans,General Degaulle Drive,70114-6709
+way,360582166,McDonald's,McDonald's,Louisiana,32.44756844,-93.86380999999999,Shreveport,Pines Road,71129
+way,371396639,McDonald's,McDonald's,Louisiana,29.983654245454545,-90.07086133636363,New Orleans,North Broad Street,70119-1848
+way,373262251,McDonald's,McDonald's,Louisiana,30.408901726666667,-91.01552655999998,Baton Rouge,Jones Creek Road,70817-1530
+way,375006570,McDonald's,McDonald's,Louisiana,30.00426055333333,-90.03641862666665,New Orleans,Louisa Street,70126-5009
+way,432579023,McDonald's,McDonald's,Louisiana,30.43610354375,-91.00811761250002,Baton Rouge,O'Neal Lane,70816
+way,435326114,McDonald's,McDonald's,Louisiana,30.48490835384615,-90.4574628923077,Hammond,Southwest Railroad Avenue,70401
+way,436779731,Whataburger,Whataburger,Louisiana,32.551001760000005,-93.70913146000001,Bossier City,Airline Drive,71111
+way,436817676,Whataburger,Whataburger,Louisiana,32.524023299999996,-92.09748035384615,Monroe,Louisville Avenue,71201
+way,439656429,McDonald's,McDonald's,Louisiana,30.2103091,-90.94198858,Gonzales,West Highway 30,70737-5112
+way,459059207,McDonald's,McDonald's,Louisiana,30.321277400000003,-90.97765770000001,Prairieville,Airline Highway,70769
+way,466289467,McDonald's,McDonald's,Louisiana,30.456908999999996,-90.9548154090909,Denham Springs,Rushing Road East,70726-7842
+way,473653206,McDonald's,McDonald's,Louisiana,30.476145474999996,-90.08621947500001,,,
+way,476052413,McDonald's,McDonald's,Louisiana,30.229815539999997,-92.38175606000001,,,
+way,482119717,McDonald's,McDonald's,Louisiana,30.244502100000002,-92.10611094285714,Scott,South Frontage Road,70583
+way,495081119,McDonald's,McDonald's,Louisiana,30.482195833333336,-90.95466083333334,Denham Springs,Florida Avenue Southeast,70726-3729
+way,520151800,McDonald's,McDonald's,Louisiana,29.910140444444444,-90.05724165555556,Gretna,Westbank Expressway,70053
+way,520151853,McDonald's,McDonald's,Louisiana,29.914615714285713,-90.04636532857144,Gretna,Stumpf Boulevard,70053
+way,531385740,In-N-Out Donuts,In-N-Out,Louisiana,32.524051936363634,-92.64841195454545,,West California Avenue,
+way,531577188,McDonald's,McDonald's,Louisiana,32.52542668461539,-92.6399977076923,Ruston,South Trenton Street,71270
+way,534749518,McDonald's,McDonald's,Louisiana,30.02010464,-90.25056200000002,Kenner,West Esplanade Avenue,70065
+way,546460420,McDonald's,McDonald's,Louisiana,32.48229848,-93.75260448,Shreveport,Kings Highway,71104
+way,547111359,McDonald's,McDonald's,Louisiana,29.909198219999997,-90.20441899999999,Avondale,US-90,70094
+way,552694490,McDonald's,McDonald's,Louisiana,32.62194574,-93.27524352,Minden,Homer Road,71055
+way,563706362,McDonald's,McDonald's,Louisiana,29.998450519999995,-91.8042824,New Iberia,East Main Street,70560
+way,599075918,Freddy's,Freddy's,Louisiana,30.157638140000007,-92.04649631999999,Lafayette,Kaliste Saloom Road,
+way,599075920,McDonald's,McDonald's,Louisiana,30.15704632,-92.04724006000001,Lafayette,Kaliste Saloom Road,70508
+way,607456976,McDonald's,McDonald's,Louisiana,32.56003516,-92.91388205999999,Arcadia,Hazel Street,71001
+way,642919829,McDonald's,McDonald's,Louisiana,29.980234586666672,-90.24378884000001,Kenner,Airline Drive,70062
+way,642946863,McDonald's,McDonald's,Louisiana,30.009297240000002,-90.26703332,Kenner,Loyola Drive,70065
+way,645116410,McDonald's,McDonald's,Louisiana,29.96178653636364,-90.18373667272728,Jefferson,South Clearview Parkway,70121
+way,648288814,McDonald's,McDonald's,Louisiana,30.005949844444444,-90.2387616,Kenner,Veterans Memorial Boulevard,70062
+way,669213408,McDonald's,McDonald's,Louisiana,31.727947620000002,-93.1597199,Natchitoches,University Parkway,
+way,708331118,McDonald's,McDonald's,Louisiana,29.80370142,-90.81628763999998,,,
+way,712415296,Shake Shack,Shake Shack,Louisiana,30.004111249999998,-90.15974975,Metairie,Veterans Memorial Boulevard,70002
+way,712415298,Five Guys,Five Guys,Louisiana,30.00708936,-90.15966824,Metairie,Severn Avenue,70002
+way,712428043,McDonald's,McDonald's,Louisiana,30.006812161538463,-90.20074346153845,Metairie,Veterans Memorial Boulevard,70003
+way,712734757,McDonald's,McDonald's,Louisiana,29.980955357142864,-90.17900362857144,Metairie,Clearview Parkway,70001
+way,730417479,McDonald's,McDonald's,Louisiana,29.986693785714287,-90.36407169999998,Destrehan,Ormond Boulevard,70047
+way,739171808,McDonald's,McDonald's,Louisiana,30.52795012857143,-90.95667642857144,Denham Springs,La Highway 16,70726
+way,762253743,McDonald's,McDonald's,Louisiana,32.1816061,-91.72711062,,,
+way,762328875,McDonald's,McDonald's,Louisiana,30.31173548,-89.76897174000001,Slidell,Brownswitch Road,70458-1006
+way,762328877,McDonald's,McDonald's,Louisiana,30.311695666666665,-89.76883624444446,,,
+way,766578916,McDonald's,McDonald's,Louisiana,30.300170642424238,-93.19959656363638,Moss Bluff,Sam Houston Jones Parkway,70611
+way,777890677,McDonald's,McDonald's,Louisiana,30.013525366666663,-90.15962218888889,Metairie,Severn,70002
+way,793093619,Five Guys,Five Guys,Louisiana,30.365132440000004,-90.06569862,Mandeville,Florida Street,70448
+way,793093633,McDonald's,McDonald's,Louisiana,30.364381911111114,-90.06235183333332,,,
+way,813328869,McDonald's,McDonald's,Louisiana,29.95361922857143,-89.97807548571427,Chalmette,West Judge Perez,70043
+way,813328870,McDonald's,McDonald's,Louisiana,29.93474464285714,-89.92229744285714,Meraux,East Judge Perez Drive,70075
+way,813328871,McDonald's,McDonald's,Louisiana,29.97773541818182,-90.20306048181817,Metairie,Airline Drive,70003
+way,813328872,McDonald's,McDonald's,Louisiana,29.97377315714286,-90.15149127142857,Metairie,Airline Drive,70001
+way,813328873,McDonald's,McDonald's,Louisiana,29.962524000000002,-90.15633388,Jefferson,Jefferson Highway,70121
+way,813328874,McDonald's,McDonald's,Louisiana,29.9563563,-90.21707996,River Ridge,Jefferson Highway,70123
+way,827902846,McDonald's,McDonald's,Louisiana,30.416501959999998,-91.14215612000001,Baton Rouge,Perkins Road,70808
+way,847345124,McDonald's,McDonald's,Louisiana,30.359986282608705,-91.00836047391306,Baton Rouge,Airline Highway,70817
+way,855167213,McDonald's,McDonald's,Louisiana,32.51869088571429,-93.71613432857141,Bossier City,Benton Road,71111
+way,855403250,Whataburger,Whataburger,Louisiana,32.481169439999995,-93.72374429999999,Shreveport,East Kings Highway,71105
+way,871210639,McDonald's,McDonald's,Louisiana,30.45048526666667,-91.1355992,Baton Rouge,Florida Boulevard,70806-4127
+way,901294439,Whataburger,Whataburger,Louisiana,31.3653966,-92.40755867894735,Pineville,Lofton Drive,71360
+way,908400879,McDonald's,McDonald's,Louisiana,29.61082078,-90.75408406,Houma,Martin Luther King Boulevard,70364
+way,923144891,McDonald's,McDonald's,Louisiana,30.399035940000008,-91.10781146666665,Baton Rouge,Essen Lane,70809-3546
+way,924014602,McDonald's,McDonald's,Louisiana,30.001181428571424,-90.12602158571428,Metairie,Veterans Memorial Boulevard,70005
+way,929055800,McDonald's,McDonald's,Louisiana,30.254079587179486,-93.25856992564105,Westlake,Sampson Street,70669-4013
+way,963022882,McDonald's,McDonald's,Louisiana,32.51246964285714,-92.15791902857143,West Monroe,Thomas Road,71291
+way,964058949,McDonald's,McDonald's,Louisiana,32.5140887,-92.19231447692307,West Monroe,Well Road,71291
+way,977651377,McDonald's,McDonald's,Louisiana,32.55644125555555,-93.6137312111111,Haughton,US Highway 80,71037
+way,978604554,McDonald's,McDonald's,Louisiana,32.55560177142857,-93.71090712857142,Bossier City,Viking Drive,71111
+way,985687623,McDonald's,McDonald's,Louisiana,30.379073159999997,-91.09634888,Baton Rouge,Perkins Road,70809
+way,987633889,McDonald's,McDonald's,Louisiana,30.46179248,-91.03568785333331,Baton Rouge,Florida Avenue,70819
+way,990226335,McDonald's,McDonald's,Louisiana,30.488094791304345,-91.12177633043478,Baton Rouge,Airline Highway,70805
+way,992504515,Freddy's,Freddy's,Louisiana,32.51746324545455,-92.15466118181818,West Monroe,Cypress Street,71291
+way,1017454993,McDonald's,McDonald's,Louisiana,32.60091678571428,-93.84273407142858,Shreveport,North Market Street,71107
+way,1017657158,McDonald's,McDonald's,Louisiana,32.451421272727266,-93.72151271818183,Shreveport,Youree Drive,71105
+way,1034852707,McDonald's,McDonald's,Louisiana,32.53418962,-93.67187935999999,Bossier City,East Texas Street,71111
+way,1054982527,McDonald's,McDonald's,Louisiana,30.231411679999997,-92.06309686,Lafayette,Ambassador Caffery Parkway,70506
+way,1064707643,McDonald's,McDonald's,Louisiana,29.899969999999996,-90.14657473999999,Westwego,Westbank Expressway,70094
+way,1066797143,McDonald's,McDonald's,Louisiana,29.899926545454548,-90.02980528181818,Terrytown,Terry Parkway,70056
+way,1072465438,In-N-Out Donuts,In-N-Out,Louisiana,32.524078679999995,-92.64046546,,West California Avenue,71270
+way,1079587271,McDonald's,McDonald's,Louisiana,32.50375852,-92.1276761,West Monroe,Bridge Street,71291
+way,1080447663,McDonald's,McDonald's,Louisiana,32.3977911,-93.76284573333334,Shreveport,West Bert Kouns Industrial Loop,71106
+way,1083603602,McDonald's,McDonald's,Louisiana,30.313231966666663,-91.83193899999999,,,
+way,1086494952,McDonald's,McDonald's,Louisiana,31.567925179999996,-93.48963703999999,Many,San Antonio Avenue,
+way,1086833961,McDonald's,McDonald's,Louisiana,30.247162031250003,-93.01451259375,Iowa,North Thompson Avenue,70647
+way,1089750628,McDonald's,McDonald's,Louisiana,32.478600111111106,-93.67710744444445,,Barksdale Boulevard,71112-3902
+way,1098169408,McDonald's,McDonald's,Louisiana,30.173864333333338,-93.24872011111113,Lake Charles,Nelson Road,70605
+way,1105900002,McDonald's,McDonald's,Louisiana,32.523849444444444,-92.11235802222221,Monroe,North 18th Street,71201
+way,1109639003,McDonald's,McDonald's,Louisiana,30.45169465384615,-91.24497876153845,Port Allen,North Lobdell Highway,70767-4170
+way,1136277868,McDonald's,McDonald's,Louisiana,30.38465052727273,-91.24535704545454,Brusly,South Vaughn,70719
+way,1141822706,Whataburger,Whataburger,Louisiana,31.75330269090909,-93.06696780909091,Natchitoches,Keyser Avenue,71457
+way,1141824014,Whataburger,Whataburger,Louisiana,31.72831654,-93.15451005999999,Natchitoches,University Parkway,71457
+way,1149279949,McDonald's,McDonald's,Louisiana,30.41945136,-91.07272586000002,Baton Rouge,Dawnadele Avenue,70809
+way,1162238455,McDonald's,McDonald's,Louisiana,29.85396032,-90.10407387999999,Marrero,Leo Kerner/Lafitte Parkway,70072
+way,1185863530,Freddy's,Freddy's,Louisiana,30.439632999999997,-91.02523598,Baton Rouge,Millerville Greens Boulevard,70816
+way,1192958978,McDonald's,McDonald's,Louisiana,30.504805779999998,-91.15070318000001,Baton Rouge,Plank Road,70805-1324
+way,1195998048,McDonald's,McDonald's,Louisiana,32.4751552,-93.79838582,Shreveport,Greenwood Road,71109
+way,1195998105,McDonald's,McDonald's,Louisiana,32.386678919999994,-93.81597292000001,,,
+way,1196066337,McDonald's,McDonald's,Louisiana,30.547409379999998,-91.05444498,Baton Rouge,Hooper Road,70818
+way,1196691266,McDonald's,McDonald's,Louisiana,30.08574066,-90.44541744,La Place,Main Street,70068-5944
+way,1197175363,McDonald's,McDonald's,Louisiana,29.807769259999997,-91.50805834,,,
+way,1198050320,McDonald's,McDonald's,Louisiana,31.6829158,-92.12924373999999,,,
+way,1199691742,McDonald's,McDonald's,Louisiana,32.4302287,-93.71401592,Shreveport,East Bert Kouns,71105
+way,1199691763,Five Guys,Five Guys,Louisiana,32.442978200000006,-93.7167552,Shreveport,Youree Drive,71106
+way,1209646269,McDonald's,McDonald's,Louisiana,30.432136657142856,-91.05768887142858,Baton Rouge,South Sherwood Forest Boulevard,70816
+way,1235503740,McDonald's,McDonald's,Louisiana,30.959345836363635,-92.18975663636364,,,
+way,1235504011,McDonald's,McDonald's,Louisiana,30.7269415,-90.52963932,,,
+way,1235504149,McDonald's,McDonald's,Louisiana,30.143202844444446,-91.82328938888888,Saint Martinville,Main Street,70582-3640
+way,1251844671,McDonald's,McDonald's,Louisiana,30.221688955555553,-93.32472443333333,,South Cities Service Highway,70663-5421
+way,1256482425,McDonald's,McDonald's,Louisiana,30.224522469230767,-93.3767715846154,Sulphur,South Ruth Street,70663-4905
+way,1262421164,McDonald's,McDonald's,Louisiana,29.578904157142855,-90.72369965714287,Houma,Barrow Street,70360
+way,1267230097,McDonald's,McDonald's,Louisiana,30.099132314285715,-90.99078527142856,,Marchand Drive,70346-3328
+way,1267230202,McDonald's,McDonald's,Louisiana,30.2392513,-90.91523443999999,Gonzales,Airline Highway,70737-3020
+way,1290089194,McDonald's,McDonald's,Louisiana,30.3225769,-92.03640532,,Veterans Drive,70520
+way,1290089922,McDonald's,McDonald's,Louisiana,29.59338121111111,-90.67662903333333,,Prospect Road,70363-3735
+way,1292402866,McDonald's,McDonald's,Louisiana,30.451062139999998,-90.13788166,,Highway 21,70433-7150
+way,1292931387,McDonald's,McDonald's,Louisiana,30.29174270909091,-89.72029950909092,,,70461
+way,1293518732,McDonald's,McDonald's,Louisiana,32.53486651111111,-92.07880042222222,,Sterlington Road,71203-3507
+way,1293518810,McDonald's,McDonald's,Louisiana,30.284565199999996,-90.9546852,,US 61,70769
+way,1305741704,McDonald's,McDonald's,Louisiana,29.674292079999997,-90.77974329999999,Gray,West Main,70359-9502
+way,1328656559,McDonald's,McDonald's,Louisiana,29.862554019999997,-89.99690158,,,70037
+way,1328657880,McDonald's,McDonald's,Louisiana,32.52824108,-92.03758688,,,71203-4939
+way,1328657888,McDonald's,McDonald's,Louisiana,32.568096479999994,-92.07508058,Monroe,Sterlington Road,71203
+way,1328658698,McDonald's,McDonald's,Louisiana,32.78079928571428,-92.40581174285714,,North Main Street,71241
+way,1330587674,In-N-Out Donuts #3,In-N-Out,Louisiana,32.557811279999996,-92.60843922000001,,,
+way,1384204593,McDonald's,McDonald's,Louisiana,30.247513557142856,-89.76172427142856,Slidell,Voters Road,70461-3520
+way,1391088629,McDonald's,McDonald's,Louisiana,30.45515414,-91.07727642,Baton Rouge,Florida Boulevard,70815
+way,1391088688,McDonald's,McDonald's,Louisiana,31.29625197777778,-92.47807485555556,Alexandria,Macarthur Drive,71301
+way,1391091945,McDonald's,McDonald's,Louisiana,30.227151579999997,-93.17950942,Lake Charles,Broad Street,70615
+way,1425731445,McDonald's,McDonald's,Louisiana,30.41797126,-91.09043972000002,Baton Rouge,Jefferson Highway,70809
+way,1426327823,Whataburger,Whataburger,Louisiana,30.225592457142856,-93.3248699,,,
+way,1465669844,In-N-Out Donuts,In-N-Out,Louisiana,32.238769966666666,-92.71110542222222,,,
+way,1467501850,Shake Shack,Shake Shack,Louisiana,30.390035059999995,-91.09156404000001,,,
+way,1472486791,McDonald's,McDonald's,Louisiana,32.54136574,-92.62494166,Ruston,North Service Road East,71270
+way,1472534100,McDonald's,McDonald's,Louisiana,30.789754871428567,-89.86362117142858,,Cumberland Street,70427
+way,1509419252,McDonald's,McDonald's,Louisiana,32.489627999999996,-92.08407116,Monroe,Martin Luther King Jr Drive,71202
+way,1550657432,Whataburger,Whataburger,Louisiana,30.168273900000003,-93.24723807142857,Lake Charles,Country Club Road,70605

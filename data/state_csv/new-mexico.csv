@@ -1,0 +1,138 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,910305969,McDonald's,McDonald's,New Mexico,35.0743364,-106.5511771,Albuquerque,Central Northeast,87108
+node,1479810053,McDonald's,McDonald's,New Mexico,34.81724,-106.763936,,,87031
+node,1540347610,McDonald's,McDonald's,New Mexico,33.1554096,-107.2483841,Truth or Consequences,North Date Street,87901
+node,1918912220,McDonald's,McDonald's,New Mexico,35.0706228,-106.654707,Albuquerque,4th Street South,87102
+node,2011831889,McDonald's,McDonald's,New Mexico,32.4384927,-104.2552918,Carlsbad,West Pierce,88220
+node,2034438785,McDonald's,McDonald's,New Mexico,35.2432237,-106.699033,,,
+node,2039087481,McDonald's,McDonald's,New Mexico,35.0869261,-106.577721,Albuquerque,San Pedro Drive Northeast,87108-1849
+node,2056038750,McDonald's,McDonald's,New Mexico,35.08981,-106.642624,Albuquerque,Lomas Boulevard Northeast,87102
+node,2099074642,McDonald's,McDonald's,New Mexico,35.0864383,-106.5160669,Albuquerque,Lomas Boulevard Northeast,87112-5614
+node,2136853875,McDonald's,McDonald's,New Mexico,35.0765617,-107.5571528,,,
+node,2500718992,McDonald's,McDonald's,New Mexico,35.650206,-106.001077,Santa Fe,Cerrillos Road,87501-2924
+node,2625640644,McDonald's,McDonald's,New Mexico,35.0790827,-106.5299164,,,
+node,2936253905,Five Guys,Five Guys,New Mexico,32.3071978,-106.7411106,Las Cruces,Mall Drive,88011
+node,3284498586,McDonald's,McDonald's,New Mexico,36.0188337,-106.9611919,,,
+node,3315752284,McDonald's,McDonald's,New Mexico,32.2679747,-107.7670539,,,
+node,3388402839,Freddy's,Freddy's,New Mexico,35.0725,-106.5344342,Albuquerque,Central Avenue Northeast,87123
+node,3696221607,McDonald's,McDonald's,New Mexico,34.3960103,-103.1680881,Clovis,East Mabry Drive,88101-8373
+node,3716555462,McDonald's,McDonald's,New Mexico,33.370255,-104.5236658,Roswell,South Main Street,88203
+node,3752605565,McDonald's,McDonald's,New Mexico,32.8404069,-104.397771,,,
+node,4056015040,McDonald's,McDonald's,New Mexico,35.2390186,-106.6557648,Rio Rancho,Pat D'Arco Highway,87124
+node,4771034424,Five Guys,Five Guys,New Mexico,35.6417343,-106.0125239,Santa Fe,Zafarano Drive,87507
+node,5180849144,McDonald's,McDonald's,New Mexico,31.9984981,-106.5813998,Anthony,,79821
+node,5366999366,Five Guys,Five Guys,New Mexico,35.1087981,-106.5694692,Albuquerque,Menaul Boulevard Northeast,87110
+node,6030024256,McDonald's,McDonald's,New Mexico,35.2118855,-106.6961913,Albuquerque,McMahon Boulevard Northwest,87114
+node,6718761381,McDonald's,McDonald's,New Mexico,36.4046512,-105.5738537,,,
+node,6821758291,Freddy's,Freddy's,New Mexico,35.0807694,-106.617282,Albuquerque,Central Avenue Southeast,87106
+node,6887319157,McDonald's,McDonald's,New Mexico,35.0807026,-106.6218519,Albuquerque,Central Avenue Southeast,87106
+node,6994197722,McDonald's,McDonald's,New Mexico,33.4505061,-104.5265935,,,
+node,7705713257,Five Guys,Five Guys,New Mexico,35.1748122,-106.573005,Albuquerque,Paseo del Norte Boulevard Northeast,87113
+node,8268430656,McDonald's,McDonald's,New Mexico,35.0505498,-106.7081252,Albuquerque,Coors Boulevard Southwest,87121
+node,8348365206,McDonald's,McDonald's,New Mexico,35.5290466,-108.7085608,Gallup,East Historic Highway 66,87301
+node,9027060934,McDonald's,McDonald's,New Mexico,35.1157038,-106.7022859,Albuquerque,Quail Northwest,87120
+node,9128010234,McDonald's,McDonald's,New Mexico,32.2885836,-106.7850268,,,
+node,9896429217,Five Guys,Five Guys,New Mexico,35.2037775,-106.649749,Albuquerque,Nm 528 Northwest,87114
+node,9993296717,McDonald's,McDonald's,New Mexico,35.2747828,-106.6953618,Rio Rancho,Northern Boulevard Northeast,87124
+node,10270744820,Freddy's,Freddy's,New Mexico,35.2038963,-106.6472873,Albuquerque,Corrales Road Northwest,87114
+node,10270860558,Five Guys,Five Guys,New Mexico,35.2394197,-106.6973971,Rio Rancho,Unser Boulevard Southeast,87124
+node,10943149722,Freddy's,Freddy's,New Mexico,35.1735421,-106.5788316,,,
+node,11732252029,McDonald's,McDonald's,New Mexico,34.9603204,-106.6597359,Albuquerque,Broadway Boulevard Southeast,87105
+node,11732283893,McDonald's,McDonald's,New Mexico,35.1086943,-106.5779366,Albuquerque,Menaul Boulevard Northeast,87110-3240
+node,11732296698,McDonald's,McDonald's,New Mexico,35.1552472,-106.5930276,Albuquerque,Osuna Road Northeast,87109
+node,12038539737,Whataburger,Whataburger,New Mexico,35.2225275,-106.696694,Rio Rancho,r Boulevard Southeast,87124
+node,12292049429,McDonald's,McDonald's,New Mexico,32.6968973,-103.1279824,,South Dal Paso Street,88240
+node,12292068943,McDonald's,McDonald's,New Mexico,34.4116918,-103.2070201,,West 14th Street,88101
+node,14287183353,Five Guys (closed),Five Guys,New Mexico,36.7684874,-108.1460808,Farmington,East Main Street,87402
+way,50437801,Whataburger,Whataburger,New Mexico,32.3174774,-106.74754576000001,Las Cruces,South Telshor Boulevard,88011
+way,50834747,McDonald's,McDonald's,New Mexico,32.3128079,-106.75068534285715,Las Cruces,East Lohman Avenue,88001
+way,51462448,Whataburger,Whataburger,New Mexico,32.28189424,-106.76872948,Las Cruces,East University Avenue,88005
+way,58945742,McDonald's,McDonald's,New Mexico,32.29379374,-106.76823340000001,Las Cruces,El Paseo Road,88001
+way,61954722,McDonald's,McDonald's,New Mexico,33.32382586,-105.62929096,,,
+way,83888415,McDonald's,McDonald's,New Mexico,32.2921597,-106.78896126,Las Cruces,Hickory Drive,88001
+way,88775099,McDonald's,McDonald's,New Mexico,32.28681414,-106.74472908,Las Cruces,East University Avenue,88005
+way,90776710,McDonald's,McDonald's,New Mexico,32.33257287,-106.78259923,Las Cruces,North Main,88005
+way,90940483,Whataburger,Whataburger,New Mexico,32.3308748,-106.78248658,Las Cruces,North Main Street,88001
+way,133104765,McDonald's,McDonald's,New Mexico,35.13431202941177,-106.61296708235294,Albuquerque,Montaño Road Northeast,87107
+way,133943438,McDonald's,McDonald's,New Mexico,34.072246459999995,-106.89295279999999,,,
+way,153391750,McDonald's,McDonald's,New Mexico,32.343609018181816,-108.71291824545456,Lordsburg,Main Street,88045
+way,160312962,McDonald's,McDonald's,New Mexico,35.07596266,-106.74276772,Albuquerque,98th Street Northwest,87121
+way,174548468,McDonald's,McDonald's,New Mexico,35.13113652,-106.49742778,Albuquerque,Montgomery Boulevard Northeast,87111
+way,175162465,McDonald's,McDonald's,New Mexico,35.13114076363636,-106.55248932727272,Albuquerque,Montgomery Northeast,87109-1603
+way,200081824,McDonald's,McDonald's,New Mexico,34.944370400000004,-104.66961169999999,Santa Rosa,Will Rogers Drive,88435
+way,203208494,McDonald's,McDonald's,New Mexico,35.11328932307693,-106.60473224615386,Albuquerque,Carlisle Boulevard Northeast,87107
+way,220385875,McDonald's,McDonald's,New Mexico,32.8884337,-105.96075382857143,Alamogordo,South While Sands Boulevard,88310-6563
+way,222566970,McDonald's,McDonald's,New Mexico,35.148417703125,-106.58585012187501,Albuquerque,San Mateo Northeast,87107
+way,261941932,Whataburger,Whataburger,New Mexico,35.11318718,-106.60387492,Albuquerque,Carlisle Boulevard Northeast,87110
+way,261941984,Whataburger,Whataburger,New Mexico,35.1102848,-106.64461056,Albuquerque,Menaul Boulevard Northwest,87107
+way,261944041,Whataburger,Whataburger,New Mexico,35.11584632105263,-106.53535683684211,Albuquerque,Candelaria Road Northeast,87112
+way,261944346,Whataburger,Whataburger,New Mexico,35.15685104,-106.5950235,Albuquerque,Osuna Road Northeast,87109
+way,261946775,Whataburger,Whataburger,New Mexico,35.206319179999994,-106.6504122,Albuquerque,New Mexico State Road 528 Northwest,87114
+way,263125554,Whataburger,Whataburger,New Mexico,33.418210280000004,-104.52361504000001,Roswell,North Main Street,88201
+way,283871271,McDonald's,McDonald's,New Mexico,35.15465003999999,-103.72459810000001,,,
+way,286512949,McDonald's,McDonald's,New Mexico,35.202351539999995,-106.64717182,Albuquerque,Alameda Boulevard Northwest,87106
+way,320074373,McDonald's,McDonald's,New Mexico,32.416990299999995,-104.2294759857143,Carlsbad,South Canal Street,88220
+way,321758152,McDonald's,McDonald's,New Mexico,32.741277849999996,-103.16116581666665,Hobbs,North Lovington Highway,88240
+way,334626261,McDonald's,McDonald's,New Mexico,35.06889995454546,-106.49894201818182,Albuquerque,Central Avenue Northeast,87123-3035
+way,342654537,McDonald's,McDonald's,New Mexico,35.15933504705882,-106.55952851764707,Albuquerque,Harper Drive Northeast,87109
+way,426290023,McDonald's,McDonald's,New Mexico,35.61831116,-106.02930048666666,Santa Fe,Promenade Boulevard,87507
+way,436879686,Whataburger,Whataburger,New Mexico,35.32870390909091,-106.57133476363634,Rio Rancho,NM 528,87144
+way,452513452,McDonald's,McDonald's,New Mexico,35.175439742857144,-106.5771243,Albuquerque,Holly Avenue Northeast,87113
+way,461792096,McDonald's,McDonald's,New Mexico,35.67669434,-105.95309864000001,Santa Fe,South Saint Francis Drive,87505
+way,464022919,McDonald's,McDonald's,New Mexico,32.71775031111112,-103.14092963333334,Hobbs,North Turner,88240-3801
+way,474727827,McDonald's,McDonald's,New Mexico,35.660042999999995,-105.95880844285713,Santa Fe,South Pacheco Street,87501-3964
+way,484264820,Whataburger,Whataburger,New Mexico,35.64572306,-106.00646018,Santa Fe,Cerrillos Road,87507
+way,520460936,McDonald's,McDonald's,New Mexico,35.023639128571425,-106.71384592857143,Albuquerque,Las Estancias Court Southwest,87121
+way,551359984,McDonald's,McDonald's,New Mexico,35.60579515714286,-105.22357985714287,Las Vegas,7th Street,87701
+way,554135080,McDonald's,McDonald's,New Mexico,34.805984611111114,-106.72840617777779,Los Lunas,Main Street Northeast,87031
+way,558125886,McDonald's,McDonald's,New Mexico,33.44678406,-104.52388606000002,Roswell,North Main,88201
+way,558405078,McDonald's,McDonald's,New Mexico,34.86169154,-106.69143796666667,,,
+way,587750348,McDonald's,McDonald's,New Mexico,36.76661022380953,-108.15014512857144,Farmington,East Main,87401
+way,587750351,Freddy's,Freddy's,New Mexico,36.765575311764714,-108.15249834117647,,,
+way,618611840,McDonald's,McDonald's,New Mexico,35.88425725,-106.01503121666666,santa fe,Cities of Gold Road,87506
+way,619487248,McDonald's,McDonald's,New Mexico,35.05877897692308,-106.58597452307693,Albuquerque,Gibson Southeast,87108-4623
+way,619600471,McDonald's,McDonald's,New Mexico,36.73849871428571,-108.17775308571427,Farmington,East Main Street,87401-7717
+way,631662496,McDonald's,McDonald's,New Mexico,36.7321008,-108.23148599999999,Farmington,West Main Street,87401
+way,656063935,McDonald's,McDonald's,New Mexico,34.436433342857136,-103.19589909999999,Clovis,North Prince Street,88101
+way,669251574,McDonald's,McDonald's,New Mexico,36.825277490909095,-107.99559213636365,Aztec,West Aztec Boulevard,87410
+way,688774179,McDonald's,McDonald's,New Mexico,35.11653922000001,-106.53434732000001,Albuquerque,Candelaria Road Northeast,87112-1304
+way,694200842,McDonald's,McDonald's,New Mexico,35.6363469,-106.0437258125,Santa Fe,Airport Road,87507
+way,702925078,Whataburger,Whataburger,New Mexico,35.02321741724138,-106.71385393103445,Albuquerque,Las Estancias Court Southwest,87121
+way,705318196,McDonald's,McDonald's,New Mexico,35.09576104,-106.67413322,Albuquerque,Central Avenue Northwest,87104
+way,705563467,Whataburger,Whataburger,New Mexico,36.39246898333334,-105.58203851666667,Taos,Paseo del Pueblo Sur,87571
+way,737761111,McDonald's,McDonald's,New Mexico,35.18017468,-106.68831568,Albuquerque,Golf Course Road Northwest,87114
+way,739596392,McDonald's,McDonald's,New Mexico,35.13699323749999,-106.6410742875,Albuquerque,4th Street Northwest,87107-5206
+way,739687310,McDonald's,McDonald's,New Mexico,35.10071342,-106.70743472000001,Albuquerque,Coors Boulevard Northwest,87121
+way,743143313,McDonald's,McDonald's,New Mexico,35.02609332,-106.68111081999999,Albuquerque,Isleta Boulevard Southwest,87105
+way,743536196,McDonald's,McDonald's,New Mexico,35.15460915,-106.68159530000001,Albuquerque,Riverside Place,87120
+way,760683756,McDonald's,McDonald's,New Mexico,34.665553288235294,-106.77560147058823,Belen,North Main Street,87002
+way,760881053,McDonald's,McDonald's,New Mexico,35.0620318,-106.1910216142857,Edgewood,NM-344,87015
+way,776853159,McDonald's,McDonald's,New Mexico,36.885590840000006,-104.43366468000002,Raton,Clayton Road,87740
+way,777627867,McDonald's,McDonald's,New Mexico,35.10794234,-106.65829680000002,Albuquerque,Indian School Road Northwest,87102
+way,798149012,McDonald's,McDonald's,New Mexico,34.814397480000004,-106.7545484,,,
+way,802332701,McDonald's,McDonald's,New Mexico,35.517150279999996,-108.77562754,Gallup,West Historic Highway 66,87301
+way,819668945,Freddy's,Freddy's,New Mexico,36.01381416,-106.0651869,Española,North Riverside Drive,87532
+way,830411140,McDonald's,McDonald's,New Mexico,35.31814609230769,-106.54133200000001,Bernalillo,East Highway 44,87004
+way,851812690,Freddy's,Freddy's,New Mexico,32.3139828,-106.7424046888889,,,
+way,871581674,McDonald's,McDonald's,New Mexico,36.012751099999996,-106.06398966000002,Espanola,Riverside Drive,
+way,894379445,McDonald's,McDonald's,New Mexico,33.400454228,-104.52317799600003,Roswell,North Main Street,88201-4816
+way,902867606,McDonald's,McDonald's,New Mexico,35.1576392,-107.8705626,,,
+way,914909968,McDonald's,McDonald's,New Mexico,35.53266404,-108.75864554,Gallup,US Highway 491,87301
+way,929435935,McDonald's,McDonald's,New Mexico,35.3218514,-106.57366429999999,Rio Rancho,New Mexico 528 Northeast,87004
+way,975859596,McDonald's,McDonald's,New Mexico,35.24205658666666,-106.69151787333332,Rio Rancho,Southern Boulevard Southeast,87124
+way,989753487,McDonald's,McDonald's,New Mexico,32.939803379999994,-105.96530415999999,Alamogordo,North White Sands Boulevard,88310
+way,1022070108,McDonald's,McDonald's,New Mexico,32.38528142,-106.71690998,Las Cruces,Mesa Grande Drive,88012
+way,1108399344,McDonald's,McDonald's,New Mexico,31.999743581818187,-106.60553424545455,Anthony,South Main Street,79821
+way,1121126326,McDonald's,McDonald's,New Mexico,32.784395100000005,-108.26427124666665,Silver City,US 180 East,88061
+way,1178016959,Whataburger,Whataburger,New Mexico,35.076724840000004,-106.74286184,Albuquerque,98th Street Northwest,87121
+way,1178019414,Freddy's,Freddy's,New Mexico,35.081995459999995,-106.71141193999999,,Coors Boulevard Northwest,
+way,1255984750,McDonald's,McDonald's,New Mexico,34.181804254545455,-103.34480695454549,Portales,West 1st Street,88130
+way,1259205673,McDonald's,McDonald's,New Mexico,32.94441404444444,-103.34910526666665,,,
+way,1262723749,McDonald's,McDonald's,New Mexico,36.77637753636364,-108.69626421818184,,US 491,87420
+way,1389424623,Whataburger,Whataburger,New Mexico,35.18413744285714,-106.57718342857142,Albuquerque,Alameda Boulevard Northeast,87113
+way,1395937237,Whataburger,Whataburger,New Mexico,31.99819538,-106.58677536,Anthony,Antonio Street,79821
+way,1451000102,McDonald's,McDonald's,New Mexico,36.71182214,-107.99305544,Bloomfield,West Broadway Avenue,87413
+way,1461950879,Whataburger,Whataburger,New Mexico,36.77140848181818,-108.14036103636363,Farmington,East Main Street,87402
+way,1498019216,Freddy's,Freddy's,New Mexico,35.12915326,-106.55154724000002,Albuquerque,Wyoming Boulevard Northeast,87111
+way,1501795082,McDonald's,McDonald's,New Mexico,35.10463136,-106.72944614000001,Albuquerque,Ladera Drive Northwest,87120
+way,1529293498,McDonald's,McDonald's,New Mexico,32.847323100000004,-104.42932035555557,,,

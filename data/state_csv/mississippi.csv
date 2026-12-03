@@ -1,0 +1,166 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,280680133,McDonald's,McDonald's,Mississippi,32.2732413,-90.1922227,Jackson,Gallatin Street,39204
+node,450285939,McDonald's,McDonald's,Mississippi,30.5463667,-89.6697229,,,
+node,450298548,McDonald's,McDonald's,Mississippi,30.5181995,-89.6603846,,,
+node,1966289517,McDonald's,McDonald's,Mississippi,34.9616868,-89.856904,Olive Branch,Goodman Road,38654
+node,2326574058,Five Guys,Five Guys,Mississippi,31.3224049,-89.3800981,Hattiesburg,US-98,39402
+node,2349658892,McDonald's,McDonald's,Mississippi,34.3165168,-88.7913738,Tupelo,McCullough Boulevard,38801
+node,2585506679,McDonald's,McDonald's,Mississippi,34.252706,-88.7156976,,,
+node,2659652542,McDonald's,McDonald's,Mississippi,33.4027621,-90.8813489,,,
+node,3337073486,McDonald's,McDonald's,Mississippi,31.5542946,-90.1088938,Monticello,West Broad Street,39654
+node,3522930507,Five Guys,Five Guys,Mississippi,34.3130574,-88.7063459,Tupelo,North Gloster Street,38804
+node,3792860863,Five Guys,Five Guys,Mississippi,34.9612899,-89.9928585,Southaven,West Goodman Road,38671
+node,4336093300,McDonald's,McDonald's,Mississippi,33.0662253,-89.5915095,Kosciusko,MS HWY 12,39090
+node,4773758822,Five Guys,Five Guys,Mississippi,34.3635573,-89.5594397,Oxford,Jackson Avenue West,38655
+node,4786375985,McDonald's,McDonald's,Mississippi,31.1310256,-90.1460807,,,
+node,4794370040,McDonald's,McDonald's,Mississippi,34.6236722,-89.9535162,,,
+node,4794415641,McDonald's,McDonald's,Mississippi,34.4367529,-89.896213,,,
+node,4797186620,McDonald's,McDonald's,Mississippi,34.1899837,-90.5755386,,,
+node,5649714611,McDonald's,McDonald's,Mississippi,32.1866484,-90.2607159,Jackson,Terry Road,39272
+node,5876689927,McDonald's,McDonald's,Mississippi,34.8245087,-89.9821324,Hernando,East Commerce,38632
+node,5941130244,Steak 'n Shake,Steak 'n Shake,Mississippi,34.3633845,-89.5355582,,,
+node,6032880919,McDonald's,McDonald's,Mississippi,30.4408299,-88.897596,D'Iberville,D'Iberville Boulevard,39540
+node,6615540900,McDonald's,McDonald's,Mississippi,31.6499114,-89.5707189,,,
+node,6982062469,McDonald's,McDonald's,Mississippi,33.5095932,-90.1596102,,,
+node,6982068514,McDonald's,McDonald's,Mississippi,34.3711774,-88.7014219,Saltillo,Highway 145,38866
+node,6982075922,McDonald's,McDonald's,Mississippi,33.4874164,-89.7573835,,,
+node,6982080324,McDonald's,McDonald's,Mississippi,33.5274535,-90.213241,,,
+node,6982113262,McDonald's,McDonald's,Mississippi,31.5794483,-90.4704487,Brookhaven,Brookway Boulevard,39601
+node,6982118766,McDonald's,McDonald's,Mississippi,30.446233,-88.9336905,Biloxi,Cedar Lake Road,39532
+node,6982132137,McDonald's,McDonald's,Mississippi,30.4166004,-88.8213784,Ocean Springs,Bienville Boulevard,39564
+node,6982140774,McDonald's,McDonald's,Mississippi,32.3381402,-89.1387722,,,
+node,6982143471,McDonald's,McDonald's,Mississippi,30.4000237,-89.0262455,Gulfport,Cowan Road,39507
+node,6982143486,McDonald's,McDonald's,Mississippi,30.4095153,-88.7590197,Ocean Springs,Bienville Boulevard,39564
+node,6982143917,McDonald's,McDonald's,Mississippi,30.3716059,-89.0934455,Gulfport,25th Avenue,39501
+node,7106336933,McDonald's,McDonald's,Mississippi,30.3471195,-89.143914,Long Beach,East Beach Boulevard,39560
+node,7173029332,McDonald's,McDonald's,Mississippi,34.7990758,-88.2063147,Iuka,Battleground Drive,38852
+node,7196452598,McDonald's,McDonald's,Mississippi,34.959603,-89.9361569,Southaven,Getwell Road,38672
+node,7785888525,McDonald's,McDonald's,Mississippi,34.351722,-89.9157843,Batesville,Highway 35 N,38606
+node,8203940958,McDonald's,McDonald's,Mississippi,32.3182036,-89.6655138,,,
+node,8386924109,McDonald's,McDonald's,Mississippi,30.8511755,-89.1523516,,,
+node,9387257116,McDonald's,McDonald's,Mississippi,31.2428005,-89.8109324,,,
+node,9644659800,McDonald's,McDonald's,Mississippi,34.9631948,-90.0178833,Horn Lake,Goodman Road,38637
+node,9668965757,McDonald's,McDonald's,Mississippi,30.4531859,-89.1004809,Gulfport,Highway 49 North,39503
+node,9779920310,McDonald's,McDonald's,Mississippi,32.3639141,-88.7278834,Meridian,Highway 19 North,39305
+node,9874588902,McDonald's,McDonald's,Mississippi,31.3510704,-89.2440768,Petal,Parkway Lane,39465
+node,9885303514,McDonald's,McDonald's,Mississippi,31.3471528,-89.2619795,,,
+node,9892008551,McDonald's,McDonald's,Mississippi,32.4098152,-88.7008581,Meridian,North Hills Street,39305
+node,9899928410,McDonald's,McDonald's,Mississippi,31.6773725,-88.643751,,,
+node,9954008214,McDonald's,McDonald's,Mississippi,34.2526189,-89.0184349,Pontotoc,MS-15,38863
+node,10816216824,McDonald's,McDonald's,Mississippi,30.4192251,-89.190058,Gulfport,County Farm Road,39503
+node,10834461315,McDonald's,McDonald's,Mississippi,32.3679025,-89.4797465,,,
+node,10857560602,McDonald's,McDonald's,Mississippi,31.1908105,-90.4858579,,,
+node,10857782846,McDonald's,McDonald's,Mississippi,31.5645147,-91.3512184,,,
+node,10858080431,McDonald's,McDonald's,Mississippi,31.9720004,-90.9772572,,,
+node,10860149185,McDonald's,McDonald's,Mississippi,32.6069555,-90.0654999,,,
+node,10865589323,McDonald's,McDonald's,Mississippi,33.3991711,-91.0351333,Greenville,Highway 82 East,38701
+node,10875143059,McDonald's,McDonald's,Mississippi,33.1422016,-88.5517569,,,
+node,10884331192,McDonald's,McDonald's,Mississippi,33.5283067,-89.260124,,,
+node,10884708354,McDonald's,McDonald's,Mississippi,33.6058919,-88.6596513,,,
+node,10887328109,McDonald's,McDonald's,Mississippi,33.829005,-88.5619929,,,
+node,10891126025,McDonald's,McDonald's,Mississippi,33.9803664,-88.4781481,,,
+node,10996318752,McDonald's,McDonald's,Mississippi,32.2914331,-90.2291364,Jackson,Highway 80 West,39204
+node,11047129280,McDonald's,McDonald's,Mississippi,34.2590862,-90.2741912,,,
+node,11599465986,McDonald's,McDonald's,Mississippi,34.0065314,-90.0478385,Tallahatchie County,East Main Street,38901
+node,12005944415,McDonald's,McDonald's,Mississippi,32.3559777,-90.1803936,Jackson,Hanging Moss Road,39206-4710
+node,12290530190,McDonald's,McDonald's,Mississippi,32.3472878,-90.8624589,,Clay Street,39180
+node,12290543710,McDonald's,McDonald's,Mississippi,32.3254416,-90.8651285,,North Frontage Road,39180-5129
+node,12292572640,McDonald's,McDonald's,Mississippi,32.8635803,-90.3943221,,East 15th Street,39194
+node,12292578106,McDonald's,McDonald's,Mississippi,32.3336509,-90.1421475,,Lakeland Drive,39216
+node,12292578107,McDonald's,McDonald's,Mississippi,32.4621242,-90.1106178,,,39110-9084
+node,12292582091,McDonald's,McDonald's,Mississippi,32.3998535,-90.1223403,,East County Line Road,39157
+node,12292589403,McDonald's,McDonald's,Mississippi,32.4180577,-90.1367051,,,39157
+node,12292589818,McDonald's,McDonald's,Mississippi,32.327843,-90.2508688,,Clinton Boulevard,39209
+node,12292593986,McDonald's,McDonald's,Mississippi,33.1785477,-90.4962899,,,39038
+node,12292593991,McDonald's,McDonald's,Mississippi,33.373218,-91.0403695,,Martin Luther King Junior Boulevard,38701
+node,12292594510,McDonald's,McDonald's,Mississippi,32.2861114,-90.2755376,,,39209
+node,12292612799,McDonald's,McDonald's,Mississippi,31.2442767,-90.4545015,,Delaware Avenue,39648
+node,12292619441,McDonald's,McDonald's,Mississippi,31.8755074,-90.4030915,,,39083-2104
+node,12292619447,McDonald's,McDonald's,Mississippi,32.7582336,-89.148351,,,39350
+node,12292626584,McDonald's,McDonald's,Mississippi,32.0125246,-90.3554902,,,39059
+node,12292637334,McDonald's,McDonald's,Mississippi,34.2362036,-88.7030506,,South Eason Boulevard,38804
+node,12292641624,McDonald's,McDonald's,Mississippi,33.1247776,-89.0843829,,West Main Street,39339
+node,12292641625,McDonald's,McDonald's,Mississippi,32.033898,-88.7275415,,South Archusa Avenue,39355
+node,12292645064,McDonald's,McDonald's,Mississippi,34.922443,-88.5163173,,South Cass Street,38834
+node,12292653229,McDonald's,McDonald's,Mississippi,34.5247567,-88.6536058,,Ripley Road,38824-9752
+node,12292653231,McDonald's,McDonald's,Mississippi,34.6899064,-90.3749297,,,38676
+node,12292661682,McDonald's,McDonald's,Mississippi,34.7306963,-88.9457408,,,38663
+node,14206319783,Whataburger,Whataburger,Mississippi,34.3120709,-89.9152959,,,
+way,41889399,McDonald's,McDonald's,Mississippi,34.255077500000006,-88.74595655714286,Tupelo,West Main Street,38803
+way,138681976,Whataburger,Whataburger,Mississippi,30.409969600000004,-88.76227634000001,Ocean Springs,Bienville Boulevard,39564
+way,139200657,McDonald's,McDonald's,Mississippi,30.438976058823528,-88.52649768823528,Moss Point,MS 63,39563
+way,139462646,McDonald's,McDonald's,Mississippi,30.449619290909094,-88.84199482727273,,Washington Avenue,
+way,139587193,McDonald's,McDonald's,Mississippi,30.391630105263157,-88.65393767368421,Gautier,Highway 90,39553-5154
+way,140240335,McDonald's,McDonald's,Mississippi,30.378059353846158,-88.52810954615384,Pascagoula,Denny Avenue,39581
+way,140782480,McDonald's,McDonald's,Mississippi,30.36469717692308,-88.5479069153846,Pascagoula,Market Street,39567
+way,142101278,McDonald's,McDonald's,Mississippi,34.96219144,-89.99142854,Southaven,Goodman Road West,38671
+way,166026118,McDonald's,McDonald's,Mississippi,30.38963362857143,-88.99204472857143,Biloxi,Eisenhower Drive,39507
+way,166048128,Whataburger,Whataburger,Mississippi,30.45545347333333,-89.09960354666667,Gulfport,US 49,39503
+way,166070557,McDonald's,McDonald's,Mississippi,30.42666874166667,-89.0917331,Gulfport,Highway 49,39503
+way,166111624,McDonald's,McDonald's,Mississippi,30.391081744444445,-89.04356226666667,Gulfport,Courthouse Road,39507
+way,212414145,McDonald's,McDonald's,Mississippi,30.30751992,-89.37611969199999,Waveland,Highway 90,39576
+way,261583777,McDonald's,McDonald's,Mississippi,33.74262205454546,-90.71646470909091,,,
+way,261939756,Whataburger,Whataburger,Mississippi,32.303667880000006,-90.16898418,Jackson,High Street,39202
+way,261941020,Whataburger,Whataburger,Mississippi,32.40018874,-90.1436024,Ridgeland,East County Line Road,39157
+way,261941806,Whataburger,Whataburger,Mississippi,32.31431714,-90.87689284000001,Vicksburg,Halls Ferry Road,39180
+way,270512428,McDonald's,McDonald's,Mississippi,34.364966599999995,-89.55559328,Oxford,Jackson Avenue West,38655
+way,292440184,McDonald's,McDonald's,Mississippi,30.393420088888895,-88.88534572222223,Biloxi,East Beach Boulevard,39530
+way,320702648,McDonald's,McDonald's,Mississippi,31.322916480000004,-89.36302208,Hattiesburg,Hardy Street,39402
+way,344884542,McDonald's,McDonald's,Mississippi,31.325150885714287,-89.33685994285715,Hattiesburg,Hardy Street,39401-7058
+way,353944143,McDonald's,McDonald's,Mississippi,31.3116346,-89.31229145833333,Hattiesburg,Broadway Drive,39401-7532
+way,468096969,McDonald's,McDonald's,Mississippi,31.609065514285714,-89.20256812857144,Ellisville,Hill Street,39437
+way,485762449,McDonald's,McDonald's,Mississippi,31.528030514285714,-91.38915352857144,,,
+way,501851824,McDonald's,McDonald's,Mississippi,32.28159918,-90.03697728,Brandon,Stribling Lane,39042
+way,518626228,McDonald's,McDonald's,Mississippi,32.38247094285715,-90.04202032857144,Brandon,Spillway Road,39042
+way,548565375,McDonald's,McDonald's,Mississippi,30.910250511111112,-88.59865375555556,,,
+way,566519164,McDonald's,McDonald's,Mississippi,33.51725787777777,-88.43414184444445,Columbus,Highway 45 North,39701
+way,599490686,McDonald's,McDonald's,Mississippi,34.3621136,-89.50909035999999,Oxford,University Avenue,38655
+way,599963483,McDonald's,McDonald's,Mississippi,34.49955250000001,-89.02753261111111,,,
+way,640487217,McDonald's,McDonald's,Mississippi,34.964923614285716,-89.79479930000001,Olive Branch,Hacks Cross Road,38654
+way,645821898,McDonald's,McDonald's,Mississippi,32.73117258888888,-89.54026527777779,,,
+way,654343505,McDonald's,McDonald's,Mississippi,31.316840662499995,-89.41012557500001,Hattiesburg,US 98,39402
+way,659370893,McDonald's,McDonald's,Mississippi,32.32922015555556,-90.32658188888888,Clinton,Springridge Road,39056-4852
+way,660691176,Whataburger,Whataburger,Mississippi,30.45841554,-88.89525717333332,D'Iberville,Sangani Boulevard,39540
+way,660698522,Five Guys,Five Guys,Mississippi,30.45758914,-88.90219570000001,D'Iberville,Promenade Parkway,39540
+way,674139393,McDonald's,McDonald's,Mississippi,34.30681424615384,-88.70769244615384,Tupelo,North Gloster,38801-0914
+way,717027608,McDonald's,McDonald's,Mississippi,34.93302691111111,-89.99884693333334,Southaven,Pepperchase Drive,38671
+way,777556376,McDonald's,McDonald's,Mississippi,34.247365959999996,-88.40327807999999,,,
+way,785927923,McDonald's,McDonald's,Mississippi,32.326427428571435,-90.19390918571428,Jackson,Woodrow Wilson Boulevard,39213
+way,820165074,Whataburger,Whataburger,Mississippi,32.342031060000004,-90.06537250000001,Flowood,Old Fannin Road,39232
+way,820165081,McDonald's,McDonald's,Mississippi,32.34145914444444,-90.06161302222222,Flowood,Promenade Boulevard,39232
+way,899649778,McDonald's,McDonald's,Mississippi,31.6884536,-89.13586234285715,,,
+way,902875889,McDonald's,McDonald's,Mississippi,30.81523788,-89.51508466,Poplarville,MS 53,39470
+way,907943010,McDonald's,McDonald's,Mississippi,32.312489299999996,-90.17750065999999,Jackson,North State Street,39202
+way,908590450,McDonald's,McDonald's,Mississippi,30.446924940000002,-89.03216392,Gulfport,Lorraine Road,39503
+way,922506002,Five Guys,Five Guys,Mississippi,32.33760614285715,-90.06732085714286,Flowood,Market Street,39232
+way,923554705,McDonald's,McDonald's,Mississippi,33.4549246,-88.8065816,Starkville,MS 12,39762
+way,927266878,McDonald's,McDonald's,Mississippi,32.35644985555555,-88.68746804444443,Meridian,North Frontage Road,39301
+way,932664436,McDonald's,McDonald's,Mississippi,31.710313099999997,-89.14944134000001,,,
+way,934181619,McDonald's,McDonald's,Mississippi,32.36580694285714,-88.66846139999998,Meridian,Highway 19 South,39301-4617
+way,982290695,McDonald's,McDonald's,Mississippi,30.518287742857144,-89.66046034285715,,,
+way,1073579294,McDonald's,McDonald's,Mississippi,31.145805619999997,-89.40271938000001,Purvis,US 11,39475
+way,1082348899,McDonald's,McDonald's,Mississippi,33.776097,-89.82516982857143,,,
+way,1083802827,McDonald's,McDonald's,Mississippi,34.24870634,-88.7172366,Tupelo,South Gloster Street,38801
+way,1083856962,McDonald's,McDonald's,Mississippi,31.86763698181818,-89.73829343636363,,,
+way,1084671736,McDonald's,McDonald's,Mississippi,33.899118214285714,-88.99970497142856,,,
+way,1110625074,McDonald's,McDonald's,Mississippi,33.458428614285715,-90.63753937142857,,East US HWY 82,38751
+way,1122279529,Steak 'n Shake,Steak 'n Shake,Mississippi,34.28265436,-88.71594110000001,Tupelo,North Gloster Street,38804
+way,1143803894,McDonald's,McDonald's,Mississippi,31.261017714999998,-90.47539390000001,,Edgewood Drive,39648
+way,1184567980,Freddy's,Freddy's,Mississippi,34.96507651428572,-89.84599517142856,Olive Branch,Camp Creek Boulevard,38654
+way,1185726281,Freddy T's Restaurant & Beach Club,Freddy's,Mississippi,34.999875894999995,-88.24833039500001,,,
+way,1189921414,McDonald's,McDonald's,Mississippi,31.35093834,-89.34074108,Hattiesburg,US 49,39401
+way,1229280423,McDonald's,McDonald's,Mississippi,34.67011754,-88.5640365,,,
+way,1235830712,Steak 'n Shake,Steak 'n Shake,Mississippi,30.392996599999996,-88.86623155555554,,,
+way,1266419747,McDonald's,McDonald's,Mississippi,33.49384574,-88.36607082,Columbus,Alabama Street,39702
+way,1289750198,McDonald's,McDonald's,Mississippi,34.96218244000001,-90.06391462000002,,Fountain Lane,38637
+way,1289750515,McDonald's,McDonald's,Mississippi,32.3045407,-90.89065446,,Iowa Boulevard,39180
+way,1300774773,McDonald's,McDonald's,Mississippi,34.31085266,-89.94338482,,,38606-2629
+way,1328657075,McDonald's,McDonald's,Mississippi,32.38579674444444,-90.14819238888889,,Beasley Road,39206-3044
+way,1338363368,Five Guys,Five Guys,Mississippi,32.4339313,-90.14824279,Ridgeland,Highland Colony Parkway,39157
+way,1341558189,McDonald's,McDonald's,Mississippi,32.214841464705884,-90.1519374,Richland,Highway 49 South,39218-9446
+way,1341635755,McDonald's,McDonald's,Mississippi,34.7505804,-89.45223678181817,Holly Springs,Clarice Drive,38635
+way,1354001782,Steak 'n Shake,Steak 'n Shake,Mississippi,31.321691371428567,-89.3865429142857,,,
+way,1394392221,McDonald's,McDonald's,Mississippi,32.2678277952381,-90.13546784285714,Pearl,Riverwind Drive,39208
+way,1394392235,Steak 'n Shake,Steak 'n Shake,Mississippi,32.26889364545455,-90.13360079090909,,,39208
+way,1455283076,Whataburger,Whataburger,Mississippi,32.2223315,-90.15574497777779,Richland,US 49,39218
+way,1548339454,McDonald's,McDonald's,Mississippi,34.62365476666667,-89.95343546666669,,,

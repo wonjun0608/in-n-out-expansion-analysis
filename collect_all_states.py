@@ -35,8 +35,26 @@ STATES = {
     "Colorado": "colorado",
     "Oregon": "oregon",
     "Washington": "washington",
-}
 
+    # Additional states for Whataburger
+    "New Mexico": "new-mexico",
+    "Oklahoma": "oklahoma",
+    "Florida": "florida",
+    "Louisiana": "louisiana",
+    "Alabama": "alabama",
+    "Arkansas": "arkansas",
+    "Mississippi": "mississippi",
+
+    # Additional states for Culver's
+    "Minnesota": "minnesota",
+    "Wisconsin": "wisconsin",
+    "Iowa": "iowa",
+    "Michigan": "michigan",
+    "Kentucky": "kentucky",
+
+    "New York": "new-york",
+    "Pennsylvania": "pennsylvania",
+}
 BRANDS = {
     "In-N-Out": r"in[\s\-']*n[\s\-']*out",
     "McDonald's": r"mcdonald",

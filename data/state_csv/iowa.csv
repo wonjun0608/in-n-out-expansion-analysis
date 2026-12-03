@@ -1,0 +1,209 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,324159857,Culver's,Culver's,Iowa,43.0571281,-96.1773256,Sioux Center,South Main Avenue,51250
+node,423732677,McDonald's,McDonald's,Iowa,43.090927,-96.1745856,Sioux Center,,
+node,471266419,McDonald's,McDonald's,Iowa,42.4708258,-91.1149974,,,
+node,613510860,McDonald's,McDonald's,Iowa,42.5210115,-93.2623477,,,
+node,648753604,McDonald's,McDonald's,Iowa,41.6623679,-91.3473317,West Branch,South Downey,52358
+node,690872676,McDonald's,McDonald's,Iowa,42.452438,-96.333163,Sioux City,Sunnybrook Drive,51106
+node,694359536,McDonald's,McDonald's,Iowa,42.5237233,-96.4177467,Sioux City,Hamilton Boulevard,51104
+node,761367677,McDonald's,McDonald's,Iowa,41.6434416,-91.5089094,Iowa City,Lower Muscatine Road,52244
+node,799931681,McDonald's,McDonald's,Iowa,42.7415361,-93.2020627,,,
+node,986246711,McDonald's,McDonald's,Iowa,41.830978,-94.107484,,,
+node,1029126761,McDonald's,McDonald's,Iowa,41.5583556,-93.7738836,West Des Moines,South 51st Street,50265
+node,1328085617,McDonald's,McDonald's,Iowa,43.1124909,-94.6685632,,,
+node,1413988010,McDonald's,McDonald's,Iowa,43.1855957,-95.816171,Sheldon,34th Avenue,51201
+node,1501987816,McDonald's,McDonald's,Iowa,43.1479091,-93.2269528,Mason City,4th Street Southwest,50401-1602
+node,1726799791,McDonald's,McDonald's,Iowa,42.7135742,-92.474927,,,
+node,1978964557,McDonald's,McDonald's,Iowa,42.005485,-92.9116495,Marshalltown,South Center Street,50158
+node,2091754043,McDonald's,McDonald's,Iowa,41.6805609,-92.9983034,,,
+node,2402001053,McDonald's,McDonald's,Iowa,42.531243,-96.3745415,,,
+node,2861525312,McDonald's,McDonald's,Iowa,41.4043769,-94.9906889,,,
+node,3048023545,McDonald's,McDonald's,Iowa,43.0674407,-92.3274881,,,
+node,3255632772,McDonald's,McDonald's,Iowa,43.1321251,-93.2020096,Mason City,South Federal Avenue,50401
+node,3467845765,McDonald's,McDonald's,Iowa,41.037534,-95.7491971,Glenwood,South Locust Street,51534
+node,3665173665,McDonald's,McDonald's,Iowa,41.5511188,-95.9110409,,,
+node,3694579500,McDonald's,McDonald's,Iowa,42.7811783,-96.1829262,,,
+node,3997650574,Culver's,Culver's,Iowa,41.4104459,-92.9318252,Pella,Washington Street,50219
+node,4170809412,McDonald's,McDonald's,Iowa,40.7999549,-91.1422162,Burlington,Wellshire Drive,52601
+node,4170883617,McDonald's,McDonald's,Iowa,40.8267369,-91.1419807,Burlington,North Roosevelt Avenue,52601
+node,4173879355,McDonald's,McDonald's,Iowa,41.0068884,-91.9828336,,,
+node,4199714883,McDonald's,McDonald's,Iowa,40.6261783,-91.3557469,,,
+node,4362209323,McDonald's,McDonald's,Iowa,42.0213464,-95.3681385,,,
+node,4624112187,Five Guys,Five Guys,Iowa,41.56276,-93.7963107,West Des Moines,South 64th Street,50266
+node,4739084315,McDonald's,McDonald's,Iowa,41.4954901,-94.3175456,,,
+node,5145305088,McDonald's,McDonald's,Iowa,43.0806164,-94.2366454,,,
+node,5152918617,McDonald's,McDonald's,Iowa,41.4515135,-91.0308463,Muscatine,Park Avenue,52761-5637
+node,5191710746,Freddy's,Freddy's,Iowa,41.9530185,-91.7166037,,,
+node,5441309241,Freddy's,Freddy's,Iowa,42.0225891,-93.6493789,Ames,Lincoln Way,50014
+node,5842299301,McDonald's,McDonald's,Iowa,41.4959765,-95.4530825,,,
+node,6222125608,McDonald's,McDonald's,Iowa,42.0715102,-94.8767101,Carroll,US Highway 30 West,51401
+node,6910005382,McDonald's,McDonald's,Iowa,41.7534811,-91.6070351,North Liberty,Pacha Parkway,52241
+node,6964909629,Culver's,Culver's,Iowa,41.6156,-93.863,Waukee,Hickman Road,50263
+node,7023146211,McDonald's,McDonald's,Iowa,41.2970609,-91.6935924,,,
+node,7023147397,McDonald's,McDonald's,Iowa,41.0496141,-92.4116734,Ottumwa,Northgate Street,52501
+node,7023152073,McDonald's,McDonald's,Iowa,42.4983005,-92.3822656,,,
+node,7023162548,McDonald's,McDonald's,Iowa,41.0050456,-92.425814,Ottumwa,Richmond Avenue,52501
+node,9351683466,Five Guys,Five Guys,Iowa,41.7069375,-93.5805118,Ankeny,Southeast Delaware Avenue,50021
+node,9948010415,Five Guys,Five Guys,Iowa,42.0160052,-93.6108519,Ames,South Duff Avenue,50010
+node,11291079142,McDonald's,McDonald's,Iowa,42.6470551,-95.197476,,,
+node,11712182752,Culver's,Culver's,Iowa,41.7602097,-93.6028727,Ankeny,Northwest 36th Street,50023
+node,11746704670,McDonald's,McDonald's,Iowa,41.5956447,-90.6153384,Davenport,Northwest Boulevard,52806
+node,11982188386,Five Guys,Five Guys,Iowa,42.5137171,-92.4349443,Cedar Falls,University Avenue,50613
+node,11982188424,McDonald's,McDonald's,Iowa,42.486527,-94.207797,Fort Dodge,Avenue O West,50501
+node,12243878886,McDonald's,McDonald's,Iowa,41.5258431,-93.6239857,Des Moines,Army Post Road,50309
+node,12288747033,McDonald's,McDonald's,Iowa,43.0622454,-92.6747727,,Allison Street,50616-3709
+node,12292142493,McDonald's,McDonald's,Iowa,41.5820772,-93.8551378,,,50263
+node,12292187477,McDonald's,McDonald's,Iowa,42.1045959,-91.2662176,,Chamber Drive,52205
+node,12292241044,McDonald's,McDonald's,Iowa,40.7421438,-92.8689246,,North 18th Street,52544
+node,12292252512,McDonald's,McDonald's,Iowa,42.1683422,-92.0368483,,South K Avenue,52349
+node,12292252518,McDonald's,McDonald's,Iowa,42.4526324,-91.8907302,,Jamestown Avenue,50644
+node,12896555967,Freddy's,Freddy's,Iowa,42.0367327,-91.5486919,Marion,Carlson Way,52302
+node,13902082285,Culver's,Culver's,Iowa,41.4843827,-93.67358,,,
+node,13979708332,Freddy's,Freddy's,Iowa,41.5744388,-90.5058712,,,
+node,14049447942,McDonald’s,McDonald's,Iowa,42.5304724,-96.3723815,,,
+node,14213472337,McDonald's,McDonald's,Iowa,41.7409086,-92.726889,Grinnell,West Street,50112
+way,34071695,McDonald's,McDonald's,Iowa,41.70422244375,-93.58185418750001,Ankeny,Southeast Delaware Avenue,50021
+way,34072923,Culver's,Culver's,Iowa,41.70766903076923,-93.58061195384614,Ankeny,Southeast Delaware Avenue,50021
+way,34089303,McDonald's,McDonald's,Iowa,41.72809763333334,-93.59961315555556,Ankeny,South Ankeny Boulevard,50021
+way,46868887,McDonald's,McDonald's,Iowa,42.01068574444444,-93.43559641111112,Nevada,B Avenue South,50201
+way,47007024,McDonald's,McDonald's,Iowa,41.62739375454545,-93.55235446363636,Des Moines,Euclid Avenue East,50317-3845
+way,49240302,McDonald's,McDonald's,Iowa,42.0424778923077,-93.87891096153847,,,
+way,76282777,McDonald's,McDonald's,Iowa,41.586933183333336,-90.36296666666665,Le Claire,Eagle Ridge Road,52753
+way,76344213,McDonald's,McDonald's,Iowa,41.6893538,-92.006625,,,
+way,83073684,McDonald's,McDonald's,Iowa,42.49988746111111,-90.66468292777779,Dubuque,Iowa Street,52001
+way,83073762,McDonald's,McDonald's,Iowa,42.459022971428574,-90.67425201428571,Dubuque,Flint Hill Drive,52003-7993
+way,83073908,McDonald's,McDonald's,Iowa,42.510113679999996,-90.74202172,Dubuque,Holliday Drive,52002
+way,83074038,McDonald's,McDonald's,Iowa,42.504325660000006,-90.72194941999999,Dubuque,John F Kennedy Road,52002-3813
+way,92999887,McDonald's,McDonald's,Iowa,41.62818112352941,-93.69831657058825,Des Moines,Merle Hay Road,50310
+way,98658327,Culver's,Culver's,Iowa,42.02380069230769,-93.61879362307693,Ames,Gilchrist Street,50010
+way,102041377,McDonald's,McDonald's,Iowa,41.59839882222222,-93.50621469999999,Pleasant Hill,Sherrylynn Boulevard,50317
+way,102127545,Culver's,Culver's,Iowa,41.599353,-93.73693014285713,West Des Moines,22nd Street,50266
+way,102128419,McDonald's,McDonald's,Iowa,41.59532185714286,-93.73671307142857,West Des Moines,22nd Street,50266
+way,102923606,Culver's,Culver's,Iowa,42.048236259999996,-91.68317053999999,Hiawatha,North Center Point Road,52233
+way,102923624,Culver's,Culver's,Iowa,41.68487604,-93.07865406,Newton,West 19th Street South,50208
+way,102923633,Culver's,Culver's,Iowa,41.56083793333333,-90.62637062,Davenport,West Kimberly Road,52806
+way,102923694,Culver's,Culver's,Iowa,41.586060184615384,-93.80808736153845,West Des Moines,Jordan Creek Parkway,50266
+way,102923735,Culver's,Culver's,Iowa,41.53179136923076,-93.59603143846152,Des Moines,Southeast 14th Street,50320
+way,102923753,Culver's,Culver's,Iowa,42.50176458,-94.15357420000001,Fort Dodge,5th Avenue South,50501
+way,102923874,Culver's,Culver's,Iowa,41.64817923571428,-93.7385447,Urbandale,Plum Drive,50322
+way,102923881,Culver's,Culver's,Iowa,41.81484658,-90.2490431,Clinton,Lincoln Way,52732
+way,102923919,Culver's,Culver's,Iowa,43.146803840000004,-93.20841247999999,Mason City,South Monroe Avenue,50401
+way,102923965,Culver's,Culver's,Iowa,41.5756641,-90.54239224,Davenport,Jersey Ridge Road,52807
+way,102923991,Culver's,Culver's,Iowa,41.65982594285715,-93.49282085714286,Altoona,Adventureland Drive,50009
+way,102924091,Culver's,Culver's,Iowa,41.70012666153846,-91.60916308461539,Coralville,Heartland Place,52241
+way,102924102,Culver's,Culver's,Iowa,42.51582988,-90.74183196,Dubuque,Ashbury Road,52002
+way,102924152,Culver's,Culver's,Iowa,41.45992906923077,-91.01882605384615,Muscatine,University Drive,52761
+way,102924170,Culver's,Culver's,Iowa,40.79893774,-91.14090932,Burlington,Lawrence Drive,52601
+way,102924220,Culver's,Culver's,Iowa,42.43521122,-96.3675334,Sioux City,Singing Hills Boulevard,51106
+way,102924267,Culver's,Culver's,Iowa,43.147365560000004,-93.35884706,Clear Lake,North 25th Street,50428
+way,103023437,Steak 'n Shake,Steak 'n Shake,Iowa,41.69518854444445,-91.61264262222222,Coralville,Commerce Drive,52241
+way,103023438,McDonald's,McDonald's,Iowa,41.69536628421052,-91.60950719473684,Coralville,Commerce Drive,52241
+way,108059332,McDonald's,McDonald's,Iowa,41.648101377777785,-93.69665524444446,Des Moines,Merle Hay Road,50310
+way,110031307,McDonald's,McDonald's,Iowa,41.557674488888885,-93.59757625555555,Des Moines,Southeast 14th Street,50320
+way,110354371,McDonald's,McDonald's,Iowa,41.60098254444444,-93.77168495555557,Clive,Forest Avenue,50325
+way,142217323,McDonald's,McDonald's,Iowa,40.974680774999996,-91.53862993750002,,,
+way,148284560,McDonald's,McDonald's,Iowa,41.60359233333333,-93.65884114,Des Moines,Forest Avenue,50311
+way,156570381,Culver's,Culver's,Iowa,42.4566574,-92.35263707142857,Waterloo,East Tower Park Drive,50701
+way,166127520,McDonald's,McDonald's,Iowa,41.54623445555555,-93.64465511111112,Des Moines,Fleur Drive,50309
+way,173318733,McDonald's,McDonald's,Iowa,43.12737444,-95.15483687999999,,,
+way,188357652,McDonald's,McDonald's,Iowa,41.82622756000001,-90.55605435999999,,,
+way,191662047,Culver's,Culver's,Iowa,41.22965351428571,-95.8786551142857,Council Bluffs,South 24th Street,51501
+way,192583346,McDonald's,McDonald's,Iowa,41.2615548,-95.86825216,Council Bluffs,West Broadway,51501
+way,192654021,McDonald's,McDonald's,Iowa,41.58950775294118,-93.80975234705885,West Des Moines,Jordan Creek Parkway,50266
+way,193237781,McDonald's,McDonald's,Iowa,41.24596948,-95.82596024,Council Bluffs,Madison Avenue,51503
+way,193450187,McDonald's,McDonald's,Iowa,41.23124348,-95.85027938,Council Bluffs,30th Avenue,51501
+way,202168869,McDonald's,McDonald's,Iowa,41.678002990909086,-91.56667097272727,Coralville,1st Avenue,52241-2102
+way,205077756,McDonald's,McDonald's,Iowa,42.4533531,-93.81706122,,,
+way,227730290,McDonald's,McDonald's,Iowa,42.504105877777775,-96.41855345555555,Sioux City,Hamilton Boulevard,51103
+way,232956417,McDonald's,McDonald's,Iowa,43.39887705,-94.81048935,,East Central Avenue,51334
+way,235977084,McDonald's,McDonald's,Iowa,42.433924355555554,-96.37250052222223,Sioux City,Singing Hills Boulevard,51111-1034
+way,236410780,McDonald's,McDonald's,Iowa,42.02185691428571,-93.61104541428571,Ames,South Duff Avenue,50010
+way,243364213,McDonald's,McDonald's,Iowa,42.035739538461534,-91.65594406923077,Cedar Rapids,Dry Creek Lane Northeast,52402
+way,250254651,McDonald's,McDonald's,Iowa,41.64593704285714,-93.77078241428572,Urbandale,Northwest Urbandale Drive,50322
+way,253475800,McDonald's,McDonald's,Iowa,41.583266744444444,-93.70092697777778,Des Moines,Grand Avenue,50312
+way,256792996,McDonald's,McDonald's,Iowa,41.6601232,-93.73736360000001,Johnston,Northwest 86th Street,50131
+way,298016368,Culver's,Culver's,Iowa,42.06653354,-94.87204924,Carroll,West US Highway 30,51401
+way,306476127,McDonald's,McDonald's,Iowa,41.372111322222224,-93.55896285555555,,,
+way,319403515,McDonald's,McDonald's,Iowa,41.53918322,-90.52102433999998,Bettendorf,Middle Road,52722
+way,319610761,McDonald's,McDonald's,Iowa,41.60125752941176,-93.62663932352942,Des Moines,6th Avenue,50314
+way,324572484,McDonald's,McDonald's,Iowa,41.65008558571429,-91.53954811428571,Iowa City,South Riverside Drive,52246
+way,338237475,McDonald's,McDonald's,Iowa,42.18688497777778,-93.57404706666665,,Broad Street,
+way,340560961,McDonald's,McDonald's,Iowa,41.594896975,-93.597836375,Des Moines,Des Moines Street,50316
+way,342649285,McDonald's,McDonald's,Iowa,41.57473295714285,-90.50172632857142,Bettendorf,53rd Avenue,52722
+way,342651449,Steak 'n Shake,Steak 'n Shake,Iowa,41.57340606,-90.52800671999998,Davenport,Elmore Avenue,52807
+way,342659813,McDonald's,McDonald's,Iowa,41.556459059999995,-90.54979701999999,Davenport,East Kimberly Road,52804
+way,342665426,Culver's,Culver's,Iowa,41.54975545714286,-90.50165094285715,Bettendorf,Spruce Hills Drive,52722
+way,343602458,McDonald's,McDonald's,Iowa,41.57139136000001,-90.57228654000001,Davenport,Welcome Way,52806
+way,344182652,Freddy's,Freddy's,Iowa,41.56050151176471,-90.58360481764707,Davenport,West Kimberly Road,52806
+way,354121765,McDonald's,McDonald's,Iowa,42.49687535833333,-96.37869659166667,Sioux City,Lewis Boulevard,51102
+way,357230383,McDonald's,McDonald's,Iowa,41.29665014285715,-92.65250844285715,Oskaloosa,A Avenue West,52577
+way,391840004,McDonald's,McDonald's,Iowa,42.459118479999994,-92.25035522,Elk Run Heights,Evansdale Drive,50707
+way,392187336,McDonald's,McDonald's,Iowa,41.627268316666665,-93.60146395833334,Des Moines,East Euclid,50316-1259
+way,404804286,McDonald's,McDonald's,Iowa,41.02857484444444,-93.78256148888889,Osceola,Jeffreys Drive,50213
+way,413767344,McDonald's,McDonald's,Iowa,41.70377704,-93.62101845999999,Ankeny,Southwest State Street,50021
+way,456506160,Culver's,Culver's,Iowa,41.01626868,-92.45262382,Ottumwa,Venture Drive,52501
+way,467547485,McDonald's,McDonald's,Iowa,41.049622971428576,-94.36944021428572,,,
+way,469319713,McDonald's,McDonald's,Iowa,43.387717560000006,-95.12629904,,,
+way,496397298,McDonald's,McDonald's,Iowa,43.290774275000004,-91.7968378625,Decorah,Short Street,52161
+way,519342527,Culver's,Culver's,Iowa,42.48349665714285,-92.44233544285714,Cedar Falls,Viking Plaza Drive,50613
+way,519342528,McDonald's,McDonald's,Iowa,42.484679439999994,-92.44215614000001,Cedar Falls,Brandilynn Boulevard,50613
+way,530746153,McDonald's,McDonald's,Iowa,41.496270020000004,-93.67520152,Norwalk,Sunset,50211
+way,531028358,McDonald's,McDonald's,Iowa,42.50352972,-92.39965476,Waterloo,University Avenue,50701
+way,541367632,McDonald's,McDonald's,Iowa,42.0308425,-91.70083298,Cedar Rapids,Edgewood Road Northeast,52411
+way,546124873,McDonald's,McDonald's,Iowa,41.600932472727266,-93.56907065454547,Des Moines,East University Avenue,50317
+way,549438120,McDonald's,McDonald's,Iowa,42.537405955555556,-92.45249453333334,Cedar Falls,West 1st Street,50613-2616
+way,549589399,McDonald's,McDonald's,Iowa,42.514524859999995,-92.44634357999999,Cedar Falls,Main Street,50613-5124
+way,552482465,McDonald's,McDonald's,Iowa,41.61440886470588,-93.8682020882353,Waukee,Southeast Laurel Street,50263
+way,557398287,McDonald's,McDonald's,Iowa,40.72665321428571,-95.03719388571427,,,
+way,557823908,McDonald's,McDonald's,Iowa,41.64353008571428,-93.5072348,Altoona,8th Street Southwest,50009
+way,579997457,McDonald's,McDonald's,Iowa,42.02779246,-96.12622282,,,
+way,586629904,McDonald's,McDonald's,Iowa,42.47105564,-96.35430252,Sioux City,Morningside Avenue,51106
+way,599496335,Culver's,Culver's,Iowa,41.95463074285714,-91.71560007142855,Cedar Rapids,Edgewood Road Southwest,52404
+way,629541690,Culver's,Culver's,Iowa,43.29226212000001,-91.79688012,Decorah,Short Street,52101
+way,629541707,Culver's,Culver's,Iowa,42.515980828571436,-96.41631821428572,Sioux City,Hamilton Boulevard,51104
+way,629541717,Culver's,Culver's,Iowa,42.006210599999996,-92.91460119999999,Marshalltown,Iowa Avenue West,50158
+way,629541732,Culver's,Culver's,Iowa,42.03857248888889,-91.55132341111111,Marion,Red Fox Way,52302
+way,638722249,McDonald's,McDonald's,Iowa,42.677632342857144,-91.91156132857142,,,
+way,649660905,Freddy's,Freddy's,Iowa,42.03438665454545,-91.68224650909092,Cedar Rapids,Blairs Ferry Road Northeast,52402
+way,677066236,McDonald's,McDonald's,Iowa,41.56037243333333,-90.60753788000001,Davenport,West Kimberly Road,52806-5368
+way,696058452,Five Guys,Five Guys,Iowa,42.02736104,-91.62484993999999,Cedar Rapids,Collins Rpad Northeast,52402
+way,696811983,McDonald's,McDonald's,Iowa,41.98894444117648,-91.65193865294118,,,
+way,698747752,Freddy's,Freddy's,Iowa,41.224070059999995,-95.83770452,Council Bluffs,Metro Drive,51501
+way,704230375,McDonald's,McDonald's,Iowa,41.94350241111111,-91.67728215925925,Cedar Rapids,33rd Avenue Southwest,52404-3925
+way,728928368,McDonald's,McDonald's,Iowa,42.768140933333335,-95.55205818333333,,,
+way,734623938,McDonald's,McDonald's,Iowa,42.035189372727274,-91.55299892727272,Marion,Business Highway 151,52302
+way,744224825,McDonald's,McDonald's,Iowa,41.89144606666666,-91.67397963333332,Cedar Rapids,Runway Court Southwest,52404
+way,745322772,McDonald's,McDonald's,Iowa,41.53871814285714,-90.62159471428572,Davenport,West Locust Street,52804-3348
+way,765823535,Freddy's,Freddy's,Iowa,42.52044239999999,-90.74066544,Dubuque,Northwest Arterial,52002
+way,772935295,Freddy's,Freddy's,Iowa,41.66782447777777,-91.56155764444445,,,
+way,776778256,McDonald's,McDonald's,Iowa,42.02331758571428,-93.66859815714284,Ames,Lincoln Way,50014
+way,776870223,McDonald's,McDonald's,Iowa,41.636987385714285,-91.56500655714285,Iowa City,Mormon Trek Boulevard,52240
+way,779131821,McDonald's,McDonald's,Iowa,41.61358522222222,-90.78247233333332,,,
+way,854955202,McDonald's,McDonald's,Iowa,42.06848638571429,-90.67906292857143,Maquoketa,West Platt Street,52060
+way,962398578,McDonald's,McDonald's,Iowa,41.6543468,-90.57515962000001,Eldridge,East Leclaire Road,52748
+way,964385694,McDonald's,McDonald's,Iowa,43.14655198,-93.35993216,Clear Lake,Plaza Drive,50428-2031
+way,966290743,McDonald's,McDonald's,Iowa,42.531105620000005,-92.33688578000002,Waterloo,Logan Avenue,50703
+way,980189619,McDonald's,McDonald's,Iowa,41.8166005,-90.22823502,Clinton,Lincoln Way,52732
+way,1011924493,McDonald's,McDonald's,Iowa,41.85198256666667,-90.18635935555555,Clinton,North 2nd Street,52732-3837
+way,1023356403,McDonald's,McDonald's,Iowa,40.40347646,-91.39052866,Keokuk,Main Street,52632
+way,1039098247,McDonald's,McDonald's,Iowa,41.96396628,-91.70689336,Cedar Rapids,Williams Boulevard Southwest,52404-1549
+way,1059663022,McDonald's,McDonald's,Iowa,41.39723366,-92.90248464,Pella,Oskaloosa Street,50219
+way,1079604841,McDonald's,McDonald's,Iowa,42.02388216000001,-91.62598092,Cedar Rapids,First Avenue Northeast,52402
+way,1098705406,Culver's,Culver's,Iowa,41.68917487777778,-93.77723013333332,Grimes,East 1st Street,50111
+way,1125309063,McDonald's,McDonald's,Iowa,41.018039220000006,-95.23337792,,,
+way,1135573372,McDonald's,McDonald's,Iowa,42.172813899999994,-91.77749317777779,,,
+way,1176851883,Steak 'n Shake,Steak 'n Shake,Iowa,41.55799624,-93.77480639999999,West Des Moines,South 51st Street,50266
+way,1185809268,McDonald's,McDonald's,Iowa,41.658959728571425,-93.49616422857143,Altoona,Adventureland Drive,50009-9571
+way,1190066618,McDonald's,McDonald's,Iowa,41.30737304,-93.11005560000001,,,
+way,1234242606,McDonald's,McDonald's,Iowa,42.45962719230769,-92.35763636923076,Waterloo,Kimball Avenue,50702-5731
+way,1259823298,McDonald's,McDonald's,Iowa,42.500766940000005,-94.16156212,Fort Dodge,5th Avenue South,50501-5552
+way,1292533930,McDonald's,McDonald's,Iowa,42.46987498,-92.32207618,Waterloo,Laporte Road,50702-2717
+way,1303380364,McDonald's,McDonald's,Iowa,41.69973635,-93.04472685,,,
+way,1304113078,Freddy's,Freddy's,Iowa,42.468463771428574,-92.3234338142857,,,
+way,1304507514,Freddy's,Freddy's,Iowa,42.44723822,-96.33023116,Sioux City,Sunnybrook Drive,51106
+way,1313765430,McDonald's,McDonald's,Iowa,40.7619644,-95.3856238,,,
+way,1339360015,McDonald's,McDonald's,Iowa,41.34571213333333,-94.01431376666666,Winterset,N 1st Ave,50273
+way,1409290963,McDonald's,McDonald's,Iowa,41.551083340000005,-95.91103004,,,
+way,1464246390,McDonald's,McDonald's,Iowa,41.59113018000001,-90.45842474,Bettendorf,Competition Drive,52722
+way,1527417065,Culver's,Culver's,Iowa,41.890001677777775,-91.66813028888889,Cedar Rapids,Earhart Lane Southwest,52404
+way,1548741435,Culver's,Culver's,Iowa,41.587567639999996,-90.36187059999999,Le Claire,Mississippi View Court,52753

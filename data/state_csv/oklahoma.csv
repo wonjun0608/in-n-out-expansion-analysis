@@ -1,0 +1,272 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,872147637,McDonald's,McDonald's,Oklahoma,35.5306372,-97.4771726,Oklahoma City,North Martin Luther King Avenue,73111-7050
+node,1608318104,McDonald's,McDonald's,Oklahoma,34.1882028,-97.1697055,Ardmore,Cooper Drive,73401
+node,1922113361,McDonald's,McDonald's,Oklahoma,35.4660912,-97.7241499,Oklahoma City,South Mustang Road,73099
+node,1922113602,McDonald's,McDonald's,Oklahoma,35.489932,-97.7609008,Yukon,Garth Brooks Boulevard,73099
+node,1962203345,McDonald's,McDonald's,Oklahoma,35.5085232,-97.7437884,Yukon,West Main Street,73099-2234
+node,2699056029,McDonald's,McDonald's,Oklahoma,34.6229755,-98.4347553,Lawton,Northwest Cache Road,73505
+node,3306927064,Freddy's,Freddy's,Oklahoma,35.2188482,-97.4771692,Norman,West Main Street,73069
+node,3407241009,McDonald's,McDonald's,Oklahoma,35.5010969,-98.9881794,,,
+node,3442189800,McDonald's,McDonald's,Oklahoma,36.390173,-97.9286919,Enid,West Owen K. Garriott Road,73703
+node,3658411526,McDonald's,McDonald's,Oklahoma,35.0662531,-94.62491,,,
+node,3726911231,McDonald's,McDonald's,Oklahoma,35.3619189,-97.5659093,Oklahoma City,South May Avenue,73170
+node,3731173069,McDonald's,McDonald's,Oklahoma,35.3457482,-96.9114767,,North Harrison Street,74801-5245
+node,3858932827,McDonald's,McDonald's,Oklahoma,35.3885044,-97.4229259,Oklahoma City,South Sooner Road,73135
+node,4219032083,McDonald's,McDonald's,Oklahoma,35.4637739,-97.655151,Oklahoma City,South Council,73128
+node,4632722554,McDonald's,McDonald's,Oklahoma,36.5937912,-94.772871,Grove,West 3rd Street,74344
+node,5039777379,McDonald's,McDonald's,Oklahoma,36.6234391,-95.1482105,,,
+node,5455415024,McDonald's,McDonald's,Oklahoma,36.0585468,-95.8180857,,,
+node,6953217390,McDonald's,McDonald's,Oklahoma,33.8941358,-94.7909483,,,
+node,6982067335,McDonald's,McDonald's,Oklahoma,35.449312,-94.8042306,,,
+node,7048081925,McDonald's,McDonald's,Oklahoma,35.0298978,-97.9343945,Chickasha,South 4th Street,73018
+node,8790624411,McDonald's,McDonald's,Oklahoma,35.8089182,-94.629592,,,
+node,9659594694,McDonald's,McDonald's,Oklahoma,36.4258148,-94.7857993,,North Main Street,74346
+node,9874993324,McDonald's,McDonald's,Oklahoma,34.8351786,-97.5976746,,,
+node,9918221950,McDonald's,McDonald's,Oklahoma,34.3751623,-96.1351953,,,
+node,10229660878,McDonald's,McDonald's,Oklahoma,35.7273162,-96.8345355,Chandler,East 890 Road,74079
+node,10814434092,McDonald's,McDonald's,Oklahoma,35.4796771,-95.3069748,Warner,South Highway 2,74469
+node,10866222350,McDonald's,McDonald's,Oklahoma,35.4238792,-96.3003933,Okfuskee County,,74859-4643
+node,10969264361,Freddy's,Freddy's,Oklahoma,35.4608841,-97.622366,,,
+node,11237192187,McDonald's,McDonald's,Oklahoma,35.5481622,-97.6171797,Oklahoma City,Northwest Expressway,73132-5239
+node,11471073652,McDonald's,McDonald's,Oklahoma,35.8527313,-95.4207851,Muskogee,Muskogee Turnpike,74401
+node,11812436527,Freddy's,Freddy's,Oklahoma,35.3950649,-97.5960985,,,
+node,11990954868,McDonald's,McDonald's,Oklahoma,36.1693961,-95.3412219,,,74337
+node,12026201198,Freddy's,Freddy's,Oklahoma,35.3775742,-96.9304094,,,
+node,12187363217,Freddy's,Freddy's,Oklahoma,35.4385305,-97.3702069,,,
+node,12288649449,McDonald's,McDonald's,Oklahoma,35.4212743,-97.5072464,,,73129
+node,12288654731,McDonald's,McDonald's,Oklahoma,35.4617088,-97.6879035,,South Morgan Road,73128
+node,12288655271,McDonald's,McDonald's,Oklahoma,35.5104435,-97.6183467,,Northwest 39th Expressway,73122
+node,12288671084,McDonald's,McDonald's,Oklahoma,35.3920545,-97.721791,,North Trade Center Terrace,73064
+node,12288677295,McDonald's,McDonald's,Oklahoma,35.390744,-97.5305169,,South Western Avenue,73139-2407
+node,12288678841,McDonald's,McDonald's,Oklahoma,35.4937502,-97.3704368,,Northeast 23rd Street,73141
+node,12288679393,McDonald's,McDonald's,Oklahoma,34.7830707,-98.2971108,,,73538
+node,12288682092,McDonald's,McDonald's,Oklahoma,35.5107639,-97.584171,,Northwest 39th Expressway,73112
+node,12288682914,McDonald's,McDonald's,Oklahoma,35.395357,-97.2663511,,South Choctaw Road,73020
+node,12288693933,McDonald's,McDonald's,Oklahoma,34.5949817,-98.4043256,,Southwest Lee Boulevard,73501-5720
+node,12454377998,Five Guys,Five Guys,Oklahoma,34.6238014,-98.4371344,,,
+node,12456422927,Five Guys,Five Guys,Oklahoma,36.06525,-95.7737743,Broken Arrow,East Hillside Drive,74012
+node,13113390001,Five Guys,Five Guys,Oklahoma,35.6077967,-97.5529678,,West Memorial Road,73134
+node,13246485505,Whataburger,Whataburger,Oklahoma,35.4546745,-94.8062261,,,
+node,13308872154,Five Guys,Five Guys,Oklahoma,36.1089838,-95.9760362,,,
+node,13419045229,McDonald's,McDonald's,Oklahoma,35.4056619,-94.5228976,,,
+node,13451611670,Five Guys,Five Guys,Oklahoma,35.5232615,-97.5660813,Oklahoma City,North May Avenue,73112
+node,13679992903,McDonald's,McDonald's,Oklahoma,35.9894188,-94.5829132,,,
+node,14116504401,Freddy's Frozen Custard & Steakburgers,Freddy's,Oklahoma,36.090213,-95.9195887,Tulsa,East 51st Street South,74135
+node,14203155633,Five Guys,Five Guys,Oklahoma,35.2359516,-97.4801527,Norman,24th Avenue Northwest,73069
+way,82670888,McDonald's,McDonald's,Oklahoma,36.224945257142856,-96.79542211428573,,,
+way,85690277,McDonald's,McDonald's,Oklahoma,36.091516299999995,-95.88600648,Tulsa,South Memorial Drive East,74145-6914
+way,91040666,McDonald's,McDonald's,Oklahoma,35.609600809090914,-97.46094909090908,Edmond,East Memorial,73034
+way,99094638,McDonald's,McDonald's,Oklahoma,36.045985560000005,-95.86899232,Tulsa,South Mingo Road East,74133
+way,108708291,McDonald's,McDonald's,Oklahoma,36.03224922,-95.88707667999999,Tulsa,South Memorial Drive East,74133-4303
+way,115577343,McDonald's,McDonald's,Oklahoma,35.62313686923076,-97.48476734615384,Edmond,East 33rd Street,73013
+way,129252941,McDonald's,McDonald's,Oklahoma,36.118509888888894,-95.88718307777776,Tulsa,South Memorial Drive East,74135
+way,147108259,McDonald's,McDonald's,Oklahoma,34.984456619999996,-97.37145662666668,,,
+way,159105283,McDonald's,McDonald's,Oklahoma,35.434827371428575,-97.3702975,Oklahoma City,Southeast 29th Street,73130-7104
+way,159109312,McDonald's,McDonald's,Oklahoma,35.75200102,-96.68906498,,,
+way,159186797,McDonald's,McDonald's,Oklahoma,35.75428013846154,-96.66344372307692,,,
+way,159423313,McDonald's,McDonald's,Oklahoma,35.59323485555555,-97.43629802222222,,,
+way,160006603,McDonald's,McDonald's,Oklahoma,35.46612887142857,-97.5295423,Oklahoma City,West Sheridan Avenue,73106
+way,164944104,McDonald's,McDonald's,Oklahoma,36.32272696666667,-95.82459567333333,Collinsville,North 135th Avenue East,74021
+way,182803569,McDonald's,McDonald's,Oklahoma,35.52272867777778,-97.53809826666667,Oklahoma City,Northwest 50th Street,73118-4411
+way,184100525,McDonald's,McDonald's,Oklahoma,35.49361544,-97.54814595999999,Oklahoma City,Northwest 23rd Street,73107
+way,187126778,McDonald's,McDonald's,Oklahoma,35.988044742857134,-96.11319609047618,Sapulpa,East Taft Avenue,74066
+way,188002102,Whataburger,Whataburger,Oklahoma,36.103879414285714,-95.91239971428571,Tulsa,East 41st Street South,74135
+way,188165230,McDonald's,McDonald's,Oklahoma,35.53065077142857,-97.47711632857144,Oklahoma City,North Martin Luther King Avenue,73111-7050
+way,192359329,McDonald's,McDonald's,Oklahoma,35.86108224,-97.42583570000001,Guthrie,South Division Street,73044
+way,198252247,McDonald's,McDonald's,Oklahoma,34.08579101428571,-96.76944542857143,,,
+way,198275095,McDonald's,McDonald's,Oklahoma,35.2741102875,-96.9311465375,Tecumseh,Gordon Cooper Drive,74873
+way,200685694,McDonald's,McDonald's,Oklahoma,36.16123144285714,-95.88618977142856,Tulsa,East Admiral Place North,74115
+way,201065067,McDonald's,McDonald's,Oklahoma,35.83936397142857,-96.39151862857145,Bristow,North Main Street,74010
+way,201707483,McDonald's,McDonald's,Oklahoma,36.07844734,-96.0469257,Tulsa,South 49th Avenue West,74107
+way,224666344,McDonald's,McDonald's,Oklahoma,36.10338074,-95.85167998,Tulsa,South Garnett Road East,74146
+way,231175019,McDonald's,McDonald's,Oklahoma,36.07672881111111,-95.81467162222222,Broken Arrow,North Aspen Avenue West,74012-1153
+way,232664535,McDonald's,McDonald's,Oklahoma,34.50560306,-97.00270136,,,
+way,238021797,McDonald's,McDonald's,Oklahoma,35.61291686,-97.54999788,Oklahoma City,North Pennsylvania Avenue,73134
+way,239829500,McDonald's,McDonald's,Oklahoma,35.4717281,-95.53657132000001,,,
+way,241403333,McDonald's,McDonald's,Oklahoma,36.668058679999994,-96.31574082,,,
+way,241573789,McDonald's,McDonald's,Oklahoma,36.13108483333334,-97.05996428888889,Stillwater,West McElroy Road,74075
+way,241573912,Freddy's Frozen Custard,Freddy's,Oklahoma,36.13383294,-97.06186729999999,Stillwater,North Boomer Road,74075
+way,241573925,Whataburger,Whataburger,Oklahoma,36.13320305714286,-97.06102223571429,Stillwater,North Boomer Road,74074
+way,242890987,McDonald's,McDonald's,Oklahoma,36.061390259999996,-95.87004929999998,Tulsa,East 71st Street South,74133
+way,243558577,McDonald's,McDonald's,Oklahoma,35.56506982,-97.51520478,Oklahoma City,West Britton Road,73114
+way,244760963,Whataburger,Whataburger,Oklahoma,35.31731390769231,-97.48875676923078,Moore,South Interstate Drive,73160
+way,245544922,McDonald's,McDonald's,Oklahoma,35.43579422,-97.48531954,Oklahoma City,Southeast 29th Street,73129
+way,248308778,McDonald's,McDonald's,Oklahoma,35.53935446,-97.56535760000001,Oklahoma City,North May Avenue,73116
+way,249557671,McDonald's,McDonald's,Oklahoma,36.369083055555556,-96.00982226666666,Skiatook,West W.C. Rogers Boulevard,74070
+way,250484720,Whataburger,Whataburger,Oklahoma,35.524499263636365,-97.56633901818182,Oklahoma City,North May Avenue,73112
+way,257720686,McDonald's,McDonald's,Oklahoma,36.11623395454546,-97.07038288181816,Stillwater,West 6th Avenue,74074
+way,262084862,Whataburger,Whataburger,Oklahoma,34.6664503,-99.33351593333333,Altus,North Main Street,73521
+way,262085680,Whataburger,Whataburger,Oklahoma,34.18580262,-97.16547248,Ardmore,Holiday Drive,73401
+way,262087337,Whataburger,Whataburger,Oklahoma,36.060533642857145,-95.76379608571428,Broken Arrow,East Kenosha Street North,74012
+way,262093811,Whataburger,Whataburger,Oklahoma,33.99874726,-96.41058222,Durant,West Main Street,74701
+way,262094083,Whataburger,Whataburger,Oklahoma,35.6505306,-97.48232269999998,Edmond,South Broadway,73034
+way,262094456,Whataburger,Whataburger,Oklahoma,34.62374030000001,-98.42389156,Lawton,Northwest Cache Road,73505
+way,262094671,Whataburger,Whataburger,Oklahoma,34.623101860000006,-98.47511552,Lawton,Northwest Cache Road,73505
+way,262132839,Whataburger,Whataburger,Oklahoma,35.45212060909091,-97.60163521818181,Oklahoma City,South Meridian Avenue,73108
+way,262133180,Whataburger,Whataburger,Oklahoma,35.405938,-97.53610669999999,Oklahoma City,Southwest 59th Street,73109
+way,262138321,Whataburger,Whataburger,Oklahoma,35.50745052,-97.6179287,Oklahoma City,Northwest 36th Street,73122
+way,262138572,Whataburger,Whataburger,Oklahoma,35.55084232,-97.61868181999999,Oklahoma City,North Macarthur Boulevard,73132
+way,262138714,Whataburger,Whataburger,Oklahoma,35.978793339999996,-96.11397760000001,Sapulpa,South Main Street,74066
+way,262138778,Whataburger,Whataburger,Oklahoma,35.38117715789474,-96.93035043157893,Shawnee,North Kickapoo Street,74804
+way,262141112,Whataburger,Whataburger,Oklahoma,36.11938189999999,-95.85689278,Tulsa,East 31st Street South,74146
+way,292008147,McDonald's,McDonald's,Oklahoma,35.56647077692308,-97.65674757692305,Oklahoma City,Northwest Expressway,73132
+way,293610480,Whataburger,Whataburger,Oklahoma,35.21805867272727,-97.47779056363635,Norman,West Main Street,73069
+way,309851057,McDonald's,McDonald's,Oklahoma,35.65220552666666,-97.46253652,Edmond,East 2nd Street,73034
+way,311062713,McDonald's,McDonald's,Oklahoma,35.984917579999994,-97.03307012,Perkins,East Highway 33,74059
+way,313839704,McDonald's,McDonald's,Oklahoma,35.98612592,-96.7376318,,,
+way,316300861,McDonald's,McDonald's,Oklahoma,35.49371038,-97.51423974000001,Oklahoma City,Northwest 23rd Street,73103-4306
+way,316301043,McDonald's,McDonald's,Oklahoma,36.09279536,-95.9406955,Tulsa,South Harvard Avenue East,74135
+way,318013152,Steak 'n Shake,Steak 'n Shake,Oklahoma,36.07319712,-95.7968066,Broken Arrow,West Stone Wood Drive,74012
+way,318124997,McDonald's,McDonald's,Oklahoma,35.45015507777778,-97.40250017777778,Midwest City,Southeast 15th Street,73110
+way,319473044,McDonald's,McDonald's,Oklahoma,36.023083185714285,-95.97651878571428,Jenks,West Main Street,74037
+way,321408653,Whataburger,Whataburger,Oklahoma,36.13297107894737,-95.9231047736842,Tulsa,East 21st Street South,74114
+way,323588930,McDonald's,McDonald's,Oklahoma,35.20351908,-97.46677501333335,Norman,West Lindsey Street,73069
+way,323736935,McDonald's,McDonald's,Oklahoma,35.26141815714285,-97.49307765714286,Norman,West Tecumseh Road,73072
+way,323926050,McDonald's,McDonald's,Oklahoma,35.217908585714284,-97.48953267142858,Norman,Ed Noble Parkway,73072
+way,324093538,Whataburger,Whataburger,Oklahoma,36.14126973333334,-95.9759550888889,Tulsa,South Peoria Avenue East,74120
+way,325511977,McDonald's,McDonald's,Oklahoma,35.49296806923077,-97.63578143076923,Bethany,Northwest 23rd Street,73008-5221
+way,331548122,McDonald's,McDonald's,Oklahoma,36.263248878571424,-95.85036287142857,Owasso,North Owasso Expressway East,74055-3445
+way,334582421,McDonald's,McDonald's,Oklahoma,35.60737175999999,-97.62139171999999,Oklahoma City,North MacArthur,73142
+way,334911214,McDonald's,McDonald's,Oklahoma,35.63763958,-97.56652344,Edmond,North May Avenue,73013
+way,340223217,McDonald's,McDonald's,Oklahoma,36.306070860000005,-96.46365974,,,
+way,347990595,McDonald's,McDonald's,Oklahoma,36.69857288888889,-101.48388498888889,,North Highway 64,
+way,368508976,McDonald's,McDonald's,Oklahoma,36.158275422222225,-95.96672089999998,Tulsa,East 1st Street South,74104-1401
+way,370064370,McDonald's,McDonald's,Oklahoma,35.579865860000005,-97.56754992,The Village,North May Avenue,73120
+way,372078044,McDonald's,McDonald's,Oklahoma,36.28904331538462,-97.32388612307692,Perry,Fir Street,73077
+way,373252597,McDonald's,McDonald's,Oklahoma,34.02187916363636,-94.73894414545454,,,
+way,373257044,Whataburger,Whataburger,Oklahoma,35.642575089473674,-97.42608560000002,Edmond,West I-35 Frontage Road,73034
+way,375742884,McDonald's,McDonald's,Oklahoma,36.419438285714286,-97.89304725714285,Enid,West Willow Road,73703
+way,381948044,McDonald's,McDonald's,Oklahoma,36.01551970714285,-95.79802597142857,Broken Arrow,South Elm Place,74011
+way,382652275,McDonald's,McDonald's,Oklahoma,34.74063117272727,-97.26110501818181,Pauls Valley,Grant Avenue,73075
+way,382671920,McDonald's,McDonald's,Oklahoma,35.38851851538462,-97.42285529230767,Oklahoma City,South Sooner Road,73135
+way,389280475,McDonald's,McDonald's,Oklahoma,35.21801745833333,-97.42412706666666,Norman,East Alameda Street,73071
+way,389949450,McDonald's,McDonald's,Oklahoma,34.9180198,-95.31669601428572,,,
+way,390080907,McDonald's,McDonald's,Oklahoma,35.254107371428574,-95.10954377142856,Stigler,East OK 9,
+way,397355328,Five Guys,Five Guys,Oklahoma,36.02496,-95.94928545999998,Tulsa,Riverside Parkway,74137
+way,401858974,McDonald's,McDonald's,Oklahoma,36.29321318,-95.32367305999999,Pryor Creek,South Mill Street,74361
+way,402806870,McDonald's,McDonald's,Oklahoma,35.956680240000004,-95.39583042000001,,,
+way,405685843,McDonald's,McDonald's,Oklahoma,35.08211308888888,-97.88906604444445,,,
+way,435211461,McDonald's,McDonald's,Oklahoma,35.4618202,-97.6194714,,South MacArthur Boulevard,73128
+way,435727357,Whataburger,Whataburger,Oklahoma,35.46334826153846,-97.65359385384615,Oklahoma City,South Council Road,73128
+way,436972868,Whataburger,Whataburger,Oklahoma,36.29577103333334,-95.62809962,Claremore,South Lynn Riggs Boulevard,74017
+way,436973799,Whataburger,Whataburger,Oklahoma,35.60738275714286,-97.62030157142856,Oklahoma City,North MacArthur Boulevard,73142
+way,436973867,Whataburger,Whataburger,Oklahoma,35.60456278,-97.55021256,Oklahoma City,North Pennsylvania Avenue,73120
+way,436982395,Whataburger,Whataburger,Oklahoma,36.05174761818182,-96.00561485454546,Tulsa,South Olympia Avenue West,74132
+way,438440230,Five Guys,Five Guys,Oklahoma,35.320205228571425,-97.4973642,Moore,Southwest 19th Street,73160
+way,438832412,McDonald's,McDonald's,Oklahoma,35.463270277777774,-97.60050041111111,Oklahoma City,South Meridian Avenue,73108-1012
+way,446870025,McDonald's,McDonald's,Oklahoma,35.61959976666667,-95.96093644444446,,,
+way,457080342,Freddy's,Freddy's,Oklahoma,35.57961754,-97.6373723,Oklahoma City,West Hefner Road,73162
+way,464160133,McDonald's,McDonald's,Oklahoma,35.594216815,-97.54881453,Oklahoma City,North Pennsylvania Avenue,77706
+way,464176084,Freddy's,Freddy's,Oklahoma,35.601600166666664,-97.54883438888889,Oklahoma City,North Pennsylvania Avenue,77706
+way,470753563,McDonald's,McDonald's,Oklahoma,36.07591620833333,-95.77817103333332,Broken Arrow,East Albany Street,74012
+way,476973688,Whataburger,Whataburger,Oklahoma,35.98695346,-96.01683046,Glenpool,South Waco Avenue,74033
+way,478303998,McDonald's,McDonald's,Oklahoma,36.06049602,-96.00354398,Tulsa,South Olympia Avenue West,74132
+way,478306453,McDonald's,McDonald's,Oklahoma,36.06021667272727,-95.97311171818183,Tulsa,East 71st Street South,74136-5037
+way,483129113,McDonald's,McDonald's,Oklahoma,36.06047206,-95.79829892000001,Broken Arrow,North Elm Place,74012
+way,485899758,Freddy's,Freddy's,Oklahoma,36.04599168,-96.0049528,Tulsa,South Olympia Avenue West,74132
+way,491786787,McDonald's,McDonald's,Oklahoma,35.43478588666666,-97.43687056666666,Del City,Southeast 29th Street,73115
+way,491987646,Whataburger,Whataburger,Oklahoma,35.43642894444444,-97.37033506666667,Midwest City,South Douglas Boulevard,73130
+way,493317129,McDonald's,McDonald's,Oklahoma,36.14029914000001,-95.97597444,Tulsa,East 15th Street South,74120
+way,496448134,McDonald's,McDonald's,Oklahoma,34.90742044,-95.82561518,,,
+way,500141895,McDonald's,McDonald's,Oklahoma,35.435760769230775,-97.56601186153847,Oklahoma City,South May Avenue,73108-5625
+way,523506562,McDonald's,McDonald's,Oklahoma,35.46458536,-97.5032303,Oklahoma City,East Reno Avenue,73102-5014
+way,539859878,McDonald's,McDonald's,Oklahoma,35.23327344,-97.44159876,Norman,East Robinson,73069
+way,544882680,McDonald's,McDonald's,Oklahoma,36.1358549,-96.11469344444446,Sand Springs,South Wilson Avenue,74063
+way,549655683,McDonald's,McDonald's,Oklahoma,35.2914816,-97.607682775,Newcastle,Hill Star Drive,73065
+way,555875958,McDonald's,McDonald's,Oklahoma,36.63835387142857,-95.15416434285714,,,
+way,560866200,Whataburger,Whataburger,Oklahoma,36.29351972222222,-95.82851678888888,Owasso,East 96th Street North,74055
+way,565613615,McDonald's,McDonald's,Oklahoma,36.15618568,-95.83249632,Tulsa,South 129th Avenue East,74108
+way,567281259,McDonald's,McDonald's,Oklahoma,35.58123598461538,-97.63778767692307,Oklahoma City,North Rockwell,73132
+way,581031333,Freddys Frozen Custard,Freddy's,Oklahoma,34.62384096,-98.48055018,Lawton,Northwest Cache Road,73505
+way,593416688,McDonald's,McDonald's,Oklahoma,34.174962663636364,-97.14169780909089,Ardmore,West Broadway Street,73401
+way,594212235,McDonald's,McDonald's,Oklahoma,33.93997467142857,-97.13145452857142,Marietta,Memorial Drive,73448
+way,594269576,McDonald's,McDonald's,Oklahoma,35.84183177142857,-97.93308097142857,,,
+way,594296727,McDonald's,McDonald's,Oklahoma,35.52690371999999,-98.69449814,,,
+way,597776302,McDonald's,McDonald's,Oklahoma,36.17660106666666,-95.97514135238094,Tulsa,North Peoria Avenue East,74104
+way,608126080,McDonald's,McDonald's,Oklahoma,33.9977167,-96.40598494000001,Durant,West Main Street,74701
+way,641032430,McDonald's,McDonald's,Oklahoma,36.129095642857145,-96.36142455714285,,,
+way,659550706,McDonald's,McDonald's,Oklahoma,35.7101452,-96.86011365714285,,,
+way,669053306,McDonald's,McDonald's,Oklahoma,35.1819185,-97.50651098,Norman,Highway 9 West,73072
+way,676153117,McDonald's,McDonald's,Oklahoma,36.88831922,-94.87800598,,,
+way,706472420,McDonald's,McDonald's,Oklahoma,34.62868144,-98.49284086,Lawton,Northwest 82nd Street,73505
+way,707397688,McDonald's,McDonald's,Oklahoma,36.29153616,-95.63123451999999,Claremore,Lynn Riggs Boulevard,74017
+way,727907912,Whataburger,Whataburger,Oklahoma,36.015685,-95.88573255,Tulsa,South Memorial Drive East,74133
+way,728085773,Freddy's,Freddy's,Oklahoma,36.01349854444444,-95.88589024444444,Bixby,South Memorial Drive East,74133
+way,728254671,McDonald's,McDonald's,Oklahoma,35.182712966666664,-97.41675131111111,Norman,Ann Branden Boulevard,73071
+way,738077514,McDonald's,McDonald's,Oklahoma,36.16474803333333,-95.76217066666666,Catoosa,North 193rd Avenue East,74015
+way,738077517,Freddy's,Freddy's,Oklahoma,36.16463728,-95.76074606,Catoosa,Haynes Road,74015
+way,744448550,McDonald's,McDonald's,Oklahoma,36.10129542,-95.92189214000001,Tulsa,South Yale Avenue East,74135-6004
+way,746756436,McDonald's,McDonald's,Oklahoma,34.52836762222222,-97.96744292222223,Duncan,North Highway 81,73533
+way,764324772,McDonald's,McDonald's,Oklahoma,34.00944646666667,-95.49394982222222,Hugo,East Jackson Street,74743
+way,790176290,McDonald's,McDonald's,Oklahoma,36.13022479333333,-96.00618537333337,Tulsa,Southwest Boulevard,74107
+way,795054712,Freddy's,Freddy's,Oklahoma,36.066598636363636,-95.77814027272726,Broken Arrow,East Hillside Drive,74012
+way,839482253,McDonald's,McDonald's,Oklahoma,35.987885000000006,-96.01590597142857,Glenpool,South Waco Avenue West,74033
+way,841990154,McDonald's,McDonald's,Oklahoma,35.493472614285714,-97.26823809999999,Choctaw,North East 23rd,73020
+way,849342314,McDonald's,McDonald's,Oklahoma,36.746397439999996,-95.93455368,Bartlesville,Southeast Washington Boulevard,74006
+way,849927125,McDonald's,McDonald's,Oklahoma,36.4339688,-99.41558380000001,,,
+way,857219279,McDonald's,McDonald's,Oklahoma,35.66699306,-97.49665024000001,Edmond,North Kelly Avenue,73013
+way,858911753,Whataburger,Whataburger,Oklahoma,35.392545600000005,-97.72426060000001,Mustang,North Mustang Road,73064
+way,877604016,McDonald's,McDonald's,Oklahoma,35.3483279,-97.49862985833335,Moore,Northwest 12th Street,73160
+way,880513173,McDonald's,McDonald's,Oklahoma,35.237491739999996,-96.67185658000001,Seminole,North Milt Phillips Avenue,
+way,894016976,McDonald's,McDonald's,Oklahoma,36.72894737777777,-97.06774553333335,Ponca City,North 14th Street,74601-1829
+way,895987086,McDonald's,McDonald's,Oklahoma,35.605571,-97.74474696,Piedmont,Piedmont Road,73099
+way,909455753,McDonald's,McDonald's,Oklahoma,36.13550724117647,-95.85048978823531,Tulsa,South Garnett Road East,74128-1832
+way,910702185,McDonald's,McDonald's,Oklahoma,36.06217057777778,-95.92170025555555,Tulsa,South Zurich Avenue,74136
+way,946204528,Freddy's,Freddy's,Oklahoma,35.3249366,-97.49107640000001,Moore,,
+way,946205226,McDonald's,McDonald's,Oklahoma,35.320656799999995,-97.4878054,Moore,Southwest 19th Street,73160-6011
+way,946205634,McDonald's,McDonald's,Oklahoma,35.33477428571429,-97.53105857142857,,Southwest 134th Street,73170
+way,967371481,McDonald's,McDonald's,Oklahoma,36.13297472000001,-95.90509682,Tulsa,South Sheridan Road East,74133
+way,982356259,McDonald's,McDonald's,Oklahoma,36.14388738,-95.9400971,Tulsa,South Harvard Avenue East,74112
+way,987827416,McDonald's,McDonald's,Oklahoma,36.79809948,-98.66740103999999,,,
+way,993721634,McDonald's,McDonald's,Oklahoma,35.95874357777778,-96.00957039999999,Glenpool,West 141st Street South,74033-3535
+way,1004754616,Freddy's,Freddy's,Oklahoma,36.290676500000004,-95.84071334000001,,North 121st Avenue East,
+way,1012138711,McDonald's,McDonald's,Oklahoma,36.00333602,-95.68053941999999,Broken Arrow,South Highway 51,74014
+way,1012168350,Whataburger,Whataburger,Oklahoma,36.0603544,-95.86457920000001,Tulsa,East 71st Street South,74133
+way,1026617016,McDonald's,McDonald's,Oklahoma,35.6811838,-97.42102417999999,Edmond,Market Street,73034
+way,1030833651,McDonald's,McDonald's,Oklahoma,35.280440299999995,-95.58331125999999,Eufaula,South Main Street,74432
+way,1061692715,Freddy's,Freddy's,Oklahoma,35.6532156,-97.45474746,Edmond,East 2nd Street,73034
+way,1066292621,McDonald's,McDonald's,Oklahoma,36.15771005714286,-96.01992248571428,Tulsa,North Gilcrease Museum Road,74127-6537
+way,1079155158,McDonald's,McDonald's,Oklahoma,35.98794324,-95.88595438,Bixby,South Memorial Drive East,74008
+way,1112547138,McDonald's,McDonald's,Oklahoma,35.770993733333334,-95.3593305,Muskogee,West Shawnee Street,74401
+way,1112556477,Freddy's,Freddy's,Oklahoma,35.77032334,-95.36760292,Muskogee,West Shawnee Street,74401
+way,1120380549,Freddy's Steakburgers,Freddy's,Oklahoma,36.72052146,-95.93568852,Bartlesville,Southeast Washington Boulevard,74006
+way,1120380552,McDonald's,McDonald's,Oklahoma,36.7138773,-95.9356988,Bartlesville,Southeast Washington Boulevard,74006
+way,1149802463,McDonald's,McDonald's,Oklahoma,35.63905954705882,-97.51310724705881,Edmond,South Santa Fe Avenue,73003
+way,1157511206,McDonald's,McDonald's,Oklahoma,35.405647566666666,-94.52280101666666,Roland,West Ray Fine Boulevard,74954
+way,1164810293,Freddy's,Freddy's,Oklahoma,34.00755936,-96.39939416000001,,,
+way,1169715239,McDonald's,McDonald's,Oklahoma,36.812106899999996,-97.33766066,,South 44th Street,74631
+way,1171450097,McDonald's,McDonald's,Oklahoma,35.740222599999996,-95.33918646,Muskogee,Chandler Road,74403
+way,1171458000,McDonald's,McDonald's,Oklahoma,35.464420842857145,-97.39140285714288,Midwest City,East Reno Avenue,73110
+way,1230257807,McDonald's,McDonald's,Oklahoma,35.057360360000004,-98.25511922000001,,,
+way,1230265046,McDonald's,McDonald's,Oklahoma,35.392521466666665,-99.40557706666665,,,
+way,1230752579,Five Guys,Five Guys,Oklahoma,36.12842547,-97.05097401999998,Stillwater,North Perkins Road,74075
+way,1239194491,Freddy's,Freddy's,Oklahoma,34.18048254285714,-97.16674231428571,,Holiday Drive,
+way,1250899259,McDonald's,McDonald's,Oklahoma,35.37666418571428,-97.54841567142857,,South Pennsylvania Avenue,73159-6932
+way,1251349742,McDonald's,McDonald's,Oklahoma,35.3358615,-97.4762744,Moore,South Eastern Avenue,73160
+way,1291127352,McDonald's,McDonald's,Oklahoma,34.609480747826076,-98.47419166521742,Lawton,Northwest 67th Street,73505
+way,1291919956,McDonald's,McDonald's,Oklahoma,34.60799200909091,-98.42173973636363,Lawton,Southwest Sheridan Road,73501
+way,1293518252,McDonald's,McDonald's,Oklahoma,35.40508628,-97.54753824000002,,South Pennsylvania Avenue,73159-3302
+way,1300975863,Freddy's,Freddy's,Oklahoma,36.3913606,-97.88624983999999,,,
+way,1300975872,Whataburger,Whataburger,Oklahoma,36.390312460000004,-97.943232,,,
+way,1312907548,McDonald's,McDonald's,Oklahoma,35.75460708,-95.40304422,Muskogee,South 32nd Street,74401
+way,1328222362,McDonald's,McDonald's,Oklahoma,35.43945764,-95.9760226,Henryetta,East Main Street,74437-4438
+way,1328222406,McDonald's,McDonald's,Oklahoma,35.08719064,-96.38230603999999,,East Highway,74848
+way,1328222456,McDonald's,McDonald's,Oklahoma,34.78308086,-96.65200776,,North Country Club Road,74820-2844
+way,1328222993,McDonald's,McDonald's,Oklahoma,35.43402634,-97.15997832000001,,South Harrah Road,73045
+way,1328224862,McDonald's,McDonald's,Oklahoma,35.51128301999999,-97.97317380000001,,South Country Club Road,73036-5813
+way,1328226044,McDonald's,McDonald's,Oklahoma,35.89034808,-94.97511186,,Mahaney Avenue,74464
+way,1328591890,McDonald's,McDonald's,Oklahoma,36.39591428,-97.8906809,,West Maine Street,73703
+way,1346397575,Whataburger,Whataburger,Oklahoma,35.76890817692308,-95.4005231153846,Muskogee,West Shawnee Bypass,74401
+way,1374791938,McDonald's,McDonald's,Oklahoma,36.316756178947365,-95.62505551578947,,,
+way,1395942155,McDonald's,McDonald's,Oklahoma,35.3822714,-96.92909307142858,Shawnee,North Kickapoo Street,74801-1316
+way,1418167912,McDonald's,McDonald's,Oklahoma,35.946925320000005,-95.8860569,,,
+way,1422311184,Whataburger,Whataburger,Oklahoma,35.99453827142857,-95.8128782142857,,,
+way,1425934323,McDonald's,McDonald's,Oklahoma,35.785375542857146,-95.23925297142857,Fort Gibson,South Ross Street,74434
+way,1445715109,Whataburger,Whataburger,Oklahoma,35.185820763636364,-97.4201294181818,,,
+way,1464968811,McDonald's,McDonald's,Oklahoma,35.305788357142866,-97.51157041428573,,South Santa Fe Avenue,
+way,1528363022,McDonald's,McDonald's,Oklahoma,34.637489114285714,-99.33178572857142,,,
+way,1535624449,McDonald's,McDonald's,Oklahoma,34.926374519999996,-95.742613,McAlester,East Carl Albert Parkway,74501
+way,1540775111,Whataburger,Whataburger,Oklahoma,35.91588177999999,-94.95463202,Tahlequah,East Downing Street,74464
+way,1571391823,McDonald's,McDonald's,Oklahoma,35.14804083636363,-97.39535649999999,Noble,North Main Street,73068
+way,1578773468,McDonald's,McDonald's,Oklahoma,35.99521044,-95.81591516,,,
+way,1578773494,Freddy's,Freddy's,Oklahoma,35.9983084,-95.81473382,,,

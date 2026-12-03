@@ -1,0 +1,215 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,453660307,McDonald's,McDonald's,Arkansas,34.586176,-94.2238414,Mena,Highway 71 North,71953
+node,760420725,McDonald's,McDonald's,Arkansas,35.165863,-90.1851542,West Memphis,Missouri Avenue,72301-1750
+node,833361988,McDonald's,McDonald's,Arkansas,34.6160525,-92.4978779,Bryant,North Reynolds,72022
+node,833372219,McDonald's,McDonald's,Arkansas,34.606894,-92.5330748,Benton,Interstate 30,72019
+node,836031967,McDonald's,McDonald's,Arkansas,35.2497861,-91.6860312,Searcy,East Race Street,72143-6202
+node,1125025090,McDonald's,McDonald's,Arkansas,36.0409494,-94.2497526,Farmington,West Main Street,72730
+node,1125365985,McDonald's,McDonald's,Arkansas,36.0277662,-94.0225192,Elkins,North Center Street,72727
+node,1127232609,McDonald's,McDonald's,Arkansas,36.443706,-94.1166638,Pea Ridge,North Curtis Avenue,72751
+node,1127253841,Freddy's,Freddy's,Arkansas,36.3356777,-94.1804364,Rogers,West Walnut Street,72756
+node,1127347872,McDonald's,McDonald's,Arkansas,36.2538423,-94.1460622,Lowell,West Monroe Avenue,72745
+node,1127487697,McDonald's,McDonald's,Arkansas,36.3555635,-94.1170557,Rogers,West Hudson Road,72756
+node,1127515948,Five Guys,Five Guys,Arkansas,36.3565559,-94.2122189,Bentonville,South Walton Boulevard,72712
+node,1179167336,McDonald's,McDonald's,Arkansas,36.245066,-93.1169483,,,
+node,1239656465,McDonald's,McDonald's,Arkansas,35.213278,-90.2062431,Marion,I-55,72364
+node,1354236248,McDonald's,McDonald's,Arkansas,35.6973709,-89.9794344,,,
+node,1354652503,McDonald's,McDonald's,Arkansas,35.8887906,-89.9178081,,,
+node,1354899338,McDonald's,McDonald's,Arkansas,35.9282642,-89.8820279,,,
+node,1390372204,McDonald's,McDonald's,Arkansas,35.1396429,-93.9198629,,,
+node,1390372205,McDonald's,McDonald's,Arkansas,35.2172829,-94.2717503,,,
+node,3705941914,McDonald's,McDonald's,Arkansas,36.3502548,-92.3695839,Mountain Home,Highway 62,72653
+node,3786948857,Five Guys,Five Guys,Arkansas,36.0563043,-94.177791,Fayetteville,West Martin Luther King Junior Boulevard,72701
+node,4100958591,McDonald's,McDonald's,Arkansas,34.4654237,-93.1436812,Hot Springs,Airport Road,71913
+node,4478178955,McDonald's,McDonald's,Arkansas,35.5082658,-92.0288825,,,
+node,4640709221,McDonald's,McDonald's,Arkansas,33.8248105,-92.4261438,,,
+node,4908111885,McDonald's,McDonald's,Arkansas,35.9978642,-94.197808,Fayetteville,West Wilson,72701
+node,5106606856,McDonald's,McDonald's,Arkansas,34.5030335,-93.1261615,Hot Springs,Albert Pike Road,71913
+node,5812723043,McDonald's,McDonald's,Arkansas,34.7759477,-92.1995561,North Little Rock,Old Jacksonville Highway,72117
+node,5876272913,McDonald's,McDonald's,Arkansas,34.7734356,-92.36099,Little Rock,Cantrell Road,72227
+node,6104237269,McDonald's,McDonald's,Arkansas,33.6592592,-94.1160482,,,
+node,6106864111,McDonald's,McDonald's,Arkansas,33.2305401,-92.6661026,,,
+node,6389856485,Freddy's,Freddy's,Arkansas,35.4647033,-94.3560232,Van Buren,North Fayetteville Road,72956
+node,6468544809,McDonald's,McDonald's,Arkansas,36.1131845,-93.7082839,,US 412B,
+node,6982058372,McDonald's,McDonald's,Arkansas,34.1826525,-93.0711964,,,
+node,6982067681,McDonald's,McDonald's,Arkansas,35.3610747,-94.3668267,Fort Smith,Rogers Avenue,72901
+node,7051744444,McDonald's,McDonald's,Arkansas,33.9428178,-91.8444081,,,
+node,7201657341,McDonald's,McDonald's,Arkansas,35.0309904,-90.7901836,,,
+node,7234506097,Five Guys,Five Guys,Arkansas,34.7552388,-92.4184384,Little Rock,Chenal Parkway,72211
+node,7373193172,McDonald's,McDonald's,Arkansas,35.1531185,-90.1365955,West Memphis,Petro Road,72301-3754
+node,7732182130,McDonald's,McDonald's,Arkansas,34.8549237,-92.2030469,Sherwood,Highway 107,72120
+node,7732259993,McDonald's,McDonald's,Arkansas,34.7952543,-92.2705904,North Little Rock,Camp Robinson Road,72118-3602
+node,8826298889,McDonald's,McDonald's,Arkansas,34.5428129,-92.6325861,Benton,Highway 67,72015
+node,9356463151,McDonald's,McDonald's,Arkansas,34.5036367,-93.046997,Hot Springs,East Grand Avenue,71901
+node,9556502286,McDonald's,McDonald's,Arkansas,35.2546789,-92.9367246,Atkins,North Church Street,72823
+node,9948399560,McDonald's,McDonald's,Arkansas,35.5285744,-90.4319013,,,
+node,11152499800,Freddy's,Freddy's,Arkansas,36.0598445,-90.5167166,,,
+node,11160235191,McDonald's,McDonald's,Arkansas,36.4127134,-90.5869263,,,
+node,11164839947,McDonald's,McDonald's,Arkansas,35.9072824,-92.6565387,,,
+node,11352242744,McDonald's,McDonald's,Arkansas,34.2596386,-92.1010205,White Hall,Sheridan Road,71602
+node,11599456438,McDonald's,McDonald's,Arkansas,34.0450722,-94.3315704,Sevier County,East Collin Raye Drive,71832-4138
+node,11608838660,Whataburger,Whataburger,Arkansas,35.3453597,-94.3420808,Fort Smith,Phoenix Avenue,72903
+node,11669458390,Five Guys,Five Guys,Arkansas,35.3532034,-94.3536452,Fort Smith,Rogers Avenue,72903
+node,11769414843,McDonald's,McDonald's,Arkansas,34.8067018,-92.2919878,North Little Rock,MacArthur Drive,72118
+node,11810029306,Whataburger,Whataburger,Arkansas,35.461122,-94.3554409,Van Buren,TINA ST,72956
+node,12044025146,Whataburger,Whataburger,Arkansas,36.1806705,-94.5149732,,,
+node,12103749474,McDonald's,McDonald's,Arkansas,36.3579744,-94.2844629,,East Centerton Boulevard,72719
+node,12288104364,McDonald's,McDonald's,Arkansas,36.287948,-92.4805481,,,72634
+node,12288104387,McDonald's,McDonald's,Arkansas,34.6189606,-92.3145211,,Arch Street,72206
+node,12288106115,McDonald's,McDonald's,Arkansas,36.2673423,-93.1377339,,Wal Mart Drive,72601
+node,12288110142,McDonald's,McDonald's,Arkansas,36.3599786,-92.3374632,,,72653
+node,12288115714,McDonald's,McDonald's,Arkansas,36.3785684,-93.5873493,,,72616
+node,12288118382,McDonald's,McDonald's,Arkansas,34.4935406,-93.0825147,,Albert Pike Road,71901
+node,12288123992,McDonald's,McDonald's,Arkansas,35.864383,-92.1091546,,East Main Street,72560
+node,12288123998,McDonald's,McDonald's,Arkansas,33.9296728,-93.851529,,South 4th Street,71852-3011
+node,12288130015,McDonald's,McDonald's,Arkansas,34.3224889,-93.5503239,,,71943
+node,12288132758,McDonald's,McDonald's,Arkansas,35.0844851,-92.1994487,,Main Street,72173
+node,12288136201,McDonald's,McDonald's,Arkansas,34.4772358,-93.0593854,,Central Avenue,71901
+node,12288147404,McDonald's,McDonald's,Arkansas,34.4518186,-93.0737511,,Central Avenue,71913
+node,12288147446,McDonald's,McDonald's,Arkansas,33.4305943,-94.0371909,,East 7th Street,71854-5328
+node,12288675709,McDonald's,McDonald's,Arkansas,36.3353031,-94.221758,,Southwest Regional Airport Boulevard,72712
+node,12288694943,McDonald's,McDonald's,Arkansas,35.5112666,-93.8208905,,,72949
+node,12288697700,McDonald's,McDonald's,Arkansas,35.2923664,-93.7215701,,East Walnut Street,72855-4026
+node,12292597736,McDonald's,McDonald's,Arkansas,33.5687859,-92.8392286,,California Avenue Southwest,71701
+node,12292603186,McDonald's,McDonald's,Arkansas,35.5707308,-90.7234194,,North Illinois Avenue,72432
+node,12292619465,McDonald's,McDonald's,Arkansas,35.6985853,-90.0122927,,,72370
+node,12662063313,Whataburger,Whataburger,Arkansas,34.8312886,-92.3923788,,Crystal Hill Road,
+node,12781980861,Culver's,Culver's,Arkansas,36.3610992,-94.2164001,Bentonville,South Walton Boulevard,72712
+node,13195255595,Whataburger,Whataburger,Arkansas,35.5098616,-92.0289975,,,
+node,13679612456,McDonald's,McDonald's,Arkansas,36.1810619,-94.5035917,,,
+node,13809777731,Five Guys,Five Guys,Arkansas,35.0671499,-92.4140715,Conway,South Amity Road,72032
+node,14397747059,Freddy's,Freddy's,Arkansas,36.3583874,-94.2503844,Bentonville,Southwest 14th Street,72712
+way,69843475,McDonald's,McDonald's,Arkansas,35.31789375,-91.56246895,,,
+way,70538163,McDonald's,McDonald's,Arkansas,35.09216222222222,-92.42657434444443,Conway,East Oak Street,72032
+way,70666087,McDonald's,McDonald's,Arkansas,35.112832274999995,-92.431505,Conway,Skyline Drive,72032-3507
+way,128150958,McDonald's,McDonald's,Arkansas,33.13669508,-91.9529879,,,
+way,219477234,McDonald's,McDonald's,Arkansas,36.420997320000005,-94.2236771,Bentonville,North Highway 71,72712
+way,261416218,Whataburger,Whataburger,Arkansas,33.46396074444445,-94.0426829111111,Texarkana,North State Line Avenue,71854
+way,262422531,McDonald's,McDonald's,Arkansas,34.55396482222222,-90.65918833333336,,,
+way,267436587,McDonald's,McDonald's,Arkansas,34.975690988888886,-92.02594957777777,Cabot,West Main Street,72023
+way,272808493,Freddy's,Freddy's,Arkansas,34.97826748,-92.02853632,,,
+way,278057239,McDonald's,McDonald's,Arkansas,34.75560892727273,-92.26144068181817,North Little Rock,East Broadway Street,72114
+way,436408003,Whataburger,Whataburger,Arkansas,36.282114959999994,-94.15101416,Rogers,Pleasant Crossing Boulevard,72758
+way,439331254,McDonald's,McDonald's,Arkansas,34.67693946000001,-92.34339351999999,Little Rock,Geyer Springs Road,72209
+way,470445547,McDonald's,McDonald's,Arkansas,36.08371131052632,-94.1562969473684,Fayetteville,North College Avenue,72703
+way,474047884,Whataburger,Whataburger,Arkansas,36.05676066,-94.187933796,Fayetteville,West Martin Luther King Junior Boulevard,72701
+way,477600239,McDonald's,McDonald's,Arkansas,36.055699858333334,-94.18816684166667,Fayetteville,West Martin Luther King Junior Boulevard,72701
+way,479558204,McDonald's,McDonald's,Arkansas,35.59544992,-92.45743424000001,,,
+way,480304449,McDonald's,McDonald's,Arkansas,36.08625814761904,-94.12082297142857,Fayetteville,North Crossover Road,72701
+way,484860377,McDonald's,McDonald's,Arkansas,36.26340798571428,-94.48261345714285,,,
+way,485512771,McDonald's,McDonald's,Arkansas,34.6705595,-92.37688964166666,Little Rock,Baseline Road,72209
+way,485778401,Whataburger,Whataburger,Arkansas,36.12440466666666,-94.1440007333333,Fayetteville,North College Avenue,72703
+way,487562470,Steak 'n Shake,Steak 'n Shake,Arkansas,36.12531336666667,-94.14913972222222,Fayetteville,North Mall Avenue,72703
+way,487562477,McDonald's,McDonald's,Arkansas,36.12420059473684,-94.14930138947368,Fayetteville,East Joyce Boulevard,72703
+way,490784987,McDonald's,McDonald's,Arkansas,36.07908461153847,-94.2033616076923,Fayetteville,West Wedington Drive,72704
+way,493152794,Freddy's,Freddy's,Arkansas,36.078101056756765,-94.20890286486487,Fayetteville,North Salem Road,72704
+way,495337695,McDonald's,McDonald's,Arkansas,36.35566978,-94.17981288,Bentonville,Phyllis Street,72712
+way,495337719,McDonald's,McDonald's,Arkansas,36.33561675714286,-94.18132161428572,Rogers,North 46th Street,72756
+way,506286210,McDonald's,McDonald's,Arkansas,36.175844614285715,-94.55954092857142,Siloam Springs,Highway 412 West,72761
+way,526926531,McDonald's,McDonald's,Arkansas,34.76625651111111,-92.38769597777777,Little Rock,North Rodney Parham Road,72227
+way,533012084,McDonald's,McDonald's,Arkansas,36.17544847777778,-94.21708568888889,Springdale,East Henri de Tonti Boulevard,72762
+way,533182181,McDonald's,McDonald's,Arkansas,36.37137661111112,-94.22095955555557,Bentonville,South Walton Boulevard,72712
+way,544572985,McDonald's,McDonald's,Arkansas,34.76566784285714,-92.4563722,Little Rock,Chenal Parkway,72223
+way,547161256,McDonald's,McDonald's,Arkansas,34.94632018125,-92.0622515875,Cabot,Bill Foster Memorial Highway West,72023
+way,547528777,McDonald's,McDonald's,Arkansas,35.81867625714286,-90.6683149,,Red Wolf Boulevard,72401
+way,547528778,Five Guys,Five Guys,Arkansas,35.818988788888895,-90.66829779999999,Jonesboro,Red Wolf Boulevard,72401
+way,547533356,Freddy's,Freddy's,Arkansas,35.819047600000005,-90.67747594444444,,,
+way,547533395,McDonald's,McDonald's,Arkansas,35.82805411538462,-90.67838653076923,Jonesboro,East Nettleton Avenue,72401-5246
+way,574619620,McDonald's,McDonald's,Arkansas,35.76713241428571,-91.64167864285714,Batesville,South Saint Louis Street,72501
+way,576874438,McDonald's,McDonald's,Arkansas,35.28948058888889,-93.13305156666667,Russellville,North Arkansas Avenue,72801
+way,592504528,Freddy's,Freddy's,Arkansas,35.351510440000006,-94.34677758000001,,Rogers Avenue,
+way,599921831,McDonald's,McDonald's,Arkansas,34.714190447619046,-92.34196751904761,Little Rock,South University Avenue,72204
+way,641654717,McDonald's,McDonald's,Arkansas,34.75153913333333,-92.3418640888889,Little Rock,South University Avenue,72205
+way,642445437,McDonald's,McDonald's,Arkansas,35.335319979999994,-94.39052998,Fort Smith,Old Greenwood Road,72903
+way,661902486,McDonald's,McDonald's,Arkansas,35.386307519999995,-94.4036642733333,Fort Smith,Grand Avenue,72901
+way,709649899,McDonald's,McDonald's,Arkansas,36.39119743636363,-93.7379558818182,Eureka Springs,East Van Buren,72632
+way,718047026,McDonald's,McDonald's,Arkansas,35.278775339999996,-93.0932006,Russellville,AR 331,72801
+way,723236336,McDonald's,McDonald's,Arkansas,35.21988034,-93.1639047,Dardanelle,Union Street,72834
+way,727156117,McDonald's,McDonald's,Arkansas,33.26726126,-93.22475326,Magnolia,East Main Street,71753
+way,728259733,McDonald's,McDonald's,Arkansas,33.68041132222223,-93.6057398111111,Hope,North Hervey Street,71801
+way,741972020,McDonald's,McDonald's,Arkansas,35.2960358875,-94.38816725,Fort Smith,Highway 71 South,72908
+way,766519999,McDonald's,McDonald's,Arkansas,36.167272903999994,-94.11798365599999,Springdale,East Robinson Avenue,72764
+way,775441897,McDonald's,McDonald's,Arkansas,34.82030842173912,-92.2349207826087,North Little Rock,John F Kennedy Boulevard,72118
+way,775444036,Freddy's,Freddy's,Arkansas,34.74875854,-92.40809845999999,Little Rock,South Bowman Road,72211
+way,783330708,McDonald's,McDonald's,Arkansas,34.90433206666666,-94.10809819999999,Waldron,North Hwy 71 Bypass,72958
+way,791510714,McDonald's,McDonald's,Arkansas,36.28278514285714,-94.15225657142857,Rogers,Pleasant Crossing Drive,72758
+way,795395062,McDonald's,McDonald's,Arkansas,35.170480440000006,-92.71907737999999,Morrilton,,
+way,796282984,McDonald's,McDonald's,Arkansas,36.180305895652175,-94.13932576521741,Springdale,South Thompson Street,72764
+way,813701417,McDonald's,McDonald's,Arkansas,36.19389808399999,-94.18270538799999,Springdale,Elm Springs Road,72762
+way,813701419,Whataburger,Whataburger,Arkansas,36.19365412,-94.17613700000001,Springdale,Elm Springs Road,72762
+way,813701766,McDonald's,McDonald's,Arkansas,36.175751166666664,-94.18149792222223,Springdale,West Sunset Avenue,72762
+way,820246452,Freddy's,Freddy's,Arkansas,36.176218,-94.20574757142857,Springdale,West Sunset Avenue,72762
+way,820670864,McDonald's,McDonald's,Arkansas,34.74361262000001,-92.27674262,Little Rock,Broadway Street,72201
+way,893448308,McDonald's,McDonald's,Arkansas,34.789763699999995,-92.22681505999999,North Little Rock,McCain Boulevard,72116
+way,893586118,McDonald's,McDonald's,Arkansas,34.229949600000005,-92.0430377888889,Pine Bluff,South Blake Street,71601
+way,899732873,McDonald's,McDonald's,Arkansas,33.46448078571429,-94.04376064285714,Texarkana,North State Line Avenue,75503
+way,918407959,Five Guys,Five Guys,Arkansas,34.79541506,-92.23050164,North Little Rock,Lakewood Village Drive,72116
+way,918502983,Freddy's,Freddy's,Arkansas,34.78974899999999,-92.21909461999999,North Little Rock,,
+way,947867975,Freddy's,Freddy's,Arkansas,35.277788120000004,-93.10779146,Russellville,East Main Street,72802
+way,953058948,McDonald's,McDonald's,Arkansas,34.11847379090909,-93.09546884545456,Arkadelphia,Pine Street,71923
+way,953604720,McDonald's,McDonald's,Arkansas,34.39258122,-92.82974048000001,Malvern,Martin Luther King Road,72104
+way,963478551,McDonald's,McDonald's,Arkansas,35.347716739999996,-94.33865234000001,Fort Smith,Rogers Avenue,72903
+way,993035667,McDonald's,McDonald's,Arkansas,36.05969558,-90.5476574,Paragould,West Kingshighway,72450
+way,997329606,Tacker's Shake Shack,Shake Shack,Arkansas,35.212424649999996,-90.20381076666666,Marion,E Military Rd,72364
+way,1000090020,McDonald's,McDonald's,Arkansas,34.83066781578947,-92.1824685894737,Sherwood,Warden Road,72120
+way,1000567613,Freddy's,Freddy's,Arkansas,36.18150762,-94.50753492000001,Siloam Springs,Highway 412 East,72761
+way,1004817642,McDonald's,McDonald's,Arkansas,33.20722544,-92.68650094,,,
+way,1037397113,McDonald's,McDonald's,Arkansas,35.25476785,-92.93677281249998,Atkins,North Church Street,72823
+way,1043601050,McDonald's,McDonald's,Arkansas,34.74251828,-92.3553205,Little Rock,West 12th Street,72204
+way,1047536612,McDonald's,McDonald's,Arkansas,34.88488656,-92.10664276,Jacksonville,North 1st Street,72076
+way,1047538152,Whataburger,Whataburger,Arkansas,34.883988779999996,-92.10827764,Jacksonville,North 1st Street,72076
+way,1049472443,McDonald,McDonald's,Arkansas,35.03105918,-90.79022982,,,
+way,1066941385,McDonald's,McDonald's,Arkansas,34.291329257142856,-92.39843764285715,Sheridan,South Rock Street,72150
+way,1073559511,McDonald's,McDonald's,Arkansas,34.20847714,-91.97170362,Pine Bluff,East Harding,71601-6853
+way,1078012354,McDonald's,McDonald's,Arkansas,35.337666128571435,-94.42318107142857,Fort Smith,Towson Avenue,72901
+way,1082357451,McDonald's,McDonald's,Arkansas,33.635606020000004,-91.80207716,,,
+way,1083061741,McDonald's,McDonald's,Arkansas,35.40307627272727,-94.36817188181818,Fort Smith,Kelley Highway,72904
+way,1083667026,McDonald's,McDonald's,Arkansas,35.48691104444444,-94.22664821111111,Alma,US Highway 71 North,72921
+way,1091597926,McDonald's,McDonald's,Arkansas,34.57307385454545,-92.5805511909091,Benton,Military Road,72015
+way,1094096048,McDonald's,McDonald's,Arkansas,34.82596120000001,-92.3832846,North Little Rock,Maumelle Boulevard,72113
+way,1094106392,McDonald's,McDonald's,Arkansas,34.88372557142857,-92.38320285714285,,,
+way,1095243354,McDonald's,McDonald's,Arkansas,34.86754585384615,-92.11815485384615,Jacksonville,West Main Street,72076
+way,1108115440,McDonald's,McDonald's,Arkansas,34.6544588,-93.05660981999999,Hot Springs Village,AR 7,71909
+way,1110799298,McDonald's,McDonald's,Arkansas,34.4725073,-92.99135596666667,Hot Springs National Park,Malvern Avenue,71901
+way,1114752458,McDonald's,McDonald's,Arkansas,34.71766453043478,-92.18983814782607,Little Rock,Fourche Dam Pike,72206
+way,1126855363,McDonald's,McDonald's,Arkansas,34.904775539999996,-91.19769726000001,Brinkley,North Main Street,72021
+way,1153826927,McDonald's,McDonald's,Arkansas,36.31797107999999,-91.48668323999999,,,
+way,1164424814,McDonald's,McDonald's,Arkansas,34.65554589999999,-92.42571966,Little Rock,Stagecoach Road,72210
+way,1172228163,McDonald's,McDonald's,Arkansas,36.33401706666667,-94.12733331333332,Rogers,West Walnut Street,72756
+way,1178618098,McDonald's,McDonald's,Arkansas,35.45490058571429,-93.46551357142859,Clarksville,South Rogers Street,72830
+way,1198567208,McDonald's,McDonald's,Arkansas,35.06856391428572,-91.9118126857143,Beebe,West Center Street,72012
+way,1200912876,McDonald's,McDonald's,Arkansas,34.192994420000005,-92.06152054,Pine Bluff,Camden Road,71603
+way,1201022286,McDonald's,McDonald's,Arkansas,33.61018052000001,-92.07124172,,,
+way,1201131539,McDonald's,McDonald's,Arkansas,33.32356196,-91.29249525999998,Lake Village,State Highway 65-82 South,71653
+way,1201244810,McDonald's,McDonald's,Arkansas,34.20021378,-92.00647116,Pine Bluff,South Olive Street,71603
+way,1201431059,McDonald's,McDonald's,Arkansas,34.479024700000004,-91.55373327999999,,,
+way,1201524766,McDonald's,McDonald's,Arkansas,34.806630919999996,-91.88742213999998,Lonoke,State Highway 31,72086
+way,1201772615,Freddy's,Freddy's,Arkansas,34.45626856,-93.06236654,,,
+way,1201884242,McDonald's,McDonald's,Arkansas,34.363054600000005,-92.80957906,,,
+way,1202582237,McDonald's,McDonald's,Arkansas,35.24232358,-90.78189588000001,Wynne,North Falls Boulevard,72396
+way,1203889600,McDonald's,McDonald's,Arkansas,35.46452914,-94.35694283999999,Van Buren,Fayetteville Road,72956
+way,1229510752,Steak 'n Shake,Steak 'n Shake,Arkansas,35.8048988,-90.67630674285714,Jonesboro,East Parker Road,72404
+way,1229512001,McDonald's,McDonald's,Arkansas,35.67939236666666,-90.54999496666667,Trumann,Industrial Park Access Road,72472
+way,1233414392,McDonald's,McDonald's,Arkansas,34.75453412727273,-92.40364930909091,Little Rock,West Markham Street,72211-2702
+way,1249789799,Freddy's,Freddy's,Arkansas,35.76789248,-91.64152116,Batesville,South Saint Louis Street,72501
+way,1251536126,McDonald's,McDonald's,Arkansas,35.84608508,-90.68125092,Jonesboro,East Johnson Avenue,72401
+way,1281872900,Whataburger,Whataburger,Arkansas,36.35601492000001,-94.21304553999998,Bentonville,South Walton Boulevard,72712
+way,1282551076,Five Guys,Five Guys,Arkansas,36.31144903333333,-94.17850596666666,Rogers,South Promenade Boulevard,72758
+way,1284926342,Culver's,Culver's,Arkansas,36.31324583333333,-94.17746716666666,Rogers,West New Hope Road,72758
+way,1287559049,McDonald's,McDonald's,Arkansas,35.06860247777777,-92.44324166666667,Conway,Dave Ward Drive,72034
+way,1290763837,McDonald's,McDonald's,Arkansas,35.24336085555555,-91.73592904444445,,South Main Street,72143
+way,1292475289,McDonald's,McDonald's,Arkansas,35.4433553,-94.32540193333335,Van Buren,Alma Highway,72956
+way,1292758786,McDonald's,McDonald's,Arkansas,36.2510525,-90.9613652,,,72455-4001
+way,1298948378,McDonald's,McDonald's,Arkansas,36.073739319999994,-90.9548047,Walnut Ridge,Northwest 4th Street,72476
+way,1301460796,Whataburger,Whataburger,Arkansas,34.76035455,-92.45339376666668,Little Rock,Chenal Parkway,
+way,1317004468,McDonald's,McDonald's,Arkansas,35.22869103846154,-92.38859138461538,,South Broadview Street,72058
+way,1328151311,McDonald's,McDonald's,Arkansas,35.08763295999999,-92.47208184000002,Conway,Salem Road,72034
+way,1328659160,McDonald's,McDonald's,Arkansas,35.9070192,-90.58728046,Brookland,US 49;AR 1,72417
+way,1328659483,McDonald's,McDonald's,Arkansas,35.607587020000004,-91.25127013999999,Newport,Malcolm Avenue,72112
+way,1334244867,Freddy's,Freddy's,Arkansas,35.09197116,-92.4193185,Conway,East Oak Street,72032
+way,1395948457,McDonald's,McDonald's,Arkansas,35.821037357142856,-90.70505248571429,Jonesboro,East Highland Drive,72401-5917
+way,1400059680,Freddy's,Freddy's,Arkansas,35.25113407777778,-91.70143777777778,,,
+way,1429445394,McDonald's,McDonald's,Arkansas,36.053255830769224,-90.50457436923077,Paragould,West Kings Highway,72450
+way,1476645419,Whataburger,Whataburger,Arkansas,35.798649239999996,-90.72952854,,,
+way,1480422443,McDonald's,McDonald's,Arkansas,33.879791257142855,-91.48232402857141,Dumas,Highway 65 South,71639
+way,1498207565,Whataburger,Whataburger,Arkansas,35.455462838461536,-93.4635720846154,Clarksville,South Rogers Street,72830

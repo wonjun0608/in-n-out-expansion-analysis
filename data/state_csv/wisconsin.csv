@@ -1,0 +1,473 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,441984636,McDonald's,McDonald's,Wisconsin,42.6674167,-90.1278448,,,
+node,471082810,McDonald's,McDonald's,Wisconsin,43.221357,-88.1068575,Germantown,Mequon Road,53022
+node,471108414,McDonald's,McDonald's,Wisconsin,43.1935611,-88.127442,Germantown,W17512 County Line Road,53022-4627
+node,475503447,McDonald's,McDonald's,Wisconsin,43.756946,-87.7531935,Sheboygan,Kohler Memorial Drive,53081-8300
+node,480621272,McDonald's,McDonald's,Wisconsin,42.7790248,-89.2715407,Evansville,John Lindemann Drive,53536
+node,592834464,McDonald's,McDonald's,Wisconsin,44.0725602,-87.7152218,Manitowoc,Hecker Road,54221
+node,594553200,McDonald's,McDonald's,Wisconsin,44.4521034,-88.0867931,De Pere,Main Avenue,54115-1308
+node,595490392,McDonald's,McDonald's,Wisconsin,44.5253604,-87.9912723,Green Bay,Radisson Street,54302-1647
+node,595589735,McDonald's,McDonald's,Wisconsin,44.529644,-88.0606029,,,
+node,601035138,McDonald's,McDonald's,Wisconsin,43.716959,-87.7592373,Sheboygan,South Taylor Drive,53081
+node,657893721,McDonald's,McDonald's,Wisconsin,44.4655267,-87.9466185,Green Bay,Manitowoc Road,54311
+node,676513571,McDonald's,McDonald's,Wisconsin,44.7816964,-88.5866835,,,
+node,788395936,McDonald's,McDonald's,Wisconsin,45.6625959,-89.3760998,,,
+node,821352993,McDonald's,McDonald's,Wisconsin,43.0449939,-91.1403898,,,
+node,835516709,Five Guys,Five Guys,Wisconsin,43.0315381,-88.110675,,,
+node,977511581,McDonald's,McDonald's,Wisconsin,43.2820755,-88.1977522,Richfield,Pioneer Road,53076
+node,996664284,McDonald's,McDonald's,Wisconsin,45.1401298,-90.3329142,,,
+node,1000449644,McDonald's,McDonald's,Wisconsin,43.3938665,-89.4625532,,,
+node,1070039189,McDonald's,McDonald's,Wisconsin,44.7653867,-88.0482864,,,
+node,1087858213,McDonald's,McDonald's,Wisconsin,44.5233435,-88.1006934,Green Bay,West Mason Street,54303-4964
+node,1188495149,Culver's,Culver's,Wisconsin,44.3561636,-89.1099822,Waupaca,West Fulton Street,54981
+node,1188496991,Culver's,Culver's,Wisconsin,44.8601516,-87.3445605,Sturgeon Bay,Gordon Road,54235
+node,1188501198,Culver's,Culver's,Wisconsin,42.9341695,-88.0493436,Hales Corners,South 108th Street,53130
+node,1310974388,McDonald's,McDonald's,Wisconsin,44.8475386,-87.3636736,,,
+node,1348690614,McDonald's,McDonald's,Wisconsin,45.4808177,-91.7337878,,,
+node,1696373487,McDonald's,McDonald's,Wisconsin,43.405373,-88.1817564,West Bend,South Main Street,53095-1923
+node,1783246721,McDonald's,McDonald's,Wisconsin,43.9525915,-89.8182215,,South Main Street,53910
+node,1925704190,McDonald's,McDonald's,Wisconsin,43.0177484,-89.2998119,McFarland,Larson Beach Road,53558
+node,1969333214,Five Guys,Five Guys,Wisconsin,43.0532809,-88.3714485,Delafield,Golf Road,53018
+node,2301453041,Five Guys,Five Guys,Wisconsin,44.4708043,-88.0756909,Ashwaubenon,Oneida Street,54304
+node,2488021375,McDonald's,McDonald's,Wisconsin,42.7661468,-88.198178,,,
+node,2950245643,McDonald's,McDonald's,Wisconsin,43.0904613,-88.7602162,Johnson Creek,Linmar Lane,53094
+node,3001545952,Shake Shack,Shake Shack,Wisconsin,43.0339142,-87.9088115,Milwaukee,East Buffalo Street,53202
+node,3042203874,McDonald's,McDonald's,Wisconsin,45.4880852,-89.7299061,,,
+node,3200948286,McDonald's,McDonald's,Wisconsin,44.083653,-87.6917675,Manitowoc,Calumet Avenue,54220-5430
+node,3413575047,McDonald's,McDonald's,Wisconsin,43.493569,-88.5596487,,,
+node,3590384992,Five Guys,Five Guys,Wisconsin,43.0905699,-89.5240569,Middleton,Greenway Boulevard,53562
+node,3616161562,McDonald's,McDonald's,Wisconsin,43.4975015,-88.2167473,Kewaskum,Badger Road Highway 45,53040
+node,3660819127,McDonald's,McDonald's,Wisconsin,45.9214744,-90.4520541,Park Falls,4th Ave S,54552
+node,3678226337,McDonald's,McDonald's,Wisconsin,43.3852183,-87.9311053,,,
+node,3836392345,McDonald's,McDonald's,Wisconsin,44.9141252,-89.6498716,Wausau,Rib Mountain Drive,54401
+node,3856619958,McDonald's,McDonald's,Wisconsin,44.4532199,-89.5431354,Plover,Plover Road,54467
+node,4149667718,McDonald's,McDonald's,Wisconsin,44.8322047,-89.1696237,,,
+node,4330980089,McDonald's,McDonald's,Wisconsin,44.9405998,-89.8412912,,,
+node,4388508321,McDonald's,McDonald's,Wisconsin,45.1248237,-92.5382313,New Richmond,North Knowles Avenue,54017
+node,4768858830,McDonald's,McDonald's,Wisconsin,44.487075,-87.9659126,Green Bay,East Mason Street,54302-3746
+node,4890129771,McDonald's,McDonald's,Wisconsin,43.1364798,-88.2432999,Sussex,County Highway VV,53089-3536
+node,4921450799,McDonald's,McDonald's,Wisconsin,43.8847803,-90.1438744,,,
+node,4938593639,McDonald's,McDonald's,Wisconsin,44.9566288,-89.6264545,Wausau,Forest Street,54403
+node,4986648023,Five Guys,Five Guys,Wisconsin,42.9008419,-87.9148098,Oak Creek,West Town Square Way,53154
+node,5179302123,McDonald's,McDonald's,Wisconsin,45.2248107,-87.9976747,Crivitz,South US Highway 141,54114
+node,5435618844,McDonald's,McDonald's,Wisconsin,45.39459,-92.157319,,,
+node,5702796234,Culver's,Culver's,Wisconsin,43.0898155,-88.9110379,Lake Mills,Tyranena Park Road,53551
+node,5764219285,McDonald's,McDonald's,Wisconsin,44.962963,-92.5603332,,,
+node,5854107364,Five Guys,Five Guys,Wisconsin,44.2631361,-88.4702655,Appleton,Mall Drive,54913
+node,5938747663,McDonald's,McDonald's,Wisconsin,45.4011114,-91.8530276,,,
+node,6164426000,McDonald's,McDonald's,Wisconsin,44.6331651,-91.9516405,Durand,United States Highway 10,54736
+node,6180219241,McDonald's,McDonald's,Wisconsin,44.9532837,-90.8008409,,,
+node,6273317446,McDonald's,McDonald's,Wisconsin,44.5631563,-88.0735966,Green Bay,Velp Avenue,54303-6534
+node,6384667655,McDonald's,McDonald's,Wisconsin,44.9497283,-90.9384861,Stanley,South Broadway Street,54768
+node,6567015580,McDonald's,McDonald's,Wisconsin,43.9240075,-91.2449154,Holmen,Circle Drive,54636
+node,6800898957,McDonald's,McDonald's,Wisconsin,43.0198341,-88.2020094,Waukesha,East Main Street,53186-3958
+node,7141637793,McDonald's,McDonald's,Wisconsin,42.9900372,-88.8097201,,,
+node,7289704568,McDonald's,McDonald's,Wisconsin,44.3160283,-89.8896818,,,
+node,7370485395,McDonald's,McDonald's,Wisconsin,43.7474987,-87.8209501,Sheboygan Falls,Highway 32 North,53085-2511
+node,7468118248,McDonald's,McDonald's,Wisconsin,45.2978951,-92.3661968,,,
+node,7630386106,McDonald's,McDonald's,Wisconsin,44.9368154,-90.3172799,,,
+node,7672512563,McDonald's,McDonald's,Wisconsin,43.3209118,-87.9227217,Grafton,Washington Street,53024
+node,8149518944,Five Guys,Five Guys,Wisconsin,43.1290127,-89.3039447,Madison,Zeier Road,53704
+node,8433707291,McDonald's,McDonald's,Wisconsin,43.3464732,-89.0307416,,,
+node,9136065546,McDonald's,McDonald's,Wisconsin,44.6101089,-88.7630557,,,
+node,9557025826,Five Guys,Five Guys,Wisconsin,43.0378328,-88.1211656,Brookfield,West Bluemound Road,53005
+node,10059854827,McDonald's,McDonald's,Wisconsin,43.8865651,-89.4844822,Westfield,North Pioneer Park Road,53964
+node,11198891864,McDonald's,McDonald's,Wisconsin,43.773592,-87.7369057,,,
+node,11599319670,McDonald's,McDonald's,Wisconsin,42.6501317,-89.0300609,Rock County,Center Avenue,53546
+node,11599339068,McDonald's,McDonald's,Wisconsin,42.5430273,-89.0109931,Rock County,North Prairie Avenue,53511-2244
+node,11715262232,McDonald's,McDonald's,Wisconsin,44.500124,-88.329803,Seymour,State Highway 54,54165
+node,11715390016,McDonald's,McDonald's,Wisconsin,44.6568837,-88.2199886,Pulaski,County Road B,54162
+node,11715449619,McDonald's,McDonald's,Wisconsin,43.0872863,-89.209304,Cottage Grove,West Cottage Grove Road,53527-9323
+node,11787426282,McDonald's,McDonald's,Wisconsin,43.1873195,-88.7291585,Watertown,South Church Street,53094-6298
+node,11990952833,McDonald's,McDonald's,Wisconsin,42.835469,-90.7096195,,West Alona Lane,53813
+node,11994036935,Five Guys,Five Guys,Wisconsin,42.953665,-88.0088798,Greenfield,South 76th Street,53220
+node,12032130305,Five Guys,Five Guys,Wisconsin,43.0639739,-88.0456904,Wauwatosa,North Mayfair Road,53226
+node,12142420775,McDonald's,McDonald's,Wisconsin,43.5892947,-88.4327846,Lomira,East Avenue,53048
+node,12230814380,McDonald's,McDonald's,Wisconsin,44.2861909,-88.5068478,Greenville,Wally Way,54942
+node,12282695998,McDonald's,McDonald's,Wisconsin,43.4084918,-87.8707472,,North Wisconsin Street,53074-1044
+node,12282721732,McDonald's,McDonald's,Wisconsin,43.4708351,-87.941786,,Highland Drive,53021
+node,12288729271,McDonald's,McDonald's,Wisconsin,44.2495365,-91.4725675,,,54612
+node,12288745250,McDonald's,McDonald's,Wisconsin,45.099291,-91.499584,,17th Avenue,54724
+node,12432317613,Culver's,Culver's,Wisconsin,43.6226957,-87.7763107,Oostburg,South Business Park Drive,
+node,12630155521,McDonald's,McDonald's,Wisconsin,43.0603755,-88.0659224,Wauwatosa,West North Avenue,53226
+node,12654028434,Five Guys,Five Guys,Wisconsin,43.8741665,-91.1881764,Onalaska,South Kinney Coulee Road,54650
+node,12750692630,Culver's,Culver's,Wisconsin,42.5670407,-88.1167162,,,
+node,12781980837,Culver's,Culver's,Wisconsin,42.7783992,-87.8068329,Racine,Douglas Avenue,53402
+node,13327224858,Culver's,Culver's,Wisconsin,44.8424733,-91.5943673,Eau Claire,Truax Lane,54703
+node,13703794471,Culver's,Culver's,Wisconsin,44.9030088,-91.9348663,,,
+node,14165067349,McDonald's,McDonald's,Wisconsin,42.6920708,-88.5422092,,,
+node,14185389748,Five Guys,Five Guys,Wisconsin,44.003873,-88.5811839,,,
+node,14221132471,Five Guys,Five Guys,Wisconsin,44.7924631,-91.5107291,,,
+node,14232729956,McDonald's,McDonald's,Wisconsin,43.0162554,-89.4832215,,,
+way,26745252,McDonald's,McDonald's,Wisconsin,42.6037945,-89.65347444999999,Monroe,West 8th Street,53566
+way,26745397,Culver's,Culver's,Wisconsin,42.60307786,-89.65600726,Monroe,8th Street,53566
+way,26790684,Culver's,Culver's,Wisconsin,42.99292903043479,-89.52785049130435,Verona,East Verona Avenue,53593
+way,26790686,McDonald's,McDonald's,Wisconsin,42.993758722222225,-89.52384103333334,Verona,Horizon Drive,53719
+way,27082153,Culver's,Culver's,Wisconsin,42.805818166666675,-89.63233864444445,New Glarus,State Highway 69,53574
+way,28773163,McDonald's,McDonald's,Wisconsin,43.04653163846153,-89.34909745384616,,,
+way,38114671,McDonald's,McDonald's,Wisconsin,43.090561400000006,-89.52505317142858,Middleton,Greenway Boulevard,53562
+way,43107511,McDonald's,McDonald's,Wisconsin,43.075913026315774,-89.45486957894738,Madison,University Avenue,53705
+way,43922190,McDonald's,McDonald's,Wisconsin,43.056996809999994,-89.50162314,Madison,Odana Road,53719-1018
+way,43929285,McDonald's,McDonald's,Wisconsin,43.02980693846155,-89.40959487692308,Fitchburg,Fish Hatchery Road,53713
+way,43930103,McDonald's,McDonald's,Wisconsin,43.039482444444445,-89.39471584444442,,,
+way,43930104,McDonald's,McDonald's,Wisconsin,43.03226268,-89.45706215333333,Madison,Verona Road,53711-2736
+way,44760908,Culver's,Culver's,Wisconsin,43.34346326153846,-89.02858876153846,Columbus,Dix Street,53925
+way,44761764,McDonald's,McDonald's,Wisconsin,43.45699696,-88.81683142,Beaver Dam,Park Avenue,53916
+way,44761796,McDonald's,McDonald's,Wisconsin,43.63361872,-88.71762880000001,,,
+way,44761798,Culver's,Culver's,Wisconsin,43.63519743333333,-88.71768036666667,Waupun,Kelly Avenue,53963
+way,44766331,McDonald's,McDonald's,Wisconsin,43.7842255,-88.41095952307693,Fond Du Lac,East Johnson Street,54935-9399
+way,45282079,McDonald's,McDonald's,Wisconsin,45.08048386,-87.6608526,Marinette,Roosevelt Road,54143
+way,45368763,Culver's,Culver's,Wisconsin,43.111343009090916,-89.64426475454546,Cross Plains,Main Street,53528
+way,46331683,McDonald's,McDonald's,Wisconsin,44.3473546,-87.83867052,Denmark,Depere Road,54208
+way,46425220,McDonald's,McDonald's,Wisconsin,44.48805718571428,-88.06672358571427,Green Bay,South Oneida Street,54304-5231
+way,46595324,McDonald's,McDonald's,Wisconsin,44.45675453636363,-87.9905519,De Pere,Monroe Road,54115-9217
+way,46746460,McDonald's,McDonald's,Wisconsin,44.777466175,-91.43303955,Eau Claire,Gateway Drive,54702
+way,46747906,McDonald's,McDonald's,Wisconsin,44.940369239999995,-92.37363828,Baldwin,Baldwin Plaza Drive,54002
+way,46748756,McDonald's,McDonald's,Wisconsin,44.96150817333332,-92.72226082666666,Hudson,Crest View Drive,54016
+way,46751787,McDonald's,McDonald's,Wisconsin,44.578540833333335,-91.20869508666668,,,
+way,46752039,McDonald's,McDonald's,Wisconsin,44.29379138,-90.82943028,Black River Falls,State Highway 54,54615-5452
+way,47472212,McDonald's,McDonald's,Wisconsin,42.91363005555555,-88.2181327,Big Bend,National Avenue,53103-9647
+way,52241970,McDonald's,McDonald's,Wisconsin,43.27170808,-89.73098460000001,Sauk City,Phillips Boulevard,53583
+way,52241971,Culver's,Culver's,Wisconsin,43.270739739999996,-89.72990272,Sauk City,Phillips Boulevard,53583
+way,59682607,McDonald's,McDonald's,Wisconsin,43.3201968,-90.37496276,,,
+way,60172613,McDonald's,McDonald's,Wisconsin,42.97209838,-90.13219579999999,,,
+way,64161572,Culver's,Culver's,Wisconsin,43.57708058823529,-89.77935787647058,Lake Delton,Wisconsin Dells Parkway,53940
+way,64161573,McDonald's,McDonald's,Wisconsin,43.57471307142857,-89.77956105714286,,South Wisconsin Dells Parkway,
+way,64373652,McDonald's,McDonald's,Wisconsin,43.58740076666666,-89.81356838888888,,,
+way,64622668,Culver's,Culver's,Wisconsin,43.475150600000006,-89.76669591250001,West Baraboo,Linn Street,53913
+way,69070614,McDonald's,McDonald's,Wisconsin,44.84270262,-91.5954984,Eau Claire,Truax Lane,54703
+way,69909202,Culver's,Culver's,Wisconsin,43.03655592222222,-88.10370454444444,Elm Grove,West Bluemound Road,53122
+way,71553804,Culver's,Culver's,Wisconsin,43.47276093636363,-88.8254337090909,Beaver Dam,North Spring Street,53916
+way,71991980,McDonald's,McDonald's,Wisconsin,42.83583882307692,-89.0257344,Edgerton,North Goede Road,53534
+way,72981309,McDonald's,McDonald's,Wisconsin,43.78395794,-88.47524542,Fond Du Lac,West Johnson Street,54935-2016
+way,74112443,McDonald's,McDonald's,Wisconsin,43.11424758,-87.91613392000001,Glendale,North Port Washington Road,53217
+way,74327337,McDonald's,McDonald's,Wisconsin,44.821782379999995,-87.40373170000001,,,
+way,84620404,McDonald's,McDonald's,Wisconsin,42.568106439999994,-87.95549516,Kenosha,75th Street,53142
+way,84639244,McDonald's,McDonald's,Wisconsin,42.56531926666666,-87.85826882222221,Kenosha,Pershing Boulevard,53142-4316
+way,84836264,McDonald's,McDonald's,Wisconsin,42.58875731111111,-87.85681226666668,Kenosha,52nd Street,53144
+way,84836728,McDonald's,McDonald's,Wisconsin,42.6235305,-87.84665082,Kenosha,30th Avenue,53144-1437
+way,89997794,Culver's,Culver's,Wisconsin,43.010655923076925,-89.71782856923076,Mount Horeb,Springdale Street,53572
+way,91084834,Culver's,Culver's,Wisconsin,43.106209162500015,-89.51127806666666,Middleton,Parmenter Street,53562
+way,97521575,McDonald's,McDonald's,Wisconsin,42.609692233333334,-89.3762282,Brodhead,1st Center Avenue,53520
+way,97601608,McDonald's,McDonald's,Wisconsin,43.10390498461538,-89.48723254615385,Middleton,Allen Boulevard,53562-2214
+way,99278137,McDonald's,McDonald's,Wisconsin,46.01229871666667,-91.48333276666666,Hayward,State Highway 27,54843
+way,102755350,McDonald's,McDonald's,Wisconsin,43.06802053846154,-89.40460890000001,Madison,Regent Street,53715-1251
+way,102923592,Culver's,Culver's,Wisconsin,45.16022422142858,-89.14743105714284,Antigo,Neva Road,54409
+way,102923595,Culver's,Culver's,Wisconsin,43.77355624,-91.2190478,La Crosse,Mormon Coulee Road,54601
+way,102923596,Culver's,Culver's,Wisconsin,43.853565520000004,-88.85878316,Ripon,West Fond du Lac Street,54971
+way,102923608,Culver's,Culver's,Wisconsin,43.93870288,-90.8231529,Sparta,West Wisconsin Avenue,54656
+way,102923618,Culver's,Culver's,Wisconsin,42.62853211333334,-88.61016552666666,Delavan,East Geneva Street,53115
+way,102923638,Culver's,Culver's,Wisconsin,44.51801568,-88.04917592,Green Bay,West Mason Street,54303
+way,102923644,McDonald's,McDonald's,Wisconsin,42.52234533846154,-87.94684686153845,Pleasant Prairie,120th Avenue,53158
+way,102923650,Culver's,Culver's,Wisconsin,43.08321546,-88.76402398,Johnson Creek,Village Walk Lane,53038
+way,102923651,Culver's,Culver's,Wisconsin,43.7477368,-87.95322641538459,Plymouth,Eastern Avenue,53073
+way,102923660,Culver's,Culver's,Wisconsin,44.680912344444444,-90.16456907777777,Marshfield,West Upham Street,54449
+way,102923664,Culver's,Culver's,Wisconsin,43.220755600000004,-87.92345617142858,Mequon,North Port Washington Road,53092
+way,102923667,Culver's,Culver's,Wisconsin,42.52318532666666,-87.94594318,Pleasant Prairie,Corporate Drive,53158
+way,102923679,McDonald's,McDonald's,Wisconsin,46.707045400000005,-92.04742147999998,Superior,East 2nd Street,54880-3650
+way,102923680,Culver's,Culver's,Wisconsin,43.31261505384615,-90.34557456923076,Richland Center,US Highway 14,53581
+way,102923684,Culver's,Culver's,Wisconsin,42.87859175714285,-88.3394286857143,Mukwonago,North Rochester Street,53149
+way,102923687,Culver's,Culver's,Wisconsin,43.250927492307696,-89.37461104615384,DeForest,County Highway V,53532
+way,102923699,Culver's,Culver's,Wisconsin,43.325541560000005,-88.18895076,Jackson,Tillie Lake Court,53037
+way,102923705,Culver's,Culver's,Wisconsin,44.243142711764705,-88.35251341764705,Appleton,East Calumet Street,54915
+way,102923711,Culver's,Culver's,Wisconsin,43.085504125,-88.06706864166665,Brookfield,North 124th Street,53005
+way,102923720,Culver's,Culver's,Wisconsin,42.83523004,-88.76051743999999,Whitewater,West Main Street,53190
+way,102923721,Culver's,Culver's,Wisconsin,42.97196694,-90.12689534,Dodgeville,North Johns Street,53533
+way,102923723,Culver's,Culver's,Wisconsin,44.96796627333333,-92.72193046666668,Hudson,Carmichael Road,54016
+way,102923752,Culver's,Culver's,Wisconsin,44.267768966666665,-88.46152514999999,Appleton,North Westhill Boulevard,54914
+way,102923756,Culver's,Culver's,Wisconsin,42.588336088235295,-87.88297924117649,Kenosha,Green Bay Road,53144-3732
+way,102923770,Culver's,Culver's,Wisconsin,43.178230052173916,-89.23873627391303,Sun Prairie,West Main Street,53590
+way,102923784,Culver's,Culver's,Wisconsin,43.19159482222222,-88.14079747777777,Menomonee Falls,Bancroft Drive,53051
+way,102923785,Culver's,Culver's,Wisconsin,46.7070415,-92.04838516,Superior,East 2nd Street,54880
+way,102923808,Culver's,Culver's,Wisconsin,43.78385452,-88.48745693999999,Fond du Lac,State Road 23,54935
+way,102923813,Culver's,Culver's,Wisconsin,43.13410512,-89.37290544,Madison,Northport Drive,53704
+way,102923815,Culver's,Culver's,Wisconsin,43.125325635294125,-89.30843555294119,Madison,East Towne Boulevard,53704
+way,102923823,Culver's,Culver's,Wisconsin,43.749362999999995,-87.74559795454546,Sheboygan,South Taylor Drive,53081
+way,102923833,Culver's,Culver's,Wisconsin,42.71493186153846,-89.00108390769232,Janesville,Milton Avenue,53545-0230
+way,102923834,Culver's,Culver's,Wisconsin,45.17748642857142,-89.6526311,Merrill,East Main Street,54452
+way,102923839,Culver's,Culver's,Wisconsin,42.692219800000004,-88.26643883333332,Burlington,Milwaukee Avenue,53105
+way,102923879,Culver's,Culver's,Wisconsin,45.632954369230774,-89.43167816923079,Rhinelander,West Kemp Street,54501
+way,102923885,Culver's,Culver's,Wisconsin,42.94073582,-88.86107555999999,Fort Atkinson,Madison Avenue,53538
+way,102923889,Culver's,Culver's,Wisconsin,42.7258509,-87.95702638000002,Sturtevant,South Sylvania Avenue,53177
+way,102923897,Culver's,Culver's,Wisconsin,42.67883252,-89.0501888,Janesville,West Court Street,53548
+way,102923899,Culver's,Culver's,Wisconsin,44.619052620000005,-88.76162184,Clintonville,South Main Street,54929
+way,102923921,Culver's,Culver's,Wisconsin,42.98865284285714,-88.24687025714285,Waukesha,West Sunset Drive,53189-7018
+way,102923922,Culver's,Culver's,Wisconsin,44.878798016,-91.913404672,Menomonie,Stout Road,54751
+way,102923924,Culver's,Culver's,Wisconsin,43.03598528000001,-89.41508541500001,Madison,West Beltline Highway,53713
+way,102923928,Culver's,Culver's,Wisconsin,45.093652739999996,-87.64697102,Marinette,Marinette Avenue,53143
+way,102923934,Culver's,Culver's,Wisconsin,44.799656811111106,-91.47218654444445,Eau Claire,Brackett Avenue,54701
+way,102923959,Culver's,Culver's,Wisconsin,43.03982643999999,-88.25650931333332,Waukesha,North Grandview Boulevard,53188
+way,102923963,Culver's,Culver's,Wisconsin,42.70475196842105,-87.8499873368421,Racine,21st Street,53406
+way,102923967,Culver's,Culver's,Wisconsin,44.003350507692296,-88.58138817692307,Oshkosh,South Koeller Street,54902
+way,102923973,Culver's,Culver's,Wisconsin,44.82898055714286,-91.54623987142858,Eau Claire,West Folsom Street,54703
+way,102923976,Culver's,Culver's,Wisconsin,44.476088707692305,-88.07617403076922,Green Bay,Hansen Road,54304
+way,102923988,Culver's,Culver's,Wisconsin,44.074621480000005,-87.70017518,Manitowoc,Calumet Avenue,54220
+way,102923992,Culver's,Culver's,Wisconsin,42.52490246470589,-88.98803724705884,Beloit,Cranston Road,53511
+way,102923997,Culver's,Culver's,Wisconsin,44.06951772000001,-89.26824319999999,Wautoma,North Century Drive,54982
+way,102924013,Culver's,Culver's,Wisconsin,43.5678216,-90.88953624000001,Viroqua,North Main Street,54665
+way,102924044,Culver's,Culver's,Wisconsin,43.30497436,-87.9610656,Grafton,Wisconsin Avenue,53024
+way,102924056,Culver's,Culver's,Wisconsin,43.53297045,-89.97795716249999,Reedsburg,East Main Street,53959
+way,102924061,Culver's,Culver's,Wisconsin,43.38620152,-87.89725706,Port Washington,West Grand Avenue,53074
+way,102924071,Culver's,Culver's,Wisconsin,42.832614558823536,-89.02559866470588,Edgerton,East Richardson Springs Road,53534
+way,102924076,Culver's,Culver's,Wisconsin,43.56351135384615,-89.46883936153849,Portage,New Pinery Road,53901
+way,102924079,Culver's,Culver's,Wisconsin,44.52396576363637,-89.52198510000001,Stevens Point,US 10,54482
+way,102924087,Culver's,Culver's,Wisconsin,43.092867222222225,-88.4790267888889,Oconomowoc,Summit Avenue,53066
+way,102924116,Culver's,Culver's,Wisconsin,45.47689483846154,-91.73659905384616,Rice Lake,South Main Street,54868
+way,102924118,Culver's,Culver's,Wisconsin,44.017267000000004,-90.50333856,Tomah,Wittig Road,54660
+way,102924144,Culver's,Culver's,Wisconsin,44.486601171428575,-87.93567412857143,Green Bay,Voyager Drive,54311
+way,102924150,Culver's,Culver's,Wisconsin,43.75428624444444,-88.45229978333333,Fond du Lac,West Pioneer Road,54935
+way,102924167,Culver's,Culver's,Wisconsin,45.89917022307692,-89.69831090769232,Woodruff,US 51 (WI),54568
+way,102924188,Culver's,Culver's,Wisconsin,42.59035600000001,-88.4286909095238,Lake Geneva,North Wells Street,53147
+way,102924192,Culver's,Culver's,Wisconsin,43.795929380000004,-90.05960458,Mauston,McEvoy Road,53948
+way,102924229,McDonald's,McDonald's,Wisconsin,44.00522803333333,-88.58139820833334,Oshkosh,Menard Drive,54901-6178
+way,102924257,Culver's,Culver's,Wisconsin,44.8832404,-91.41831542000001,Chippewa Falls,Commercial Boulevard,54729
+way,102924269,Culver's,Culver's,Wisconsin,43.083725153846146,-89.30780326153845,Madison,Cottage Grove Road,53716
+way,102924271,McDonald's,McDonald's,Wisconsin,43.24991867999999,-89.37545854,Deforest,West North Street,53532-1971
+way,102924277,Culver's,Culver's,Wisconsin,43.1719371,-88.73295232,Watertown,South Church Street,53094
+way,102924284,Culver's,Culver's,Wisconsin,42.92651716,-89.24974736000001,Stoughton,Nygaard Street,53589
+way,102924290,Culver's,Culver's,Wisconsin,42.72725384444445,-90.47374827777777,Platteville,East Business Highway 151,53818
+way,102924297,Culver's,Culver's,Wisconsin,43.87478262352941,-91.19132948235294,Onalaska,WI-16,54650
+way,103201117,McDonald's,McDonald's,Wisconsin,44.0195113,-90.50426428,Tomah,North Superior Avenue,54660
+way,105429977,McDonald's,McDonald's,Wisconsin,43.19406975555555,-89.33749012222222,Windsor,Highway 19,53598-9621
+way,105825729,McDonald's,McDonald's,Wisconsin,43.18799062000001,-89.22997993333334,Sun Prairie,A Street,53590-2066
+way,106088272,Culver's,Culver's,Wisconsin,44.77516142,-91.43812604,Eau Claire,Golf Road,54701
+way,106088989,McDonald's,McDonald's,Wisconsin,43.12874607777778,-89.30863646666667,Madison,East Washington Avenue,53704-3234
+way,106695897,McDonald's,McDonald's,Wisconsin,42.917937814285715,-89.23799115714284,,,
+way,109963759,McDonald's,McDonald's,Wisconsin,44.80243662,-91.46934029999998,Eau Claire,South Hastings Way,54701
+way,111284705,McDonald's,McDonald's,Wisconsin,45.823046999999995,-91.89020923999999,Spooner,North River Street,54801
+way,121902500,McDonald's,McDonald's,Wisconsin,42.93044061111111,-88.83736413333332,Fort Atkinson,North Main Street,53538
+way,143929142,McDonald's,McDonald's,Wisconsin,44.17728880000001,-88.4857528,Neenah,Green Bay Road,54956-3174
+way,169285172,McDonald's,McDonald's,Wisconsin,43.79597476,-90.0618336,Mauston,McEvoy Street,53948
+way,173525940,McDonald's,McDonald's,Wisconsin,43.10738068,-88.48341268499999,,,
+way,176090883,Culver's,Culver's,Wisconsin,43.092859857142855,-88.3605830857143,Hartland,Industrial Court,53029
+way,195646122,McDonald's,McDonald's,Wisconsin,46.71374232857143,-92.10322641428573,Superior,Tower Avenue,54880-2546
+way,216558623,McDonald's,McDonald's,Wisconsin,44.88544236,-91.41840101,Lake Hallie,Commercial Boulevard,54729
+way,216904451,McDonald's,McDonald's,Wisconsin,44.913912862500005,-91.3897481125,Chippewa Falls,Prairie View Road,54729-3655
+way,223608187,McDonald's,McDonald's,Wisconsin,42.5706612,-87.88725214285715,Kenosha,Green Bay Road,53144
+way,225175028,McDonald's,McDonald's,Wisconsin,45.637035420000004,-89.41087224,,South Stevens Street,54501
+way,225499318,McDonald's,McDonald's,Wisconsin,42.60399736,-87.87641607999998,Kenosha,57th Avenue,53144
+way,225915417,McDonald's,McDonald's,Wisconsin,42.55691492,-87.82586454,,,
+way,231078129,McDonald's,McDonald's,Wisconsin,44.50506905,-87.98465283,Green Bay,South Main Street,54302-2626
+way,231432965,McDonald's,McDonald's,Wisconsin,44.42887389999999,-88.05587065454546,De Pere,South Broadway Drive,54115
+way,238513159,McDonald's,McDonald's,Wisconsin,42.72395964,-87.95066792,Mount Pleasant,Washington Avenue,53177-1527
+way,240388592,McDonald's,McDonald's,Wisconsin,43.05328414,-88.37487234,Delafield,Highway 83,53018
+way,242614618,Culver's,Culver's,Wisconsin,43.19132768571428,-89.43628208095238,Waunakee,East Main Street,53597
+way,245676707,McDonald's,McDonald's,Wisconsin,44.236666328571424,-88.4232001142857,Menasha,Valley Road,54952-1136
+way,247971234,Culver's,Culver's,Wisconsin,43.02873777777778,-91.12897486666667,Prairie du Chien,South Marquette Road,53821
+way,251404338,McDonald's,McDonald's,Wisconsin,43.85317892,-88.86030081999999,Ripon,West Fond du Lac Street,54971
+way,255229967,McDonald's,McDonald's,Wisconsin,44.20439454545455,-88.44680058181817,Menasha,Racine Street,54952
+way,258661212,McDonald's,McDonald's,Wisconsin,43.87220459655173,-91.19500396896551,Onalaska,WI-16,54650
+way,272643505,McDonald's,McDonald's,Wisconsin,43.85770735,-91.24036026666666,La Crosse,West George Street,54601
+way,286699858,McDonald's,McDonald's,Wisconsin,44.28367428,-88.2668577,Kaukauna,Taylor Street,54130
+way,292185738,McDonald's,McDonald's,Wisconsin,44.790026888888896,-91.51955544444444,Eau Claire,Craig Road,54701
+way,293642353,McDonald's,McDonald's,Wisconsin,42.83448202,-88.74961664,Whitewater,West Main Street,53190
+way,298890967,McDonald's,McDonald's,Wisconsin,43.02279276,-88.28519408,Waukesha,Meadowbrook Road,53188
+way,299284477,McDonald's,McDonald's,Wisconsin,43.03221846666667,-88.17850316666666,Waukesha,East Moreland Boulevard,53186
+way,300703105,McDonald's,McDonald's,Wisconsin,45.39824672,-92.6054129,,,
+way,305675142,McDonald's,McDonald's,Wisconsin,43.938100257142864,-90.82139904285714,Sparta,South Black River Street,54656
+way,312017601,McDonald's,McDonald's,Wisconsin,42.958771971428575,-87.91311417142856,Milwaukee,West Layton Avenue,53207
+way,315079304,McDonald's,McDonald's,Wisconsin,43.53203156153847,-89.98685496153846,Reedsburg,East Main Street,53959
+way,315553040,Culver's,Culver's,Wisconsin,43.06112369999999,-89.50675343,Madison,Mineral Point Road,53717
+way,316166398,McDonald's,McDonald's,Wisconsin,43.12840248095238,-89.35887368571427,Madison,Dryden Drive,53704-3009
+way,318373641,Culver's,Culver's,Wisconsin,44.29420581428572,-90.82616422857143,Black River Falls,Commerce Street,54615
+way,321366341,McDonald's,McDonald's,Wisconsin,44.243465099999995,-88.35890398000001,Appleton,South Kensington Drive,54915
+way,326850834,McDonald's,McDonald's,Wisconsin,46.58859115,-90.8920054142857,Ashland,Lake Shore Drive West,54806
+way,328987266,McDonald's,McDonald's,Wisconsin,42.67933911818182,-88.2740199090909,Burlington,East Jefferson Street,53105
+way,333201686,McDonald's,McDonald's,Wisconsin,44.07107963333333,-89.27140993333333,Wautoma,North Plaza Road,54982
+way,353082345,McDonald's,McDonald's,Wisconsin,42.51720871428571,-89.06328958571429,Beloit,South Madison Road,53511
+way,362314057,McDonald's,McDonald's,Wisconsin,45.17848627777778,-89.6514428,,,
+way,362817090,McDonald's,McDonald's,Wisconsin,45.886473357142854,-89.70479442857143,Minoqua,US 51,54548
+way,368975827,McDonald's,McDonald's,Wisconsin,43.020151633333334,-87.96897923333334,West Milwaukee,Miller Park Way,53214
+way,370921373,McDonald's,McDonald's,Wisconsin,44.01993934444445,-88.1536642222222,Chilton,East Chestnut Street,53014
+way,375024950,McDonald's,McDonald's,Wisconsin,44.67748014,-90.16541348,,,
+way,375469079,McDonald's,McDonald's,Wisconsin,42.78705624666668,-87.80973131333334,Caledonia,Douglas Avenue,53402
+way,375598957,McDonald's,McDonald's,Wisconsin,42.70197796052631,-87.85345349473683,Mount Pleasant,South Green Bay Road,53406-4900
+way,376159245,McDonald's,McDonald's,Wisconsin,43.1923872,-89.46619626,Waunakee,West Main Street,53597-1105
+way,378824951,McDonald's,McDonald's,Wisconsin,42.73217826923077,-87.79949604615383,Racine,State Street,53404
+way,378931175,McDonald's,McDonald's,Wisconsin,42.75660666,-87.79934412,Racine,Douglas Avenue,53402
+way,381571758,McDonald's,McDonald's,Wisconsin,42.71986867142857,-87.86253169999999,Racine,Washington Avenue,53406-3924
+way,382133752,Culver's,Culver's,Wisconsin,44.37004660454546,-89.81630662272728,Wisconsin Rapids,8th Street South,54494
+way,385321979,McDonald's,McDonald's,Wisconsin,44.78587522000001,-89.68714606,Mosinee,State Highway 153,54455
+way,389618048,McDonald's,McDonald's,Wisconsin,44.495283900000004,-89.516626025,Plover,Commons Circle,54467
+way,391767922,Culver's,Culver's,Wisconsin,43.428118590909094,-88.21224017272728,West Bend,West Washington Street,53095
+way,391767926,McDonald's,McDonald's,Wisconsin,43.4275484,-88.20212232857143,West Bend,West Washington Street,53095-2302
+way,392005092,Culver's,Culver's,Wisconsin,44.86550566470588,-89.6392828,Rothschild,Park Plaza,54474
+way,400844358,McDonald's,McDonald's,Wisconsin,44.95939802222223,-89.66119193333333,Wausau,Stewart Avenue,54401
+way,406445920,Culver's,Culver's,Wisconsin,43.62562694545454,-89.78841859090909,Wisconsin Dells,State Highway 13,53965
+way,406447109,McDonald's,McDonald's,Wisconsin,43.62436353076923,-89.78619518461538,Wisconsin Dells,Wisconsin Dells Parkway North,53965
+way,408907890,McDonald's,McDonald's,Wisconsin,45.13699556153847,-89.15291064615384,,,
+way,413995231,McDonald's,McDonald's,Wisconsin,45.16092364,-89.14762366000001,,,
+way,415390407,McDonald's,McDonald's,Wisconsin,43.57300154,-90.88990078000002,Viroqua,North Main Street,54655
+way,417744003,McDonald's,McDonald's,Wisconsin,42.9309979,-87.92909857619048,Milwaukee,South 13th Street,53221
+way,428875931,Culver's,Culver's,Wisconsin,46.6037136,-90.85933625714286,Ashland,Lake Shore Drive,54806
+way,429353508,McDonald's,McDonald's,Wisconsin,43.56775762857142,-89.47054784285714,Portage,New Pinery Road,53901
+way,430691565,McDonald's,McDonald's,Wisconsin,42.73351334,-90.43974902,Platteville,Progressive Parkway,53818
+way,435929300,McDonald's,McDonald's,Wisconsin,42.88462381333334,-87.9115294,Oak Creek,South Howell Avenue,53154
+way,436187645,McDonald's,McDonald's,Wisconsin,42.70372670000001,-87.82643264000002,Racine,Lathrop Avenue,
+way,436901565,McDonald's,McDonald's,Wisconsin,44.90237492222222,-89.60828599999999,Schofield,Volkman Street,54476
+way,438081943,McDonald's,McDonald's,Wisconsin,43.166598028571435,-89.26703844285714,Sun Prairie,Prairie Lakes Drive,53590
+way,438720442,McDonald's,McDonald's,Wisconsin,43.098958053333334,-89.31482695999998,Madison,Milwaukee Street,53704-1910
+way,440507444,McDonald's,McDonald's,Wisconsin,43.102132946153844,-89.34604956923077,Madison,East Washington Avenue,53704
+way,449887949,McDonald's,McDonald's,Wisconsin,42.679690194117654,-89.05213959411765,Janesville,West Court Street,53545
+way,452724146,McDonald's,McDonald's,Wisconsin,42.93560128,-88.04770593999999,Hales Corners,South 108th Street,53130
+way,472756646,Culver's,Culver's,Wisconsin,44.96902566,-89.63327086000001,Wausau,Central Bridge Street,54401
+way,475542100,McDonald's,McDonald's,Wisconsin,44.48598324444444,-88.0200686,Green Bay,South Webster Avenue,54301-2255
+way,483452042,McDonald's,McDonald's,Wisconsin,44.49242828181818,-88.1069384,Green Bay,South Packerland Drive,54313
+way,487534538,McDonald's,McDonald's,Wisconsin,44.375726264285724,-89.81766619285715,Wisconsin Rapids,8th Street South,54494
+way,492615438,McDonald's,McDonald's,Wisconsin,43.00961626666666,-89.72249653333331,,,
+way,495413024,McDonald's,McDonald's,Wisconsin,45.46568677692307,-91.1127720153846,,,
+way,497054154,McDonald's,McDonald's,Wisconsin,43.47251116666666,-89.76824463333332,Baraboo,West Pine Street,53913
+way,497276863,Culver's,Culver's,Wisconsin,44.59200087777778,-88.07741728888888,Suamico,Velp Avenue,54313
+way,497276886,Culver's,Culver's,Wisconsin,43.71986285714286,-87.7396129857143,Sheboygan,Washington Avenue,53081
+way,497276887,Culver's,Culver's,Wisconsin,43.02266762857142,-88.20183768571428,Waukesha,East Main Street,53186
+way,497987064,McDonald's,McDonald's,Wisconsin,43.7828006,-91.2196886,La Crosse,Losey Boulevard South,54601
+way,502781947,McDonald's,McDonald's,Wisconsin,43.499091407692305,-87.83456593076924,Belgium,Lakeview Drive,53004
+way,503489146,McDonald's,McDonald's,Wisconsin,43.09019780999999,-88.90864607999998,Lake Mills,West Tyranena Park Road,53551
+way,509506983,McDonald's,McDonald's,Wisconsin,45.91451251111111,-89.25303468888889,,,
+way,511349498,McDonald's,McDonald's,Wisconsin,42.680601,-88.05056888749999,,,
+way,511857910,McDonald's,McDonald's,Wisconsin,44.98725253636363,-89.65204571818181,Wausau,West Campus Drive,54401
+way,546954263,McDonald's,McDonald's,Wisconsin,44.28804103076922,-88.41628526153846,Appleton,West Northland Avenue,54914-1425
+way,547510952,McDonald's,McDonald's,Wisconsin,43.28496527499999,-87.98601845000002,Cedarburg,Washington Street,53012-2763
+way,551244749,Culver's,Culver's,Wisconsin,42.67257473076924,-88.97769584615384,Janesville,Midland Road,53546
+way,551346417,Five Guys,Five Guys,Wisconsin,44.9624119125,-92.72681826249999,Hudson,Badger Drive,54016
+way,552877433,Culver's,Culver's,Wisconsin,44.17432957692308,-88.49279096923078,Neenah,Westowne Drive,54956
+way,567989431,McDonald's,McDonald's,Wisconsin,44.15728488888889,-88.46337743333333,Neenah,East Bell Street,54956
+way,568807004,Culver's,Culver's,Wisconsin,44.2952983,-88.31361538571427,Little Chute,Freedom Road,54140
+way,568807014,McDonald's,McDonald's,Wisconsin,44.296402388888886,-88.31227383333334,Little Chute,Moasis Drive,54140
+way,572463175,Culver's,Culver's,Wisconsin,43.0137637,-89.30224137777776,McFarland,Farwell Street,53558
+way,573018656,McDonald's,McDonald's,Wisconsin,42.68786293333333,-87.83629252666668,Racine,Taylor Avenue,53406-5521
+way,573374023,McDonald's,McDonald's,Wisconsin,44.25903737272728,-88.347492,Kimberly,Eisenhower Drive,54136-2146
+way,577573316,McDonald's,McDonald's,Wisconsin,43.06674118,-89.32665104,Monona,Monona Drive,53716
+way,577848421,McDonald's,McDonald's,Wisconsin,42.56765318333333,-88.11798392222221,Paddock Lake,75th Street,53168
+way,583798359,McDonald's,McDonald's,Wisconsin,43.76367647777778,-88.4661089111111,Fond du Lac,South Military Road,54935
+way,593465020,Culver's,Culver's,Wisconsin,43.784254700000005,-88.40945114545455,Fond du Lac,East Johnson Street,54935
+way,598953118,Culver's,Culver's,Wisconsin,45.1014901,-92.53819821428571,New Richmond,Grant Way,54017
+way,599409339,Culver's,Culver's,Wisconsin,42.55635986666667,-87.82583802222221,Kenosha,Sheridan Road,53143
+way,599409772,Culver's,Culver's,Wisconsin,42.90007489411765,-88.14865437058826,Muskego,Racine Avenue,53150
+way,599410465,Culver's,Culver's,Wisconsin,43.08414408,-88.17748408,Pewaukee,West Capitol Drive,53072
+way,599410645,Culver's,Culver's,Wisconsin,43.79082262,-87.75955314000001,Sheboygan,State Highway 42,53083
+way,599411596,Culver's,Culver's,Wisconsin,43.015324220000004,-88.37409382,Wales,East Summit Avenue,53183
+way,599411661,Culver's,Culver's,Wisconsin,42.98247298333334,-88.09875145000001,New Berlin,West National Avenue,53151
+way,599412618,Culver's,Culver's,Wisconsin,42.959005942857154,-87.99001064285714,Greenfield,West Layton Avenue,53220
+way,599418435,Culver's,Culver's,Wisconsin,43.104519644444444,-89.19854240000001,Cottage Grove,Landmark Drive,53527
+way,604092080,McDonald's,McDonald's,Wisconsin,44.26112314347825,-88.45631156086957,Appleton,West College Avenue,54914-3921
+way,604092083,Freddy's,Freddy's,Wisconsin,44.26130428571429,-88.45983841428573,,,
+way,607558929,McDonald's,McDonald's,Wisconsin,44.535928657142854,-89.57455417142856,Stevens Point,Division Street,54481
+way,607558952,Culver's,Culver's,Wisconsin,44.53874338333333,-89.57607409999999,Stevens Point,Division Street,54481
+way,612411515,McDonald's,McDonald's,Wisconsin,44.52304155555555,-89.50668166666667,Stevens Point,Highway 10 East,54481-9183
+way,620376526,Culver's,Culver's,Wisconsin,43.874353926666664,-91.22937828,Onalaska,Oak Avenue South,54650
+way,629541725,Culver's,Culver's,Wisconsin,44.43385192857143,-88.1054422,De Pere,Lawrence Drive,54115
+way,633994597,Culver's,Culver's,Wisconsin,44.45347225555555,-89.52435675555556,Plover,Plover Road,54467
+way,658859850,Culver's,Culver's,Wisconsin,43.186106561538466,-87.96516423846154,Brown Deer,West Schroeder Drive,53223
+way,658900388,McDonald's,McDonald's,Wisconsin,43.17835109090909,-88.01121562727275,Milwaukee,West Brown Deer Road,53223
+way,659395825,McDonald's,McDonald's,Wisconsin,44.29429241818182,-88.37441144545454,Appleton,North Ballard Road,54911-8987
+way,659414002,McDonald's,McDonald's,Wisconsin,43.147956199999996,-87.95580966666665,Milwaukee,North Teutonia Avenue,53209
+way,659417852,Culver's,Culver's,Wisconsin,43.148198430909076,-88.00408290363639,Milwaukee,West Good Hope Road,53223
+way,659417857,McDonald's,McDonald's,Wisconsin,43.147595315384606,-88.00475631538463,Milwaukee,North 76th Street,53223
+way,660209199,McDonald's,McDonald's,Wisconsin,43.11885596363637,-87.98479857272727,Milwaukee,West Silver Spring Drive,53218-3267
+way,660263165,McDonald's,McDonald's,Wisconsin,43.105259455555554,-88.01400947777778,Milwaukee,West Hampton Avenue,53218
+way,660277616,McDonald's,McDonald's,Wisconsin,44.35668181111111,-89.10357515555556,,,
+way,660304844,McDonald's,McDonald's,Wisconsin,43.090720607692305,-88.00534774615386,Milwaukee,West Appleton Avenue,53216
+way,660310903,McDonald's,McDonald's,Wisconsin,43.10430368461539,-87.97468919999997,Milwaukee,West Hampton Avenue,53218
+way,660315212,Culver's,Culver's,Wisconsin,43.09424144545454,-87.98259748181817,Milwaukee,West Fond du Lac Avenue,53216
+way,660315472,McDonald's,McDonald's,Wisconsin,43.09177124444445,-87.9794601,Milwaukee,West Fond du Lac Avenue,53216-1363
+way,660325024,McDonald's,McDonald's,Wisconsin,43.09034705384616,-87.94753499230771,Milwaukee,West Capitol Drive,53216-2641
+way,660333815,McDonald's,McDonald's,Wisconsin,43.08970625333333,-87.90536535999998,Milwaukee,East Capitol Drive,53212
+way,660524140,Culver's,Culver's,Wisconsin,43.08862798125001,-87.89393691875,Shorewood,East Capitol Drive,53211
+way,660616217,McDonald's,McDonald's,Wisconsin,43.060407072000004,-87.889782992,Milwaukee,East North Avenue,53202
+way,660818891,McDonald's,McDonald's,Wisconsin,43.06072728571429,-87.92333271428572,Milwaukee,West North Avenue,53205
+way,661577999,McDonald's,McDonald's,Wisconsin,43.08652538461539,-88.06577010000001,Wauwatosa,North 124th Street,53222
+way,661578094,McDonald's,McDonald's,Wisconsin,43.07538370666668,-88.04843343333332,Wauwatosa,North Mayfair Road,53222
+way,662433019,McDonald's,McDonald's,Wisconsin,43.06050940000001,-87.9955624,Wauwatosa,West North Avenue,53213
+way,662939338,McDonald's,McDonald's,Wisconsin,43.035885433333334,-87.99258064444444,Milwaukee,West Bluemound Road,53213
+way,663028729,McDonald's,McDonald's,Wisconsin,43.01982741904762,-87.93260339999999,Milwaukee,West Washington Street,53204-2279
+way,663078519,McDonald's,McDonald's,Wisconsin,43.023953680000005,-87.91171845500001,Milwaukee,South 1st Street,53204
+way,663229059,McDonald's,McDonald's,Wisconsin,43.00932468571428,-87.92929065714284,Milwaukee,South 14th Street,53204
+way,663267027,Culver's,Culver's,Wisconsin,43.013096492857144,-87.96823092857144,West Milwaukee,Miller Park Way,53214
+way,663333342,McDonald's,McDonald's,Wisconsin,43.01609094166667,-88.015779075,West Allis,West Greenfield Avenue,53214
+way,663346165,McDonald's,McDonald's,Wisconsin,43.01387295333333,-88.04614936666667,West Allis,South 108th Street,53214
+way,663346257,Culver's,Culver's,Wisconsin,43.01184527826087,-88.04580184347826,West Allis,South 108th Street,53214
+way,663352450,McDonald's,McDonald's,Wisconsin,42.99266827142857,-88.04797320714285,West Allis,West National Avenue,53227
+way,663530519,McDonald's,McDonald's,Wisconsin,42.99759128823529,-87.89851961176471,Milwaukee,East Potter Avenue,53207
+way,663598262,McDonald's,McDonald's,Wisconsin,42.987992799999994,-87.91956424285715,Milwaukee,West Oklahoma Avenue,53215
+way,663644777,McDonald's,McDonald's,Wisconsin,42.981639200000004,-87.94737939230768,Milwaukee,West Morgan Avenue,53215
+way,663916426,McDonald's,McDonald's,Wisconsin,42.98741494444444,-88.00811625555555,Milwaukee,South 76th Street,53219
+way,663933960,McDonald's,McDonald's,Wisconsin,42.96067813157896,-88.04714299473684,Greenfield,South 108th Street,53228
+way,663954300,McDonald's,McDonald's,Wisconsin,42.96700289523809,-87.94929404285715,Greenfield,South 27th Street,53221-1832
+way,664010576,Culver's,Culver's,Wisconsin,42.9585887,-87.91892978461539,Milwaukee,West Layton Avenue,53207
+way,664024933,McDonald's,McDonald's,Wisconsin,42.953409528571434,-88.00772050714285,Greenfield,South 76th Street,53220
+way,664210120,McDonald's,McDonald's,Wisconsin,42.93808093571429,-87.94855129285715,Milwaukee,South 27th Street,53221
+way,664236279,McDonald's,McDonald's,Wisconsin,42.93229916153845,-87.86147055384616,Cudahy,South Packard Avenue,53110
+way,664273939,McDonald's,McDonald's,Wisconsin,42.90366498461538,-87.86505857692308,South Milwaukee,South Chicago Avenue,53172
+way,664280651,Culver's,Culver's,Wisconsin,42.90166722222222,-87.91259966666665,Oak Creek,South Howell Avenue,53154
+way,664294985,McDonald's,McDonald's,Wisconsin,42.915556069230774,-88.0074765076923,Franklin,West Rawson Avenue,53132
+way,664508312,McDonald's,McDonald's,Wisconsin,42.872931359999995,-87.93296844,Oak Creek,South 13th Street,53154
+way,664938454,Culver's,Culver's,Wisconsin,42.8720296923077,-87.97016446923077,Franklin,West Oakwood Park Court,53132
+way,678548496,McDonald's,McDonald's,Wisconsin,42.94236158888889,-89.3837448777778,Oregon,North Main Street,53575-1052
+way,686119256,Culver's,Culver's,Wisconsin,44.87121019999999,-92.62245398,River Falls,North Main Street,54022
+way,687731595,McDonald's,McDonald's,Wisconsin,44.144778720000005,-87.56745978000001,Two Rivers,Lake Street,54241-3535
+way,689169615,Culver's,Culver's,Wisconsin,43.18920090869565,-90.07267248695653,Spring Green,US Highway 14,53588
+way,696471524,McDonald's,McDonald's,Wisconsin,44.89337962307692,-87.88479515384617,,,
+way,709056784,McDonald's,McDonald's,Wisconsin,44.04070526428571,-88.5431224357143,Oshkosh,North Jackson Street,54901-2203
+way,724819824,McDonald's,McDonald's,Wisconsin,43.03391916923078,-88.10615474615385,Brookfield,North Moorland Road,53005
+way,727568844,McDonald's,McDonald's,Wisconsin,43.318102642857134,-88.35376615714286,,,
+way,728200446,McDonald's,McDonald's,Wisconsin,42.70404224545455,-89.00632716363636,Janesville,Milton Avenue,53545-1133
+way,728911912,McDonald's,McDonald's,Wisconsin,43.30922161428572,-87.95865842857143,Grafton,Falls Road,53024-2619
+way,742332232,McDonald's,McDonald's,Wisconsin,44.18303101,-88.07303204,Brillion,West Ryan Street,54110
+way,744209881,Culver's,Culver's,Wisconsin,44.78130126,-88.58282634,Shawano,East Green Bay Street,54166
+way,745150540,McDonald's,McDonald's,Wisconsin,43.746845414285715,-87.95573174285714,Plymouth,Eastern Avenue,53073
+way,779466418,Five Guys,Five Guys,Wisconsin,42.721164,-88.99541392,,,
+way,779696253,McDonald's,McDonald's,Wisconsin,42.717661146153844,-88.98911735384614,Janesville,North Pontiac Drive,53545-0372
+way,820223813,McDonald's,McDonald's,Wisconsin,43.03575044545454,-88.14512600909092,Brookfield,West Bluemound Road,53045
+way,834354738,McDonald's,McDonald's,Wisconsin,42.590604415384604,-88.43004193846156,Lake Geneva,North Wells Street,53147
+way,834543779,McDonald's,McDonald's,Wisconsin,42.496592899999996,-89.03572484444445,Beloit,State Street,53511
+way,842879206,McDonald's,McDonald's,Wisconsin,44.875966899999995,-92.62443631428573,,,
+way,867106026,McDonald's,McDonald's,Wisconsin,43.11155552857143,-87.95049995714285,Milwaukee,North Teutonia Avenue,53209-5541
+way,868425990,McDonald's,McDonald's,Wisconsin,43.03837358888889,-87.94446652222221,Milwaukee,West Wisconsin Avenue,53233
+way,871774254,McDonald's,McDonald's,Wisconsin,43.02264468333333,-87.94586643333332,Milwaukee,West National Avenue,53204
+way,891359235,Culver's,Culver's,Wisconsin,44.93957247142857,-92.37215462857144,Baldwin,Baldwin Plaza Drive,54002
+way,909175906,McDonald's,McDonald's,Wisconsin,43.728423639999995,-87.7321824,Sheboygan,South Business Drive,53081-6134
+way,920296002,McDonald's,McDonald's,Wisconsin,43.042476186666676,-88.25976287333333,Pewaukee,Silvernail Road,53072
+way,928936464,Culver's,Culver's,Wisconsin,45.151043755555555,-90.33527095555556,Medford,Casement Court,54451
+way,976517771,Five Guys,Five Guys,Wisconsin,42.565871,-87.92062501428573,Pleasant Prairie,76th Street,53158
+way,982162863,McDonald's,McDonald's,Wisconsin,43.168463020000004,-88.10323218,Menomonee Falls,Appleton Avenue,53051
+way,986278578,Culver's,Culver's,Wisconsin,44.30237089999999,-88.41830689999999,Appleton,West Evergreen Drive,54913
+way,995761883,McDonald's,McDonald's,Wisconsin,43.08393743999999,-88.23069152000001,Pewaukee,Capitol Drive,53072
+way,997049722,McDonald's,McDonald's,Wisconsin,42.98725068571428,-88.23659454285713,Waukesha,South West Avenue,53189
+way,1011531184,Culver's,Culver's,Wisconsin,42.613569868421045,-87.9501683894737,Kenosha,29th Street,53144
+way,1023604408,McDonald's,McDonald's,Wisconsin,42.993658800000006,-88.1273248,New Berlin,West Cleveland Avenue,53151-3539
+way,1038929688,McDonald's,McDonald's,Wisconsin,43.0935554,-88.27454660000001,Pewaukee,Ryan Street,53072
+way,1039750484,McDonald's,McDonald's,Wisconsin,42.97796580000001,-88.1077606,New Berlin,South Moorland Road,53151-5147
+way,1040107133,McDonald's,McDonald's,Wisconsin,43.11852639999999,-88.1037924,Menomonee Falls,Silver Spring Drive,53051
+way,1051719871,Culver's,Culver's,Wisconsin,43.124444170588234,-87.91287821176472,Glendale,West Bayside Drive,53217
+way,1065294608,McDonald's,McDonald's,Wisconsin,42.627088912,-88.626910376,Delavan,East Geneva Street,53115
+way,1075903727,McDonald's,McDonald's,Wisconsin,43.222361660000004,-87.92338604000001,Mequon,North Port Washington Road,53092-3410
+way,1134392271,Culver's,Culver's,Wisconsin,44.91476720769231,-89.64691430769231,Rib Mountain,Lilac Avenue,54401
+way,1134399602,Shake Shack,Shake Shack,Wisconsin,43.07208808571429,-89.4522418,,,
+way,1152756698,Five Guys,Five Guys,Wisconsin,43.11992726666666,-87.91569116666666,Glendale,North Port Washington Road,53217
+way,1179799311,McDonald's,McDonald's,Wisconsin,44.90027078823528,-91.93245861764706,Menomonie,Broadway Street North,54751
+way,1190727547,McDonald's,McDonald's,Wisconsin,42.5256081090909,-88.98276275454545,Beloit,Milwaukee Road,53511
+way,1205567785,McDonald's,McDonald's,Wisconsin,43.475691940000004,-88.82347394000001,,North Spring Street,53916
+way,1260439097,McDonald's,McDonald's,Wisconsin,44.54573753333334,-87.70395747777778,Luxemburg,Center Drive,54217
+way,1260439324,McDonald's,McDonald's,Wisconsin,44.40456734,-88.74323484000001,New London,North Shawano Street,54961
+way,1260440468,McDonald's,McDonald's,Wisconsin,43.96873637777777,-88.95526405555556,Berlin,Broadway Street,54923-1703
+way,1260441004,McDonald's,McDonald's,Wisconsin,42.87564188571428,-88.33811147142856,Mukwonago,North Rochester Street,53149-8738
+way,1260442830,McDonald's,McDonald's,Wisconsin,42.901898800000005,-88.15080988571428,Muskego,Racine Avenue,53150-9546
+way,1260443241,McDonald's,McDonald's,Wisconsin,43.32375097777778,-88.18452538888887,Jackson,Main Street,53037-9474
+way,1291053619,Shake Shack,Shake Shack,Wisconsin,43.03695738,-88.16728379000001,Brookfield,North Barker Road,
+way,1302608869,Culver's,Culver's,Wisconsin,42.917343216666666,-89.36967965000001,Oregon,Park Street,53575
+way,1305626584,Culver's,Culver's,Wisconsin,44.92218208571429,-91.37060424285714,Chippewa Falls,Chippewa Crossing Boulevard,54729
+way,1379393095,McDonald's,McDonald's,Wisconsin,45.4808159,-91.7337176,,,
+way,1379407585,Culver's,Culver's,Wisconsin,44.46092828888889,-87.98665664444445,Bellevue,Costco Way,54311
+way,1380315800,Freddy's,Freddy's,Wisconsin,44.4573519,-87.98814136000001,Bellevue,Costco Way,54311
+way,1380574738,Culver's,Culver's,Wisconsin,43.18630837272728,-89.26817479999998,Sun Prairie,Oxford Place,53590
+way,1417434222,Culver's,Culver's,Wisconsin,42.78183505999999,-89.29398051999999,Evansville,North Union Street,53536
+way,1434368989,McDonald's,McDonald's,Wisconsin,43.49354371428571,-88.55967257142856,,,
+way,1521093591,McDonald's,McDonald's,Wisconsin,43.919520920000004,-88.02317331999998,Kiel,Service Road,53042
+way,1524587262,McDonald's,McDonald's,Wisconsin,44.73173333333333,-92.47797834444445,Ellsworth,West Main Street,54011
+way,1526459661,Culver's,Culver's,Wisconsin,42.69321605294118,-88.54242202941175,,,
+way,1528601472,McDonald's,McDonald's,Wisconsin,42.692116,-88.54219753333334,,,
+way,1548517467,McDonald's,McDonald's,Wisconsin,42.791445800000005,-88.39117045999998,East Troy,Main Street,53120
+way,1549178811,Culver's,Culver's,Wisconsin,42.79164068,-88.39274144,East Troy,North Street,53120
+way,1560643627,Culver's,Culver's,Wisconsin,43.13434537142858,-88.24296107142858,,,
+way,1577830739,Culver's,Culver's,Wisconsin,43.31729926666666,-88.35811772666666,Hartford,East Sumner Street,53027
