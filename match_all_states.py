@@ -46,6 +46,17 @@ STATE_FIPS = {
     # Additional states for Top 10 cities
     "New York": "36",
     "Pennsylvania": "42",
+
+    "Alaska": "02",
+    "District of Columbia": "11",
+    "Hawaii": "15",
+    "Idaho": "16",
+    "Maryland": "24",
+    "Massachusetts": "25",
+    "Nebraska": "31",
+    "New Jersey": "34",
+    "Virginia": "51",
+    "Puerto Rico": "72",
 }
 
 def download_boundary(state_fips):

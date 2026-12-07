@@ -1,0 +1,70 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,810809588,McDonald's,McDonald's,Hawaii,21.2869027,-157.8064719,,Waialae Avenue,96816
+node,885686154,McDonald's,McDonald's,Hawaii,21.6428217,-157.9202335,Laie,Kamehameha Highway,96762
+node,1321227086,McDonald's,McDonald's,Hawaii,21.3399052,-158.0769351,,,
+node,2623238127,McDonald's,McDonald's,Hawaii,21.3098611,-157.861009,Honolulu,Fort Street Mall,96813
+node,4166383590,Five Guys,Five Guys,Hawaii,21.4526607,-158.006402,,Meheula Parkway,
+node,4184376401,McDonald's,McDonald's,Hawaii,21.4564563,-158.0157557,,Kipapa Drive,
+node,4198263690,McDonald's,McDonald's,Hawaii,21.2856305,-157.8384335,Honolulu,Hobron Lane,96826
+node,4240184689,McDonald's,McDonald's,Hawaii,19.639664,-155.9906471,Kailua-Kona,Kuakini Highway,96740
+node,4583374692,McDonald's,McDonald's,Hawaii,19.7006203,-155.0623527,,,
+node,5031507623,McDonald's,McDonald's,Hawaii,21.3952337,-157.742804,,Kuulei Road,96734
+node,5519354807,McDonald's,McDonald's,Hawaii,21.4478494,-158.1888916,,,
+node,5886489135,Five Guys,Five Guys,Hawaii,21.3336618,-158.0519348,,,
+node,6044732586,McDonald's,McDonald's,Hawaii,20.8875463,-156.465091,,,
+node,6357214930,McDonald's,McDonald's,Hawaii,20.8360267,-156.3373724,,,
+node,6986206650,McDonald's,McDonald's,Hawaii,19.6463061,-155.9904326,,,
+node,7788809514,McDonald's,McDonald's,Hawaii,21.5811262,-158.1055247,Haleʻiwa,,96712
+node,9671367502,Five Guys,Five Guys,Hawaii,21.3850237,-157.9420062,Aiea,Moanalua Road,96701
+node,9976042747,McDonald's,McDonald's,Hawaii,21.3945418,-157.9696551,Pearl City,Waimano Home Road,96782
+node,10245850841,McDonald's,McDonald's,Hawaii,20.7506511,-156.4563847,,South Kihei Road,96753
+node,11333657471,McDonald's,McDonald's,Hawaii,19.6911923,-155.0666777,Hilo,Kanoelehua Avenue,96720
+node,11612899253,McDonald's,McDonald's,Hawaii,21.3670341,-157.9300485,,Salt Lake Boulevard,96818
+node,11612923627,McDonald's,McDonald's,Hawaii,21.3406113,-157.704107,,Kalanianaole Highway,96795
+node,13011493466,McDonald's,McDonald's,Hawaii,19.5033466,-154.9560229,,,
+way,49428641,McDonald's,McDonald's,Hawaii,21.27465878,-157.82414678,Honolulu,Kalākaua Avenue,96815
+way,152223026,McDonald's,McDonald's,Hawaii,20.87780284,-156.67936806,,,
+way,158618146,McDonald's,McDonald's,Hawaii,21.285327499999998,-157.70806583333334,,,
+way,170293670,McDonald's,McDonald's,Hawaii,21.328472080000004,-158.08786060000003,,,
+way,174842352,McDonald's,McDonald's,Hawaii,21.30957566666667,-157.80956101111113,,,
+way,198255837,McDonald's,McDonald's,Hawaii,19.6490748,-156.00397421428573,,,
+way,199013176,McDonald's,McDonald's,Hawaii,20.02243186923077,-155.6669139153846,,,
+way,239273757,McDonald's,McDonald's,Hawaii,21.4943403,-158.02868736,,,
+way,256684704,McDonald's,McDonald's,Hawaii,21.32430875,-157.87596438333333,,,
+way,261057876,McDonald's,McDonald's,Hawaii,20.97192706,-156.67751790999998,Kahana,Honoapiilani Highway,
+way,311684189,McDonald's,McDonald's,Hawaii,21.349714119999998,-157.94510304,,Fredrick Street,96818
+way,316576607,McDonald's,McDonald's,Hawaii,21.977996824999998,-159.3687914625,,,
+way,327893501,McDonald's,McDonald's,Hawaii,19.5175526,-155.92047656,,,
+way,360437612,McDonald's,McDonald's,Hawaii,21.3353334,-157.8684762181818,Honolulu,North School Street,96817
+way,362024478,McDonald's,McDonald's,Hawaii,21.2782983,-157.75415543999998,Honolulu,,96821
+way,370930708,McDonald's,McDonald's,Hawaii,21.904737942857142,-159.58487998571428,,,
+way,388183036,McDonald's,McDonald's,Hawaii,22.061147799999997,-159.32175421176467,,,
+way,435899647,McDonald's,McDonald's,Hawaii,21.280423790909094,-157.82763521818183,Honolulu,Kuhio Avenue,96815
+way,437179920,McDonald's,McDonald's,Hawaii,19.622061414285717,-155.03931138571429,,Old Volcano Road,96749
+way,439694693,McDonald's,McDonald's,Hawaii,21.321467816666665,-157.85960366666666,,,
+way,453068058,McDonald's,McDonald's,Hawaii,20.906098500000002,-156.4874327,,,
+way,464453515,McDonald's,McDonald's,Hawaii,20.88310518,-156.45361142,,Dairy Road,
+way,492450462,McDonald's,McDonald's,Hawaii,21.302393946666662,-157.84650199333333,Honolulu,South Beretania Street,96814
+way,493780486,McDonald's,McDonald's,Hawaii,21.29391128,-157.82821610000002,,,
+way,493810154,McDonald's,McDonald's,Hawaii,21.29731942,-157.84107182,,,
+way,526173664,McDonald's,McDonald's,Hawaii,21.442486427272726,-157.7449517818182,,Mokapu Road,96734
+way,554993969,McDonald's,McDonald's,Hawaii,20.87242254,-156.50021678,,Kehalani Village Drive,
+way,589849948,McDonald's,McDonald's,Hawaii,19.723171020000002,-155.0875069,Hilo,Kinoʻole Street,96720
+way,645960525,McDonald's,McDonald's,Hawaii,21.327130439999998,-157.8859989,,,
+way,648722749,McDonald's,McDonald's,Hawaii,21.377988811111113,-157.72882058888888,,,
+way,727019375,McDonald's,McDonald's,Hawaii,21.402503257142858,-157.79787587142854,,,
+way,774185947,McDonald's,McDonald's,Hawaii,20.887533755555555,-156.50372286666666,,,
+way,810858992,McDonald's,McDonald's,Hawaii,21.275205980000003,-157.78545943,,,
+way,822705748,McDonald's,McDonald's,Hawaii,21.419374911111113,-158.00517294444444,,Ka Uka Boulevard,96797
+way,822816956,McDonald's,McDonald's,Hawaii,21.467406785714285,-158.00166077142856,,,
+way,826317740,McDonald's,McDonald's,Hawaii,21.345821179999994,-157.9134611133333,Honolulu,Ala Lilikoi Street,96818
+way,827785525,McDonald's,McDonald's,Hawaii,21.4001838,-157.9741632,Pearl City,Kuala Street,96782
+way,829593664,McDonald's,McDonald's,Hawaii,21.400293570588232,-158.00758390000001,Waipahu,Lumiaina Street,96797
+way,830259442,McDonald's,McDonald's,Hawaii,21.378969022222226,-157.9301815,Aiea,Aiea Heights Drive,96701
+way,841082604,McDonald's,McDonald's,Hawaii,21.381869399999996,-157.9436895857143,Aiea,Kamehameha Highway,96701
+way,863638084,McDonald's,McDonald's,Hawaii,21.34411356875,-157.928131525,,,
+way,887447185,McDonald's,McDonald's,Hawaii,21.326869472727267,-158.02264449090907,Ewa Beach,Keaunui Drive,96706
+way,907224291,McDonald's,McDonald's,Hawaii,21.33630588,-157.91410326,,,
+way,907233068,McDonald's,McDonald's,Hawaii,21.378387942105263,-158.02415502631578,Waipahu,Leoku Street,96797
+way,952509862,McDonald's,McDonald's,Hawaii,21.435482392307694,-157.82638608461536,,,
+way,1354027068,McDonald's,McDonald's,Hawaii,21.38754822,-158.15143669999998,,,

@@ -25,6 +25,52 @@ CULVERS_STATES = {
     "17", "39", "18", "21"
 }
 
+# Same columns for all four datasets
+COLUMNS = [
+    "city_state",
+    "state_fips",
+    "place_geoid",
+    "population",
+    "median_household_income",
+    "population_density",
+    "median_age",
+    "median_house_value",
+    "competitor_count",
+    "has_brand"
+]
+
+
+def save_dataset(df, brand_column, filename):
+
+    df = df.copy()
+
+    # Create binary target
+    df["has_brand"] = (
+        df[brand_column] > 0
+    ).astype(int)
+
+    # Count competitors excluding the target brand
+    df["competitor_count"] = (
+        df["total_restaurants"] - df[brand_column]
+    )
+
+    # Use the same columns for every dataset
+    df = df[COLUMNS]
+
+    # Save CSV
+    df.to_csv(DATA_DIR / filename, index=False)
+
+    print(f"\n=== {filename} ===")
+    print(f"Total cities: {len(df)}")
+    print(f"Total columns: {len(df.columns)}")
+    print(f"Has brand: {(df['has_brand'] == 1).sum()}")
+    print(f"No brand: {(df['has_brand'] == 0).sum()}")
+
+    print("\nMissing values:")
+    print(df.isna().sum())
+
+    return df
+
 
 def prepare_dataset(states, brand_column, filename):
 
@@ -40,71 +86,43 @@ def prepare_dataset(states, brand_column, filename):
         & (df["median_household_income"] > 0)
     ].copy()
 
-    # Create binary target: 1 = has restaurant, 0 = does not
-    df["has_brand"] = (df[brand_column] > 0).astype(int)
-
-    # Count competitors without including the target brand
-    df["competitor_count"] = (
-        df["total_restaurants"] - df[brand_column]
-    )
-
-    # Select columns for logistic regression
-    df = df[
-        [
-            "city_state",
-            "state_fips",
-            "place_geoid",
-            "population",
-            "median_household_income",
-            "competitor_count",
-            "has_brand"
-        ]
-    ]
-
-    df.to_csv(DATA_DIR / filename, index=False)
-
-    print(f"\n{filename}")
-    print(f"Total cities: {len(df)}")
-    print(f"Has brand: {(df['has_brand'] == 1).sum()}")
-    print(f"No brand: {(df['has_brand'] == 0).sum()}")
+    save_dataset(df, brand_column, filename)
 
 
+# In-N-Out dataset
 prepare_dataset(
     IN_N_OUT_STATES,
     "restaurants_in_n_out",
     "in_n_out_model.csv"
 )
 
+# Whataburger dataset
 prepare_dataset(
     WHATABURGER_STATES,
     "restaurants_whataburger",
     "whataburger_model.csv"
 )
 
+# Culver's dataset
 prepare_dataset(
     CULVERS_STATES,
     "restaurants_culvers",
     "culvers_model.csv"
 )
 
+# Select the 100 largest Census places by population
+top100 = cities.nlargest(100, "population").copy()
 
-# Select the 10 largest cities by population
-top10 = cities.nlargest(10, "population").copy()
-
-# Save all demographic and restaurant data
-top10.to_csv(
-    DATA_DIR / "top_10_cities.csv",
-    index=False
+# Use In-N-Out as the target brand
+top100 = save_dataset(
+    top100,
+    "restaurants_in_n_out",
+    "top_100_cities.csv"
 )
 
-print("\n=== TOP 10 CITIES ===")
-print(top10[
-    [
-        "city_state",
-        "population",
-        "median_household_income",
-        "total_restaurants"
-    ]
-].to_string(index=False))
+print("\n=== TOP 100 CITIES ===")
 
-print("\nSaved to: data/top_10_cities.csv")
+print(top100.to_string(index=False))
+
+print("\nAll four datasets have the same columns.")
+print("Data preparation completed!")

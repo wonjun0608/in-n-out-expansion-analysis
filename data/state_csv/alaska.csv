@@ -1,0 +1,30 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,1724835694,McDonald's,McDonald's,Alaska,59.6426806,-151.5231335,Homer,Ben Walters Lane,99603
+node,3118964336,McDonald's,McDonald's,Alaska,55.3489364,-131.6722059,Ketchikan,Tongass Avenue,99901
+node,13164987481,McDonald's,McDonald's,Alaska,61.1741089,-149.9827535,,,
+way,60950033,McDonald's,McDonald's,Alaska,64.75756954285714,-147.3508417142857,,,
+way,153316825,McDonald's,McDonald's,Alaska,64.84867918,-147.82013032000003,,,
+way,225528015,McDonald's,McDonald's,Alaska,64.8594008,-147.69713148,,,
+way,265010741,McDonald's,McDonald's,Alaska,60.48315186,-151.07076278,,,
+way,303111230,McDonald's,McDonald's,Alaska,61.59898083076923,-149.12366208461538,Palmer,West Daron Drive,99645
+way,335998396,McDonald's,McDonald's,Alaska,58.364379244444436,-134.57606385555553,Juneau,Trout Street,99801
+way,351475461,McDonald's,McDonald's,Alaska,61.1813805,-149.832384,Anchorage,East Tudor Road,99507
+way,390650816,McDonald's,McDonald's,Alaska,64.83719644285715,-147.75951808571426,,,
+way,412179989,McDonald's,McDonald's,Alaska,61.209244139999996,-149.77510465999998,,,
+way,424612097,McDonald's,McDonald's,Alaska,60.559736980000004,-151.23563058,Kenai,Kenai Spur Highway,99611
+way,465318135,McDonald's,McDonald's,Alaska,61.13993531999999,-149.86321865999997,,,
+way,480780659,McDonald's,McDonald's,Alaska,61.19477460000001,-149.89860082857143,,,
+way,495087998,McDonald's,McDonald's,Alaska,61.22955938,-149.74226782,,,
+way,496082166,McDonald's,McDonald's,Alaska,61.13819634444443,-149.83516717777778,Anchorage,Lake Otis Parkway,99507
+way,555081517,McDonald's,McDonald's,Alaska,61.192763326666665,-149.7326223866667,Anchorage,Muldoon Road,99504
+way,584939075,McDonald's,McDonald's,Alaska,61.10836638000001,-149.85806916,Anchorage,Huffman Road,99515
+way,690722049,McDonald's,McDonald's,Alaska,57.79079796,-152.40663612,Kodiak,Thorsheim Street,99615
+way,691974251,McDonald's,McDonald's,Alaska,61.137106310000014,-149.95084423,Anchorage,West Dimond Boulevard,99502
+way,694141040,McDonald's,McDonald's,Alaska,61.58153477272728,-149.43090835454544,Wasilla,East Parks Highway,99654
+way,763994849,McDonald's,McDonald's,Alaska,61.18845694545455,-149.87062213636364,Anchorage,East 36th Avenue,99503
+way,765800925,McDonald's,McDonald's,Alaska,61.21930644444444,-149.82353644444444,Anchorage,Mountain View Drive,99501
+way,783994925,McDonald's,McDonald's,Alaska,61.22135444285714,-149.73253099999997,Anchorage,Muldoon Road,99504
+way,800812921,McDonald's,McDonald's,Alaska,61.181571800000015,-149.93706068461537,Anchorage,Spenard Road,99517
+way,812639608,McDonald's,McDonald's,Alaska,61.32706364285714,-149.57144861428574,Eagle River,Old Glenn Highway,99577
+way,833685513,McDonald's,McDonald's,Alaska,61.17468454,-149.98294956,Anchorage,West International Airport Road,99502
+way,833685515,McDonald's,McDonald's,Alaska,61.14001413999999,-149.86915658000004,,,

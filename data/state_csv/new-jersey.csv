@@ -1,0 +1,321 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,318912048,McDonald's,McDonald's,New Jersey,39.8428315,-75.1490309,Woodbury,North Broad Street,08096
+node,319133145,McDonald's,McDonald's,New Jersey,39.3945904,-74.5433001,Pleasantville,Black Horse Pike,08232
+node,359928524,McDonald's,McDonald's,New Jersey,39.769392,-74.2117668,,,
+node,567075042,McDonald's,McDonald's,New Jersey,39.4526902,-74.6496423,Mays Landing,Black Horse Pike,08330
+node,567076925,McDonald's,McDonald's,New Jersey,39.3744517,-74.5536874,Northfield,Tilton Road,08225
+node,599425228,McDonald's,McDonald's,New Jersey,39.4097337,-74.5668333,Egg Harbor Township,Blackhorse Pike,08234
+node,619647219,McDonald's,McDonald's,New Jersey,39.4314167,-74.5110828,Absecon,White Horse Pike,08201
+node,1252037545,McDonald's,McDonald's,New Jersey,39.8757594,-75.084132,Mount Ephraim,South Black Horse Pike,08059
+node,1696910451,Five Guys,Five Guys,New Jersey,39.8403873,-75.0907071,Deptford,Clements Bridge Road,08096
+node,1833587795,McDonald's,McDonald's,New Jersey,40.3366235,-74.5934364,Plainsboro,Schalks Crossing Road,08536
+node,1928468818,McDonald's,McDonald's,New Jersey,40.5207304,-74.2856984,Perth Amboy,New Brunswick Avenue,08861
+node,1978344932,Five Guys,Five Guys,New Jersey,40.6504788,-74.349834,Westfield,East Broad Street,07090
+node,2308899452,McDonald's,McDonald's,New Jersey,40.2227322,-74.0842266,Neptune,Route 66 East,07753
+node,2346678520,McDonald's,McDonald's,New Jersey,40.9345116,-74.7200815,Byram,US Highway 206,07874
+node,2385911621,McDonald's,McDonald's,New Jersey,40.9166938,-74.0763104,Paramus,,07652
+node,2392293985,McDonald's,McDonald's,New Jersey,39.408054,-75.0388416,Millville,North High Street,08332
+node,2471629234,Five Guys,Five Guys,New Jersey,40.9392507,-74.2690507,Wayne,NJ-23,07470
+node,2498438990,Five Guys,Five Guys,New Jersey,40.2649042,-74.8028404,Ewing,Scotch Road,08628
+node,2517999436,McDonald's,McDonald's,New Jersey,40.3305388,-74.0744459,Tinton Falls,Shrewsbury Avenue,07724
+node,2892660537,Five Guys,Five Guys,New Jersey,40.685763,-74.3204096,Springfield,Route 22 East,07081
+node,3312444093,McDonald's,McDonald's,New Jersey,40.6783939,-75.1429373,Phillipsburg,Route 22 West,08865
+node,3580663894,McDonald's,McDonald's,New Jersey,40.7317213,-74.0646538,Jersey City,John F. Kennedy Boulevard,07306
+node,3827424937,McDonald's,McDonald's,New Jersey,40.9163806,-74.1713202,Paterson,Market Street,07505
+node,4337105790,Five Guys,Five Guys,New Jersey,40.9081781,-74.5582498,Rockaway Township,Mount Hope Avenue,07866
+node,4364203068,Shake Shack,Shake Shack,New Jersey,40.6985093,-74.2520171,Union,Vauxhall Road,07083
+node,4633791190,McDonald's,McDonald's,New Jersey,40.8033513,-74.1463518,Belleville,Washington Avenue,07109
+node,4691381316,Five Guys,Five Guys,New Jersey,39.4363358,-74.5163281,Absecon,White Horse Pike,08201
+node,5022858722,Shake Shack,Shake Shack,New Jersey,40.9165762,-74.0751,,,
+node,5285152846,Five Guys,Five Guys,New Jersey,40.8038398,-73.9921527,Edgewater,River Road,07020
+node,5351849570,McDonald's,McDonald's,New Jersey,40.756444,-74.0446081,Jersey City,Secaucus Road,07047
+node,5640191307,Five Guys,Five Guys,New Jersey,40.336586,-74.5921049,Plainsboro Township,Schalks Crossing Road,08536
+node,5775064726,Five Guys,Five Guys,New Jersey,40.5027412,-74.6454804,Hillsborough,Amwell Road,08844
+node,5839908902,McDonald's,McDonald's,New Jersey,40.739935,-74.0303438,Hoboken,Washington Street,07030
+node,5850098400,Chef Freddy’s Table,Freddy's,New Jersey,40.8003714,-74.481927,,,
+node,5895190251,Five Guys,Five Guys,New Jersey,40.9097092,-74.0312798,Hackensack,Hackensack Avenue,07601
+node,6015188474,McDonald's,McDonald's,New Jersey,40.8087219,-74.4586024,Cedar Knolls,Morris County Mall,07927
+node,6543621522,McDonald's,McDonald's,New Jersey,39.4476394,-74.7339901,,,
+node,6543621523,McDonald's,McDonald's,New Jersey,39.5257051,-74.6439517,,,
+node,6844930057,McDonald's,McDonald's,New Jersey,40.7702033,-74.2812397,West Orange,Northfield Avenue,07052
+node,6912741919,Shake Shack,Shake Shack,New Jersey,40.8878056,-74.2546644,Wayne,Willowbrook Boulevard,07470
+node,7554275085,Five Guys,Five Guys,New Jersey,40.7158158,-74.0344529,Jersey City,Hudson Street,07302
+node,7683620771,McDonald's,McDonald's,New Jersey,40.7926832,-74.0421022,Secaucus,Park Place,07094
+node,7703956646,Five Guys,Five Guys,New Jersey,41.0722093,-74.1380042,Ramsey,Route 17,07446
+node,7797556398,Five Guys,Five Guys,New Jersey,40.7402555,-74.1558998,Harrison,Frank East Rodgers Boulevard South,07029
+node,7943527686,McDonald's,McDonald's,New Jersey,40.6755753,-74.1918984,Elizabeth,North Avenue,07201
+node,8167612272,Freddy J's Bar & Kitchen,Freddy's,New Jersey,39.4494973,-74.7202943,Mays Landing,Somers Point Road,08330
+node,8242048446,Five Guys,Five Guys,New Jersey,40.4610995,-74.4587102,North Brunswick,Shoppes Boulevard,08902
+node,8281610697,Shake Shack,Shake Shack,New Jersey,40.2897904,-74.0523447,,,
+node,8332439244,Shake Shack,Shake Shack,New Jersey,40.1978381,-74.0991263,,,
+node,8363080155,Five Guys,Five Guys,New Jersey,39.9811099,-74.2558187,Toms River,Route 37 West,08755
+node,8392443192,McDonald's,McDonald's,New Jersey,40.7348197,-74.1639671,Newark,Penn Station,07102
+node,8551110323,McDonald's,McDonald's,New Jersey,40.6100999,-74.4649015,Green Brook,US Highway 22,08812
+node,8557452874,McDonald's,McDonald's,New Jersey,40.5487243,-74.5858192,Manville,North Main Street,08835
+node,8588782773,McDonald's,McDonald's,New Jersey,39.9533836,-74.3769866,,,
+node,8866660341,Shake Shack,Shake Shack,New Jersey,40.5832315,-74.6148186,,,
+node,8904707510,Five Guys,Five Guys,New Jersey,40.1492775,-74.2272904,Howell,US Highway 9,07731
+node,8941714532,Five Guys,Five Guys,New Jersey,40.2282869,-74.0443448,Ocean,Route 66,07712
+node,9008707030,McDonald's,McDonald's,New Jersey,40.2636057,-74.04242,Ocean,Nj-35,07712
+node,9008892369,McDonald's,McDonald's,New Jersey,40.2096156,-74.0281758,Neptune City,,07753
+node,9013562670,Shake Shack,Shake Shack,New Jersey,40.7978552,-74.340702,,,
+node,9061954324,Five Guys,Five Guys,New Jersey,40.8894916,-74.2509964,Wayne,NJ-23,07470
+node,9095915260,Shake Shack,Shake Shack,New Jersey,40.7377374,-74.0306157,,,
+node,9127293619,McDonald's,McDonald's,New Jersey,40.1588442,-74.2326246,Howell,Route 9 South,07731
+node,9249594484,Five Guys,Five Guys,New Jersey,40.7521428,-74.4047919,Madison,Main Street,07940
+node,9566655652,Five Guys,Five Guys,New Jersey,40.4493367,-74.3012962,Old Bridge,US 9 South,08857
+node,9801852137,Five Guys,Five Guys,New Jersey,40.0582861,-74.1475445,Brick,Route 70,08723
+node,9815382439,McDonald's,McDonald's,New Jersey,40.8081504,-74.1919271,Bloomfield,Broad Street Center,07003
+node,10078964005,McDonald's,McDonald's,New Jersey,40.7198283,-74.0430358,Jersey City,Grove Street,07302
+node,10176103745,McDonald's,McDonald's,New Jersey,40.7382755,-74.2251146,Newark,18th Avenue,07106
+node,10913561589,Five Guys,Five Guys,New Jersey,40.4292938,-74.3849879,East Brunswick,Race Track Road,08826
+node,10977614892,Five Guys,Five Guys,New Jersey,40.8076761,-74.070078,East Rutherford,,07073
+node,11245879053,McDonald's,McDonald's,New Jersey,40.7295737,-74.1588168,Newark,Ferry Street,07105
+node,11308498678,McDonald's,McDonald's,New Jersey,40.7285786,-74.2179999,Irvington,Springfield Avenue,07111
+node,11343871872,McDonald's,McDonald's,New Jersey,40.7255412,-74.1823068,Newark,Clinton Avenue,07101
+node,11369895878,Five Guys,Five Guys,New Jersey,39.4228975,-75.0405093,Millville,North 2nd Street,08332
+node,11402483014,Five Guys,Five Guys,New Jersey,40.7205216,-74.2888108,Vauxhall,Vauxhall Road,07088
+node,11406467769,Shake Shack,Shake Shack,New Jersey,40.6830549,-74.1877036,,,
+node,11408658915,McDonald's,McDonald's,New Jersey,40.0498718,-74.8403995,Burlington,Mount Holly Road,08016
+node,11780667361,McDonald's,McDonald's,New Jersey,41.1166608,-74.5803103,,,07416
+node,11788064094,McDonald's,McDonald's,New Jersey,40.932459,-75.0986861,Columbia,Simpson Road,07832
+node,11939387923,Five Guys,Five Guys,New Jersey,39.7458497,-74.993739,Sicklerville,Berlin-Cross Keys Road,08081
+node,11939387950,McDonald's,McDonald's,New Jersey,39.936623,-75.077902,Pennsauken,South Crescent Boulevard,08110
+node,11939387951,Five Guys,Five Guys,New Jersey,39.9216361,-75.0376061,Cherry Hill,Marlton Pike West,08002
+node,11947541623,Five Guys,Five Guys,New Jersey,40.831028,-74.0893464,East Rutherford,Route 17 North,07073
+node,11947541637,Five Guys,Five Guys,New Jersey,40.916209,-74.0765124,Paramus,,07652
+node,11947542379,McDonald's,McDonald's,New Jersey,40.905056,-74.145996,Paterson,Market Street,07513
+node,11947542384,McDonald's,McDonald's,New Jersey,40.936695,-74.142159,Paterson,3rd Avenue,07514
+node,11947542397,McDonald's,McDonald's,New Jersey,40.9188234,-74.1533106,Paterson,Broadway,07514
+node,11954702716,Five Guys,Five Guys,New Jersey,39.946262,-74.959305,Moorestown,Nixon Drive,08057
+node,12140033960,Five Guys,Five Guys,New Jersey,40.3275654,-74.0618287,Shrewsbury,Broad Street,07702
+node,12259411122,Five Guys,Five Guys,New Jersey,40.7791469,-74.6955717,Chester,US 206,07930
+node,12286185499,McDonald's,McDonald's,New Jersey,40.8070184,-74.0170145,,Tonnelle Avenue,07047
+node,12286202666,McDonald's,McDonald's,New Jersey,40.7558838,-74.2169879,,Central Avenue,07018
+node,12286212188,McDonald's,McDonald's,New Jersey,40.6076021,-74.2614796,,,07065
+node,12286214218,McDonald's,McDonald's,New Jersey,40.641216,-74.261282,,East Saint Georges Avenue,07203
+node,12286218332,McDonald's,McDonald's,New Jersey,40.6541223,-74.2115623,,,07208
+node,12286219590,McDonald's,McDonald's,New Jersey,40.6248042,-74.244288,,West Edgar Road,07036
+node,12286220825,McDonald's,McDonald's,New Jersey,40.7703984,-74.2248682,,Main Street,07050
+node,12286220828,McDonald's,McDonald's,New Jersey,40.6607788,-74.2673503,,Westfield Avenue West,07204
+node,12286221937,McDonald's,McDonald's,New Jersey,40.6176387,-74.4257767,,West Front Street,07060
+node,12286284614,McDonald's,McDonald's,New Jersey,40.7221469,-74.0850449,,Communipaw Avenue,07304
+node,12286294022,McDonald's,McDonald's,New Jersey,41.0362547,-74.505414,,Berkshire Valley Road,07438
+node,12288301128,McDonald's,McDonald's,New Jersey,39.5628649,-75.4580335,,East Broadway,08079
+node,12288309584,McDonald's,McDonald's,New Jersey,39.0870817,-74.8195758,,North Main Street,08210
+node,12288309585,McDonald's,McDonald's,New Jersey,39.2094058,-74.702554,,,08230
+node,12288317860,McDonald's,McDonald's,New Jersey,39.4917845,-75.043156,,North Delsea Drive,08360
+node,12288317870,McDonald's,McDonald's,New Jersey,40.2841149,-74.018947,,Monmouth Road,07764
+node,12288343788,McDonald's,McDonald's,New Jersey,40.0717939,-74.8531069,,York Street,08016
+node,12288352581,McDonald's,McDonald's,New Jersey,39.8085099,-74.9317948,,North Route 73,08091
+node,12288356218,McDonald's,McDonald's,New Jersey,39.6012601,-74.3558859,,,08087
+node,12288364194,McDonald's,McDonald's,New Jersey,40.1649661,-74.0501664,,,07719
+node,12484489101,McDonald's,McDonald's,New Jersey,41.0680502,-74.7444554,,,
+node,12574599844,McDonald's,McDonald's,New Jersey,40.8838746,-74.7069215,Flanders,International Drive,07836
+node,12913244766,Shake Shack,Shake Shack,New Jersey,40.2808126,-74.2933465,,,
+node,12920200051,Five Guys Burgers and Fries,Five Guys,New Jersey,40.7930363,-74.2557064,,Prospect Ave,
+node,13001779704,Shake Shack,Shake Shack,New Jersey,40.7192712,-74.0429621,,,
+node,13042189617,Shake Shack,Shake Shack,New Jersey,40.3211922,-74.4882243,,,
+node,13081718589,Five Guys,Five Guys,New Jersey,40.0174685,-74.943232,Delran,Fairview Boulevard,08075
+node,13104621018,Five Guys,Five Guys,New Jersey,40.8074861,-74.372346,,,
+node,13129023036,Five Guys,Five Guys,New Jersey,40.4993526,-74.8539831,,,
+node,14069412120,Shake Shack,Shake Shack,New Jersey,40.4168701,-74.443934,,,
+node,14412738562,Five Guys,Five Guys,New Jersey,40.8741479,-74.6499373,Roxbury,Route 10 East,07852
+way,28654456,McDonald's,McDonald's,New Jersey,39.837394925,-75.0886227,Deptford,Hurffville Road,08096
+way,32432309,McDonald's,McDonald's,New Jersey,40.06137040666667,-74.14178935333335,Bricktown,Chambers Bridge Road,08723
+way,35836581,McDonald's,McDonald's,New Jersey,39.70807316000001,-74.27746204,,,
+way,37562362,McDonald's,McDonald's,New Jersey,39.42618997142857,-75.23249727142857,Bridgeton,East Broad Street,08302
+way,37563158,McDonald's,McDonald's,New Jersey,39.459458760000004,-75.2091525,Bridgeton,North Pearl Street,08302
+way,37722411,McDonald's,McDonald's,New Jersey,39.717048399999996,-75.11281636,Glassboro,Delsea Drive,08028
+way,46132805,McDonald's,McDonald's,New Jersey,41.06425342000001,-74.12704578,Ramsey,Route 17,07446
+way,46177921,McDonald's,McDonald's,New Jersey,41.0976985,-74.16048678000001,Mahwah,Route 17 South,07430
+way,55880533,McDonald's,McDonald's,New Jersey,39.35991842307693,-74.43738393076924,Atlantic City,Arkansas Avenue,08401
+way,63513939,McDonald's,McDonald's,New Jersey,39.6773434,-75.4954568,Pennsville,North Broadway,08070
+way,97472681,McDonald's,McDonald's,New Jersey,39.3596294625,-74.46193091250001,Atlantic City,North Albany Avenue,08401
+way,111511580,McDonald's,McDonald's,New Jersey,40.78879635714286,-74.39224624285714,Florham Park,Columbia Turnpike,07932
+way,117435072,McDonald's,McDonald's,New Jersey,40.78252898,-74.18294044,Belleville,Franklin Street,07109
+way,146320309,McDonald's,McDonald's,New Jersey,41.01115291428572,-73.94617285714286,Northvale,Livingston Street,07647
+way,172536154,McDonald's,McDonald's,New Jersey,40.80453424,-74.36743122,East Hanover,Route 10 East,07936
+way,175176585,McDonald's,McDonald's,New Jersey,40.50706154444445,-74.64184534444443,Hillsborough,South US Highway 206,08844
+way,184688727,McDonald's,McDonald's,New Jersey,40.85586584,-73.9666565,Fort Lee,Lemoine Avenue,07024
+way,188170664,McDonald's,McDonald's,New Jersey,40.557260713333335,-74.34281861333332,Edison,Highway 27,08817
+way,195992652,McDonald's,McDonald's,New Jersey,40.523640279999995,-74.3617051,Edison,US Route 1 South,08837
+way,197535147,McDonald's,McDonald's,New Jersey,40.57760196,-74.38896814,South Plainfield,Oak Tree Road,07080
+way,200450931,McDonald's,McDonald's,New Jersey,40.427985160000006,-74.38233958,East Brunswick,State Route 18,08816
+way,201828701,McDonald's,McDonald's,New Jersey,40.536365540000006,-74.29579626,Woodbridge,US 9 North,07095
+way,204333202,McDonald's,McDonald's,New Jersey,40.46034394285714,-74.46674504285716,North Brunswick,US Route 1,08902
+way,206444845,McDonald's,McDonald's,New Jersey,39.91515958,-74.15403173999998,Bayville,Atlantic City Boulevard,08721
+way,208300926,McDonald's,McDonald's,New Jersey,40.69649366,-75.17989795999999,Phillipsburg,Memorial Parkway,08865
+way,211216789,McDonald's,McDonald's,New Jersey,40.86255065882352,-74.38713461176472,Parsippany,Route 46 East,07054
+way,227604634,McDonald's,McDonald's,New Jersey,39.01856188,-74.87274616,,,08242
+way,241384891,McDonald's,McDonald's,New Jersey,40.87936095263158,-74.64860934736843,Ledgewood,US 46,07852
+way,249819273,McDonald's,McDonald's,New Jersey,40.65624063333334,-74.40144483333334,Scotch Plains,US 22,07076
+way,253715363,McDonald's,McDonald's,New Jersey,39.72993901666667,-75.03400233333333,Turnersville,Route 42,08012
+way,256719510,McDonald's,McDonald's,New Jersey,39.820362136363634,-75.23691491818182,Paulsboro,Borrelli Boulevard,08066
+way,256725629,McDonald's,McDonald's,New Jersey,39.82515355714286,-75.1594870142857,Woodbury Heights,South Evergreen Avenue,08097
+way,260009839,McDonald's,McDonald's,New Jersey,39.7247215,-75.22093217999999,Mullica Hill,Bridgeton Pike,08062
+way,262895433,McDonald's,McDonald's,New Jersey,40.95685968,-74.22344552000001,Wayne,Hamburg Turnpike,07470
+way,263379212,McDonald's,McDonald's,New Jersey,39.68924452,-74.992035,Williamstown,South Blackhorse Pike,08094
+way,264851692,McDonald's,McDonald's,New Jersey,40.54419302,-74.33353823333331,Edison,US Route 1,08837
+way,266861249,McDonald's,McDonald's,New Jersey,39.910604320000004,-75.09813179999999,Camden,Mount Ephraim Avenue,08104
+way,277484687,McDonald's,McDonald's,New Jersey,40.30459116000001,-73.98844059999999,Long Branch,Broadway Street,07740
+way,277909140,McDonald's,McDonald's,New Jersey,40.872344180000006,-74.19478308,Little Falls,US Highway 46 East,07424
+way,291265982,McDonald's,McDonald's,New Jersey,40.95892298888889,-74.596833,Lake Hopatcong,South Route 15,07849
+way,293293047,McDonald's,McDonald's,New Jersey,40.87078811739131,-74.6447713521739,Succasunna,Route 10 East,07876
+way,294416952,McDonald's,McDonald's,New Jersey,40.51990234,-74.39535853999999,Edison,Highway 27,08817
+way,303344600,McDonald's,McDonald's,New Jersey,40.205754479999996,-74.75404344,Trenton,Cass Street,08611
+way,304426030,McDonald's,McDonald's,New Jersey,41.3503336,-74.68667575999999,,,
+way,314641223,McDonald's,McDonald's,New Jersey,40.5909736,-74.22946180909092,Carteret,Roosevelt Avenue,07008
+way,322416822,McDonald's,McDonald's,New Jersey,40.854847223076916,-74.04453882307692,Little Ferry,Route 46 East,07643
+way,329980479,McDonald's,McDonald's,New Jersey,40.9211705,-74.30149924999999,Lincoln Park,Boonton Turnpike,07035
+way,332226833,McDonald's,McDonald's,New Jersey,39.97416692105263,-74.23989574736844,Toms River,Route 37 West,08753
+way,354362165,McDonald's,McDonald's,New Jersey,40.54185625454546,-74.42333671818182,Piscataway,Stelton Road,08854
+way,362682245,McDonald's,McDonald's,New Jersey,39.943818799999995,-75.11740901428573,Camden,Haddon Avenue,08103
+way,364600019,Freddy's,Freddy's,New Jersey,39.95045824,-75.07790928,Camden,Westfield Avenue,08105
+way,366523008,McDonald's,McDonald's,New Jersey,40.77545860869565,-74.03173028695653,Union City,Kennedy Boulevard,07087
+way,368376734,McDonald's,McDonald's,New Jersey,40.49992995,-74.85382385714286,Flemington,Reaville Avenue,08822
+way,375116844,McDonald's,McDonald's,New Jersey,40.42037426,-74.18419653999999,Hazlet,Route 35,07730
+way,375836522,McDonald's,McDonald's,New Jersey,40.71743473571428,-74.05327837142856,Jersey City,Grand Street,07303
+way,376385451,McDonald's,McDonald's,New Jersey,40.437973344444444,-74.22304113333333,Cliffwood Beach,Nj-35,07735
+way,378742618,McDonald's,McDonald's,New Jersey,41.000383140000004,-74.35646424,Butler,Route 23,07405
+way,379031818,Shake Shack,Shake Shack,New Jersey,40.9535158,-74.07359007894738,,,
+way,387885986,McDonald's,McDonald's,New Jersey,40.90878288571429,-74.39604125714285,Boonton,Myrtle Avenue,07005
+way,388936857,McDonald's,McDonald's,New Jersey,39.85209992857143,-74.9811320857143,Voorhees,Berlin Road,08043-4302
+way,397697548,McDonald's,McDonald's,New Jersey,40.24621838,-74.7444093,Lawrence twp,Brunswick Circle Extension,08648
+way,409635144,McDonald's,McDonald's,New Jersey,40.72985664,-74.04260312,Jersey City,12th Street,07310
+way,416637906,McDonald's,McDonald's,New Jersey,40.72668893076923,-74.17329723076924,,McCarter Highway,07102
+way,418878553,McDonald's,McDonald's,New Jersey,40.74529575333333,-74.19028538666664,Newark,West Market Street,07102
+way,427713180,McDonald's,McDonald's,New Jersey,38.98599166,-74.82760512,,,
+way,431488236,McDonald's,McDonald's,New Jersey,39.89511607142857,-74.94015711428573,Marlton,Route 70 West,08053
+way,431534922,McDonald's,McDonald's,New Jersey,40.72104842857143,-74.97169771428571,Hampton,NJ 31,08827
+way,434357937,McDonald's,McDonald's,New Jersey,40.86116018421053,-74.06671888947369,Hasbrouck Heights,NJ 17,07604
+way,434931345,McDonald's,McDonald's,New Jersey,40.69011292631579,-74.20225992631579,Newark,Frelinghuysen,07114
+way,442860829,McDonald's,McDonald's,New Jersey,40.916745150000004,-73.99751553333333,Bergenfield,South Washington Avenue,07621-3751
+way,443844199,McDonald's,McDonald's,New Jersey,39.91477296000001,-75.01277311999999,Cherry Hill,West Marlton Pike,08034
+way,444506567,McDonald's,McDonald's,New Jersey,40.77190344736842,-74.1614985736842,Newark,Broadway,07104
+way,454782579,McDonald's,McDonald's,New Jersey,39.90444412222222,-75.06114935555556,Westmont,Cuthbert Boulevard,08108
+way,455247605,McDonald's,McDonald's,New Jersey,40.785061000000006,-74.01875521111111,West New York,Bergenline Avenue,07093
+way,457110051,Five Guys,Five Guys,New Jersey,39.85193552,-74.982602,Voorhees,Haddonfield-Berlin Road,08043
+way,460110420,Five Guys,Five Guys,New Jersey,39.89039684,-74.92700779999998,Marlton,State Route 73,08053
+way,466146440,McDonald's,McDonald's,New Jersey,40.696278549999995,-74.42355993333335,New Providence,Springfield Avenue,07974
+way,468837343,McDonald's,McDonald's,New Jersey,40.6990086,-74.23620595999999,Hillside,Long Avenue,07205
+way,478772354,McDonald's,McDonald's,New Jersey,40.15802660000001,-74.42822751428571,,,
+way,479388737,McDonald's,McDonald's,New Jersey,40.438081562962964,-74.16856088518519,Union Beach,Route 36,07735
+way,480113749,McDonald's,McDonald's,New Jersey,40.00906858,-74.14817819999999,Silverton,Hooper Avenue,08753
+way,480944188,McDonald's,McDonald's,New Jersey,39.44760725384616,-75.04155604615386,Vineland,South Delsea Drive,08360
+way,485596075,McDonald's,McDonald's,New Jersey,40.19835363999999,-74.63759141999999,Robbinsville,Marketplace Boulevard,08691
+way,495984014,McDonald's,McDonald's,New Jersey,40.39772089999999,-74.22684611428572,Aberdeen,NJ-34,07747
+way,499105533,McDonald's,McDonald's,New Jersey,40.22844672,-74.00918472,Asbury Park,Main Street,07712
+way,504277285,McDonald's,McDonald's,New Jersey,40.87103906470587,-74.42330429411764,Parsippany,Route 46 East,07054
+way,512163064,McDonald's,McDonald's,New Jersey,40.250140093333336,-74.77956762000001,Trenton,North Olden Avenue,08638
+way,515972262,McDonald's,McDonald's,New Jersey,40.273289,-74.70746936,Lawrence Township,Brunswick Pike,08648
+way,516243288,Shake Shack,Shake Shack,New Jersey,40.293321000000006,-74.68488786,Lawrence Township,Brunswick Pike,08648
+way,531325762,McDonald's,McDonald's,New Jersey,40.26819778,-74.47330088,Monroe Township,Gateway Boulevard,08831
+way,531766285,McDonald's,McDonald's,New Jersey,40.63176312,-74.3986578,Plainfield,South Avenue,07062
+way,535380508,McDonald's,McDonald's,New Jersey,39.98877157999999,-75.00753856000001,Cinnaminson,Route 130 North,08077
+way,543022097,McDonald's,McDonald's,New Jersey,40.58041717142857,-74.61021241428571,Somerville,Route 22 East,08876
+way,543824283,McDonald's,McDonald's,New Jersey,40.65413055333333,-74.32111822666667,Garwood,North Avenue,07027
+way,543911122,McDonald's,McDonald's,New Jersey,40.89038795555555,-74.09422071111109,Saddle Brook,US 46,07663
+way,550020794,McDonald's,McDonald's,New Jersey,40.035687563636365,-74.61403713636363,Wrightstown,East Main Street,08562
+way,564759869,McDonald's,McDonald's,New Jersey,39.941446459999995,-75.0079231,Cherry Hill,Kaighns Avenue,08002
+way,577242199,Shake Shack,Shake Shack,New Jersey,39.89546282,-74.93010530000001,Marlton,State Route 70,08053
+way,583253076,McDonald's,McDonald's,New Jersey,39.93611148,-75.04417345,Cherry Hill,NJ-38,08002
+way,584713153,McDonald's,McDonald's,New Jersey,39.9910261,-75.02721382,Pennsauken,Route 73,08110
+way,590977475,McDonald's,McDonald's,New Jersey,39.95729198,-74.17113743999998,Toms River,Route 37 East,08753
+way,604691105,McDonald's,McDonald's,New Jersey,40.73535194,-74.18628984,Newark,Springfield Avenue,07103
+way,605362510,McDonald's,McDonald's,New Jersey,39.80352348571428,-75.04378594285716,Blackwood,Blackwood-Clementon Road,08012
+way,605633127,McDonald's,McDonald's,New Jersey,39.81452602,-74.98830286,Clementon,South White Horse Pike,08021
+way,608748749,McDonald's,McDonald's,New Jersey,40.743760699999996,-74.05062374,Jersey City,Central Avenue,07307-3067
+way,610250640,McDonald's,McDonald's,New Jersey,39.64478157142857,-74.78523235714286,Hammonton,South White Horse Pike,08037
+way,612042275,McDonald's,McDonald's,New Jersey,40.568210380000004,-74.68324233999999,Branchburg Township,US 202,08876
+way,615326998,McDonald's,McDonald's,New Jersey,40.97654005333334,-74.08161545333333,Paramus,Route 17 North,07652
+way,622045909,McDonald's,McDonald's,New Jersey,40.88431197894737,-74.28539332631578,Fairfield,US-46 East,07004
+way,622125743,McDonald's,McDonald's,New Jersey,40.85951126,-74.33246646,Pine Brook,Route 46 West,07058
+way,625211826,McDonald's,McDonald's,New Jersey,39.32767535384615,-74.59826324615383,Somers Point,New Road,08244
+way,625979596,McDonald's,McDonald's,New Jersey,40.88882618,-74.03914225999999,Hackensack,River Street,07601
+way,628067380,McDonald's,McDonald's,New Jersey,40.813605970000005,-73.98377545,Edgewater,River Road,07020
+way,638026923,McDonald's,McDonald's,New Jersey,39.98187824,-74.78011194,Mount Holly,State Highway 38,08060
+way,638079035,McDonald's,McDonald's,New Jersey,40.87962756,-74.05279864,Hackensack,Essex Street,07601
+way,638481448,McDonald's,McDonald's,New Jersey,40.86760841428571,-74.10062097142857,Garfield,Passaic Street,07026
+way,639161159,McDonald's,McDonald's,New Jersey,40.01123396,-74.80038979999999,Mount Holly,Burlington-Mount Holly Road,08060
+way,639546792,McDonald's,McDonald's,New Jersey,40.92614003999999,-74.09971277999999,Fair Lawn,Broadway,07410
+way,641706605,McDonald's,McDonald's,New Jersey,39.974643779999994,-74.58402742000001,Browns Mills,Trenton Road,08015
+way,643126157,McDonald's,McDonald's,New Jersey,39.971519008,-74.87094103999999,Mount Laurel,Route 38,08054
+way,654086959,McDonald's,McDonald's,New Jersey,40.72661860000001,-74.03862841,Jersey City,Mall Drive West,07310
+way,658280142,McDonald's,McDonald's,New Jersey,39.92657096153846,-74.9555139923077,Mount Laurel,NJ-73,08054
+way,671586052,McDonald's,McDonald's,New Jersey,40.44736239411765,-74.29900668235292,Old Bridge,Route 9 North,08857
+way,695190079,McDonald's,McDonald's,New Jersey,39.761761325,-75.0483536625,Turnersville,Black Horse Pike,08012
+way,702805529,McDonald's,McDonald's,New Jersey,39.78185372307693,-75.10147106153846,Sewell,Delsea Drive,08080
+way,703183239,McDonald's,McDonald's,New Jersey,39.86235273333333,-75.03402221111111,Magnolia,White Hourse Pike North,08049
+way,712702739,McDonald's,McDonald's,New Jersey,40.68964728461538,-74.29510630769231,Union,US 22,07083
+way,716005727,McDonald's,McDonald's,New Jersey,40.62904416666667,-74.30654981333333,Clark,Central Avenue,07066
+way,720586035,McDonald's,McDonald's,New Jersey,40.69428671111112,-74.10277938888888,Bayonne,West 63rd Street,07002
+way,729908471,McDonald's,McDonald's,New Jersey,40.12415216,-74.06834649333334,Manasquan,Route 35,08736
+way,730233742,McDonald's,McDonald's,New Jersey,40.0768939,-74.11742861111111,Brick Township,Van Zile Road,08724
+way,741150172,Five Guys,Five Guys,New Jersey,40.8669952,-74.50745038,,,
+way,751363209,McDonald's,McDonald's,New Jersey,40.56611104,-74.28780728000001,Woodbridge Township,Saint Georges Avenue,07095-3157
+way,760878223,McDonald's,McDonald's,New Jersey,40.83121348260869,-74.70856347826087,Flanders,Route 206,07836
+way,761192474,McDonald's,McDonald's,New Jersey,40.5550994,-74.41524648,South Plainfield,Durham Avenue,07080-2507
+way,764681226,McDonald's,McDonald's,New Jersey,40.23315418,-74.68418234,Mercerville,NJ 33,08619
+way,777391953,McDonald's,McDonald's,New Jersey,39.49699286,-74.99526346,Vineland,North Main Road,08360
+way,800748956,Shake Shack,Shake Shack,New Jersey,39.92826068,-75.0328969,Cherry Hill,Haddonfield Road,08002
+way,817659632,McDonald's,McDonald's,New Jersey,40.21747824285715,-74.74358531428572,Trenton,Chambers Street,08609
+way,817765550,McDonald's,McDonald's,New Jersey,38.97378752352941,-74.94202669411764,,,
+way,842051894,Freddy's,Freddy's,New Jersey,39.962916146153844,-74.18865303846154,,,
+way,842914465,McDonald's,McDonald's,New Jersey,39.957950771428564,-74.97959617142858,Moorestown,West Camden Avenue,08057
+way,846173738,McDonald's,McDonald's,New Jersey,40.840900358823525,-74.82420763529412,Hackettstown,Mountain Avenue,07840
+way,882999642,McDonald's,McDonald's,New Jersey,40.04399541428571,-74.22308007142858,Toms River,Lakewood Road,08755
+way,886058916,McDonald's,McDonald's,New Jersey,39.970739019999996,-74.13358434,Toms River,Fischer Boulevard,08753
+way,888320419,McDonald's,McDonald's,New Jersey,40.014286119999994,-74.31124416,Lakehurst,NJ-70,08733
+way,888775356,McDonald's,McDonald's,New Jersey,40.46255930476191,-74.29620514761905,South Amboy,US 9 South,08879
+way,893879436,McDonald's,McDonald's,New Jersey,40.586400440000006,-74.47645164000001,Middlesex,Bound Brook Road,08846
+way,912620343,McDonald's,McDonald's,New Jersey,39.964159188888885,-74.19740313333334,Toms River,Route 37 East,08753
+way,934744829,McDonald's,McDonald's,New Jersey,39.73784071428572,-75.00137057142857,Sicklerville,Berlin-Cross Keys Road,08081
+way,945559300,McDonald's,McDonald's,New Jersey,40.87368355,-74.12085075,Passaic,Dayton Avenue,07055
+way,947062907,McDonald's,McDonald's,New Jersey,39.87366235454545,-74.81207641818182,Medford,Stokes Road,08055
+way,950202329,McDonald's,McDonald's,New Jersey,40.138912520000005,-74.29554386000001,Jackson,County Line Road,08527
+way,953989274,Shake Shack,Shake Shack,New Jersey,40.402026433333326,-74.12268209999999,Middletown,NJ 35,07748
+way,958533135,McDonald's,McDonald's,New Jersey,40.56750838888888,-74.55925805555556,Bridgewater,Promenade Boulevard,08807
+way,961784313,McDonald's,McDonald's,New Jersey,40.24346908,-74.28119803999999,Freehold,Route 9,07728
+way,973526934,McDonald's,McDonald's,New Jersey,40.485834819999994,-74.47039955999999,New Brunswick,Somerset Street,08901
+way,975248245,McDonald's,McDonald's,New Jersey,40.46691412,-74.45361198,North Brunswick,Georges Road,08902
+way,1003166900,Shake Shack,Shake Shack,New Jersey,40.874505219999996,-74.43112474,,,
+way,1004416094,McDonald's,McDonald's,New Jersey,39.85366617272728,-74.18194473636366,Lanoka Harbor,Route 9 South,08734
+way,1016008242,McDonald's,McDonald's,New Jersey,40.89137008181818,-74.51399789999999,Rockaway,Route 46,07866
+way,1033372302,McDonald's,McDonald's,New Jersey,40.19227892,-74.71572444,Trenton,South Broad Street,08610
+way,1033964345,McDonald's,McDonald's,New Jersey,40.26861536,-74.5430789,East Windsor,Route 130,08520
+way,1036390735,McDonald's,McDonald's,New Jersey,40.91241305999999,-74.03479234,River Edge,Main Street,07661
+way,1098408980,McDonald's,McDonald's,New Jersey,40.86358632,-74.12802346,Passaic,Central Avenue,07055
+way,1099475510,McDonald's,McDonald's,New Jersey,40.40636744000001,-74.54793438,Monmouth Junction,US Route 1,08852
+way,1102721741,McDonald's,McDonald's,New Jersey,40.80335599090909,-74.14629286363638,Belleville,Washington Avenue,07109
+way,1110629931,McDonald's,McDonald's,New Jersey,40.89117572,-74.14830588,Paterson,Crooks Avenue,07503
+way,1127377702,McDonald's,McDonald's,New Jersey,40.64036242857143,-74.89554275714285,,,
+way,1148083044,McDonald's,McDonald's,New Jersey,40.66326133333333,-74.21464081666667,Elizabeth,Broad Street,07201
+way,1148424651,McDonald's,McDonald's,New Jersey,41.132118621052626,-74.36392581052631,West Milford,Marshall Hill Road,07480
+way,1151086058,McDonald's,McDonald's,New Jersey,39.64704866,-75.33443716000001,Woodstown,West Avenue,08098
+way,1151086209,McDonald's,McDonald's,New Jersey,39.57101698,-75.05402776,Malaga,Delsea Drive,08328
+way,1154136123,McDonald's,McDonald's,New Jersey,40.3041182,-74.05998828,Eatontown,Nj-35,07724
+way,1187332657,McDonald's,McDonald's,New Jersey,40.8186616,-74.00155096,Fairview,Bergen Boulevard,07022
+way,1187874815,McDonald's,McDonald's,New Jersey,39.78932924,-74.92722068,,White Horse Pike,08009
+way,1188752418,McDonald's,McDonald's,New Jersey,40.015400484615384,-74.95614775384614,Delran,Burlington Pike,08075
+way,1189453457,McDonald's,McDonald's,New Jersey,40.0798891,-74.04786844285715,Point Pleasant,Sea Avenue,08742
+way,1195402911,McDonald's,McDonald's,New Jersey,40.01318224,-74.87407106,Willingboro,Beverly Rancocas Road,08046
+way,1230983880,McDonald's,McDonald's,New Jersey,40.87376216,-74.53498570000001,Randolph,Route 10,07801
+way,1231356244,McDonald's,McDonald's,New Jersey,39.76007430666667,-75.35819331333333,Swedesboro,Center Square Road,08085
+way,1268376324,Five Guys,Five Guys,New Jersey,40.71108522,-74.0935838,Jersey City,University Place Boulevard,07305
+way,1280987838,McDonald's,McDonald's,New Jersey,40.13874192,-74.70761884000001,,,08505
+way,1284812011,McDonald's,McDonald's,New Jersey,40.66559514,-74.11743043999999,Bayonne,Broadway,07002
+way,1289720427,Five Guys,Five Guys,New Jersey,39.9892649,-75.00914626,Cinnaminson,Route 130 South,08077
+way,1292930941,McDonald's,McDonald's,New Jersey,40.45174547142857,-74.39911535714286,East Brunswick,State Route 18,08816
+way,1295539941,McDonald's,McDonald's,New Jersey,40.41133080909091,-74.04716787272727,Alantic Highlands,Route 36,07716
+way,1307052375,McDonald's,McDonald's,New Jersey,40.35067558,-74.30697941999999,Englishtown,US Highway 9,07726
+way,1319357520,Freddy's,Freddy's,New Jersey,40.0384579,-74.82747106,Burlington,Mount Holly Road,08016
+way,1320531534,McDonald's,McDonald's,New Jersey,40.39611107142857,-74.10477642857143,Middletown,NJ 35,07748
+way,1327959095,McDonald's,McDonald's,New Jersey,40.58151488,-74.29299372,Avenel,St Georges Avenue,07001
+way,1327959295,McDonald's,McDonald's,New Jersey,40.30276162,-74.35578878,,Wilson Avenue,07726
+way,1347420154,Shake Shack,Shake Shack,New Jersey,40.418798890909095,-74.30520845454545,Old Bridge,US Highway 9,08857
+way,1365399549,Freddy's,Freddy's,New Jersey,40.6188111,-74.2514326,,,
+way,1414984672,Shake Shack,Shake Shack,New Jersey,40.43877124285715,-74.50535484285714,,,
+way,1421646566,McDonald's,McDonald's,New Jersey,40.04687082,-74.90413107999998,Edgewater Park,South Route 130,08010
+way,1482001969,McDonald's,McDonald's,New Jersey,39.72667998000001,-75.46330972000001,Penns Grove,North Virginia Avenue,08069
+way,1547480671,McDonald's,McDonald's,New Jersey,40.58076022727273,-74.49519058181816,Middlesex,Bound Brook Road,08846

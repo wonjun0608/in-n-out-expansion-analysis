@@ -4,7 +4,7 @@ import pandas as pd
 
 DATA_DIR = Path("data")
 
-CENSUS_FILE = DATA_DIR / "census_places_2024.csv"
+CENSUS_FILE = DATA_DIR / "census_places_updated_2024.csv"
 RESTAURANTS_FILE = DATA_DIR / "restaurants_with_cities.csv"
 OUTPUT_FILE = DATA_DIR / "city_analysis.csv"
 

@@ -1,0 +1,117 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,1050318595,McDonald's,McDonald's,Nebraska,41.1028085,-100.7239491,North Platte,Newberry Access Road,69101
+node,1316566040,McDonald's,McDonald's,Nebraska,40.9192024,-98.3527822,Grand Island,West 2nd Street,68801
+node,1539143621,McDonald's,McDonald's,Nebraska,40.5684099,-98.3933089,Hastings,West J Street,68901
+node,1539143622,McDonald's,McDonald's,Nebraska,40.6020265,-98.3914967,Hastings,North Burlington,68901-3026
+node,1889068614,Five Guys,Five Guys,Nebraska,41.2652932,-96.1166955,Omaha,North 132nd Street,68154
+node,2052408809,McDonald's,McDonald's,Nebraska,40.9128045,-96.5330254,Waverly,Guildford Street,68462
+node,2281730599,McDonald's,McDonald's,Nebraska,40.278788,-96.7459897,Beatrice,North 6th Street,68310
+node,2293202866,McDonald's,McDonald's,Nebraska,40.8130693,-96.7243215,Lincoln,West O Street,68528
+node,3114126550,McDonald's,McDonald's,Nebraska,42.096304,-102.8932582,,West 3rd Street,69301
+node,3214392913,McDonald's,McDonald's,Nebraska,41.8275885,-103.6607782,Gering,10th Street,69341
+node,3419090493,McDonald's,McDonald's,Nebraska,40.9228892,-100.1663348,Gothenburg,Lake Avenue,69138
+node,3751073163,McDonald's,McDonald's,Nebraska,41.2213977,-95.9753573,Omaha,South 42nd,68107
+node,3790047363,McDonald's,McDonald's,Nebraska,42.2350521,-97.0043386,,,
+node,3804531794,McDonald's,McDonald's,Nebraska,42.046291,-97.4169514,Norfolk,Riverside Boulevard,68701
+node,3806093177,McDonald's,McDonald's,Nebraska,41.439099,-97.3670976,Columbus,23rd Street,68601-3126
+node,3806338560,McDonald's,McDonald's,Nebraska,42.4834872,-96.4124701,,,
+node,3807847117,McDonald's,McDonald's,Nebraska,41.5432785,-96.1252161,,,
+node,3814845645,McDonald's,McDonald's,Nebraska,41.4511324,-96.4914311,Fremont,East 23rd Street,68025
+node,3825984472,McDonald's,McDonald's,Nebraska,40.4382449,-99.3853312,Holdrege,West 4th Avenue,68949
+node,3838065496,McDonald's,McDonald's,Nebraska,41.1587152,-95.9422268,Bellevue,South 21st,68123
+node,3877513033,McDonald's,McDonald's,Nebraska,41.2143676,-96.113716,,,
+node,3891205094,McDonald's,McDonald's,Nebraska,41.850949,-96.7100557,West Point,North Lincoln Street,68788
+node,3910024777,Freddy's,Freddy's,Nebraska,41.1351118,-96.025448,Papillon,South 73rd Street,
+node,4018909693,Freddy's,Freddy's,Nebraska,40.7854061,-96.6544007,Lincoln,South 48th Street,68506
+node,4057493541,McDonald's,McDonald's,Nebraska,40.202071,-100.6442734,McCook,,69001
+node,4064838216,McDonald's,McDonald's,Nebraska,41.2900892,-96.0820114,Omaha,North 108th Street,68164
+node,4072770806,McDonald's,McDonald's,Nebraska,41.3012615,-96.0232492,Omaha,North 72nd Street,68134
+node,4079420679,McDonald's,McDonald's,Nebraska,41.3270926,-95.9584171,Omaha,North 30th,68112
+node,4079426916,McDonald's,McDonald's,Nebraska,41.2988956,-95.9573906,Omaha,North 30th,68111
+node,4101234050,McDonald's,McDonald's,Nebraska,41.2637274,-96.0901759,Omaha,West Dodge Road,68154
+node,4224950813,McDonald's,McDonald's,Nebraska,40.8097115,-96.6898868,Lincoln,K Street,68510
+node,4458015868,McDonald's,McDonald's,Nebraska,41.17945,-96.0423751,La Vista,South 84th Street,68128
+node,5077520034,Freddy's,Freddy's,Nebraska,40.7261566,-96.6766938,Lincoln,South 30th Street,68516
+node,5526496913,Freddy's,Freddy's,Nebraska,40.9299185,-98.3826154,,,
+node,6061522687,Five Guys,Five Guys,Nebraska,40.7388776,-96.6849871,Lincoln,Pine Lake Road,68512
+node,6848755999,Steak 'n Shake,Steak 'n Shake,Nebraska,40.8175659,-96.7006309,,,
+node,7223675924,McDonald's,McDonald's,Nebraska,41.2327426,-95.9339429,Omaha,South 13th Street,68108
+node,7773498453,Freddy's,Freddy's,Nebraska,40.6837811,-99.0864046,,,
+node,8401306449,McDonald's,McDonald's,Nebraska,42.4560651,-98.6330396,,,68763
+node,9400906545,Five Guys,Five Guys,Nebraska,41.1732949,-96.0226846,Papillion,South 71st Plaza,68133
+node,11967697257,McDonald's,McDonald's,Nebraska,42.8672843,-100.5499386,,West Highway 20,69201
+node,11992903011,Five Guys,Five Guys,Nebraska,41.1582571,-95.9293576,,,
+node,12154041252,Culver's,Culver's,Nebraska,40.9419157,-98.3843678,Grand Island,North Diers Avenue,68803
+node,12764834604,McDonald's,McDonald's,Nebraska,41.1179018,-95.9456212,Bellevue,Towne Center Drive,
+node,12781980883,Culver's,Culver's,Nebraska,41.2915955,-96.1840134,Omaha,Evans Street,68116
+node,12781980920,Culver's,Culver's,Nebraska,41.1493111,-96.2151678,Gretna,South 191st Street,68136
+node,13300748362,McDonald's,McDonald's,Nebraska,41.3361214,-96.1757398,Bennington,Willit Street,68007
+node,13382226701,McDonald's,McDonald's,Nebraska,40.8274959,-96.6052636,,,
+node,13979057297,Freddy's,Freddy's,Nebraska,41.4391509,-97.371933,Columbus,23rd Street,68601-3021
+node,14307672422,McDonald's,McDonald's,Nebraska,41.2734239,-96.2350618,,,
+way,102923614,Culver's,Culver's,Nebraska,40.75601332,-96.70028474,Lincoln,Old Cheney Road,68512
+way,102923620,Culver's,Culver's,Nebraska,41.282549859999996,-96.10014575999999,Omaha,Miami Street,68164
+way,102923659,Culver's,Culver's,Nebraska,42.022453607692306,-97.43677865384613,Norfolk,South 20th Street,68701
+way,102923795,Culver's,Culver's,Nebraska,41.2057743,-96.15262370769233,Omaha,Weir Plaza,68137
+way,102923837,Culver's,Culver's,Nebraska,41.87660533333334,-103.66526536666666,Scottsbluff,Avenue B,69361
+way,102923845,Culver's,Culver's,Nebraska,40.77173238,-96.62458096,Lincoln,Pioneer Woods Drive,68506
+way,102923893,Culver's,Culver's,Nebraska,40.86036537692308,-96.68110852307692,Lincoln,North 27th Street,68504
+way,102924240,Culver's,Culver's,Nebraska,41.147842471428575,-95.96795920000001,Bellevue,Raynor Parkway,68123
+way,139959429,McDonald's,McDonald's,Nebraska,40.68162543333332,-99.08372024444445,Kearney,2nd Avenue,68847-7811
+way,142453929,McDonald's,McDonald's,Nebraska,40.82418321111111,-97.59857512222223,York,South Lincoln Avenue,
+way,144059920,McDonald's,McDonald's,Nebraska,40.87282587142857,-97.99730752857143,,,
+way,144363689,McDonald's,McDonald's,Nebraska,40.69978702857143,-99.07244467142858,Kearney,East 25th Street,68847-5517
+way,171276830,McDonald's,McDonald's,Nebraska,41.11642714285715,-101.71122668571431,Ogallala,Stagecoach Trail,69153
+way,175952363,McDonald's,McDonald's,Nebraska,41.22594708,-96.04376041999998,Omaha,South 84th,68124-3900
+way,180666913,McDonald's,McDonald's,Nebraska,41.233559533333334,-96.20154111111111,Omaha,Wright Street,68130
+way,180771804,McDonald's,McDonald's,Nebraska,41.23339453333333,-96.1405152388889,,West Center Road,68144
+way,184102304,McDonald's,McDonald's,Nebraska,41.205593220000004,-96.12735128,,,
+way,185739193,McDonald's,McDonald's,Nebraska,41.25926362,-96.03356584000001,Omaha,Dodge Street,68114
+way,185739195,Five Guys,Five Guys,Nebraska,41.259296766666665,-96.0261203,Omaha,Dodge Street,68114
+way,186843329,McDonald's,McDonald's,Nebraska,41.258803820000004,-95.97369721999999,Omaha,South 40th Street,68131
+way,189992493,McDonald's,McDonald's,Nebraska,41.1429526,-95.91170742857142,Bellevue,Galvin Road,68005-3809
+way,191655564,McDonald's,McDonald's,Nebraska,41.117232920000006,-102.95046153999999,,,
+way,195697184,McDonald's,McDonald's,Nebraska,40.81394137272728,-96.63182715454546,Lincoln,O Street,68510-2230
+way,197885020,McDonald's,McDonald's,Nebraska,40.8441718,-96.73853042,Lincoln,West Bond Street,68521
+way,198991260,McDonald's,McDonald's,Nebraska,40.855257569230766,-96.64672463076923,Lincoln,Cornhusker Highway,68504
+way,207821513,McDonald's,McDonald's,Nebraska,40.66345264444445,-95.85966172222224,,South 11th Street,68401
+way,208806262,McDonald's,McDonald's,Nebraska,40.778479600000004,-96.70575737142858,Lincoln,South 10th Street,68502
+way,246091024,McDonald's,McDonald's,Nebraska,41.097432839999996,-96.25181505999998,,,
+way,267346437,McDonald's,McDonald's,Nebraska,40.75424776666667,-96.64197366000002,Lincoln,Old Cheney Road,68516
+way,315695289,McDonald's,McDonald's,Nebraska,41.14008408571429,-95.9678506857143,Bellevue,Summit Plaza Drive,68123-1090
+way,340705027,McDonald's,McDonald's,Nebraska,41.20496702,-96.08071399999999,Omaha,Q Street,68127
+way,388525383,McDonald's,McDonald's,Nebraska,41.20549912857143,-96.19303147142857,Omaha,Welch Plaza,68135
+way,388529281,Freddy's,Freddy's,Nebraska,41.20466825555556,-96.12679757777777,,,
+way,407599370,Freddy's,Freddy's,Nebraska,41.2314334,-96.19678472727274,Omaha,South 180th Street,68130
+way,429398041,McDonald's,McDonald's,Nebraska,41.268133799999994,-95.94746242727273,Omaha,Cuming Street,68131
+way,441513575,McDonald's,McDonald's,Nebraska,41.138865145454545,-96.04391245454545,Papillion,South Washington,68046
+way,463924121,McDonald's,McDonald's,Nebraska,42.828837109090905,-103.01602463636364,Chadron,West 4th Street,69337
+way,474029927,McDonald's,McDonald's,Nebraska,40.14757757142858,-97.1716372857143,,,
+way,479648854,McDonald's,McDonald's,Nebraska,40.74009082,-96.68178182,Lincoln,Pine Lake Road,68516
+way,488839815,McDonald's,McDonald's,Nebraska,41.293267347058816,-96.11900649999997,Omaha,North 132nd Street,68164
+way,529776426,Freddy's,Freddy's,Nebraska,41.12535428,-100.76230770000001,,,
+way,536260795,McDonald's,McDonald's,Nebraska,40.858607168421045,-96.68266207368423,Lincoln,Ticonderoga Drive,68521
+way,553338596,McDonald's,McDonald's,Nebraska,41.31051562727273,-96.05347963636363,Omaha,Old Military Avenue,68134
+way,576497051,McDonald's,McDonald's,Nebraska,40.938221157142856,-98.38013718571428,Grand Island,West State Street,68803
+way,603161715,McDonald's,McDonald's,Nebraska,41.165057166666664,-96.13798830000002,,South 144th Street,68138
+way,605975330,McDonald's,McDonald's,Nebraska,40.822174874999995,-96.68297175,Lincoln,North 27th Street,68503
+way,629541688,Culver's,Culver's,Nebraska,41.17663134285714,-96.06649011428571,La Vista,Giles Road,68128
+way,629541716,Culver's,Culver's,Nebraska,40.723917557142855,-99.08451414285715,Kearney,2nd Avenue,68847
+way,632056714,McDonald's,McDonald's,Nebraska,40.747426133333335,-99.73936292222223,,,
+way,664027591,Freddy's,Freddy's,Nebraska,41.28996464,-96.17793393999999,,,
+way,664028268,McDonald's,McDonald's,Nebraska,41.29072486,-96.17781831999999,,,
+way,828308098,McDonald's,McDonald's,Nebraska,40.72888582,-99.08137246000001,Kearney,1st Avenue,68847
+way,992058809,McDonald's,McDonald's,Nebraska,40.83681586842106,-96.7065525631579,Lincoln,Saunders Avenue,68521
+way,1090218135,McDonald's,McDonald's,Nebraska,41.40208309999999,-99.62964042857142,,,
+way,1150504636,Freddy's,Freddy's,Nebraska,40.81305052222223,-96.64228005555555,Lincoln,O Street,68510
+way,1182617766,Freddy's,Freddy's,Nebraska,40.84436298888889,-96.68160831111112,Lincoln,North 27th Street,68521
+way,1210982666,Freddy's,Freddy's,Nebraska,41.297569120000006,-96.02470681999999,Omaha,Military Avenue,68134
+way,1239190559,McDonald's,McDonald's,Nebraska,41.87422184444445,-103.66959724444445,Scottsbluff,West 27th Street,69361
+way,1251840243,McDonald's,McDonald's,Nebraska,40.81867313529412,-96.65424734705884,Lincoln,North 48th Street,68504
+way,1259555536,McDonald's,McDonald's,Nebraska,40.785189076190484,-96.65303327142858,Lincoln,South 48th Street,68506
+way,1290447493,McDonald's,McDonald's,Nebraska,41.277409539999994,-96.02336946,Omaha,North 72nd Street,68134
+way,1291599787,McDonald's,McDonald's,Nebraska,41.12227932,-100.76219036,North Platte,South Dewey Street,69101
+way,1304158918,Freddy's,Freddy's,Nebraska,41.258710980000004,-96.02797860000001,,,
+way,1335266585,McDonald's,McDonald's,Nebraska,42.0231627,-97.42582168,Norfolk,South 13th Street,68701-5747
+way,1362847515,McDonald's,McDonald's,Nebraska,41.20730352,-96.23337186,,,
+way,1455925101,McDonald's,McDonald's,Nebraska,41.14768624285714,-96.21976888571429,,,

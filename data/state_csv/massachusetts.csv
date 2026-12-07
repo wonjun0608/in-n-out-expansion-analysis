@@ -1,0 +1,290 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,816234403,McDonald's,McDonald's,Massachusetts,42.2726494,-71.7709686,Worcester,Shrewsbury Street,01604
+node,876264821,McDonald's,McDonald's,Massachusetts,42.2957575,-71.7726677,Worcester,Lincoln Street,01608
+node,876264847,Five Guys,Five Guys,Massachusetts,42.2938638,-71.7743159,Worcester,Lincoln Street,01605
+node,885709935,McDonald's,McDonald's,Massachusetts,42.8467963,-70.9133659,Amesbury,Macy Street,01913
+node,942207723,McDonald's,McDonald's,Massachusetts,42.3985362,-71.0641082,Everett,Broadway,02149
+node,1038635053,McDonald's,McDonald's,Massachusetts,42.247722,-71.8261187,Worcester,Main Street,01603-2418
+node,1249819699,McDonald's,McDonald's,Massachusetts,42.276636,-71.0293399,Quincy,Hancock Street,02171
+node,1334002083,McDonald's,McDonald's,Massachusetts,41.9362137,-70.6614474,,,
+node,1530453798,McDonald's,McDonald's,Massachusetts,42.4270515,-71.0417841,Malden,Broadway,02148
+node,1914859847,Five Guys,Five Guys,Massachusetts,42.3421493,-71.0860734,Boston,Huntington Avenue,02115
+node,1923793436,McDonald's,McDonald's,Massachusetts,42.2453928,-71.4310478,Ashland,Pond Street,01721
+node,1994835693,Five Guys,Five Guys,Massachusetts,42.2739946,-71.752735,Shrewsbury,Boston Turnpike,01545
+node,2105051982,McDonald's,McDonald's,Massachusetts,42.5422019,-71.7604989,Leominster,North Main Street,01453
+node,2199673455,McDonald's,McDonald's,Massachusetts,42.2448051,-71.7588948,Worcester,Grafton Street,01604-2034
+node,2367929358,McDonald's,McDonald's,Massachusetts,42.3485449,-71.0966956,Boston,Commonwealth Avenue,02215
+node,2443822059,Five Guys,Five Guys,Massachusetts,42.5646915,-71.4276995,Westford,Cornerstone Square,01886
+node,2730827587,Five Guys,Five Guys,Massachusetts,42.4965099,-71.1011297,Stoneham,Main Street,02180
+node,2733109293,McDonald's,McDonald's,Massachusetts,42.4759879,-71.4094894,Acton,Great Road,01720
+node,2823707483,Five Guys,Five Guys,Massachusetts,42.466021,-73.2031312,Pittsfield,Merrill Road,01201
+node,2984104158,Five Guys,Five Guys,Massachusetts,42.3758306,-71.2528894,Waltham,Main Street,02451
+node,3011290316,Five Guys,Five Guys,Massachusetts,42.301276,-71.3589927,Natick,North Main Street,01760
+node,3098036591,McDonald's,McDonald's,Massachusetts,42.256992,-72.2498839,,,
+node,3189285561,McDonald's,McDonald's,Massachusetts,42.3303174,-71.2547806,Newton,Route 128 South,02462
+node,3540262620,McDonald's,McDonald's,Massachusetts,42.296854,-73.2746432,,,
+node,3540350094,McDonald's,McDonald's,Massachusetts,42.194383,-72.9342538,Blandford,,01008
+node,3598631483,McDonald's,McDonald's,Massachusetts,42.1953909,-72.932512,Blandford,,01008
+node,3783289962,McDonald's,McDonald's,Massachusetts,42.2984375,-73.2744763,,,
+node,3997720740,McDonald's,McDonald's,Massachusetts,42.35524,-71.063037,Boston,Tremont Street,02111
+node,4010644104,Five Guys,Five Guys,Massachusetts,42.5465959,-70.9462768,Peabody,Andover Street,01960
+node,4106762060,Five Guys,Five Guys,Massachusetts,42.3938746,-71.0428332,Chelsea,Everett Avenue,02150
+node,4123637333,Five Guys,Five Guys,Massachusetts,42.4904499,-71.2751099,,,
+node,4388632439,McDonald's,McDonald's,Massachusetts,41.6564918,-70.9217297,New Bedford,Coggeshall Street,02746
+node,4414689883,Five Guys,Five Guys,Massachusetts,42.3403306,-71.591106,West,Boston Post Road,01752
+node,4432010460,McDonald's,McDonald's,Massachusetts,42.3506919,-71.1309963,Allston,Commonwealth Avenue,02134
+node,4454504492,McDonald's,McDonald's,Massachusetts,42.3517316,-71.0554854,Boston,Atlantic Avenue,02110
+node,4549551449,Shake Shack,Shake Shack,Massachusetts,42.3722961,-71.1209868,Cambridge,Winthrop Street,02138
+node,4593444959,Five Guys,Five Guys,Massachusetts,42.3016251,-71.4011942,Framingham,Cochituate Road,01701
+node,4727366616,Five Guys,Five Guys,Massachusetts,42.3506856,-71.131355,Boston,Commonwealth Avenue,02134
+node,5043695591,Shake Shack,Shake Shack,Massachusetts,42.3520455,-71.0465655,,Seaport Boulevard,
+node,5054860217,Five Guys,Five Guys,Massachusetts,42.4037239,-71.080855,Medford,Station Landing,02155
+node,5166139550,Five Guys,Five Guys,Massachusetts,42.220425,-71.0304385,Braintree,Forbes Avenue,02184
+node,5402636498,Five Guys,Five Guys,Massachusetts,42.1659949,-71.0438477,Randolph,Warren Avenue,02368
+node,5579317900,McDonald's,McDonald's,Massachusetts,42.5758386,-70.9966603,Middleton,South Main Street,01949-2444
+node,5852099585,McDonald's,McDonald's,Massachusetts,42.3904414,-71.1406927,Cambridge,Ale Wife Brook Parkway,02138
+node,5862393887,Five Guys,Five Guys,Massachusetts,42.138096,-70.8414287,Hanover,Washington Street,02339
+node,6005377121,Five Guys,Five Guys,Massachusetts,42.1564275,-71.2018499,Walpole,Boston Providence Highway,02032
+node,6632608562,Five Guys,Five Guys,Massachusetts,42.0888345,-71.4244334,Franklin,Franklin Village Drive,02038
+node,7221486369,McDonald's,McDonald's,Massachusetts,42.156458,-71.2438229,Walpole,Main Street,02081
+node,7501883775,Shake Shack,Shake Shack,Massachusetts,42.3496386,-71.0815943,Boston,Newbury Street,02116
+node,7613081518,Shake Shack,Shake Shack,Massachusetts,42.3568548,-71.0587079,,,
+node,7613081519,McDonald's,McDonald's,Massachusetts,42.3569712,-71.0589526,Boston,Washington Street,02108
+node,7621090733,Five Guys,Five Guys,Massachusetts,42.3543188,-71.0587546,Boston,Summer Street,02110
+node,7755407616,McDonald's,McDonald's,Massachusetts,42.6788798,-72.0391398,Winchendon,Spring Street,01475
+node,8262463271,McDonald's,McDonald's,Massachusetts,42.2119132,-71.184012,,,
+node,8489826744,Five Guys,Five Guys,Massachusetts,42.3568024,-72.5518565,Hadley,Russell Street,01035
+node,8546871102,Five Guys,Five Guys,Massachusetts,42.1498846,-71.502314,Milford,Medway Road,01757
+node,8591810089,McDonald's,McDonald's,Massachusetts,42.2799339,-72.6703812,Easthampton,North Hampton Street,01027
+node,8660330827,McDonald's,McDonald's,Massachusetts,42.3395188,-71.8376678,Holden,Main Street,01520
+node,8917588058,McDonald's,McDonald's,Massachusetts,41.7121708,-71.1266803,Fall River,President Avenue,02720
+node,8929655768,Five Guys,Five Guys,Massachusetts,41.7482044,-71.2051438,Swansea,Grand Army Highway,02777
+node,8933444701,McDonald's,McDonald's,Massachusetts,41.6770729,-71.1618288,Fall River,South Canning Boulevard,02721
+node,8933562862,Five Guys,Five Guys,Massachusetts,41.672211,-71.1593174,Fall River,William S Canning Boulevard,02721
+node,8939359603,McDonald's,McDonald's,Massachusetts,41.6824472,-71.1432828,Fall River,Brayton Avenue,02721
+node,8939498661,McDonald's,McDonald's,Massachusetts,41.6955712,-71.1506758,Fall River,Plymouth Avenue,02721
+node,9112071538,Five Guys,Five Guys,Massachusetts,42.2517625,-71.0032287,Quincy,Hancock Street,02169
+node,9172550571,Five Guys,Five Guys,Massachusetts,42.0897111,-71.0476125,Brockton,Westgate Drive,02301
+node,9277617520,McDonald's,McDonald's,Massachusetts,41.9055649,-71.0518093,Raynham,Route 44,02767
+node,9379520496,Five Guys,Five Guys,Massachusetts,41.6480176,-70.9876809,Dartmouth,Faunce Corner Mall Road,02747
+node,9443261525,Shake Shack,Shake Shack,Massachusetts,42.3225028,-71.1696433,Chestnut Hill,Boylston Street,02467
+node,9778333206,Five Guys,Five Guys,Massachusetts,42.4636463,-71.0261292,Saugus,Main Street,01906
+node,9784123017,McDonald's,McDonald's,Massachusetts,42.2991183,-73.2408726,Lee,Housatonic Street,01238
+node,9784123018,McDonald's,McDonald's,Massachusetts,42.4427232,-73.2749596,Pittsfield,West Housatonic Street,01201
+node,9784123023,McDonald's,McDonald's,Massachusetts,42.2057146,-72.6106938,Holyoke,Maple Street,01040
+node,9784123024,McDonald's,McDonald's,Massachusetts,42.1678609,-72.6412018,Holyoke,Holyoke Street,01040
+node,9784123030,McDonald's,McDonald's,Massachusetts,42.197514,-72.5745129,Chicopee,Memorial Drive,01020
+node,9784123032,McDonald's,McDonald's,Massachusetts,42.1646991,-72.6136956,Chicopee,Meadow Street,01013
+node,9784123033,McDonald's,McDonald's,Massachusetts,42.1208386,-72.5848195,Springfield,Liberty Stree,01103
+node,9784123038,McDonald's,McDonald's,Massachusetts,42.1428427,-72.553436,Springield,Page Boulevard,01104-3036
+node,9784123039,McDonald's,McDonald's,Massachusetts,42.139307,-72.5819072,Springfield,Liberty Street,01104
+node,9784123040,McDonald's,McDonald's,Massachusetts,42.0913919,-72.5801876,Springfield,Main Street,01105
+node,9784123041,McDonald's,McDonald's,Massachusetts,42.095518,-72.6038146,West Springfield,Memorial Avenue,01089
+node,9784123042,McDonald's,McDonald's,Massachusetts,42.1158067,-72.6239904,West Springfield,Riverdale Road,01089
+node,9784123043,McDonald's,McDonald's,Massachusetts,42.0597589,-72.6331261,Agawam,Suffield Street,01001
+node,9784123044,McDonald's,McDonald's,Massachusetts,42.0241538,-72.5853375,Enfield,Enfield Street,06082
+node,9784123046,McDonald's,McDonald's,Massachusetts,41.6361499,-70.9304976,New Bedford,County Street,02741
+node,9784123052,McDonald's,McDonald's,Massachusetts,41.6599769,-70.94715,New Bedford,Hathaway Road,02746
+node,9784123053,McDonald's,McDonald's,Massachusetts,41.6826609,-71.1766797,Fall Rier,South Main Street,02724
+node,9784123055,McDonald's,McDonald's,Massachusetts,41.8888107,-71.1194652,Taunton,Winthrop Street,02780
+node,9784123056,McDonald's,McDonald's,Massachusetts,41.95359,-71.0700477,Raynham,Broadway,02767
+node,9784123057,McDonald's,McDonald's,Massachusetts,42.0694835,-70.9476552,Whitman,Bedford Street,02333
+node,9784123058,McDonald's,McDonald's,Massachusetts,42.1218074,-70.9150006,Rockland,Market Street,02370
+node,9784123059,McDonald's,McDonald's,Massachusetts,42.1439418,-70.8449863,Hanover,Washington Street,02339
+node,9784123060,McDonald's,McDonald's,Massachusetts,42.0928139,-70.7157949,Marshfield,Ocean Street,02050
+node,9784123061,McDonald's,McDonald's,Massachusetts,42.0110035,-70.7327485,Kingston,Summer Street,02364
+node,9784123062,McDonald's,McDonald's,Massachusetts,41.9210451,-70.8041602,North Carver,North Main Street,02330
+node,9784123063,McDonald's,McDonald's,Massachusetts,42.0812598,-70.9918648,Brockton,Crescent Street,02302
+node,9784123064,McDonald's,McDonald's,Massachusetts,42.3502679,-71.0558835,Boston,Atlantic Avenue,02111
+node,9784123065,McDonald's,McDonald's,Massachusetts,42.3928021,-71.0345039,Chelsea,Broadway,02150
+node,9784123066,McDonald's,McDonald's,Massachusetts,42.4490662,-70.9610272,Lynn,Lynn Way,01905
+node,9784123067,McDonald's,McDonald's,Massachusetts,42.4770049,-70.9560156,Lynn,Boston Street,01904
+node,9784123068,McDonald's,McDonald's,Massachusetts,42.3191622,-71.7952801,Worcester,West Boylston Street,01606
+node,9784123069,McDonald's,McDonald's,Massachusetts,42.2113322,-71.7957932,Worcester,Southwest Cutoff,01607
+node,9784123070,McDonald's,McDonald's,Massachusetts,42.5815028,-72.2548984,Athol,Brookside Road,01331
+node,9784123071,McDonald's,McDonald's,Massachusetts,42.1397915,-72.0246534,Charlton City,Massachusetts Turnpike,01508
+node,9784123072,McDonald's,McDonald's,Massachusetts,42.1451957,-71.9872368,Charlton Road,Worcester Road,01507
+node,9784123073,McDonald's,McDonald's,Massachusetts,42.1565364,-71.9643789,,Charlton Service Plaza Westbound,
+node,9784123074,McDonald's,McDonald's,Massachusetts,42.2088095,-71.835625,Auburn,Auburn Street,01501-2458
+node,9784653879,McDonald's,McDonald's,Massachusetts,41.9166777,-71.3595067,Attleboro,Washington Street,02703
+node,9784653881,McDonald's,McDonald's,Massachusetts,41.9521821,-71.2700363,Attleboro,Pleasant Street,02703
+node,9784653882,McDonald's,McDonald's,Massachusetts,41.9721351,-71.3315269,North Attleboro,Pleasant Street,02760
+node,9784653883,McDonald's,McDonald's,Massachusetts,42.0100361,-71.3045441,Plainville,Taunton Street,02762
+node,9784653884,McDonald's,McDonald's,Massachusetts,41.9831125,-71.2102263,Norton,Mansfield Avenue,02766
+node,9784653885,McDonald's,McDonald's,Massachusetts,42.115209,-71.4618141,Bellingham,Hartford Street,02019
+node,9784653886,McDonald's,McDonald's,Massachusetts,42.338686,-71.1071366,Boston,Longwood Avenue,02115
+node,9784653887,McDonald's,McDonald's,Massachusetts,42.3155941,-71.0978968,Roxbury,Washington Street,02119
+node,9784653888,McDonald's,McDonald's,Massachusetts,42.2828854,-71.1136285,Roslindale,American Legion Highway,02131
+node,9784653889,McDonald's,McDonald's,Massachusetts,42.2904546,-71.07177,Dorchester,Washington Street,02124
+node,9784653890,McDonald's,McDonald's,Massachusetts,42.2991882,-71.0608784,Dorchester,Dorchester Avenue,02122
+node,9786867350,McDonald's,McDonald's,Massachusetts,42.7038235,-70.9088682,Rowely,Newburyport Turnpike,01969
+node,9786867351,McDonald's,McDonald's,Massachusetts,42.5232449,-70.9216515,Peabody,Main Street,01960
+node,9786867353,McDonald's,McDonald's,Massachusetts,42.5397459,-70.9418676,Peabody,Andover Street,01960
+node,9786867354,McDonald's,McDonald's,Massachusetts,42.690244,-71.1729621,Lawrence,Andover Street,01840
+node,9786867357,McDonald's,McDonald's,Massachusetts,42.6500048,-71.332304,Lowell,Varnum Avenue,01854
+node,9786867358,McDonald's,McDonald's,Massachusetts,42.6660634,-71.3037751,Dracut,Bridge Street,01826
+node,9786867359,McDonald's,McDonald's,Massachusetts,42.312324,-71.4291547,Framingham,Rt 90 Wb Service Area,01701
+node,9786867360,McDonald's,McDonald's,Massachusetts,42.300544,-71.3834842,Natick,Worcester Street,01760
+node,9786867361,McDonald's,McDonald's,Massachusetts,42.3113931,-71.3647157,Natick,Rt 90 Eb Service Area,01760
+node,9786867362,McDonald's,McDonald's,Massachusetts,42.4324067,-71.6870818,Clinton,Main Street,01510
+node,9786867363,McDonald's,McDonald's,Massachusetts,42.0556028,-71.8734688,Webster,East Main Street,01570
+node,9786867365,McDonald's,McDonald's,Massachusetts,42.1476583,-71.4886533,Milford,Medway Road,01757
+node,9786867367,McDonald's,McDonald's,Massachusetts,42.1692061,-72.453884,Ludlow,Ludlow Service Plaza Eastbound,01056
+node,11067969636,Five Guys,Five Guys,Massachusetts,42.8139155,-71.1021371,Haverhill,Plaistow Road,01830
+node,11264710213,Five Guys,Five Guys,Massachusetts,42.0915986,-71.26759,Foxborough,Patriot Place,02035
+node,11355998106,Five Guys,Five Guys,Massachusetts,41.9284787,-71.353774,South Attleboro,Washington Street,02703
+node,11474809041,Five Guys,Five Guys,Massachusetts,42.4832918,-70.9014219,Swampscott,Paradise Road,01907
+node,11761857052,McDonald's,McDonald's,Massachusetts,42.4402297,-71.2573224,Lexington,Marrett Road,02421
+node,11762041508,McDonald's,McDonald's,Massachusetts,42.0947235,-72.5129781,Springfield,Allen Street,01118-1806
+node,11863601183,Five Guys,Five Guys,Massachusetts,42.4714848,-71.2094904,Burlington,Middlesex Turnpike,01803
+node,12032252688,Shake Shack,Shake Shack,Massachusetts,42.3931389,-71.0785578,Somerville,Assembly Row,02145
+node,12085299548,Shake Shack,Shake Shack,Massachusetts,42.2312344,-71.17672,,,
+node,12394909687,Five Guys,Five Guys,Massachusetts,42.1597861,-71.7347381,Sutton,Galaxy Pass,01590
+node,12985741528,McDonald's,McDonald's,Massachusetts,42.3639515,-71.1009297,Cambridge,Massachusetts Avenue,02139
+node,13046496614,Five Guys,Five Guys,Massachusetts,42.3105839,-71.2144256,,Needham Street,
+node,13122110951,Shake Shack,Shake Shack,Massachusetts,42.4836536,-71.2152702,Burlington,Middlesex Turnpike,01803
+node,13231000056,Shake Shack,Shake Shack,Massachusetts,42.3616827,-71.1585057,,,
+node,13295154379,Five Guys,Five Guys,Massachusetts,42.5523131,-71.7839675,,,
+node,13298636516,McDonald's,McDonald's,Massachusetts,42.3659893,-71.0627392,,,
+node,13328478174,Five Guys,Five Guys,Massachusetts,42.1715061,-72.5776287,,,
+node,13712764715,Five Guys,Five Guys,Massachusetts,42.1713482,-70.9548631,,Main Street,
+node,13852676459,Shake Shack,Shake Shack,Massachusetts,42.0390255,-71.3522337,,,
+way,29520853,McDonald's,McDonald's,Massachusetts,42.37442016,-71.04027278,East Boston,Border Street,02128
+way,29521854,McDonald's,McDonald's,Massachusetts,42.42765688,-71.01377513999999,Revere,Squire Road,02151
+way,29609560,McDonald's,McDonald's,Massachusetts,42.20256684444444,-71.0044859,Braintree,Pearl Street,02184
+way,29663668,McDonald's,McDonald's,Massachusetts,42.40368721428571,-71.02335967142857,Chelsea,Revere Beach Parkway,02150
+way,29669020,McDonald's,McDonald's,Massachusetts,42.455522206249995,-70.95956763125,Lynn,Lynnway,01905
+way,29776616,McDonald's,McDonald's,Massachusetts,42.26449164285714,-71.1677921,West Roxbury,VFW Parkway,02132
+way,29803312,McDonald's,McDonald's,Massachusetts,42.28230422,-71.0551427,Dorchester,Gallivan Boulevard,02124
+way,29805202,McDonald's,McDonald's,Massachusetts,42.320333125,-71.08237104166666,Roxbury,Warren Street,02119
+way,29805585,McDonald's,McDonald's,Massachusetts,42.373716188888885,-71.08293865555555,Somerville,McGrath Highway,02143
+way,29814892,McDonald's,McDonald's,Massachusetts,42.25288269090908,-71.12439913636364,Hyde Park,Hyde Park Avenue,02136
+way,29926718,McDonald's,McDonald's,Massachusetts,42.36507684,-71.1962521,Newton,California Street,02458
+way,29940486,McDonald's,McDonald's,Massachusetts,42.47919274444444,-71.11738513333334,Woburn,Montvale Avenue,01801
+way,29947823,McDonald's,McDonald's,Massachusetts,42.33154436666667,-71.07040237999999,Boston,Massachusetts Avenue,02118
+way,29955267,McDonald's,McDonald's,Massachusetts,42.40412859999999,-71.0353789,Chelsea,Revere Beach Parkway,02150
+way,29957235,McDonald's,McDonald's,Massachusetts,42.25432581818182,-70.99628333636363,Quincy,Southern Artery,02169
+way,30989092,McDonald's,McDonald's,Massachusetts,42.58550197142858,-72.62483112857142,Greenfield,Mohawk Trail,01301
+way,35187965,McDonald's,McDonald's,Massachusetts,42.66328542000001,-71.14464008,Andover,North Main Street,01810
+way,40699985,McDonald's,McDonald's,Massachusetts,42.02584081818182,-72.78546933636365,Southwick,College Highway,01077
+way,42644842,McDonald's,McDonald's,Massachusetts,42.37665665714285,-71.24212342857143,Waltham,Main Street,02453
+way,46995408,McDonald's,McDonald's,Massachusetts,42.245103740000005,-70.93663568,North Weymouth,Bridge Street,02191
+way,47048967,McDonald's,McDonald's,Massachusetts,42.11373522000001,-72.72683464,Westfield,East Main Street,01085
+way,55553470,McDonald's,McDonald's,Massachusetts,42.61751188,-70.66600764,Gloucester,Maplewood Avenue,01930
+way,74074934,McDonald's,McDonald's,Massachusetts,42.204417500000005,-70.95511292222223,Weymouth,Main Street,02188
+way,83914030,McDonald's,McDonald's,Massachusetts,42.59100907142857,-71.20449418571428,Tewksbury,Main Street,01876
+way,113728029,McDonald's,McDonald's,Massachusetts,42.32893036363636,-72.63319985909092,Northampton,King Street,01060
+way,137836980,McDonald's,McDonald's,Massachusetts,42.274280239999996,-71.23754462000002,Needham,Chestnut Street,02492
+way,150417026,McDonald's,McDonald's,Massachusetts,42.55758822,-71.18123054,Wilmington,Main Street,01887
+way,181956861,McDonald's,McDonald's,Massachusetts,42.72827218571428,-71.2029294,Methuen,Pelham Street,01844
+way,196730160,McDonald's,McDonald's,Massachusetts,42.82098947777777,-70.90525447777777,Newburyport,Storey Avenue,01950
+way,200856747,McDonald's,McDonald's,Massachusetts,42.77135416,-71.07638992,Bradford,South Main Street,01835
+way,211783942,McDonald's,McDonald's,Massachusetts,42.619249957142856,-73.12022283809523,Adams,Commercial Street,01220
+way,211845305,McDonald's,McDonald's,Massachusetts,42.58153128666667,-72.25486031333334,,Brookside Road,
+way,211847525,McDonald's,McDonald's,Massachusetts,42.55376742631579,-71.57177700000001,Ayer,Sandy Pond Road,01432
+way,211861444,McDonald's,McDonald's,Massachusetts,41.65212775,-70.28841502222221,Hyannis,North Street,02601
+way,211975983,McDonald's,McDonald's,Massachusetts,42.485166642857145,-71.26014168571429,Bedford,The Great Road,01730
+way,211994878,McDonald's,McDonald's,Massachusetts,42.288367920000006,-72.40624109333335,Belchertown,North Main Street,01007
+way,212055651,McDonald's,McDonald's,Massachusetts,42.58647479999999,-70.88577707272727,Beverly,Enon Street,01915
+way,212056337,McDonald's,McDonald's,Massachusetts,42.55592714,-70.88776572,Beverly,Elliott Street,01915
+way,212075183,McDonald's,McDonald's,Massachusetts,42.53786685555555,-71.24318915555556,Billerica,Boston Road,01821
+way,212089189,McDonald's,McDonald's,Massachusetts,42.574687036363635,-71.28216017272726,Billerica,Boston Road,01821
+way,212141585,McDonald's,McDonald's,Massachusetts,41.716493378260864,-70.5847257478261,Bourne,MacArthur Boulevard,02532
+way,212208435,McDonald's,McDonald's,Massachusetts,41.99628746666667,-70.97253544444445,Bridgewater,Broad Street,02324
+way,212244122,McDonald's,McDonald's,Massachusetts,42.107886942857135,-71.02489358571428,Brockton,North Montello Street,02301
+way,212257310,McDonald's,McDonald's,Massachusetts,42.06994683076924,-71.0470272,Brockton,Belmont Street,02301
+way,212286791,McDonald's,McDonald's,Massachusetts,42.47397948461538,-71.21244448461539,Burlington,Middlesex Turnpike,01803
+way,212306952,McDonald's,McDonald's,Massachusetts,42.139572858823534,-71.14838300000002,Canton,Washington Street,02021
+way,212364729,McDonald's,McDonald's,Massachusetts,42.626054814285716,-71.36067194285714,Chelmsford,Drum Hill Road,01824
+way,212484652,McDonald's,McDonald's,Massachusetts,42.642383388888895,-71.2276079888889,Tewksbury,Andover Street,01876
+way,212520805,McDonald's,McDonald's,Massachusetts,42.16679981538461,-72.54614093076921,Chicopee,Burnett Road,01020
+way,212530704,McDonald's,McDonald's,Massachusetts,42.175168400000004,-72.57586444,Chicopee,Memorial Drive,01020
+way,212859077,McDonald's,McDonald's,Massachusetts,42.561183863157886,-70.93282497894738,Danvers,High Street,01923-3145
+way,212862994,McDonald's,McDonald's,Massachusetts,42.54786682727273,-70.94149115454546,Danvers,Endicott Street,01923
+way,212872546,McDonald's,McDonald's,Massachusetts,42.55685695,-70.96730987500001,Danvers,Andover Street,01923
+way,212876090,McDonald's,McDonald's,Massachusetts,41.614663163636365,-70.93840420909092,South Dartmouth,Rockdale Avenue,02714
+way,212892585,McDonald's,McDonald's,Massachusetts,41.65116853076923,-70.9868739,North Dartmouth,Faunce Corner Road,02747
+way,213003918,McDonald's,McDonald's,Massachusetts,41.641076266666666,-70.8857048,Fairhaven,Plaza Way,02719
+way,213068713,McDonald's,McDonald's,Massachusetts,41.567296060000004,-70.5947462,Falmouth,Teaticket Highway,02536
+way,213223982,McDonald's,McDonald's,Massachusetts,42.55373985999999,-71.78372644,Fitchburg,Whalon Street,01420
+way,213245360,McDonald's,McDonald's,Massachusetts,42.1022152,-71.25966220000001,Foxboro,North Street,02035
+way,213268631,McDonald's,McDonald's,Massachusetts,42.29879023076923,-71.44819755384616,Framingham,Worcester Road,01701
+way,213275089,McDonald's,McDonald's,Massachusetts,42.08071967647058,-71.38192242352942,Franklin,East Central Street,02038
+way,213306504,McDonald's,McDonald's,Massachusetts,42.563281181250005,-71.99084641875,Gardner,Timpany Boulevard,01440
+way,213358447,McDonald's,McDonald's,Massachusetts,42.2099688,-73.34539552,Great Barrington,Stockbridge Road,01230
+way,213369898,McDonald's,McDonald's,Massachusetts,42.59983016428571,-72.59442052142857,,Federal Street,01301
+way,213446087,McDonald's,McDonald's,Massachusetts,42.809381200000004,-71.10324528,Haverhill,Main Street,01830
+way,213450047,McDonald's,McDonald's,Massachusetts,42.77269176363637,-71.11548597272726,Haverhill,River Street,01832
+way,213584790,McDonald's,McDonald's,Massachusetts,42.06771365555555,-70.87433189999999,Hanson,Liberty Street,02341
+way,213623010,McDonald's,McDonald's,Massachusetts,42.1866398,-72.62979819375,Holyoke,Northampton Street,01040
+way,213649237,McDonald's,McDonald's,Massachusetts,42.3821863,-71.56900465000001,Hudson,Washington Street,01749
+way,213706164,McDonald's,McDonald's,Massachusetts,42.70499741428572,-71.16872277142856,Lawrence,Broadway,01840
+way,213740849,McDonald's,McDonald's,Massachusetts,42.532808800000005,-71.74382984444445,Leominster,Mill Street,01453
+way,213747514,McDonald's,McDonald's,Massachusetts,42.5422171,-71.76049166666668,,North Main Street,
+way,213947599,McDonald's,McDonald's,Massachusetts,42.17356398888889,-70.88065941111111,Norwell,Washington Street,02061
+way,213982057,Five Guys,Five Guys,Massachusetts,42.112369120000004,-72.72054666,Westfield,East Main Street,01085
+way,213986498,McDonald's,McDonald's,Massachusetts,42.134231975000006,-72.74169063125,Westfield,North Elm Street,01085
+way,214004341,McDonald's,McDonald's,Massachusetts,42.56954275714286,-71.42095458571428,Westford,Littleton Road,01866
+way,214044054,Five Guys,Five Guys,Massachusetts,42.138330800000006,-72.62656089999999,,Riverdale Street,
+way,214229077,McDonald's,McDonald's,Massachusetts,42.27587346923077,-71.85366535384615,Worcester,Mill Street,01603
+way,214251729,McDonald's,McDonald's,Massachusetts,41.66013328181818,-70.20345237272728,South Yarmouth,Route 28,02664
+way,214329488,McDonald's,McDonald's,Massachusetts,42.626172790909095,-71.32170845454546,Lowell,Plain Street,01851
+way,214357075,McDonald's,McDonald's,Massachusetts,42.16764546666666,-72.48097461666667,Ludlow,Center Street,01056
+way,214492451,McDonald's,McDonald's,Massachusetts,42.339004177777774,-71.54156513333334,Marlborough,Maple Street,01752
+way,214499790,McDonald's,McDonald's,Massachusetts,42.33966329230769,-71.5884005076923,Marlborough,Boston Post Road West,01752
+way,214517175,McDonald's,McDonald's,Massachusetts,42.43255511666666,-71.45007417777778,Maynard,Main Street,01754
+way,214531639,McDonald's,McDonald's,Massachusetts,42.743831879999995,-71.15113360000001,Methuen,Pleasant Valley Street,01844
+way,214547227,McDonald's,McDonald's,Massachusetts,42.70621596923077,-71.19996933846156,Methuen,Haverhill Street,01844
+way,214566704,McDonald's,McDonald's,Massachusetts,41.88404792307692,-70.9177812076923,Middleboro,East Clark Street,02346
+way,214580437,McDonald's,McDonald's,Massachusetts,42.126234985714284,-71.51798277142856,Milford,South Main Street,01757
+way,214601390,McDonald's,McDonald's,Massachusetts,42.16779422727273,-71.35545196363637,Millis,Main Street,02054
+way,214612678,McDonald's,McDonald's,Massachusetts,42.30168762941176,-71.33711567647059,Natick,Worcester Street,01760
+way,214697030,McDonald's,McDonald's,Massachusetts,41.67819512,-70.9406316,New Bedford,Kings Highway,02745
+way,214740221,McDonald's,McDonald's,Massachusetts,42.31376238,-71.21228368,Newton,Needham Street,02158
+way,214842094,McDonald's,McDonald's,Massachusetts,42.699961244444445,-71.1186494111111,North Andover,Chickering Road,01845-1903
+way,214871753,McDonald's,McDonald's,Massachusetts,42.125565144444444,-71.64612946666666,Whitinsville,Providence Road,01588
+way,214893298,McDonald's,McDonald's,Massachusetts,42.569412955555556,-71.10859201111111,North Reading,Main Street,01864
+way,214916722,McDonald's,McDonald's,Massachusetts,42.19274264444445,-71.19870933333334,Norwood,Broadway,02062
+way,214917174,McDonald's,McDonald's,Massachusetts,42.15853993333334,-71.20056315555556,Norwood,Boston-Providence Turnpike,02062
+way,214967467,McDonald's,McDonald's,Massachusetts,42.17437772352941,-72.32318802352941,Palmer,Thorndike Street,01069
+way,215684625,McDonald's,McDonald's,Massachusetts,42.46852246666666,-73.20409092222222,Pittsfield,Cheshire Road,01201
+way,215740685,McDonald's,McDonald's,Massachusetts,41.95292954285714,-70.68638491428571,,Samoset Street,
+way,215768760,McDonald's,McDonald's,Massachusetts,42.165072986666665,-71.04596474666666,Randolph,Highland Avenue,02368
+way,215902806,McDonald's,McDonald's,Massachusetts,42.50743536,-70.89645504,Salem,Canal Street,01970
+way,215910150,McDonald's,McDonald's,Massachusetts,42.50276617391305,-70.92342696956521,Salem,Traders Way,01970
+way,215941854,McDonald's,McDonald's,Massachusetts,42.49571644444445,-71.01683671111111,Saugus,Broadway,01906
+way,215942278,McDonald's,McDonald's,Massachusetts,42.473352128571435,-71.02356951428571,Saugus,Broadway,01906
+way,215950705,McDonald's,McDonald's,Massachusetts,41.798077142857146,-71.33138065714286,Seekonk,Highland Avenue,02771
+way,216021739,McDonald's,McDonald's,Massachusetts,42.06872037692308,-72.00916853846154,,East Main Street,
+way,216077769,McDonald's,McDonald's,Massachusetts,42.233036508695655,-72.01245239130436,,,
+way,216083029,McDonald's,McDonald's,Massachusetts,42.143149566666665,-72.48967080666667,Springfield,Boston Road,01119
+way,216099518,McDonald's,McDonald's,Massachusetts,42.13674453333333,-72.51775237777777,Springfield,Boston Road,01119
+way,216142882,McDonald's,McDonald's,Massachusetts,42.111471,-72.5655300818182,Springfield,State Street,01109
+way,216170510,McDonald's,McDonald's,Massachusetts,42.11123371428572,-72.60404797142857,Springfield,Main Street,01107
+way,216195910,McDonald's,McDonald's,Massachusetts,42.13454363636364,-71.10116150909091,Stoughton,Washington Street,02072
+way,216281567,McDonald's,McDonald's,Massachusetts,42.112271684615386,-72.0896530076923,,Main Street,
+way,216318456,McDonald's,McDonald's,Massachusetts,41.74839532222222,-71.20846495555556,Swansea,Grand Army of the Republic Highway,02777
+way,216324996,McDonald's,McDonald's,Massachusetts,41.769400485714286,-71.26425022857141,Swansea,James Reynolds Road,02777
+way,216369317,McDonald's,McDonald's,Massachusetts,42.64999016153846,-71.66214655384616,Townsend,Main Street,01469
+way,216388291,McDonald's,McDonald's,Massachusetts,42.02463613333334,-71.60278871111113,Uxbridge,Monahan Drive,01569
+way,216403821,McDonald's,McDonald's,Massachusetts,42.49909932941176,-71.0687433235294,Wakefield,Main Street,01880
+way,216459323,McDonald's,McDonald's,Massachusetts,41.758370314285706,-70.65916388571429,Wareham,Cranberry Highway,02532
+way,217075127,McDonald's,McDonald's,Massachusetts,42.2856378,-71.59757632857142,Westboro,East Main Street,01581
+way,306066907,Five Guys,Five Guys,Massachusetts,42.622451340000005,-71.36216632,Chelmsford,Drum Hill Road,01824
+way,306068916,McDonald's,McDonald's,Massachusetts,42.10018244,-71.06732608,Brockton,North Pearl Street,02301
+way,345145209,McDonald's,McDonald's,Massachusetts,42.36278761111111,-71.13690314444445,Brighton,Western Avenue,02135
+way,376885748,McDonald's,McDonald's,Massachusetts,42.01547306,-71.471357,Woonsocket,Diamond Hill Road,02895
+way,427957392,McDonald's,McDonald's,Massachusetts,42.57961441818181,-71.77409132727273,Fitchburg,John Fitch Highway,01420
+way,441356227,McDonald's,McDonald's,Massachusetts,42.49314914545454,-71.72636008181819,Leominster,New Lancaster Road,01453
+way,466750353,McDonald's,McDonald's,Massachusetts,42.30288635454546,-71.40094869090909,Framingham,Cochituate Road,01701
+way,488997067,McDonald's,McDonald's,Massachusetts,42.7225375,-71.16023368,Methuen,Jackson Street,01844
+way,572837646,McDonald's,McDonald's,Massachusetts,42.358879439999995,-72.54969515999998,Hadley,Russell Street,01035
+way,579636454,McDonald's,McDonald's,Massachusetts,41.7819007,-70.5416852,,Meetinghouse Lane,
+way,707359722,McDonald's,McDonald's,Massachusetts,42.629393580000006,-71.27662738,Lowell,Rogers Street,01852
+way,762364045,McDonald's,McDonald's,Massachusetts,42.35872526,-71.15482915999999,Brighton,Soldiers Field Road,02135
+way,935138771,McDonald's,McDonald's,Massachusetts,42.46689385714286,-71.1783993,Woburn,Cambridge Road,01801
+way,935169186,Shake Shack,Shake Shack,Massachusetts,42.504159480000006,-71.13309158,Woburn,Mishawum Road,01801
+way,1065358677,McDonald's,McDonald's,Massachusetts,42.175276277777776,-72.64076983333334,,Whiting Farms Road,
+way,1201785380,Five Guys,Five Guys,Massachusetts,42.14047106,-71.14674308000001,Canton,Washington Street,02021
+way,1203542405,McDonald's,McDonald's,Massachusetts,42.70071021538461,-73.10801728461539,North Adams,Union Street,01247
+way,1465677465,McDonald's,McDonald's,Massachusetts,42.52058836,-71.10292100000001,,Main Street,

@@ -1,0 +1,39 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,486275966,McDonald's,McDonald's,District of Columbia,38.8959399,-77.0196338,Washington,5th Street Northwest,20001
+node,487493301,McDonald's,McDonald's,District of Columbia,38.9168652,-77.0321846,Washington,14th Street Northwest,20009
+node,584633645,McDonald's,McDonald's,District of Columbia,38.9430022,-77.0773027,Washington,Wisconsin Avenue Northwest,20016
+node,687306805,Five Guys,Five Guys,District of Columbia,38.89962,-77.02349,Washington,H Street Northwest,20001
+node,701601515,McDonald's,McDonald's,District of Columbia,38.9242232,-77.0522632,Washington,Connecticut Avenue Northwest,20008
+node,734420353,Five Guys,Five Guys,District of Columbia,38.9011676,-77.0322514,Washington,I Street Northwest,20005
+node,737867007,McDonald's,McDonald's,District of Columbia,38.8600652,-76.9689057,Washington,Good Hope Road Southeast,20020
+node,769077474,Five Guys,Five Guys,District of Columbia,38.9082966,-77.0036583,Washington,2nd Street Northeast,20002
+node,804650739,McDonald's,McDonald's,District of Columbia,38.8996102,-77.0397097,Washington,17th Street Northwest,20006
+node,1360061099,McDonald's,McDonald's,District of Columbia,38.9623786,-77.028304,Washington,Georgia Avenue Northwest,20011
+node,1382526714,McDonald's,McDonald's,District of Columbia,38.8992483,-76.9802195,Washington,Benning Road,20002
+node,1416494715,McDonald's,McDonald's,District of Columbia,38.8858849,-77.017829,Washington,C Street Southwest,20024
+node,1474747373,McDonald's,McDonald's,District of Columbia,38.8934235,-76.9499393,Washington,Minnesota Avenue Northeast,20019
+node,2246967238,Shake Shack,Shake Shack,District of Columbia,38.906367,-77.041848,Washington,18th Street Northwest,20036
+node,2294829393,Five Guys,Five Guys,District of Columbia,38.87718,-77.00371,Washington,2nd Street Southeast,20003
+node,2419110687,Shake Shack,Shake Shack,District of Columbia,38.8970578,-77.0237893,Washington,F Street Northwest,20004-1500
+node,2509918667,McDonald's,McDonald's,District of Columbia,38.9225903,-77.0424574,Washington,18th Street Northwest,20009
+node,3204789596,McDonald's,McDonald's,District of Columbia,38.8971538,-77.0292058,Washington,13th Street Northwest,20004
+node,4846520504,Shake Shack,Shake Shack,District of Columbia,38.8735146,-77.006293,Washington,,20003
+node,4867412687,Shake Shack,Shake Shack,District of Columbia,38.9089811,-77.0321831,Washington,14th Street Northwest,20005
+node,4886241622,McDonald's,McDonald's,District of Columbia,38.897816,-77.0050422,Washington,Massachusetts Avenue Northeast,20002
+node,4913903121,Shake Shack,Shake Shack,District of Columbia,38.8766984,-77.0069077,Washington,M Street,20003-3511
+node,5170081605,Shake Shack,Shake Shack,District of Columbia,38.8803381,-77.0264531,Washington,Wharf Street Southwest,20024
+node,5918548109,Five Guys,Five Guys,District of Columbia,38.9587841,-77.0015689,Washington,Riggs Road Northeast,20011
+node,9104056533,Five Guys,Five Guys,District of Columbia,38.9488587,-77.0799288,Washington,Wisconsin Avenue Northwest,20016
+node,11923907980,Five Guys,Five Guys,District of Columbia,38.9219037,-76.9524534,Washington,Market Street Northeast,20018
+way,48056774,McDonald's,McDonald's,District of Columbia,38.90057199285714,-77.02930479285715,Washington,New York Avenue Northwest,20005
+way,55321822,McDonald's,McDonald's,District of Columbia,38.92056798235294,-76.99947005294116,Washington,Rhode Island Avenue Northeast,20002
+way,55331346,McDonald's,McDonald's,District of Columbia,38.87865193103448,-76.9822139862069,Washington,Pennsylvania Southeast,20003
+way,66680925,McDonald's,McDonald's,District of Columbia,38.9053684,-77.04422838333333,Washington,M Street Northwest,20036
+way,67079969,McDonald's,McDonald's,District of Columbia,38.911989774999995,-77.03809382500002,Washington,17th Street Northwest,20009
+way,67100504,McDonald's,McDonald's,District of Columbia,38.90795107142857,-77.0062697952381,Washington,New York Avenue Northeast,20002
+way,71000611,McDonald's,McDonald's,District of Columbia,38.980676052941185,-77.02615136470588,Washington,Georgia Avenue Northwest,20011
+way,291680509,McDonald's,McDonald's,District of Columbia,38.920625683333334,-77.02231956666667,Washington,Georgia Avenue Northwest,20001
+way,296202842,McDonald's,McDonald's,District of Columbia,38.949462340000004,-76.99332712,Washington,South Dakota Avenue Northeast,20017
+way,296479898,McDonald's,McDonald's,District of Columbia,38.901184099999995,-76.9415543,Washington,Nannie Helen Burroughs Avenue Northeast,20019
+way,298560283,McDonald's,McDonald's,District of Columbia,38.917718875,-76.97344916249999,Washington,New York Avenue Northeast,20002
+way,298584707,McDonald's,McDonald's,District of Columbia,38.91591423809524,-76.99323642857144,Washington,9th Street Northeast,20018

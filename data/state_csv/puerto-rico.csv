@@ -1,0 +1,93 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,1415001320,McDonald's,McDonald's,Puerto Rico,18.3968111,-66.0057477,,,00924
+node,2669167012,McDonald's,McDonald's,Puerto Rico,18.0453083,-65.8702125,Yabucoa,,
+node,4981050453,McDonald's,McDonald's,Puerto Rico,18.4510315,-66.0545399,San Juan,Calle Loíza (PR-37),00911
+node,6378651374,McDonald's,McDonald's,Puerto Rico,18.4313897,-66.0023539,,,
+node,6816243828,McDonald's,McDonald's,Puerto Rico,17.9977502,-66.6420298,,,
+node,7078785174,McDonald's,McDonald's,Puerto Rico,18.2465805,-66.0163845,,,
+node,9721495182,McDonald's,McDonald's,Puerto Rico,18.4102901,-66.3208738,,,
+node,12840768701,Kiosko Freddy,Freddy's,Puerto Rico,18.4489825,-66.0524441,,,
+node,12844437001,Freddy Los Pinos,Freddy's,Puerto Rico,18.4515951,-66.0390528,,,
+way,80513112,McDonald's,McDonald's,Puerto Rico,18.213405563636364,-67.14897335454545,,,
+way,80738141,McDonald's,McDonald's,Puerto Rico,17.97924617142857,-66.09881849047619,Guayama,Avenida Los Veteranos,
+way,150673061,McDonald's,McDonald's,Puerto Rico,18.33994111428572,-66.07084588571429,,,
+way,220413303,McDonald's,McDonald's,Puerto Rico,18.374287190476192,-65.90008706666666,Canóvanas,Carretera 185,00729
+way,295319827,McDonald's,McDonald's,Puerto Rico,18.462868680000003,-66.09358578,,,
+way,308641745,McDonald's,McDonald's,Puerto Rico,18.36889655,-66.11083975000001,Guaynabo,"Avenida Francisco ""Paco"" Carvajal (Av. D)",
+way,308740082,McDonald's,McDonald's,Puerto Rico,18.363176288235294,-66.10107172941176,,,
+way,319177783,McDonald's,McDonald's,Puerto Rico,18.34688016,-65.67261828000001,,,
+way,335978439,McDonald's,McDonald's,Puerto Rico,18.155396279999998,-67.14587175999999,,,
+way,337705311,McDonald's,McDonald's,Puerto Rico,18.40779296153846,-66.18601463076922,Bayamón,Carretera Militar,00961
+way,338022781,McDonald's,McDonald's,Puerto Rico,18.385698438095236,-66.1446738904762,Bayamón,Avenida Dr. Agustín Stahl,
+way,338133831,McDonald's,McDonald's,Puerto Rico,18.4042865,-66.15958544285715,,,
+way,338894597,McDonald's,McDonald's,Puerto Rico,18.371597389473685,-66.18318146842104,Bayamón,Av. Ramón Luis Rivera (Av. Comerío),
+way,339088301,McDonald's,McDonald's,Puerto Rico,18.378830305263158,-66.1715594263158,,,
+way,365138992,McDonald's,McDonald's,Puerto Rico,18.39447684736842,-66.04129406315788,,Calle 3,
+way,365415109,McDonald's,McDonald's,Puerto Rico,18.3933242625,-66.08435148749999,San Juan,Avenida San Patricio,00921
+way,365702633,McDonald's,McDonald's,Puerto Rico,18.358251984210526,-66.0544276263158,San Juan,Av. Doña Felisa Rincón de Gautier,00926
+way,366005978,McDonald's,McDonald's,Puerto Rico,18.435837669230775,-66.0512820846154,,,
+way,379982761,McDonald's,McDonald's,Puerto Rico,18.24143094285714,-66.03894995714286,,,
+way,381058803,McDonald's,McDonald's,Puerto Rico,18.377110823076922,-66.0951236,Guaynabo,Avenida Lomas Verdes,00969
+way,403560302,McDonald's,McDonald's,Puerto Rico,18.411859633333336,-66.10145766,Guaynabo,Marginal Franklin Delano Roosevelt,
+way,429544695,McDonald's,McDonald's,Puerto Rico,18.43314183125,-65.8763953375,Loíza,Carretera 187,00772
+way,462738757,McDonald's,McDonald's,Puerto Rico,18.443703485714284,-67.1432369857143,AGUADILLA,Carretera 2,00603
+way,463068756,McDonald's,McDonald's,Puerto Rico,18.395699485714285,-67.10887651428571,Moca,"Carretera Antonio Cabán Vale ""El Topo""",
+way,499537506,McDonald's,McDonald's,Puerto Rico,17.99679308,-66.6309239,Ponce,Avenida Eduardo Ruberte,00716
+way,505382647,McDonald's,McDonald's,Puerto Rico,17.98357194,-66.29058612,,,
+way,507412261,McDonald's,McDonald's,Puerto Rico,17.974957420000003,-66.11562855999999,Guayama,Avenida José A. Torres,00784
+way,515329459,McDonald's,McDonald's,Puerto Rico,18.41389896,-66.25326652,Toa Baja,Carretera Toa Alta - Guaynabo,00949
+way,515329507,McDonald's,McDonald's,Puerto Rico,18.24484824,-66.01912616,,,
+way,525881323,McDonald's,McDonald's,Puerto Rico,18.14080844,-66.26084361999999,Aibonito,Avenida San José,00705
+way,527111920,McDonald's,McDonald's,Puerto Rico,18.382206540000002,-67.1967779,Aguada,Carretera Rincón - Aguada,00602
+way,527116176,McDonald's,McDonald's,Puerto Rico,18.474957080000003,-66.86467162000001,Camuy,Calle Monte de Oro,
+way,527592498,McDonald's,McDonald's,Puerto Rico,18.295231230769225,-66.05114930769231,,,
+way,527608840,McDonald's,McDonald's,Puerto Rico,18.202649555555553,-66.05191944444444,Caguas,Carretera Miguel Hernández Rodríguez,00727
+way,527621528,McDonald's,McDonald's,Puerto Rico,18.34252516,-66.99291324,,,
+way,527629042,McDonald's,McDonald's,Puerto Rico,18.2224362,-66.04027219999999,Caguas,Avenida Federico Degetau,00725
+way,527827217,McDonald's,McDonald's,Puerto Rico,18.29963696153846,-67.1575815923077,,,
+way,528670575,McDonald's,McDonald's,Puerto Rico,18.37709167142857,-65.71997744285713,,,
+way,528726268,McDonald's,McDonald's,Puerto Rico,18.14418114,-65.80743771333331,Humacao,Carretera Ceiba - Humacao,
+way,528779581,McDonald's,McDonald's,Puerto Rico,18.37717176,-65.83671568,Río Grande,Calle Marginal,
+way,529045029,McDonald's,McDonald's,Puerto Rico,18.381401099999998,-65.96339108,,,
+way,529512888,McDonald's,McDonald's,Puerto Rico,18.185456319999997,-65.96953526,,,
+way,529643122,McDonald's,McDonald's,Puerto Rico,18.14438503846154,-65.83434543846154,Humacao,Avenida José E. Aguiar Aramburu,
+way,530098350,McDonald's,McDonald's,Puerto Rico,18.178019420000002,-66.15575344,Cidra,Calle Antonio R. Barceló,00739
+way,530344587,McDonald's,McDonald's,Puerto Rico,18.114471379999998,-66.16560952,,,
+way,530370609,McDonald's,McDonald's,Puerto Rico,18.02511438888889,-66.60103213333333,Ponce,Avenida Tito Castro,00716
+way,530422714,McDonald's,McDonald's,Puerto Rico,18.052751966666666,-66.50902453333333,Juana Díaz,Carretera Villalba - Juana Díaz,
+way,530538066,McDonald's,McDonald's,Puerto Rico,18.012531257142857,-66.3844396,Santa Isabel,Carretera Santa Isabel - Coamo,
+way,530745409,McDonald's,McDonald's,Puerto Rico,17.999392280000002,-66.59847158,,,
+way,530918396,McDonald's,McDonald's,Puerto Rico,18.040400257142856,-66.54946597142857,Ponce,Carretera Dr. Humberto Zayas Chardón,00780
+way,531588278,McDonald's,McDonald's,Puerto Rico,18.26769616,-66.71096709999999,Utuado,Calle María M. Fernández Cruz,
+way,531697798,McDonald's,McDonald's,Puerto Rico,18.418850720000002,-65.97763458,Carolina,Avenida Roberto Sánchez Vilella / Avenida Campo Rico,00983
+way,531846637,McDonald's,McDonald's,Puerto Rico,18.44724652,-66.67982667999999,,,
+way,531847431,McDonald's,McDonald's,Puerto Rico,18.003765859999998,-66.62856310000001,,,
+way,532050459,McDonald's,McDonald's,Puerto Rico,18.03040982,-66.79689004,,,
+way,532249854,McDonald's,McDonald's,Puerto Rico,18.43152386,-66.56450506000002,,,
+way,532298073,McDonald's,McDonald's,Puerto Rico,18.42871739230769,-66.4945148846154,,,
+way,532388505,McDonald's,McDonald's,Puerto Rico,18.437857810526314,-66.1669134736842,Toa Baja,"Avenida Juan ""Picolino"" Hernández Ferrer / Avenida Sabana Seca",00949
+way,532507068,McDonald's,McDonald's,Puerto Rico,17.977480872727273,-66.90775925454545,Guánica,Carretera Guánica - Lajas,00653
+way,532631614,McDonald's,McDonald's,Puerto Rico,18.483904853846152,-66.82093776923077,Hatillo,Carretera Militar,00659
+way,533072309,McDonald's,McDonald's,Puerto Rico,18.45433216,-66.14528284,Cataño,Ruta del Encanto,00962
+way,533120323,McDonald's,McDonald's,Puerto Rico,18.37104734,-66.01524934,,,
+way,533261168,McDonald's,McDonald's,Puerto Rico,18.089843360000003,-67.15672434,Cabo Rojo,Boulevard Guanajibo,00623
+way,533439780,McDonald's,McDonald's,Puerto Rico,18.0424717,-67.0522589,,,
+way,533583982,McDonald's,McDonald's,Puerto Rico,18.330619422222224,-66.40629937777777,,PR-155,
+way,533625521,McDonald's,McDonald's,Puerto Rico,18.24278362,-67.15999326,,,
+way,534026982,McDonald's,McDonald's,Puerto Rico,18.341401760000004,-66.1973635,,,
+way,534819406,McDonald's,McDonald's,Puerto Rico,18.444525239999997,-66.37847231999999,,,
+way,534981837,McDonald's,McDonald's,Puerto Rico,18.09159857142857,-67.03131948571429,,,
+way,537757969,McDonald's,McDonald's,Puerto Rico,18.02623964,-66.85502460000001,,,
+way,538827355,McDonald's,McDonald's,Puerto Rico,18.2442805,-66.00749892,,,
+way,684997945,McDonald's,McDonald's,Puerto Rico,18.252741636363638,-66.03539982727274,Caguas,Avenida Angora,00725
+way,830416967,McDonald's,McDonald's,Puerto Rico,18.37608488,-65.92714016,,,
+way,1056509670,McDonald's,McDonald's,Puerto Rico,18.48575957142857,-66.77561180000001,Hatillo,PR-4490,
+way,1064668741,McDonald's,McDonald's,Puerto Rico,18.421822877777778,-66.05717116666666,San Juan,Avenida Juan Ponce de León,
+way,1084313123,McDonald's,McDonald's,Puerto Rico,18.38357661176471,-66.1408036882353,Bayamón,Avenida Lomas Verdes,00959
+way,1089946832,McDonald's,McDonald's,Puerto Rico,18.1836687,-66.29793131818182,Barranquitas,Carretera Barranquitas - Comerío,00794
+way,1136556758,McDonald's,McDonald's,Puerto Rico,18.413723876470584,-66.31933866470588,Vega Alta,Carretera Militar,00692
+way,1137700825,McDonald's,McDonald's,Puerto Rico,18.385889286666668,-66.25362182666667,Toa Alta,Carretera Naranjito - Toa Alta,00953
+way,1243652156,McDonald's,McDonald's,Puerto Rico,18.346866357142858,-66.46721802857142,,,
+way,1327651279,McDonald's,McDonald's,Puerto Rico,18.39731617777778,-66.02132511111111,,,
+way,1377338936,McDonald's,McDonald's,Puerto Rico,18.227910354545457,-66.02643280000001,,,
+way,1414973350,McDonald's,McDonald's,Puerto Rico,18.404490360000004,-66.10562378,Guaynabo,Avenida González Giusti / Avenida Ortegón,00968

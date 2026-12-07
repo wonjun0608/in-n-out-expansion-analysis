@@ -1,0 +1,350 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,352895954,McDonald's,McDonald's,Maryland,39.3727767,-76.5669948,Baltimore,Mc Clean Boulevard,21234
+node,512954320,McDonald's,McDonald's,Maryland,39.0205928,-77.0137521,Silver Spring,West University Boulevard,20901
+node,582376001,Five Guys,Five Guys,Maryland,39.0769575,-77.0798666,,,
+node,686902130,Five Guys,Five Guys,Maryland,39.0568586,-76.9657674,Silver Spring,West Tech Road,20904
+node,982614490,McDonald's,McDonald's,Maryland,39.3076135,-76.4433072,Baltimore,Back River Neck Road,21221
+node,1012615810,Five Guys,Five Guys,Maryland,39.6393935,-76.8662358,,,
+node,1091598092,Five Guys,Five Guys,Maryland,38.981065,-77.0968957,Bethesda,Bethesda Avenue,20814
+node,1361084699,Five Guys,Five Guys,Maryland,38.2970025,-76.5091303,California,Worth Lane,20619
+node,1366294222,Five Guys,Five Guys,Maryland,39.0285043,-77.0773154,Kensington,Connecticut Avenue,20895
+node,1373421908,McDonald's,McDonald's,Maryland,39.3130033,-76.5255357,Baltimore,Pulaski Highway,21237
+node,1476488509,Five Guys,Five Guys,Maryland,39.3692799,-76.4522922,White Marsh,Campbell Boulevard,21236
+node,1600283739,McDonald's,McDonald's,Maryland,37.9911828,-75.8445537,,,
+node,1656092860,McDonald's,McDonald's,Maryland,39.1145407,-77.1635012,Derwood,Frederick Road,20855
+node,1656092912,Five Guys,Five Guys,Maryland,39.1171104,-77.1859614,Gaithersburg,Shady Grove Road,20877
+node,1681222628,McDonald's,McDonald's,Maryland,38.9729951,-76.7565186,Bowie,Gallant Fox Lane,20715-4003
+node,1873460728,McDonald's,McDonald's,Maryland,39.1784687,-77.2396208,Germantown,Gunners Branch Road,20876
+node,2039413928,Five Guys,Five Guys,Maryland,38.9730618,-76.2646538,Chester,Abruzzi Drive,21619
+node,2142603485,McDonald's,McDonald's,Maryland,38.1877347,-75.3769205,Snow Hill,East Market Street,21863
+node,2155983966,McDonald's,McDonald's,Maryland,38.9594351,-76.9194736,Riverdale,Riverdale Road,20737-2138
+node,2488973452,Five Guys,Five Guys,Maryland,39.2778369,-76.5661192,Baltimore,Boston Street,21224
+node,2496790064,Five Guys,Five Guys,Maryland,38.3868859,-75.0663987,,Coastal Highway,21842
+node,2610303001,Five Guys,Five Guys,Maryland,39.3730485,-77.4119557,Frederick,Buckeystown Pike,21704
+node,2625001248,Five Guys,Five Guys,Maryland,39.1217911,-77.2349143,Gaithersburg,Center Point Way,20878
+node,2675642690,Five Guys,Five Guys,Maryland,39.19461,-76.819009,Columbia,Dobbin Center Way,21045
+node,2679789524,Five Guys,Five Guys,Maryland,39.4648095,-76.6360522,Cockeysville,York Road,21030
+node,2792872999,McDonald's,McDonald's,Maryland,39.1793925,-76.6710575,Linthicum,,21240
+node,2907726510,McDonald's,McDonald's,Maryland,38.6885903,-76.5356705,Chesapeake Beach,Bayside Road,20732
+node,3022225600,Five Guys,Five Guys,Maryland,39.4252758,-76.7791011,Owings Mills,Boulevard Circle,21117
+node,3025070123,Shake Shack,Shake Shack,Maryland,39.3892661,-76.7361736,Pikesville,Reisterstown Road,21208
+node,3025612671,Five Guys,Five Guys,Maryland,39.4018379,-76.5425028,Parkville,Waltham Woods Road,21234
+node,3067770114,Five Guys,Five Guys,Maryland,38.5566862,-76.5997449,Prince Frederick,Costley Way,20678
+node,3520818695,Five Guys,Five Guys,Maryland,39.0778168,-76.5449988,Severna Park,Governor Ritchie Highway,21146
+node,3824630758,McDonald's,McDonald's,Maryland,39.6556243,-77.9275875,,,
+node,3926026402,McDonald's,McDonald's,Maryland,38.3683827,-75.6179638,Salisbury,Parsons Road,21801
+node,4018566709,Five Guys,Five Guys,Maryland,39.6597949,-77.7446562,Hagerstown,Garland Groh Boulevard,21740
+node,4062853220,Five Guys,Five Guys,Maryland,39.286223,-76.611203,Baltimore,East Pratt Street,21202
+node,4223068503,McDonald's,McDonald's,Maryland,38.2600175,-76.4658398,,,
+node,4431190804,McDonald's,McDonald's,Maryland,39.184929,-77.1881233,Gaithersburg,Rothbury Drive,20886
+node,4538188623,Five Guys,Five Guys,Maryland,39.1208959,-76.5164967,Pasadena,Mountain Road,21122
+node,4664622614,McDonald's,McDonald's,Maryland,39.1805524,-76.6651023,Linthicum,,21240
+node,4710414576,Shake Shack,Shake Shack,Maryland,39.2868915,-76.6098097,,,
+node,4801954284,Five Guys,Five Guys,Maryland,38.8696383,-76.8494209,Capitol Heights,Alaking Court,20743
+node,5036737553,Five Guys,Five Guys,Maryland,39.0806412,-76.690454,Odenton,Annapolis Road,21113
+node,5138754806,McDonald's,McDonald's,Maryland,39.672354,-78.7165293,Cumberland,Ali Ghan Road Northeast,21502
+node,5262085687,Five Guys,Five Guys,Maryland,39.2794277,-76.8312011,Ellicott City,Baltimore National Pike,21042
+node,5693160372,Five Guys,Five Guys,Maryland,39.181712,-77.2649922,Germantown,Pinnacle Drive,20874
+node,5864406575,Five Guys,Five Guys,Maryland,39.5249361,-76.3567205,Bel Air,Bel Air Road,21014
+node,6348457664,Five Guys,Five Guys,Maryland,39.0547374,-77.1172529,North Bethesda,Rockville Pike,20852
+node,6442970075,McDonald's,McDonald's,Maryland,39.0417927,-77.1580666,Potomac,Seven Locks Road,20854
+node,6532410076,McDonald's,McDonald's,Maryland,38.9882438,-76.9445327,College Park,,20742
+node,7108512305,Five Guys,Five Guys,Maryland,38.4029653,-75.5699115,Salisbury,North Salisbury Boulevard,21801
+node,7172819126,Five Guys,Five Guys,Maryland,38.9906118,-76.8527845,Greenbelt,Greenbelt Road,20770
+node,7178368525,McDonald's,McDonald's,Maryland,39.6941019,-79.246835,,,
+node,7798894706,McDonald's,McDonald's,Maryland,39.0745125,-76.8490846,Laurel,Laurel Bowie Road,20708
+node,8338932396,Shake Shack,Shake Shack,Maryland,39.4017624,-76.6020121,Towson,East Joppa Road,21204
+node,8455726699,Five Guys,Five Guys,Maryland,38.9806416,-76.9390122,College Park,Baltimore Avenue,20740
+node,8593453800,Five Guys,Five Guys,Maryland,38.9681027,-76.956533,Hyattsville,East West Highway,20782
+node,8641642152,Five Guys,Five Guys,Maryland,38.5447551,-76.9842762,La Plata,Shining Willow Way,20646
+node,8837185769,Five Guys,Five Guys,Maryland,39.1548666,-76.7418089,Hanover,Dorchester Boulevard,21076
+node,9114988906,Five Guys,Five Guys,Maryland,39.2146622,-76.9337149,Clarksville,Clarksville Pike,21029
+node,9278457387,Five Guys,Five Guys,Maryland,39.1908503,-76.6113654,Glen Burnie,Ritchie Highway,21061
+node,9653869716,Five Guys,Five Guys,Maryland,38.9418153,-76.5615654,Edgewater,Solomons Island Road,21037
+node,9875328515,Shake Shack,Shake Shack,Maryland,39.2776933,-76.5621965,Baltimore,Boston Street,21224-5762
+node,9952552784,Five Guys,Five Guys,Maryland,39.4078385,-76.9492932,Eldersburg,Londontown Boulevard,21784
+node,10148451455,Five Guys,Five Guys,Maryland,39.3711956,-76.6104602,Baltimore,York Road,21212
+node,10207177444,Five Guys,Five Guys,Maryland,39.0276631,-76.6879569,Crofton,Crain Highway,21114
+node,10570749018,Shake Shack,Shake Shack,Maryland,39.0413173,-77.158795,Potomac,Tuckerman Lane,20854
+node,10572627371,Five Guys,Five Guys,Maryland,38.7187342,-76.6586414,Dunkirk,Ward Road,20754
+node,10710077891,Five Guys,Five Guys,Maryland,38.9435342,-76.7343886,Bowie,Town Center Boulevard,20716
+node,10712404069,Five Guys,Five Guys,Maryland,38.8051338,-76.9781542,Oxon Hill,Oxon Hill Road,20745
+node,10717965050,Five Guys,Five Guys,Maryland,38.783313,-76.8979375,Clinton,Old Branch Avenue,20735
+node,11108701898,Five Guys,Five Guys,Maryland,39.0173851,-77.2108834,Potomac,Falls Road,20854
+node,11473176002,McDonald's,McDonald's,Maryland,39.3898631,-77.3117657,Ijamsville,Stickleback Street,21754
+node,11917023166,Five Guys,Five Guys,Maryland,38.987463,-76.5463362,Annapolis,Annapolis Mall Road,21401
+node,11917031885,McDonald's,McDonald's,Maryland,39.0986,-76.802674,Laurel,Russett Green East,20724
+node,11917031913,Five Guys,Five Guys,Maryland,39.2653551,-76.7003404,Catonsville,Maiden Choice Lane,21228
+node,11923819346,Five Guys,Five Guys,Maryland,39.0283374,-77.1453019,Bethesda,Auto Park Drive,20817
+node,11923819347,McDonald's,McDonald's,Maryland,39.024035,-77.14591,Bethesda,Democracy Boulevard,20817
+node,11923819363,McDonald's,McDonald's,Maryland,39.03647,-77.054962,Wheaton,Veirs Mill Road,20895
+node,11923819366,McDonald's,McDonald's,Maryland,38.9682327,-76.957531,Hyattsville,East West Highway,20782
+node,11923907988,Five Guys,Five Guys,Maryland,38.624692,-76.915224,Waldorf,Plaza Way,20603
+node,11939387967,Five Guys,Five Guys,Maryland,39.6005278,-75.8040936,Elkton,East Pulaski Highway,21921
+node,12050368572,McDonald's,McDonald's,Maryland,38.4937385,-76.7743975,,Three Notch Road,20622-9801
+node,12256478665,Shake Shack,Shake Shack,Maryland,39.0244919,-77.1468347,,,
+node,12292471876,McDonald's,McDonald's,Maryland,39.5858772,-78.8404788,,McMullen Highway Southwest,21502
+node,12292527312,McDonald's,McDonald's,Maryland,39.6296336,-77.7828725,,Halfway Boulevard,21740
+node,12761537049,Shake Shack,Shake Shack,Maryland,38.9810649,-76.9387673,,,
+node,12901761601,McDonald's,McDonald's,Maryland,39.0486952,-77.1143086,North Bethesda,Rockville Pike,20852
+node,13589773609,Five Guys,Five Guys,Maryland,39.2867008,-76.5481719,Baltimore,Bayview Boulevard,21224
+node,13630809521,Shake Shack,Shake Shack,Maryland,38.7951093,-77.0082539,,,
+node,13958847019,Five Guys,Five Guys,Maryland,39.3275847,-76.6162345,,,
+node,14252773632,Shake Shack,Shake Shack,Maryland,38.9856456,-77.0954084,Bethesda,Old Georgetown Road,20814
+way,44998342,McDonald's,McDonald's,Maryland,39.151606,-77.06725034444445,Olney,Georgia Avenue,20832
+way,45715619,McDonald's,McDonald's,Maryland,39.07873026,-77.08022000000001,Silver Spring,Connecticuit Avenue,20906
+way,45751299,McDonald's,McDonald's,Maryland,39.09088774545455,-77.04705480909091,Silver Spring,Bel Pre Road,20906
+way,46677467,McDonald's,McDonald's,Maryland,39.04868694,-77.11434206,Rockville,Rockville Pike,20852
+way,46945209,McDonald's,McDonald's,Maryland,39.068175479999994,-77.12863918000001,Rockville,Rockville Pike,20852
+way,46973799,McDonald's,McDonald's,Maryland,39.12973168,-77.16752602000001,Rockville,Crabbs Branch Way,20855
+way,46975829,McDonald's,McDonald's,Maryland,39.05915789166667,-77.049643475,Silver Spring,Georgia Avenue,20906
+way,47158043,McDonald's,McDonald's,Maryland,39.05362348,-76.95428858,Silver Spring,Cherry Hill Road,20904
+way,49312592,McDonald's,McDonald's,Maryland,39.59553393,-76.84597568,Hampstead,Northwoods Trail,21074
+way,53256037,McDonald's,McDonald's,Maryland,39.38160058,-76.73120622000002,Pikesville,Reisterstown Road,21208
+way,58349078,McDonald's,McDonald's,Maryland,39.405045288888886,-76.81104933333332,Owings Mills,Groffs Mill Drive,21117
+way,63521756,McDonald's,McDonald's,Maryland,39.290078154545455,-77.20449324545456,Damascus,Ridge Road,20872
+way,63939454,McDonald's,McDonald's,Maryland,39.144950511764705,-77.2155778117647,Gaithersburg,Bureau Drive,20878
+way,63939802,McDonald's,McDonald's,Maryland,39.14412804444444,-77.41094758888889,Poolesville,Fisher Avenue,20837
+way,64142969,McDonald's,McDonald's,Maryland,39.14891268,-77.20697600000001,Gaithersburg,North Frederick Avenue,20877
+way,66209334,McDonald's,McDonald's,Maryland,39.05617754,-77.0818297,Wheaton,Viers Mill Road,20906
+way,70565595,McDonald's,McDonald's,Maryland,39.07437314,-77.11509584000001,Rockville,Viers Mill Road,20851
+way,74764094,McDonald's,McDonald's,Maryland,39.44184458888889,-76.6273891,Lutherville,York Road,21093
+way,79304360,McDonald's,McDonald's,Maryland,38.30521492,-76.65956288,Leonardtown,Merchants Lane,20650
+way,82203874,McDonald's,McDonald's,Maryland,39.49436435555556,-76.65021986666666,Cockeysville,York Road,21030
+way,84959520,McDonald's,McDonald's,Maryland,39.44974758888889,-76.81811187777777,Reisterstown,Reisterstown Road,21136
+way,98965977,McDonald's,McDonald's,Maryland,39.140619961904754,-77.22198648095238,Gaithersburg,Quince Orchard Road,20878
+way,100228372,McDonald's,McDonald's,Maryland,39.18078966,-77.26963837999999,Germantown,Middlebrook Road,20874
+way,107385300,McDonald's,McDonald's,Maryland,39.21019482857143,-76.93740742857143,Clarksville,Daybreak Circle,21029
+way,118407267,McDonald's,McDonald's,Maryland,39.1734236,-77.204250525,Montgomery Village,Montgomery Village Avenue,20886
+way,123535490,McDonald's,McDonald's,Maryland,38.965816999999994,-77.0018911,Takoma Park,New Hampshire Avenue,20912
+way,125108109,McDonald's,McDonald's,Maryland,39.262451366666674,-76.52666142222223,Dundalk,Dundalk Avenue,21222
+way,125438159,McDonald's,McDonald's,Maryland,39.32326729166667,-76.60993580833333,Baltimore,East 29th Street,21218
+way,126454770,McDonald's,McDonald's,Maryland,39.34286491428571,-76.5685327,Baltimore,Harford Road,21214
+way,128366924,McDonald's,McDonald's,Maryland,39.2769311,-76.83256496,Ellicott City,Baltimore National Pike,21042
+way,130651769,McDonald's,McDonald's,Maryland,39.1102778,-76.93346460000001,Burtonsville,Old Columbia Pike,20866
+way,130874855,McDonald's,McDonald's,Maryland,39.17202914,-77.15345236,Gaithersburg,Woodfield Road,20879
+way,134010151,McDonald's,McDonald's,Maryland,39.63121358,-78.75459086000001,Cumberland,West Industrial Boulevard,21502
+way,135329356,McDonald's,McDonald's,Maryland,39.50266858571428,-76.32756718571429,Bel Air,Emmorton Road,21014
+way,139995082,McDonald's,McDonald's,Maryland,38.84372724,-76.95051115999999,Hillcrest Heights,Branch Avenue,20748
+way,143602917,McDonald's,McDonald's,Maryland,39.03866291428572,-76.99043338571428,Silver Spring,New Hampshire Avenue,20904
+way,143932175,McDonald's,McDonald's,Maryland,39.25187382857143,-76.81607585714285,Ellicott City,Montgomery Road,21042
+way,144005720,McDonald's,McDonald's,Maryland,39.62765418,-77.76557507999999,Hagerstown,Massey Boulevard,21740
+way,144055483,McDonald's,McDonald's,Maryland,39.209550279999995,-76.79967694,Columbia,Snowden River Parkway,21045
+way,146019767,McDonald's,McDonald's,Maryland,39.19157385789474,-76.68234145263156,Linthicum Heights,Elkridge Landing Road,21090
+way,146228888,McDonald's,McDonald's,Maryland,39.1969596,-76.8189447,Columbia,Dobbin Road,21045
+way,147027150,McDonald's,McDonald's,Maryland,39.221860344444444,-76.88935174444444,Columbia,Harpers Farm Road,21044
+way,147494729,McDonald's,McDonald's,Maryland,39.1862149,-76.84489805999999,Columbia,Cradlerock Way,21045
+way,149165774,McDonald's,McDonald's,Maryland,39.27260722222222,-76.72755007777778,Catonsville,Frederick Road,21228
+way,149490189,McDonald's,McDonald's,Maryland,39.396523522222225,-76.56520806666667,Loch Raven,East Joppa Road,21286
+way,149677147,McDonald's,McDonald's,Maryland,39.40882583,-76.60883872,Towson,York Road,21204
+way,150553346,McDonald's,McDonald's,Maryland,39.16834298,-76.78372462,Jessup,Pocomoke Avenue,20794
+way,151362873,McDonald's,McDonald's,Maryland,39.65375822,-77.75788428000001,Hagerstown,Garland Groh Boulevard,21740
+way,153899679,McDonald's,McDonald's,Maryland,38.33023376,-75.61191668000001,Salisbury,North Fruitland Boulevard,21801
+way,154003046,McDonald's,McDonald's,Maryland,38.41636544,-75.56512742,Salisbury,North Salisbury Boulevard,21801
+way,154048842,McDonald's,McDonald's,Maryland,38.36705956000001,-75.54832214000001,Salisbury,Tilghman Road,21801
+way,156126242,McDonald's,McDonald's,Maryland,39.31348076,-76.74911691999999,Baltimore,Belmont Avenue,21207
+way,156828760,McDonald's,McDonald's,Maryland,39.28466482,-76.7524512,Catonsville,North Rolling Road,21228
+way,157632852,McDonald's,McDonald's,Maryland,39.397638671428574,-76.54044814285713,Baltimore,East Joppa Road,21234
+way,160182714,McDonald's,McDonald's,Maryland,39.70341996,-77.31673652,,,
+way,160207446,McDonald's,McDonald's,Maryland,39.61355368,-77.41877732,Thurmont,Frederick Road,21788
+way,160841767,McDonald's,McDonald's,Maryland,39.28859822,-76.72751542,Catonsville,Baltimore National Pike,21228
+way,161622225,McDonald's,McDonald's,Maryland,39.66241584000001,-77.70394668,Hagerstown,Northern Avenue,21742
+way,162681617,McDonald's,McDonald's,Maryland,39.32569394000001,-77.34901016,Urbana,Urbana Pike,21704-7771
+way,164270529,McDonald's,McDonald's,Maryland,39.38495768,-77.25672256,New Market,Morning Gate Lane,21774
+way,166502792,McDonald's,McDonald's,Maryland,39.15316952857143,-76.72600771428571,Hanover,Arundel Mills Boulevard,21076
+way,168228874,Five Guys,Five Guys,Maryland,39.396589240000004,-76.58432361999999,Towson,Goucher Boulevard,21286
+way,169294736,McDonald's,McDonald's,Maryland,39.20403792727273,-77.2445032,Germantown,Frederick Road,20876
+way,169924669,McDonald's,McDonald's,Maryland,39.363273276470586,-77.16456796470588,,,
+way,170164977,McDonald's,McDonald's,Maryland,39.11723842352941,-77.25180987058823,Gaithersburg,Darnestown Road,20878
+way,170221639,McDonald's,McDonald's,Maryland,39.37394978,-77.41100988000001,Frederick,Buckeystown Pike,21704
+way,171049954,McDonald's,McDonald's,Maryland,39.15627282857143,-77.16470078571429,Gaithersburg,Flower Hill Way,20879
+way,171302400,McDonald's,McDonald's,Maryland,39.37372681111111,-76.50863607777778,Nottingham,Belair Road,21236
+way,171968736,McDonald's,McDonald's,Maryland,39.08170418000001,-76.68888368,Odenton,Annapolis Road,21113
+way,174830205,McDonald's,McDonald's,Maryland,39.147956140000005,-76.90831958,Fulton,Westside Boulevard,20759
+way,175148979,McDonald's,McDonald's,Maryland,39.110572379999994,-76.83652925999999,Laurel,Washington Boulevard North,20723
+way,175330267,McDonald's,McDonald's,Maryland,39.119313600000005,-76.85065472,Laurel,All Saints Road,20723
+way,175508487,McDonald's,McDonald's,Maryland,39.52345526,-76.18464777333334,Aberdeen,Beards Hill Road,21001
+way,176342796,McDonald's,McDonald's,Maryland,38.98932704,-76.82310294,Seabrook,Greenbelt Road,20706
+way,177019004,McDonald's,McDonald's,Maryland,39.35001246,-77.06801148,Woodbine,Lisbon Center Drive,21797
+way,177601080,McDonald's,McDonald's,Maryland,39.293060457142865,-76.65666692857143,Baltimore,West Franklin Street,21223
+way,180073120,McDonald's,McDonald's,Maryland,39.347722319999995,-76.69376856,Baltimore,Mortimer Avenue,21215
+way,180420403,McDonald's,McDonald's,Maryland,39.07809376,-76.54538552,Severna Park,Ritchie Highway,21146
+way,184446838,McDonald's,McDonald's,Maryland,38.81488448181818,-76.99776964545457,Forest Heights,Livingston Road,20745
+way,184471918,McDonald's,McDonald's,Maryland,38.964149130769236,-76.93950510769231,Riverdale,Baltimore Boulevard,20737
+way,185707012,McDonald's,McDonald's,Maryland,39.2091917,-76.72379722000001,Elkridge,Washington Boulevard,21075
+way,185915302,McDonald's,McDonald's,Maryland,39.337490133333326,-77.6405801,Knoxville,Jefferson Pike,21758
+way,186282429,McDonald's,McDonald's,Maryland,39.498982133333335,-77.5669759,Myersville,Myersville Road,21773
+way,190681781,McDonald's,McDonald's,Maryland,39.3557242,-76.76502794,Windsor Mill,Liberty Road,21244
+way,191858855,McDonald's,McDonald's,Maryland,39.31514192,-76.54474472,Baltimore,Moravia Road,21206
+way,193174537,McDonald's,McDonald's,Maryland,39.02584267647058,-76.44431714705881,Annapolis,Whitehall Road,21409
+way,193198538,McDonald's,McDonald's,Maryland,38.97662678571429,-76.28929002857141,,,
+way,193817130,McDonald's,McDonald's,Maryland,38.56454842222222,-76.06610637777777,Cambridge,Sunburst Highway,21613
+way,194416492,McDonald's,McDonald's,Maryland,38.214276139999996,-75.70108266,,Brittingham Lane,21853
+way,194720363,McDonald's,McDonald's,Maryland,39.38470685714286,-76.57784271428571,Baltimore,Loch Raven Boulevard,21286
+way,195671444,McDonald's,McDonald's,Maryland,38.62185978,-76.90177504,Waldorf,Leonardtown Road,20601
+way,196040600,McDonald's,McDonald's,Maryland,39.25699414,-76.66383952,Halethorpe,Washington Boulevard,21227
+way,197683920,McDonald's,McDonald's,Maryland,39.312528799999995,-76.73768088571428,Baltimore,Security Boulevard,21207
+way,200931405,McDonald's,McDonald's,Maryland,39.39003395714286,-77.40887757142858,Frederick,Grove Road,21704
+way,201232018,McDonald's,McDonald's,Maryland,39.64883666153847,-77.15746104615383,Taneytown,East Baltimore Street,21787
+way,202502231,McDonald's,McDonald's,Maryland,38.42869621999999,-75.0559826,Ocean City,Coastal Highway,21842
+way,203938732,McDonald's,McDonald's,Maryland,39.37828732727273,-76.45923657272728,Nottingham,Cordon Way,21236
+way,206883724,McDonald's,McDonald's,Maryland,39.079309957142854,-76.54862778571429,Severna Park,Baltimore Annapolis Highway,21146
+way,207902327,McDonald's,McDonald's,Maryland,39.119471999999995,-76.51674791428572,Pasadena,Magothy Beach Road,21122
+way,209254901,McDonald's,McDonald's,Maryland,39.3674124,-76.71670309999999,Pikesville,Reisterstown Road,21208
+way,214132976,McDonald's,McDonald's,Maryland,39.37507443333333,-76.81120074444445,Randallstown,Liberty Road,21133
+way,214681455,McDonald's,McDonald's,Maryland,39.17207384,-76.63227376,Glen Burnie,Baltimore Annapolis Boulevard,21061
+way,215668572,McDonald's,McDonald's,Maryland,38.99643772,-76.90530032000001,Berwyn Heights,Greenbelt Road,20740
+way,215676781,McDonald's,McDonald's,Maryland,39.14528084,-76.80960769999999,Jessup,Washington Boulevard,20794
+way,220033923,McDonald's,McDonald's,Maryland,39.14681122857143,-77.27425898571428,Germantown,Mateny Road,20874
+way,220410640,McDonald's,McDonald's,Maryland,38.992181457142856,-76.93301931428572,College Park,Baltimore Avenue,20740
+way,220638250,McDonald's,McDonald's,Maryland,38.54575944,-76.9844046,La Plata,Drury Drive,20646
+way,221548908,McDonald's,McDonald's,Maryland,39.03964352,-77.05739781999999,Kensington,University Boulevard,20895-1914
+way,224179539,McDonald's,McDonald's,Maryland,38.80459772857143,-76.97623635714285,Oxon Hill,Oxon Hill Road,20745
+way,224192826,McDonald's,McDonald's,Maryland,38.784669442857144,-76.89416044285714,Clinton,Old Alexandria Ferry Road,20735-1738
+way,224444210,McDonald's,McDonald's,Maryland,38.82180606,-76.88653298,Morningside,Allentown Road,20746
+way,224682806,McDonald's,McDonald's,Maryland,38.995162428571426,-77.03024852857143,Silver Spring,Colesville Road,20910
+way,224703296,McDonald's,McDonald's,Maryland,38.92781618571428,-76.88122524285714,Greater Landover,Landover Road,20785
+way,224818387,McDonald's,McDonald's,Maryland,39.02781132857143,-76.91674222857144,Beltsville,Baltimore Avenue,20705
+way,225875367,McDonald's,McDonald's,Maryland,38.65516759999999,-76.87826574,Waldorf,Crain Highway,20601
+way,226961413,McDonald's,McDonald's,Maryland,39.27160995,-76.60213935,Baltimore,East Fort Avenue,21230
+way,227365469,McDonald's,McDonald's,Maryland,39.36859986,-76.45102984,Nottingham,Campbell Boulevard,21236
+way,227502428,McDonald's,McDonald's,Maryland,39.491597760000005,-76.39541012,Fallston,Belair Road,21047
+way,227556213,McDonald's,McDonald's,Maryland,39.501612619999996,-79.32815023999999,Oakland,Garrett Highway,21550
+way,227975035,McDonald's,McDonald's,Maryland,39.399533057142854,-76.93272184285715,Eldersburg,Liberty Road,21784
+way,230594254,McDonald's,McDonald's,Maryland,38.850649475,-76.92213177499998,Suitland,Silverhill Road,20746
+way,230622350,McDonald's,McDonald's,Maryland,38.89405419999999,-75.82153962,Denton,North 6th Street,21629
+way,233075512,McDonald's,McDonald's,Maryland,38.82357794,-76.73750084000001,Upper Marlboro,Marlboro Pike,20772
+way,233076029,McDonald's,McDonald's,Maryland,38.76055384,-76.80717302000001,Upper Marlboro,Crain Highway,20772
+way,233194641,McDonald's,McDonald's,Maryland,38.961296960000006,-76.86207558,Lanham,Annapolis Road,20706
+way,234046337,McDonald's,McDonald's,Maryland,39.09407506,-76.85506992,Laurel,Baltimore Avenue,20707
+way,234047827,McDonald's,McDonald's,Maryland,39.098687,-76.80653361428571,Laurel,Laurel Fort Meade Road,20724
+way,235238348,McDonald's,McDonald's,Maryland,38.98948462,-76.98714546,Langley Park,New Hampshire Avenue,20783-4609
+way,237055995,McDonald's,McDonald's,Maryland,38.9496489,-76.71882444,Bowie,North West Crain Highway,20716
+way,238911384,McDonald's,McDonald's,Maryland,39.60058366,-75.8273,Elkton,East Pulaski Highway,21921
+way,240726659,McDonald's,McDonald's,Maryland,38.61565344,-76.92280108,Waldorf,Mall Circle,20603
+way,241061105,McDonald's,McDonald's,Maryland,38.629279280000006,-76.90666308,Waldorf,Crain Highway,20601
+way,241880679,McDonald's,McDonald's,Maryland,38.7666311,-76.88635928,Clinton,Stuart Lane,20735-2742
+way,241987007,McDonald's,McDonald's,Maryland,38.72573998,-76.99109488,Fort Washington,East Swan Creek,20744
+way,242336018,McDonald's,McDonald's,Maryland,38.361141780000004,-75.07387673999999,,Philadelphia Avenue,21842
+way,243582099,McDonald's,McDonald's,Maryland,38.81376678,-76.96413678,Oxon Hill,Saint Barnabas Road,20745
+way,245018386,Five Guys,Five Guys,Maryland,39.09772908,-76.84971736,Laurel,Baltimore Avenue,20707
+way,246251723,McDonald's,McDonald's,Maryland,38.94002168,-76.90745951999999,Landover Hills,Annapolis Road,20784
+way,246408555,McDonald's,McDonald's,Maryland,38.98458898,-76.97071442000001,Hyattsville,University Boulevard,20783-2660
+way,246556880,McDonald's,McDonald's,Maryland,38.93629012,-76.94684912,Colmar Manor,Bladensburg Road,20722
+way,247124509,McDonald's,McDonald's,Maryland,38.7255288,-76.65930986666666,Dunkirk,Town Center Boulevard,20754
+way,247146934,McDonald's,McDonald's,Maryland,39.33632478,-76.48996730000002,Rosedale,Petrie Way,21237
+way,249585606,McDonald's,McDonald's,Maryland,39.55341697058824,-76.1007344117647,Havre de Grace,Pulaski Highway,21078
+way,250886308,McDonald's,McDonald's,Maryland,38.94890098,-76.49102694000001,Annapolis,Bay Ridge Road,21403
+way,253076452,McDonald's,McDonald's,Maryland,39.310700312499996,-76.61709941250001,Baltimore,West North Avenue,21201
+way,257715845,McDonald's,McDonald's,Maryland,39.461999260000006,-76.31786882,Abingdon,Constant Friendship Boulevard,21009
+way,259150545,McDonald's,McDonald's,Maryland,39.651041199999995,-78.91055594,Frostburg,National Highway,21532
+way,259152219,McDonald's,McDonald's,Maryland,39.63636594285715,-78.83769488571428,La Vale,National Highway,21502
+way,265532397,McDonald's,McDonald's,Maryland,39.02295304999999,-76.6938938375,Gambrills,Route 3 South,21054
+way,273397494,McDonald's,McDonald's,Maryland,38.980563100000005,-76.52764140000001,Annapolis,West Street,21401
+way,273941346,McDonald's,McDonald's,Maryland,39.31345981538462,-76.46447866923077,Essex,Eastern Boulevard,21221
+way,276304671,McDonald's,McDonald's,Maryland,39.047838584615384,-76.93746758461539,Beltsville,Powder Mill Road,20705
+way,277700857,McDonald's,McDonald's,Maryland,39.2702991,-76.68078145999999,Baltimore,Wilkens Avenue,21229
+way,289232374,McDonald's,McDonald's,Maryland,38.55126866,-76.59223716,,North Solomons Island Road,
+way,294583888,McDonald's,McDonald's,Maryland,39.602900516666665,-77.72866471666667,Hagerstown,Sharpsburg Pike,21740
+way,298923642,McDonald's,McDonald's,Maryland,39.33790500555555,-76.40260640555556,Middle River,Eastern Boulevard,21220
+way,299100975,McDonald's,McDonald's,Maryland,39.338778500000004,-76.50567152777779,Rosedale,Kenwood Avenue,21237
+way,299154584,McDonald's,McDonald's,Maryland,39.26917590000001,-76.50040682307691,Dundalk,Wise Avenue,21222
+way,299188372,McDonald's,McDonald's,Maryland,39.336673045,-76.712927435,Gwynn Oak,Liberty Road,21207
+way,305941826,McDonald's,McDonald's,Maryland,39.13459824285714,-76.58540857142859,Glen Burnie,Baltimore Annapolis Boulevard,21061
+way,310314329,McDonald's,McDonald's,Maryland,38.79261966,-76.92897923999999,Fort Washington,Allentown Road,20744
+way,310536220,McDonald's,McDonald's,Maryland,38.07480700000001,-75.55915614,Pokomoke City,Linden Avenue,
+way,311149605,McDonald's,McDonald's,Maryland,39.333651814285716,-76.44512064285713,Middle River,Martin Boulevard,21220
+way,314011226,McDonald's,McDonald's,Maryland,39.44629012,-77.39376331999999,Frederick,Osprey Way,21701
+way,316675055,McDonald's,McDonald's,Maryland,39.47927412,-76.24811694,Belcamp,Riverside Parkway,21017
+way,317135324,McDonald's,McDonald's,Maryland,39.43607036,-76.30611825999999,Edgewood,Pulaski Highway,21040
+way,319047324,McDonald's,McDonald's,Maryland,39.43098134615385,-77.42112956153845,Frederick,West 7th Street,21702
+way,321227905,McDonald's,McDonald's,Maryland,39.07607932,-77.00093863999999,Silver Spring,East Randolph Road,20904
+way,321750762,McDonald's,McDonald's,Maryland,39.04008618,-76.67223138,Gambrills,Crain Highway,21054
+way,328683366,McDonald's,McDonald's,Maryland,39.4397151,-77.43800232,Frederick,Yellow Spring Road,21702
+way,336177326,McDonald's,McDonald's,Maryland,39.34295314285714,-76.54411619999999,Baltimore,Belair Road,21206
+way,336203535,McDonald's,McDonald's,Maryland,39.30939531764706,-76.5619807882353,Baltimore,Erdman Avenue,21213
+way,336309005,McDonald's,McDonald's,Maryland,39.313729915,-76.59613207,Baltimore,North Broadway,21213
+way,336353363,McDonald's,McDonald's,Maryland,39.35037824,-76.6100988,Baltimore,York Road,21212
+way,336422045,McDonald's,McDonald's,Maryland,39.33560003636364,-76.63671217272726,Baltimore,Falls Road,21211
+way,336521152,McDonald's,McDonald's,Maryland,39.33942725000001,-76.66799602,Baltimore,Reisterstown Road,21215
+way,337087840,McDonald's,McDonald's,Maryland,39.28055397222223,-76.67137636666668,Baltimore,Frederick Avenue,21229
+way,337476027,McDonald's,McDonald's,Maryland,39.29579219444444,-76.56913646666665,Baltimore,Pulaski Highway,21224
+way,338029402,McDonald's,McDonald's,Maryland,39.29033336666667,-76.61924819444444,Baltimore,North Howard Street,21201
+way,339232464,McDonald's,McDonald's,Maryland,39.082809485714286,-76.94731222857142,Silver Spring,Outlet Drive,20904
+way,340544210,McDonald's,McDonald's,Maryland,39.278851519999996,-76.54664475,Baltimore,O'Donnell Street Cut Off,21224
+way,345304785,McDonald's,McDonald's,Maryland,39.19608594,-76.59832004,Glen Burnie,East Ordnance Road,21060
+way,345304788,McDonald's,McDonald's,Maryland,39.18645418,-76.61339374,Glen Burnie,Ritchie Highway,21061
+way,347944386,McDonald's,McDonald's,Maryland,38.93026208846155,-76.56619118461539,Edgewater,Mitchells Chance Road,21037
+way,354420518,McDonald's,McDonald's,Maryland,39.13730154444445,-76.68673597777777,Severn,Reece Road,21144-1101
+way,357017302,McDonald's,McDonald's,Maryland,39.02931367894736,-76.5049192105263,Arnold,Ritchie Highway,21012
+way,357290205,McDonald's,McDonald's,Maryland,38.29657372857143,-76.50812158571429,,,
+way,367183669,McDonald's,McDonald's,Maryland,38.96474751111111,-77.10437904444444,Bethesda,River Road,20816
+way,367308548,McDonald's,McDonald's,Maryland,39.1177818,-76.634158,Millersville,Old Mill Road,21108
+way,368467242,McDonald's,McDonald's,Maryland,38.345746180000006,-76.46108724000001,Solomons,Hg Trueman Road,20688
+way,379381253,McDonald's,McDonald's,Maryland,39.63959624,-77.71402268,Hagerstown,East Washington Street,21740
+way,379491724,McDonald's,McDonald's,Maryland,39.6141122,-77.69196324285714,Hagerstown,Dual Highway,21740
+way,389730939,McDonald's,McDonald's,Maryland,39.56808722222222,-76.97871202222223,Westminster,Baltimore Boulevard,21157
+way,432448917,McDonald's,McDonald's,Maryland,39.6046174,-77.8081639888889,,East Potomac Street,21795-1203
+way,436711483,McDonald's,McDonald's,Maryland,38.98760779999999,-76.54921959999999,Annapolis,Generals Highway,21401
+way,451785314,McDonald's,McDonald's,Maryland,39.40762555714286,-77.43016534285714,Frederick,South Jefferson Street,21701
+way,460784789,McDonald's,McDonald's,Maryland,39.41098422941177,-79.40480740000001,,North 3rd Street,
+way,472364528,Five Guys,Five Guys,Maryland,39.44714444,-77.38409648000001,Frederick,Kingfisher Drive,21701
+way,473382305,McDonald's,McDonald's,Maryland,38.7819166,-76.08197682,Easton,Marlboro Avenue,21601
+way,473673053,McDonald's,McDonald's,Maryland,39.42161375714286,-77.46727032857143,Frederick,Garrett Drive,21702
+way,486417969,McDonald's,McDonald's,Maryland,38.677310139999996,-76.87456253999999,Brandywine,Crain Highway,20613
+way,520954788,McDonald's,McDonald's,Maryland,38.45695023999999,-75.55736442,Delmar,Sussex Highway,19940
+way,527399897,McDonald's,McDonald's,Maryland,39.223953511764705,-76.6587286,Linthicum,Nursery Road,21090
+way,532454074,McDonald's,McDonald's,Maryland,39.165043892,-76.621791084,Glen Burnie,Ritchie Highway,21061
+way,550905027,McDonald's,McDonald's,Maryland,39.6883478,-77.73127752,Hagerstown,Maugans Avenue,21742
+way,556572241,McDonald's,McDonald's,Maryland,38.78970778,-77.01387192,Oxon Hill,North Cove Terrace,20745
+way,568778456,Shake Shack,Shake Shack,Maryland,39.21678604,-76.8631044,Columbia,Little Patuxent Parkway,21044
+way,573290882,Five Guys,Five Guys,Maryland,39.5642119,-76.97580884,Westminster,Jermor Lane,21157
+way,581572255,Five Guys,Five Guys,Maryland,39.31241854,-76.75555341999998,Windsor Mill,Security Boulevard,21244
+way,589352134,McDonald's,McDonald's,Maryland,38.34464984,-75.1657895,,,
+way,613415944,McDonald's,McDonald's,Maryland,38.901369325,-76.900549675,Seat Pleasant,Martin Luther King Jr. Highway,20743
+way,613426758,McDonald's,McDonald's,Maryland,38.902392266666666,-76.83651328888888,Upper Marlboro,Largo Center Drive,20774
+way,613455379,McDonald's,McDonald's,Maryland,38.890893319999996,-76.85428986000001,Hyattsville,Central Avenue,20785
+way,613485473,McDonald's,McDonald's,Maryland,38.889302710526316,-76.86211827894736,Capitol Heights,Ritchie Road,20743
+way,613496491,McDonald's,McDonald's,Maryland,38.873126081818185,-76.93120271818181,Capitol Heights,Marlboro Pike,20743
+way,613508655,McDonald's,McDonald's,Maryland,38.8684514,-76.8924728923077,Capitol Heights,Addison Road South,20743
+way,613832874,McDonald's,McDonald's,Maryland,38.90008305238096,-76.79522508095238,Bowie,Central Avenue,20721
+way,614523762,McDonald's,McDonald's,Maryland,38.86648079333334,-76.85082538,Capitol Heights,Ritchie Station Court,20743
+way,614580732,McDonald's,McDonald's,Maryland,38.844574342857136,-76.89080901428572,Forestville,Chavez Lane,20747
+way,620530483,McDonald's,McDonald's,Maryland,39.526409320000006,-76.353621855,Bel Air,Baltimore Pike,21014
+way,627282059,McDonald's,McDonald's,Maryland,38.377184590909096,-75.16513108181817,,,
+way,629142048,McDonald's,McDonald's,Maryland,39.557426041666666,-76.37059093333333,Bel Air,Red Pump Road,21014
+way,668789373,McDonald's,McDonald's,Maryland,39.418853885714285,-77.44946495714287,Frederick,West Patrick Street,21702
+way,681284793,McDonald's,McDonald's,Maryland,38.779536033333336,-76.06084061111112,,,
+way,686997925,McDonald's,McDonald's,Maryland,39.49750272,-76.17700478,Aberdeen,South Philadelphia Boulevard,21001
+way,687038408,McDonald's,McDonald's,Maryland,39.031772180000004,-76.07622458,Centreville,Centreville Road,21617
+way,689494225,McDonald's,McDonald's,Maryland,39.698308742857144,-76.05572521428573,Rising Sun,Rising Sun Town Center,21911
+way,690110204,McDonald's,McDonald's,Maryland,39.566964842857146,-76.35469245714285,Bel Air,Conowingo Road,21014
+way,691127900,McDonald's,McDonald's,Maryland,39.554487775,-76.28710414999999,Bel Air,Churchville Road,21015
+way,700153722,Five Guys,Five Guys,Maryland,39.27708114,-76.50343468,Dundalk,Merritt Boulevard,21222
+way,704091896,McDonald's,McDonald's,Maryland,39.2303906,-76.07191120000002,Chestertown,Washington Avenue,21620
+way,731243508,McDonald's,McDonald's,Maryland,39.483327700000004,-77.34623147142858,Walkersville,East Frederick Street,21793
+way,741762180,McDonald's,McDonald's,Maryland,38.69690960526315,-75.78725569473686,,,
+way,763509037,McDonald's,McDonald's,Maryland,39.60796065333333,-75.9471526,North East,Pulaski Highway,21901
+way,866144315,McDonald's,McDonald's,Maryland,39.48064984,-79.04010198,,,
+way,931756201,McDonald's,McDonald's,Maryland,38.628054559999995,-77.0721872,Bryans Road,Marshall Hall Road,20616
+way,961081257,McDonald's,McDonald's,Maryland,38.53672171428571,-76.9844458142857,La Plata,Crain Highway,20646-4209
+way,968571922,McDonald's,McDonald's,Maryland,38.95651888,-76.82617922,Bowie,Martin Luther King Jr Highway,20720
+way,977104011,McDonald's,McDonald's,Maryland,39.2880782,-76.53662497272727,Baltimore,Eastern Avenue,21224
+way,996207508,McDonald's,McDonald's,Maryland,38.97593713333333,-76.31182387777777,Stevensville,Thompson Creek Mall,21666
+way,1002115544,Five Guys,Five Guys,Maryland,39.144052800000004,-77.21965558,Gaithersburg,Quince Orchard Road,20878
+way,1073511166,McDonald's,McDonald's,Maryland,39.272061519999994,-76.47098054,Dundalk,North Point Boulevard,21222
+way,1114761168,McDonald's,McDonald's,Maryland,39.65271742,-78.75958096000001,Cumberland,Queen City Drive,21502
+way,1118767765,McDonald's,McDonald's,Maryland,39.15716354,-76.51679290000001,Pasadena,Fort Smallwood Road,21122
+way,1120241289,McDonald's,McDonald's,Maryland,39.635760372727276,-75.80794803636364,Elkton,Belle Hill Road,21921
+way,1127642757,McDonald's,McDonald's,Maryland,39.40610098,-77.39050802,Frederick,Monocacy Boulevard,21701
+way,1174892813,McDonald's,McDonald's,Maryland,39.40079598,-76.47854056,Nottingham,Belair Road,21236
+way,1191319871,McDonald's,McDonald's,Maryland,39.13055916666667,-76.55718053333334,Pasadena,Mountain Road,21122
+way,1218920797,Five Guys,Five Guys,Maryland,39.21465884285715,-76.86059382857141,Columbia,Little Patuxent Parkway,21044
+way,1218920814,McDonald's,McDonald's,Maryland,39.21478853333334,-76.86182235,Columbia,Little Patuxent Parkway,21044
+way,1236120333,McDonald's,McDonald's,Maryland,38.75706966,-76.99455952000001,Fort Washington,Livingston Road,20744-4918
+way,1279448033,McDonald's,McDonald's,Maryland,39.22442348,-76.61320925999999,Baltimore,Ritchie Highway,21225
+way,1322608943,Shake Shack,Shake Shack,Maryland,39.12415301428572,-77.23653125714284,Gaithersburg,Kentlands Place,20878
+way,1332524315,Five Guys,Five Guys,Maryland,39.08615502857143,-77.1522497,Rockville,Gibbs Street,20850
+way,1426678018,Five Guys,Five Guys,Maryland,38.441756445454544,-75.05381201818183,Ocean City,Coastal Highway,21842
+way,1569180759,McDonald's,McDonald's,Maryland,39.291571499999996,-76.50798377142858,Baltimore,Northpoint Boulevard,21224
+way,1578792073,McDonald's,McDonald's,Maryland,39.34102232,-76.59281962,Baltimore,Havenwood Road,21218

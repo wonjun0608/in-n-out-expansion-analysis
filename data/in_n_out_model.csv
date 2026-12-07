@@ -1,1397 +1,1397 @@
-city_state,state_fips,place_geoid,population,median_household_income,competitor_count,has_brand
-"Anthem CDP, Arizona",04,0402430,22584.0,120613.0,2,0
-"Apache Junction city, Arizona",04,0402830,41058.0,60975.0,1,0
-"Arizona City CDP, Arizona",04,0403530,9543.0,66420.0,0,0
-"Avondale city, Arizona",04,0404720,92477.0,86123.0,7,1
-"Avra Valley CDP, Arizona",04,0404880,6277.0,54132.0,0,0
-"Benson city, Arizona",04,0405770,5417.0,49346.0,1,0
-"Buckeye city, Arizona",04,0407940,104923.0,99486.0,6,1
-"Bullhead City city, Arizona",04,0408220,42496.0,50556.0,3,0
-"Camp Verde town, Arizona",04,0409690,12521.0,69203.0,1,0
-"Casa Grande city, Arizona",04,0410530,60905.0,69983.0,5,1
-"Casas Adobes CDP, Arizona",04,0410670,72059.0,83683.0,2,0
-"Catalina CDP, Arizona",04,0411160,6489.0,78207.0,1,0
-"Catalina Foothills CDP, Arizona",04,0411230,52593.0,115304.0,1,0
-"Cave Creek town, Arizona",04,0411300,5091.0,107067.0,0,0
-"Chandler city, Arizona",04,0412000,280136.0,108095.0,17,1
-"Chino Valley town, Arizona",04,0412840,13602.0,61237.0,1,0
-"Citrus Park CDP, Arizona",04,0413820,5115.0,141026.0,0,0
-"Coolidge city, Arizona",04,0415500,16636.0,67023.0,1,0
-"Corona de Tucson CDP, Arizona",04,0416030,9566.0,132568.0,0,0
-"Cottonwood city, Arizona",04,0416410,12580.0,48448.0,1,0
-"Doney Park CDP, Arizona",04,0419740,6253.0,104967.0,0,0
-"Douglas city, Arizona",04,0420050,15981.0,42019.0,1,0
-"Drexel Heights CDP, Arizona",04,0420540,27675.0,73508.0,2,0
-"El Mirage city, Arizona",04,0422220,36088.0,78050.0,0,0
-"Eloy city, Arizona",04,0422360,17433.0,55736.0,1,0
-"Flagstaff city, Arizona",04,0423620,76445.0,71512.0,6,1
-"Florence town, Arizona",04,0423760,25570.0,79644.0,2,0
-"Flowing Wells CDP, Arizona",04,0423960,16559.0,39774.0,0,0
-"Fort Mohave CDP, Arizona",04,0424895,15715.0,64815.0,1,0
-"Fortuna Foothills CDP, Arizona",04,0425030,28896.0,60474.0,2,0
-"Fountain Hills town, Arizona",04,0425300,23789.0,112654.0,1,0
-"Gilbert town, Arizona",04,0427400,280262.0,122551.0,19,1
-"Glendale city, Arizona",04,0427820,252833.0,73530.0,13,0
-"Globe city, Arizona",04,0428030,7195.0,69170.0,1,0
-"Gold Canyon CDP, Arizona",04,0428140,13107.0,93377.0,1,0
-"Golden Valley CDP, Arizona",04,0428195,8567.0,42585.0,0,0
-"Goodyear city, Arizona",04,0428380,107645.0,103319.0,13,0
-"Green Valley CDP, Arizona",04,0429710,22114.0,62063.0,1,0
-"Guadalupe town, Arizona",04,0430270,5272.0,51354.0,0,0
-"Kingman city, Arizona",04,0437620,34375.0,61792.0,3,1
-"Lake Havasu City city, Arizona",04,0439370,58359.0,70148.0,3,1
-"Litchfield Park city, Arizona",04,0441330,6916.0,126250.0,1,0
-"Marana town, Arizona",04,0444270,56938.0,112606.0,8,1
-"Maricopa city, Arizona",04,0444410,67163.0,96391.0,4,0
-"Mesa city, Arizona",04,0446000,511764.0,82752.0,37,1
-"New Kingman-Butler CDP, Arizona",04,0449270,13993.0,40949.0,0,0
-"New River CDP, Arizona",04,0449360,18240.0,134289.0,0,0
-"Nogales city, Arizona",04,0449640,19841.0,43214.0,2,0
-"Oro Valley town, Arizona",04,0451600,48162.0,107117.0,3,1
-"Page city, Arizona",04,0451810,7345.0,88826.0,1,0
-"Paradise Valley town, Arizona",04,0452930,12611.0,247159.0,0,0
-"Payson town, Arizona",04,0453700,16622.0,67710.0,2,0
-"Peoria city, Arizona",04,0454050,196906.0,95815.0,15,1
-"Phoenix city, Arizona",04,0455000,1642323.0,81332.0,93,1
-"Picture Rocks CDP, Arizona",04,0455300,9448.0,61634.0,0,0
-"Prescott city, Arizona",04,0457380,47400.0,70874.0,5,1
-"Prescott Valley town, Arizona",04,0457450,49179.0,74569.0,3,0
-"Queen Creek town, Arizona",04,0458150,71867.0,141978.0,9,1
-"Rincon Valley CDP, Arizona",04,0460120,6512.0,132098.0,0,0
-"Rio Rico CDP, Arizona",04,0460180,22017.0,61348.0,0,0
-"Saddlebrooke CDP, Arizona",04,0461940,13085.0,88686.0,0,0
-"Safford city, Arizona",04,0462000,10239.0,65647.0,1,0
-"Sahuarita town, Arizona",04,0462140,35862.0,104680.0,2,0
-"San Luis city, Arizona",04,0463470,37337.0,59400.0,1,0
-"San Tan Valley CDP, Arizona",04,0464210,109189.0,96713.0,4,1
-"Scottsdale city, Arizona",04,0465000,243821.0,110886.0,16,1
-"Sedona city, Arizona",04,0465350,9777.0,73738.0,1,0
-"Show Low city, Arizona",04,0466470,12102.0,60368.0,2,0
-"Sierra Vista city, Arizona",04,0466820,45155.0,70291.0,3,0
-"Sierra Vista Southeast CDP, Arizona",04,0466845,14330.0,75417.0,0,0
-"Snowflake town, Arizona",04,0467800,6444.0,76174.0,1,0
-"Somerton city, Arizona",04,0468080,14574.0,74015.0,1,0
-"Sun City CDP, Arizona",04,0470320,37486.0,54586.0,1,0
-"Sun City West CDP, Arizona",04,0470355,27425.0,63685.0,0,0
-"Sun Lakes CDP, Arizona",04,0470530,13924.0,67853.0,1,0
-"Surprise city, Arizona",04,0471510,154948.0,96711.0,17,1
-"Tanque Verde CDP, Arizona",04,0472000,15866.0,121599.0,0,0
-"Tempe city, Arizona",04,0473000,188065.0,79663.0,14,1
-"Thatcher town, Arizona",04,0473420,5439.0,82917.0,0,0
-"Three Points CDP, Arizona",04,0473700,5254.0,56898.0,0,0
-"Tolleson city, Arizona",04,0474190,7668.0,59626.0,2,0
-"Tuba City CDP, Arizona",04,0476010,7960.0,61338.0,1,0
-"Tucson city, Arizona",04,0477000,547073.0,57073.0,43,1
-"Tucson Estates CDP, Arizona",04,0477035,12136.0,66582.0,0,0
-"Tucson Mountains CDP, Arizona",04,0477179,11353.0,134474.0,0,0
-"Vail CDP, Arizona",04,0478540,16315.0,130904.0,0,0
-"Valencia West CDP, Arizona",04,0478760,14728.0,99884.0,0,0
-"Verde Village CDP, Arizona",04,0479830,11930.0,69331.0,0,0
-"Village of Oak Creek (Big Park) CDP, Arizona",04,0480095,6356.0,80878.0,0,0
-"Wickenburg town, Arizona",04,0482740,8059.0,67600.0,1,0
-"Williamson CDP, Arizona",04,0483388,6310.0,89398.0,0,0
-"Winslow city, Arizona",04,0483930,8773.0,58346.0,1,0
-"Youngtown town, Arizona",04,0485400,7015.0,68321.0,0,0
-"Yuma city, Arizona",04,0485540,100139.0,65482.0,5,1
-"Acton CDP, California",06,0600212,7880.0,113000.0,1,0
-"Adelanto city, California",06,0600296,37964.0,68685.0,0,0
-"Agoura Hills city, California",06,0600394,19721.0,171302.0,1,0
-"Alameda city, California",06,0600562,77238.0,137697.0,3,1
-"Alamo CDP, California",06,0600618,14488.0,250001.0,1,0
-"Albany city, California",06,0600674,19414.0,144107.0,0,0
-"Alhambra city, California",06,0600884,81022.0,88024.0,3,1
-"Aliso Viejo city, California",06,0600947,51113.0,142439.0,0,0
-"Alondra Park CDP, California",06,0601150,8373.0,87169.0,0,0
-"Alpine CDP, California",06,0601192,15180.0,108660.0,1,0
-"Altadena CDP, California",06,0601290,41705.0,128720.0,2,0
-"Alta Sierra CDP (Nevada County), California",06,0601360,7361.0,105603.0,0,0
-"Alum Rock CDP, California",06,0601458,10440.0,126705.0,0,0
-"American Canyon city, California",06,0601640,21691.0,121700.0,0,0
-"Anaheim city, California",06,0602000,344521.0,95227.0,9,1
-"Anderson city, California",06,0602042,11255.0,47375.0,1,0
-"Antelope CDP, California",06,0602210,48301.0,99067.0,1,0
-"Antioch city, California",06,0602252,116477.0,97465.0,3,0
-"Apple Valley town, California",06,0602364,75473.0,69882.0,2,0
-"Aptos CDP, California",06,0602378,6404.0,134048.0,0,0
-"Arcadia city, California",06,0602462,55170.0,113516.0,2,1
-"Arcata city, California",06,0602476,18607.0,46713.0,1,0
-"Arden-Arcade CDP, California",06,0602553,94994.0,77321.0,7,1
-"Arroyo Grande city, California",06,0602868,18372.0,102553.0,3,1
-"Artesia city, California",06,0602896,15889.0,101004.0,1,0
-"Arvin city, California",06,0602924,19539.0,49183.0,1,0
-"Ashland CDP, California",06,0602980,22210.0,81702.0,1,0
-"Atascadero city, California",06,0603064,29712.0,91429.0,1,1
-"Atherton town, California",06,0603092,6993.0,250001.0,0,0
-"Atwater city, California",06,0603162,32162.0,64472.0,2,0
-"Auburn city, California",06,0603204,13768.0,82674.0,0,1
-"August CDP, California",06,0603209,8825.0,53173.0,0,0
-"Avenal city, California",06,0603302,13608.0,54741.0,0,0
-"Avocado Heights CDP, California",06,0603344,12593.0,92155.0,1,0
-"Azusa city, California",06,0603386,49031.0,90721.0,2,1
-"Bakersfield city, California",06,0603526,411986.0,80540.0,17,1
-"Baldwin Park city, California",06,0603666,70138.0,80663.0,3,1
-"Banning city, California",06,0603820,31093.0,61764.0,1,0
-"Barstow city, California",06,0604030,25100.0,53380.0,2,1
-"Bay Point CDP, California",06,0604415,24231.0,82565.0,1,0
-"Bear Valley Springs CDP, California",06,0604734,5912.0,120481.0,0,0
-"Beaumont city, California",06,0604758,56266.0,107118.0,2,1
-"Bell city, California",06,0604870,32476.0,61020.0,1,1
-"Bellflower city, California",06,0604982,76819.0,78722.0,2,1
-"Bell Gardens city, California",06,0604996,38229.0,62298.0,1,0
-"Belmont city, California",06,0605108,27337.0,205297.0,1,0
-"Benicia city, California",06,0605290,26749.0,121204.0,2,0
-"Ben Lomond CDP, California",06,0605332,6858.0,130041.0,0,0
-"Benton Park CDP, California",06,0605356,5707.0,49717.0,0,0
-"Berkeley city, California",06,0606000,120257.0,108092.0,3,0
-"Bermuda Dunes CDP, California",06,0606028,7971.0,90818.0,0,0
-"Beverly Hills city, California",06,0606308,31624.0,132977.0,0,0
-"Big Bear City CDP, California",06,0606406,11431.0,71511.0,0,0
-"Big Bear Lake city, California",06,0606434,5041.0,76250.0,1,0
-"Blackhawk CDP, California",06,0606928,10137.0,245208.0,0,0
-"Bloomington CDP, California",06,0607064,25698.0,81640.0,0,0
-"Blythe city, California",06,0607218,17396.0,56625.0,1,0
-"Bonadelle Ranchos CDP, California",06,0607378,5465.0,132723.0,0,0
-"Bonita CDP, California",06,0607414,12652.0,118674.0,0,0
-"Bostonia CDP, California",06,0607624,16765.0,78878.0,0,0
-"Boyes Hot Springs CDP, California",06,0607848,7247.0,101288.0,0,0
-"Brawley city, California",06,0608058,27283.0,59311.0,1,0
-"Brea city, California",06,0608100,47469.0,131129.0,3,1
-"Brentwood city, California",06,0608142,65208.0,142494.0,3,1
-"Buellton city, California",06,0608758,5074.0,99936.0,1,0
-"Buena Park city, California",06,0608786,82871.0,110550.0,3,1
-"Burbank city, California",06,0608954,104546.0,97082.0,5,1
-"Burbank CDP, California",06,0608968,5333.0,134518.0,0,0
-"Burlingame city, California",06,0609066,30525.0,174000.0,1,0
-"Calabasas city, California",06,0609598,22669.0,165288.0,1,0
-"Calexico city, California",06,0609710,38585.0,49783.0,1,0
-"California City city, California",06,0609780,14414.0,60113.0,1,0
-"Calimesa city, California",06,0609864,10902.0,87181.0,1,0
-"Calipatria city, California",06,0609878,6548.0,53299.0,0,0
-"Calistoga city, California",06,0609892,5111.0,85446.0,0,0
-"Camarillo city, California",06,0610046,70186.0,113428.0,3,1
-"Cambria CDP, California",06,0610074,5978.0,99147.0,0,0
-"Cameron Park CDP, California",06,0610256,18315.0,102289.0,1,0
-"Camino Tassajara CDP, California",06,0610301,5831.0,250001.0,0,0
-"Campbell city, California",06,0610345,42781.0,145268.0,0,0
-"Camp Pendleton Mainside CDP, California",06,0610554,9501.0,61575.0,1,0
-"Camp Pendleton South CDP, California",06,0610561,15766.0,69853.0,1,0
-"Canyon Lake city, California",06,0610928,11119.0,126926.0,0,0
-"Capitola city, California",06,0611040,9689.0,102976.0,1,0
-"Carlsbad city, California",06,0611194,114373.0,142748.0,2,1
-"Carmichael CDP, California",06,0611390,76948.0,85914.0,2,0
-"Carpinteria city, California",06,0611446,13036.0,100658.0,1,0
-"Carson city, California",06,0611530,92871.0,108703.0,5,1
-"Casa de Oro-Mount Helix CDP, California",06,0611691,19765.0,125107.0,1,0
-"Castaic CDP, California",06,0611796,17999.0,129863.0,1,0
-"Castro Valley CDP, California",06,0611964,65001.0,142779.0,2,0
-"Castroville CDP, California",06,0611978,6720.0,89354.0,0,0
-"Cathedral City city, California",06,0612048,52267.0,73572.0,3,0
-"Ceres city, California",06,0612524,49342.0,79025.0,3,1
-"Cerritos city, California",06,0612552,47867.0,135439.0,0,1
-"Charter Oak CDP, California",06,0612734,9442.0,88393.0,0,0
-"Cherryland CDP, California",06,0612902,14143.0,86418.0,0,0
-"Cherry Valley CDP, California",06,0612916,6668.0,76895.0,0,0
-"Chico city, California",06,0613014,102188.0,66977.0,4,1
-"Chino city, California",06,0613210,92652.0,104682.0,3,1
-"Chino Hills city, California",06,0613214,77927.0,126334.0,2,0
-"Chowchilla city, California",06,0613294,19020.0,66514.0,1,0
-"Chula Vista city, California",06,0613392,276375.0,108032.0,11,1
-"Citrus CDP, California",06,0613560,10904.0,103465.0,0,0
-"Citrus Heights city, California",06,0613588,86995.0,82314.0,5,0
-"Claremont city, California",06,0613756,36595.0,125647.0,1,0
-"Clayton city, California",06,0613882,10937.0,175707.0,0,0
-"Clearlake city, California",06,0613945,16659.0,41867.0,1,0
-"Cloverdale city, California",06,0614190,8886.0,117177.0,1,0
-"Clovis city, California",06,0614218,124725.0,99241.0,6,1
-"Coachella city, California",06,0614260,43307.0,68596.0,2,0
-"Coalinga city, California",06,0614274,17203.0,75451.0,1,0
-"Colton city, California",06,0614890,53772.0,71208.0,2,0
-"Colusa city, California",06,0614946,6505.0,71250.0,0,0
-"Commerce city, California",06,0614974,11993.0,77064.0,1,0
-"Compton city, California",06,0615044,92698.0,78465.0,4,1
-"Concord city, California",06,0616000,124035.0,108709.0,3,0
-"Contra Costa Centre CDP, California",06,0616090,6893.0,121313.0,0,0
-"Corcoran city, California",06,0616224,22491.0,59905.0,1,0
-"Corning city, California",06,0616322,8155.0,56627.0,1,0
-"Corona city, California",06,0616350,159670.0,109242.0,4,1
-"Coronado city, California",06,0616378,19015.0,134534.0,2,0
-"Corte Madera town, California",06,0616462,10077.0,232763.0,0,0
-"Costa Mesa city, California",06,0616532,110330.0,111505.0,5,1
-"Cotati city, California",06,0616560,7489.0,110750.0,0,0
-"Coto de Caza CDP, California",06,0616580,15190.0,243816.0,0,0
-"Cottonwood CDP (Shasta County), California",06,0616630,7408.0,95577.0,0,0
-"Country Club CDP, California",06,0616651,10161.0,81464.0,0,0
-"Covina city, California",06,0616742,49888.0,98671.0,2,1
-"Crescent City city, California",06,0617022,6046.0,35540.0,1,0
-"Crestline CDP, California",06,0617162,9835.0,77786.0,1,0
-"Cudahy city, California",06,0617498,22087.0,56615.0,1,0
-"Culver City city, California",06,0617568,39931.0,117389.0,3,1
-"Cupertino city, California",06,0617610,58566.0,234707.0,1,0
-"Cypress city, California",06,0617750,49498.0,130215.0,2,0
-"Daly City city, California",06,0617918,101964.0,123547.0,3,1
-"Dana Point city, California",06,0617946,32790.0,141520.0,1,0
-"Danville town, California",06,0617988,43401.0,232216.0,2,0
-"Davis city, California",06,0618100,66978.0,90045.0,1,1
-"Del Aire CDP, California",06,0618352,11115.0,141533.0,0,0
-"Delano city, California",06,0618394,51679.0,67010.0,2,1
-"Delhi CDP, California",06,0618464,11009.0,67500.0,0,0
-"Desert Hot Springs city, California",06,0618996,33200.0,52761.0,1,0
-"Desert Palms CDP, California",06,0619022,6579.0,79792.0,1,0
-"Diamond Bar city, California",06,0619192,53355.0,108281.0,2,1
-"Diamond Springs CDP, California",06,0619220,10927.0,77219.0,1,0
-"Dinuba city, California",06,0619318,25475.0,59484.0,1,0
-"Discovery Bay CDP, California",06,0619339,14911.0,147117.0,1,0
-"Dixon city, California",06,0619402,19683.0,102878.0,1,0
-"Dos Palos city, California",06,0619612,5765.0,42367.0,0,0
-"Downey city, California",06,0619766,110939.0,90699.0,7,1
-"Duarte city, California",06,0619990,22184.0,105483.0,2,0
-"Dublin city, California",06,0620018,70803.0,214385.0,2,0
-"Durham CDP, California",06,0620270,5340.0,95417.0,0,0
-"Earlimart CDP, California",06,0620438,7214.0,52881.0,1,0
-"East Bakersfield CDP, California",06,0620515,11062.0,38644.0,0,0
-"Eastern Goleta Valley CDP, California",06,0620574,28295.0,146284.0,0,1
-"East Foothills CDP, California",06,0620598,7139.0,199375.0,0,0
-"East Hemet CDP, California",06,0620697,20257.0,82096.0,0,0
-"East Los Angeles CDP, California",06,0620802,111647.0,68741.0,5,0
-"East Niles CDP, California",06,0620903,28532.0,55124.0,1,0
-"East Palo Alto city, California",06,0620956,29069.0,113493.0,2,0
-"East Pasadena CDP, California",06,0620984,5479.0,109136.0,0,0
-"East Porterville CDP, California",06,0621012,5066.0,41061.0,0,0
-"East Rancho Dominguez CDP, California",06,0621034,14603.0,72895.0,0,0
-"East San Gabriel CDP, California",06,0621096,23410.0,108677.0,1,0
-"Eastvale city, California",06,0621230,70633.0,160069.0,1,1
-"East Whittier CDP, California",06,0621292,9990.0,113750.0,1,0
-"El Cajon city, California",06,0621712,104449.0,67511.0,5,1
-"El Centro city, California",06,0621782,44240.0,53082.0,2,1
-"El Cerrito city, California",06,0621796,25994.0,127876.0,1,0
-"El Cerrito CDP, California",06,0621810,5325.0,108882.0,0,0
-"El Dorado Hills CDP, California",06,0621880,51026.0,165349.0,1,0
-"El Granada CDP, California",06,0621936,5232.0,213347.0,0,0
-"Elk Grove city, California",06,0622020,179155.0,125924.0,8,1
-"El Monte city, California",06,0622230,106109.0,68030.0,3,0
-"El Paso de Robles (Paso Robles) city, California",06,0622300,31446.0,92228.0,3,0
-"El Rio CDP, California",06,0622370,6368.0,72598.0,0,0
-"El Segundo city, California",06,0622412,16769.0,150737.0,3,1
-"El Sobrante CDP (Contra Costa County), California",06,0622454,16294.0,114853.0,0,0
-"El Sobrante CDP (Riverside County), California",06,0622457,13129.0,165682.0,0,0
-"Emeryville city, California",06,0622594,13081.0,117092.0,2,0
-"Encinitas city, California",06,0622678,61480.0,162229.0,3,1
-"Escalon city, California",06,0622790,7451.0,81467.0,1,0
-"Escondido city, California",06,0622804,149668.0,91967.0,6,1
-"Eucalyptus Hills CDP, California",06,0623000,5840.0,144140.0,0,0
-"Eureka city, California",06,0623042,26010.0,57662.0,2,1
-"Exeter city, California",06,0623126,10258.0,75769.0,1,0
-"Fairfax town, California",06,0623168,7516.0,141653.0,0,0
-"Fairfield city, California",06,0623182,120785.0,101895.0,7,1
-"Fair Oaks CDP, California",06,0623294,32799.0,116975.0,1,0
-"Fairview CDP, California",06,0623350,10745.0,148667.0,0,0
-"Fallbrook CDP, California",06,0623462,32112.0,96394.0,2,0
-"Farmersville city, California",06,0623616,10397.0,60804.0,1,0
-"Fillmore city, California",06,0624092,16816.0,92931.0,1,0
-"Firebaugh city, California",06,0624134,8392.0,47734.0,0,0
-"Florence-Graham CDP, California",06,0624477,60690.0,65132.0,2,0
-"Florin CDP, California",06,0624498,50211.0,71111.0,3,0
-"Folsom city, California",06,0624638,83916.0,139804.0,4,1
-"Fontana city, California",06,0624680,214169.0,102821.0,10,1
-"Foothill Farms CDP, California",06,0624722,36435.0,68260.0,1,0
-"Fort Bragg city, California",06,0625058,7032.0,56481.0,1,0
-"Fort Irwin CDP, California",06,0625114,8419.0,76107.0,0,0
-"Fortuna city, California",06,0625296,12326.0,62289.0,1,0
-"Foster City city, California",06,0625338,32792.0,199143.0,2,0
-"Fountain Valley city, California",06,0625380,56258.0,115237.0,2,0
-"Fowler city, California",06,0625436,7094.0,66983.0,1,0
-"Franklin CDP (Merced County), California",06,0625488,7392.0,58295.0,0,0
-"Fremont city, California",06,0626000,228295.0,181506.0,7,1
-"French Valley CDP, California",06,0626067,45269.0,148520.0,1,0
-"Fresno city, California",06,0627000,545970.0,70991.0,25,1
-"Fruitridge Pocket CDP, California",06,0627130,6095.0,62528.0,0,0
-"Fullerton city, California",06,0628000,140968.0,104286.0,5,1
-"Galt city, California",06,0628112,25962.0,94393.0,2,0
-"Gardena city, California",06,0628168,59422.0,84803.0,4,1
-"Garden Acres CDP, California",06,0628182,10667.0,66474.0,0,0
-"Garden Grove city, California",06,0629000,170964.0,92174.0,7,1
-"Garnet CDP, California",06,0629112,7382.0,72694.0,0,0
-"Gilroy city, California",06,0629504,59004.0,133107.0,4,1
-"Glendale city, California",06,0630000,190748.0,88393.0,6,1
-"Glendora city, California",06,0630014,50926.0,113569.0,3,1
-"Golden Hills CDP, California",06,0630282,9891.0,95669.0,0,0
-"Gold River CDP, California",06,0630345,7924.0,175120.0,1,0
-"Goleta city, California",06,0630378,32685.0,122370.0,2,0
-"Gonzales city, California",06,0630392,8492.0,77672.0,1,0
-"Good Hope CDP, California",06,0630410,8816.0,56981.0,0,0
-"Goshen CDP, California",06,0630476,5136.0,73125.0,0,0
-"Grand Terrace city, California",06,0630658,13078.0,83628.0,1,0
-"Granite Bay CDP, California",06,0630693,21673.0,184606.0,0,0
-"Grass Valley city, California",06,0630798,14113.0,51764.0,1,0
-"Greenfield city, California",06,0630994,20232.0,84740.0,1,0
-"Gridley city, California",06,0631260,7330.0,57974.0,1,0
-"Grover Beach city, California",06,0631393,12604.0,86458.0,1,0
-"Guadalupe city, California",06,0631414,8566.0,66930.0,0,0
-"Gustine city, California",06,0631568,6133.0,59532.0,1,0
-"Hacienda Heights CDP, California",06,0631596,54291.0,109193.0,2,1
-"Half Moon Bay city, California",06,0631708,11391.0,157884.0,1,0
-"Hanford city, California",06,0631960,59754.0,76461.0,5,1
-"Happy Valley CDP, California",06,0632036,5944.0,92222.0,0,0
-"Hawaiian Gardens city, California",06,0632506,13691.0,76341.0,1,0
-"Hawthorne city, California",06,0632548,85191.0,75848.0,4,0
-"Hayward city, California",06,0633000,158801.0,113318.0,6,1
-"Healdsburg city, California",06,0633056,11243.0,103554.0,1,0
-"Heber CDP, California",06,0633084,7312.0,72028.0,0,0
-"Hemet city, California",06,0633182,91326.0,57719.0,3,1
-"Hercules city, California",06,0633308,26302.0,129397.0,1,0
-"Hermosa Beach city, California",06,0633364,19063.0,166442.0,0,0
-"Hesperia city, California",06,0633434,100775.0,72160.0,4,1
-"Hidden Valley Lake CDP, California",06,0633549,5872.0,84152.0,0,0
-"Highgrove CDP, California",06,0633574,8366.0,114125.0,0,0
-"Highland city, California",06,0633588,56675.0,77120.0,1,1
-"Hillcrest CDP, California",06,0633689,10511.0,46285.0,1,0
-"Hillsborough town, California",06,0633798,11099.0,250001.0,0,0
-"Hilmar-Irwin CDP, California",06,0633861,6132.0,79948.0,1,0
-"Hollister city, California",06,0634120,43811.0,111834.0,2,0
-"Holtville city, California",06,0634246,5617.0,65039.0,0,0
-"Home Gardens CDP, California",06,0634302,10506.0,96342.0,0,0
-"Homeland CDP, California",06,0634316,7584.0,60404.0,0,0
-"Hughson city, California",06,0634904,7648.0,91557.0,0,0
-"Huntington Beach city, California",06,0636000,195240.0,120919.0,5,1
-"Huntington Park city, California",06,0636056,53108.0,59996.0,3,1
-"Huron city, California",06,0636084,6519.0,52500.0,0,0
-"Imperial city, California",06,0636280,21430.0,90195.0,1,0
-"Imperial Beach city, California",06,0636294,25764.0,86111.0,2,0
-"Indio city, California",06,0636448,91950.0,77167.0,3,1
-"Inglewood city, California",06,0636546,104569.0,72750.0,4,1
-"Interlaken CDP, California",06,0636613,8068.0,109150.0,0,0
-"Ione city, California",06,0636672,9156.0,91495.0,0,0
-"Irvine city, California",06,0636770,311690.0,136719.0,8,1
-"Isla Vista CDP, California",06,0636868,13920.0,25972.0,0,0
-"Jackson city, California",06,0636980,5048.0,70239.0,0,0
-"Jamul CDP, California",06,0637120,6574.0,152748.0,0,0
-"Joshua Tree CDP, California",06,0637554,6234.0,66291.0,0,0
-"Jurupa Valley city, California",06,0637692,107011.0,97550.0,2,1
-"Kensington CDP, California",06,0638086,5179.0,237130.0,0,0
-"Kentfield CDP, California",06,0638114,6900.0,249896.0,0,0
-"Kerman city, California",06,0638226,16815.0,59799.0,1,0
-"Keyes CDP, California",06,0638422,5577.0,64524.0,0,0
-"King City city, California",06,0638520,13604.0,66761.0,1,0
-"Kingsburg city, California",06,0638562,12755.0,76913.0,1,0
-"La Cañada Flintridge city, California",06,0639003,19935.0,241875.0,1,0
-"La Crescenta-Montrose CDP, California",06,0639045,19660.0,130000.0,0,0
-"La Cresta CDP, California",06,0639052,8389.0,49605.0,0,0
-"Ladera Heights CDP, California",06,0639108,7334.0,167065.0,1,0
-"Ladera Ranch CDP, California",06,0639114,23793.0,184458.0,1,0
-"Lafayette city, California",06,0639122,25285.0,228250.0,1,0
-"Laguna Beach city, California",06,0639178,22710.0,143843.0,0,0
-"Laguna Hills city, California",06,0639220,30740.0,128851.0,1,1
-"Laguna Niguel city, California",06,0639248,64139.0,140452.0,3,1
-"Laguna Woods city, California",06,0639259,17289.0,59269.0,0,0
-"La Habra city, California",06,0639290,61970.0,100106.0,2,1
-"La Habra Heights city, California",06,0639304,5478.0,179583.0,0,0
-"Lake Arrowhead CDP, California",06,0639444,10639.0,95236.0,1,0
-"Lake Elsinore city, California",06,0639486,72461.0,101888.0,2,1
-"Lake Forest city, California",06,0639496,86281.0,135175.0,4,1
-"Lakeland Village CDP, California",06,0639598,12236.0,85748.0,0,0
-"Lake Los Angeles CDP, California",06,0639612,13051.0,61467.0,0,0
-"Lake Mathews CDP, California",06,0639645,6527.0,94444.0,0,0
-"Lake of the Pines CDP, California",06,0639690,5461.0,121682.0,0,0
-"Lakeport city, California",06,0639710,5113.0,68518.0,1,0
-"Lakeside CDP (San Diego County), California",06,0639766,22447.0,96447.0,0,0
-"Lakewood city, California",06,0639892,79850.0,119177.0,5,1
-"La Mesa city, California",06,0640004,60797.0,95028.0,2,0
-"La Mirada city, California",06,0640032,47180.0,109288.0,1,1
-"Lamont CDP, California",06,0640088,13164.0,37217.0,1,0
-"Lancaster city, California",06,0640130,169169.0,81511.0,6,1
-"La Palma city, California",06,0640256,15272.0,117989.0,1,0
-"La Presa CDP, California",06,0640326,34962.0,93479.0,1,0
-"La Puente city, California",06,0640340,37142.0,86602.0,1,1
-"La Quinta city, California",06,0640354,38707.0,99250.0,1,1
-"La Riviera CDP, California",06,0640410,11492.0,97975.0,0,0
-"Larkfield-Wikiup CDP, California",06,0640426,8765.0,97071.0,0,0
-"Larkspur city, California",06,0640438,12854.0,140417.0,1,0
-"Las Flores CDP (Orange County), California",06,0640526,5513.0,211782.0,0,0
-"Lathrop city, California",06,0640704,35052.0,126421.0,1,1
-"La Verne city, California",06,0640830,30600.0,103761.0,1,1
-"Lawndale city, California",06,0640886,30781.0,85441.0,1,0
-"Lemon Grove city, California",06,0641124,27686.0,88009.0,1,1
-"Lemon Hill CDP, California",06,0641142,15312.0,48762.0,0,0
-"Lemoore city, California",06,0641152,27102.0,83724.0,1,0
-"Lemoore Station CDP, California",06,0641166,6175.0,69243.0,1,0
-"Lennox CDP, California",06,0641180,19449.0,57759.0,0,0
-"Lincoln city, California",06,0641474,52956.0,111990.0,2,1
-"Linda CDP, California",06,0641572,23871.0,72776.0,0,0
-"Lindsay city, California",06,0641712,12643.0,53201.0,1,0
-"Live Oak CDP, California",06,0641922,16911.0,103674.0,0,0
-"Live Oak city, California",06,0641936,9347.0,73571.0,0,0
-"Livermore city, California",06,0641992,85522.0,160775.0,3,1
-"Livingston city, California",06,0642006,14606.0,74494.0,1,0
-"Lodi city, California",06,0642202,67607.0,88530.0,5,1
-"Loma Linda city, California",06,0642370,25122.0,82353.0,1,0
-"Lomita city, California",06,0642468,20225.0,93810.0,0,0
-"Lompoc city, California",06,0642524,43646.0,72004.0,1,0
-"Long Beach city, California",06,0643000,455548.0,87430.0,14,1
-"Loomis town, California",06,0643140,6853.0,81487.0,1,0
-"Los Alamitos city, California",06,0643224,11794.0,97155.0,1,0
-"Los Altos city, California",06,0643280,30698.0,250001.0,0,0
-"Los Altos Hills town, California",06,0643294,8377.0,250001.0,0,0
-"Los Angeles city, California",06,0644000,3857263.0,81939.0,129,1
-"Los Banos city, California",06,0644028,47593.0,68171.0,1,0
-"Los Gatos town, California",06,0644112,32786.0,217554.0,1,0
-"Los Osos CDP, California",06,0644182,14166.0,108932.0,0,0
-"Lucas Valley-Marinwood CDP, California",06,0644399,6473.0,200761.0,0,0
-"Lucerne Valley CDP, California",06,0644420,5957.0,54788.0,0,0
-"Lynwood city, California",06,0644574,64578.0,74844.0,2,0
-"McFarland city, California",06,0644826,14222.0,54608.0,1,0
-"McKinleyville CDP, California",06,0644910,17113.0,73327.0,1,0
-"McSwain CDP, California",06,0645006,5783.0,139131.0,0,0
-"Madera city, California",06,0645022,67831.0,63933.0,3,1
-"Madera Acres CDP, California",06,0645050,9846.0,78457.0,0,0
-"Magalia CDP, California",06,0645120,7389.0,56920.0,0,0
-"Malibu city, California",06,0645246,10421.0,194421.0,1,0
-"Mammoth Lakes town, California",06,0645358,7214.0,98056.0,0,0
-"Manhattan Beach city, California",06,0645400,34210.0,204306.0,2,0
-"Manteca city, California",06,0645484,89043.0,97055.0,4,1
-"Marina city, California",06,0645778,22563.0,95955.0,1,0
-"Marina del Rey CDP, California",06,0645806,9176.0,146623.0,1,0
-"Martinez city, California",06,0646114,36903.0,127355.0,1,0
-"Marysville city, California",06,0646170,12726.0,56430.0,1,0
-"Mayfair CDP, California",06,0646400,5044.0,62191.0,0,0
-"Maywood city, California",06,0646492,24317.0,60943.0,1,0
-"Mead Valley CDP, California",06,0646646,19286.0,86795.0,0,0
-"Mecca CDP, California",06,0646660,7184.0,48312.0,0,0
-"Mendota city, California",06,0646828,12577.0,50342.0,1,0
-"Menifee city, California",06,0646842,110305.0,93454.0,3,1
-"Menlo Park city, California",06,0646870,32727.0,210025.0,1,0
-"Mentone CDP, California",06,0646884,9514.0,74708.0,0,0
-"Merced city, California",06,0646898,91953.0,63122.0,4,1
-"Midway City CDP, California",06,0647430,7999.0,66635.0,0,0
-"Millbrae city, California",06,0647486,22689.0,163476.0,1,1
-"Mill Valley city, California",06,0647710,14012.0,206212.0,0,0
-"Milpitas city, California",06,0647766,78578.0,178798.0,5,1
-"Mira Monte CDP, California",06,0648046,6888.0,72879.0,1,0
-"Mission Viejo city, California",06,0648256,92151.0,136123.0,3,0
-"Modesto city, California",06,0648354,219215.0,79891.0,11,1
-"Mojave CDP, California",06,0648452,5173.0,55660.0,1,0
-"Monrovia city, California",06,0648648,37571.0,96021.0,1,1
-"Montclair city, California",06,0648788,37810.0,77659.0,2,0
-"Montebello city, California",06,0648816,61045.0,79971.0,1,0
-"Montecito CDP, California",06,0648844,9031.0,231005.0,0,0
-"Monterey city, California",06,0648872,29613.0,102846.0,1,0
-"Monterey Park city, California",06,0648914,59132.0,81855.0,1,1
-"Moorpark city, California",06,0649138,35854.0,148480.0,1,1
-"Moraga town, California",06,0649187,16769.0,216193.0,0,0
-"Moreno Valley city, California",06,0649270,211666.0,93222.0,5,1
-"Morgan Hill city, California",06,0649278,45425.0,163920.0,4,1
-"Morro Bay city, California",06,0649362,10692.0,95843.0,1,0
-"Mountain House CDP, California",06,0649582,25513.0,177163.0,0,0
-"Mountain View city, California",06,0649670,83732.0,189917.0,4,1
-"Murrieta city, California",06,0650076,112064.0,114081.0,3,1
-"Muscoy CDP, California",06,0650132,12025.0,71458.0,0,0
-"Myrtletown CDP, California",06,0650188,5322.0,60457.0,0,0
-"Napa city, California",06,0650258,78239.0,105963.0,2,1
-"National City city, California",06,0650398,58893.0,66841.0,5,1
-"Newark city, California",06,0650916,46903.0,169064.0,2,0
-"Newman city, California",06,0651140,12316.0,78906.0,0,0
-"Newport Beach city, California",06,0651182,83845.0,156867.0,3,0
-"Nipomo CDP, California",06,0651476,17516.0,110022.0,1,0
-"Norco city, California",06,0651560,25054.0,127566.0,2,1
-"North Auburn CDP, California",06,0651637,13480.0,71056.0,2,0
-"North Fair Oaks CDP, California",06,0651840,13100.0,104884.0,0,0
-"North Highlands CDP, California",06,0651924,47957.0,65495.0,3,1
-"North Tustin CDP, California",06,0652379,25807.0,177351.0,0,0
-"Norwalk city, California",06,0652526,99789.0,100085.0,4,1
-"Novato city, California",06,0652582,52546.0,115736.0,2,1
-"Nuevo CDP, California",06,0652624,6803.0,112857.0,0,0
-"Oakdale city, California",06,0652694,23194.0,83091.0,1,0
-"Oak Hills CDP, California",06,0652760,9013.0,101323.0,0,0
-"Oakhurst CDP, California",06,0652764,6091.0,82056.0,1,0
-"Oakland city, California",06,0653000,439418.0,101600.0,9,0
-"Oakley city, California",06,0653070,45183.0,137677.0,2,0
-"Oak Park CDP, California",06,0653116,13757.0,163085.0,0,0
-"Oak View CDP, California",06,0653182,6141.0,110440.0,0,0
-"Oceano CDP, California",06,0653294,7128.0,71598.0,0,0
-"Oceanside city, California",06,0653322,172242.0,97737.0,10,1
-"Oildale CDP, California",06,0653448,34687.0,51298.0,1,0
-"Ojai city, California",06,0653476,7577.0,82656.0,0,0
-"Old Fig Garden CDP, California",06,0653505,5503.0,105781.0,0,0
-"Olivehurst CDP, California",06,0653714,18444.0,83214.0,0,0
-"Ontario city, California",06,0653896,180547.0,88941.0,6,1
-"Orange city, California",06,0653980,138266.0,117113.0,6,1
-"Orange Cove city, California",06,0654008,9695.0,46629.0,0,0
-"Orangevale CDP, California",06,0654092,35958.0,99832.0,1,0
-"Orcutt CDP, California",06,0654120,31454.0,111416.0,1,0
-"Orinda city, California",06,0654232,19514.0,250001.0,0,0
-"Orland city, California",06,0654274,8357.0,64945.0,1,0
-"Orosi CDP, California",06,0654372,8966.0,54604.0,1,0
-"Oroville city, California",06,0654386,19752.0,52270.0,1,0
-"Oroville East CDP, California",06,0654388,7504.0,94512.0,0,0
-"Oxnard city, California",06,0654652,200928.0,96212.0,9,1
-"Pacifica city, California",06,0654806,37261.0,160523.0,2,0
-"Pacific Grove city, California",06,0654848,14951.0,106065.0,0,0
-"Palermo CDP, California",06,0655086,5266.0,50588.0,0,0
-"Palmdale city, California",06,0655156,164634.0,81770.0,7,1
-"Palm Desert city, California",06,0655184,51990.0,77513.0,3,0
-"Palm Springs city, California",06,0655254,45070.0,73119.0,3,0
-"Palo Alto city, California",06,0655282,67237.0,231101.0,2,0
-"Palos Verdes Estates city, California",06,0655380,12925.0,242014.0,0,0
-"Paradise town, California",06,0655520,7392.0,67687.0,0,0
-"Paramount city, California",06,0655618,52050.0,75250.0,1,0
-"Parkway CDP, California",06,0655800,15397.0,64375.0,1,0
-"Parlier city, California",06,0655856,14507.0,52357.0,0,0
-"Pasadena city, California",06,0656000,136969.0,105192.0,5,1
-"Patterson city, California",06,0656112,24693.0,93650.0,1,0
-"Perris city, California",06,0656700,80511.0,88911.0,2,1
-"Petaluma city, California",06,0656784,59247.0,115430.0,3,1
-"Phelan CDP, California",06,0656826,18496.0,79914.0,1,0
-"Pico Rivera city, California",06,0656924,60272.0,88201.0,4,1
-"Piedmont city, California",06,0656938,10945.0,250001.0,0,0
-"Pinole city, California",06,0657288,18761.0,127717.0,2,1
-"Piñon Hills CDP, California",06,0657302,7065.0,68289.0,0,0
-"Pismo Beach city, California",06,0657414,8014.0,118072.0,1,0
-"Pittsburg city, California",06,0657456,76257.0,99861.0,2,1
-"Placentia city, California",06,0657526,52826.0,115929.0,2,1
-"Placerville city, California",06,0657540,10762.0,67274.0,1,1
-"Pleasant Hill city, California",06,0657764,34235.0,145029.0,3,1
-"Pleasanton city, California",06,0657792,76960.0,190124.0,2,1
-"Pleasure Point CDP, California",06,0657825,5489.0,119821.0,0,0
-"Plumas Lake CDP, California",06,0657829,9418.0,120408.0,0,0
-"Pollock Pines CDP, California",06,0658030,6212.0,74924.0,0,0
-"Pomona city, California",06,0658072,147943.0,79479.0,4,1
-"Porterville city, California",06,0658240,63157.0,60461.0,2,0
-"Port Hueneme city, California",06,0658296,21582.0,92660.0,1,0
-"Potomac Park CDP, California",06,0658471,10138.0,51166.0,0,0
-"Poway city, California",06,0658520,48713.0,148359.0,2,1
-"Prunedale CDP, California",06,0658870,19723.0,103819.0,1,0
-"Quartz Hill CDP, California",06,0659052,11510.0,105443.0,1,0
-"Ramona CDP, California",06,0659346,22634.0,107427.0,1,0
-"Rancho Calaveras CDP, California",06,0659426,7131.0,88779.0,0,0
-"Rancho Cordova city, California",06,0659444,81849.0,89585.0,6,1
-"Rancho Cucamonga city, California",06,0659451,175411.0,111895.0,6,1
-"Rancho Mirage city, California",06,0659500,17563.0,107364.0,1,1
-"Rancho Mission Viejo CDP, California",06,0659503,11971.0,192813.0,0,1
-"Rancho Murieta CDP, California",06,0659506,5875.0,140061.0,0,0
-"Rancho Palos Verdes city, California",06,0659514,40864.0,179623.0,0,0
-"Rancho San Diego CDP, California",06,0659550,21272.0,118682.0,1,0
-"Rancho Santa Margarita city, California",06,0659587,46990.0,152560.0,1,1
-"Red Bluff city, California",06,0659892,14549.0,51529.0,1,0
-"Redding city, California",06,0659920,93409.0,70466.0,5,1
-"Redlands city, California",06,0659962,73375.0,105041.0,4,0
-"Redondo Beach city, California",06,0660018,69291.0,150245.0,1,1
-"Redwood City city, California",06,0660102,82447.0,157814.0,3,1
-"Reedley city, California",06,0660242,25609.0,63307.0,1,0
-"Rialto city, California",06,0660466,104143.0,88857.0,4,1
-"Richmond city, California",06,0660620,115505.0,95391.0,2,0
-"Ridgecrest city, California",06,0660704,28225.0,89250.0,1,0
-"Rio del Mar CDP, California",06,0660928,9201.0,159929.0,0,0
-"Rio Linda CDP, California",06,0660942,16335.0,96364.0,1,0
-"Rio Vista city, California",06,0660984,10102.0,89306.0,1,0
-"Ripon city, California",06,0661026,16201.0,133380.0,1,0
-"Riverbank city, California",06,0661068,25166.0,87966.0,1,0
-"Riverside city, California",06,0662000,319069.0,91045.0,11,1
-"Rocklin city, California",06,0662364,73327.0,124168.0,1,1
-"Rodeo CDP, California",06,0662490,8976.0,91484.0,0,0
-"Rohnert Park city, California",06,0662546,44575.0,99273.0,3,1
-"Rolling Hills Estates city, California",06,0662644,8131.0,191895.0,0,0
-"Rosamond CDP, California",06,0662826,21473.0,79386.0,1,0
-"Rosedale CDP, California",06,0662854,18877.0,135966.0,1,0
-"Rosemead city, California",06,0662896,50013.0,73566.0,3,1
-"Rosemont CDP, California",06,0662910,23766.0,90046.0,2,0
-"Roseville city, California",06,0662938,155955.0,119288.0,9,1
-"Rossmoor CDP, California",06,0663050,11532.0,211597.0,0,0
-"Rowland Heights CDP, California",06,0663218,45911.0,85617.0,1,0
-"Sacramento city, California",06,0664000,528706.0,87321.0,19,1
-"St. Helena city, California",06,0664140,5318.0,148750.0,0,0
-"Salida CDP, California",06,0664210,13900.0,94935.0,1,0
-"Salinas city, California",06,0664224,161761.0,91908.0,7,1
-"Salton City CDP, California",06,0664294,5988.0,47827.0,0,0
-"San Anselmo town, California",06,0664434,12679.0,173641.0,0,0
-"San Bernardino city, California",06,0665000,222724.0,67415.0,8,1
-"San Bruno city, California",06,0665028,42307.0,141272.0,1,0
-"San Buenaventura (Ventura) city, California",06,0665042,109857.0,103069.0,3,1
-"San Carlos city, California",06,0665070,29614.0,237470.0,1,1
-"San Clemente city, California",06,0665084,63273.0,140062.0,1,1
-"San Diego city, California",06,0666000,1389526.0,108077.0,50,1
-"San Diego Country Estates CDP, California",06,0666004,10223.0,145479.0,0,0
-"San Dimas city, California",06,0666070,33789.0,105321.0,2,0
-"San Fernando city, California",06,0666140,23632.0,83024.0,3,0
-"San Francisco city, California",06,0667000,830235.0,140970.0,11,1
-"San Gabriel city, California",06,0667042,38392.0,90488.0,0,0
-"Sanger city, California",06,0667056,26699.0,77500.0,1,0
-"San Jacinto city, California",06,0667112,55180.0,80647.0,2,0
-"San Jose city, California",06,0668000,990138.0,146427.0,36,1
-"San Juan Capistrano city, California",06,0668028,35095.0,129457.0,1,1
-"San Leandro city, California",06,0668084,87826.0,101420.0,3,1
-"San Lorenzo CDP, California",06,0668112,29171.0,112660.0,2,0
-"San Luis Obispo city, California",06,0668154,48491.0,73685.0,2,0
-"San Marcos city, California",06,0668196,94882.0,109377.0,6,1
-"San Marino city, California",06,0668224,12216.0,214167.0,0,0
-"San Martin CDP, California",06,0668238,6954.0,158250.0,0,0
-"San Mateo city, California",06,0668252,103105.0,153504.0,3,0
-"San Pablo city, California",06,0668294,31720.0,79478.0,2,0
-"San Rafael city, California",06,0668364,60433.0,119435.0,2,0
-"San Ramon city, California",06,0668378,85993.0,196161.0,2,1
-"Santa Ana city, California",06,0669000,312534.0,93999.0,10,1
-"Santa Barbara city, California",06,0669070,87779.0,106182.0,3,0
-"Santa Clara city, California",06,0669084,130256.0,178958.0,5,1
-"Santa Clarita city, California",06,0669088,230221.0,123062.0,6,1
-"Santa Cruz city, California",06,0669112,61607.0,115475.0,3,0
-"Santa Fe Springs city, California",06,0669154,18871.0,88238.0,3,1
-"Santa Maria city, California",06,0669196,110462.0,84746.0,4,1
-"Santa Monica city, California",06,0670000,91169.0,114885.0,5,0
-"Santa Paula city, California",06,0670042,31376.0,79294.0,1,0
-"Santa Rosa city, California",06,0670098,177090.0,99060.0,6,1
-"Santee city, California",06,0670224,59332.0,113394.0,1,1
-"Saranap CDP, California",06,0670266,5662.0,157347.0,0,0
-"Saratoga city, California",06,0670280,30319.0,250001.0,1,0
-"Sausalito city, California",06,0670364,7141.0,182357.0,0,0
-"Scotts Valley city, California",06,0670588,12044.0,143750.0,1,0
-"Seal Beach city, California",06,0670686,24722.0,85964.0,1,1
-"Seaside city, California",06,0670742,31814.0,85311.0,1,1
-"Sebastopol city, California",06,0670770,7445.0,87684.0,0,0
-"Selma city, California",06,0670882,24659.0,60241.0,1,0
-"Shafter city, California",06,0671106,21193.0,71215.0,1,0
-"Shasta Lake city, California",06,0671225,10311.0,67401.0,1,0
-"Sierra Madre city, California",06,0671806,10940.0,143547.0,0,0
-"Signal Hill city, California",06,0671876,11468.0,113298.0,1,1
-"Silver Lakes CDP, California",06,0671964,6977.0,115829.0,0,0
-"Simi Valley city, California",06,0672016,125634.0,122081.0,4,1
-"Solana Beach city, California",06,0672506,12823.0,152167.0,0,0
-"Soledad city, California",06,0672520,26365.0,96862.0,1,0
-"Solvang city, California",06,0672576,6034.0,109091.0,0,0
-"Sonoma city, California",06,0672646,10670.0,98527.0,0,0
-"Soquel CDP, California",06,0672688,10679.0,118777.0,0,0
-"South El Monte city, California",06,0672996,19287.0,72990.0,2,0
-"South Gate city, California",06,0673080,91483.0,74571.0,3,1
-"South Lake Tahoe city, California",06,0673108,21269.0,82002.0,3,0
-"South Monrovia Island CDP, California",06,0673167,6830.0,104444.0,0,0
-"South Pasadena city, California",06,0673220,26068.0,127175.0,1,0
-"South San Francisco city, California",06,0673262,64305.0,136578.0,4,0
-"South San Gabriel CDP, California",06,0673276,7923.0,76806.0,0,0
-"South San Jose Hills CDP, California",06,0673290,16911.0,94806.0,0,0
-"South Whittier CDP, California",06,0673430,55650.0,100800.0,0,0
-"Spring Valley CDP (San Diego County), California",06,0673696,31969.0,109110.0,0,0
-"Spring Valley Lake CDP, California",06,0673700,9483.0,82625.0,0,0
-"Stanford CDP, California",06,0673906,18662.0,75208.0,0,0
-"Stanton city, California",06,0673962,39402.0,84707.0,1,1
-"Stevenson Ranch CDP, California",06,0674130,20990.0,158434.0,1,1
-"Stockton city, California",06,0675000,322326.0,79907.0,15,1
-"Strawberry CDP (Marin County), California",06,0675315,5830.0,157661.0,1,1
-"Suisun City city, California",06,0675630,29286.0,94787.0,1,0
-"Sunnyvale city, California",06,0677000,154236.0,186170.0,5,1
-"Sun Village CDP, California",06,0677308,11036.0,72173.0,0,0
-"Susanville city, California",06,0677364,14177.0,61641.0,1,0
-"Taft city, California",06,0677574,7125.0,72772.0,1,0
-"Tamalpais-Homestead Valley CDP, California",06,0677805,12085.0,243227.0,0,0
-"Tehachapi city, California",06,0678092,11946.0,72957.0,2,0
-"Temecula city, California",06,0678120,111167.0,121063.0,8,1
-"Temescal Valley CDP, California",06,0678138,30069.0,122051.0,0,0
-"Temple City city, California",06,0678148,35430.0,104425.0,1,1
-"Templeton CDP, California",06,0678162,9580.0,117063.0,0,0
-"Thermalito CDP, California",06,0678470,6720.0,54865.0,0,0
-"Thousand Oaks city, California",06,0678582,125205.0,135603.0,5,1
-"Thousand Palms CDP, California",06,0678596,7720.0,77000.0,0,1
-"Tiburon town, California",06,0678666,9012.0,232969.0,0,0
-"Topanga CDP, California",06,0678960,8885.0,157045.0,0,0
-"Torrance city, California",06,0680000,142130.0,116217.0,8,1
-"Tracy city, California",06,0680238,96966.0,121119.0,5,1
-"Truckee town, California",06,0680588,17066.0,130462.0,1,0
-"Tulare city, California",06,0680644,70945.0,72410.0,4,1
-"Turlock city, California",06,0680812,72502.0,82995.0,3,1
-"Tustin city, California",06,0680854,78981.0,112503.0,4,1
-"Twentynine Palms city, California",06,0680994,27355.0,62554.0,1,0
-"Twin Lakes CDP (Santa Cruz County), California",06,0681050,5073.0,90087.0,0,0
-"Ukiah city, California",06,0681134,16304.0,66160.0,2,0
-"Union City city, California",06,0681204,67464.0,133715.0,2,1
-"University of California-Davis CDP, California",06,0681302,8696.0,18631.0,0,0
-"University of California-Santa Barbara CDP, California",06,0681316,12121.0,69327.0,0,0
-"Upland city, California",06,0681344,79257.0,105830.0,1,1
-"Vacaville city, California",06,0681554,102596.0,111126.0,6,1
-"Valinda CDP, California",06,0681638,20962.0,100165.0,1,0
-"Vallejo city, California",06,0681666,124268.0,90171.0,6,1
-"Valle Vista CDP, California",06,0681708,18602.0,66825.0,0,0
-"Valley Center CDP, California",06,0681736,11119.0,132361.0,1,0
-"Vandenberg Village CDP, California",06,0682086,6776.0,110904.0,0,0
-"Victorville city, California",06,0682590,137627.0,74410.0,8,1
-"View Park-Windsor Hills CDP, California",06,0682667,11230.0,130504.0,0,0
-"Villa Park city, California",06,0682744,5748.0,202245.0,0,0
-"Vincent CDP, California",06,0682815,15340.0,100443.0,0,1
-"Vineyard CDP, California",06,0682852,43751.0,105313.0,1,0
-"Visalia city, California",06,0682954,143939.0,81989.0,7,1
-"Vista city, California",06,0682996,99114.0,94975.0,3,1
-"Walnut city, California",06,0683332,27611.0,129449.0,1,0
-"Walnut Creek city, California",06,0683346,70088.0,130432.0,1,0
-"Walnut Park CDP, California",06,0683402,14958.0,80331.0,0,0
-"Wasco city, California",06,0683542,26558.0,51727.0,1,0
-"Waterford city, California",06,0683612,9204.0,74343.0,1,0
-"Watsonville city, California",06,0683668,51712.0,78393.0,3,0
-"West Athens CDP, California",06,0684116,8726.0,67201.0,1,0
-"West Carson CDP, California",06,0684144,22143.0,92775.0,1,1
-"West Covina city, California",06,0684200,107037.0,101065.0,7,1
-"West Hollywood city, California",06,0684410,34884.0,96995.0,3,0
-"Westlake Village city, California",06,0684438,7743.0,179954.0,0,1
-"Westminster city, California",06,0684550,89860.0,85541.0,1,1
-"West Modesto CDP, California",06,0684578,5978.0,61440.0,0,0
-"Westmont CDP, California",06,0684592,34123.0,50509.0,0,0
-"West Puente Valley CDP, California",06,0684774,22495.0,88279.0,0,0
-"West Rancho Dominguez CDP, California",06,0684780,23300.0,86834.0,1,0
-"West Sacramento city, California",06,0684816,54927.0,93188.0,5,1
-"West Whittier-Los Nietos CDP, California",06,0684921,25615.0,111699.0,1,0
-"Whittier city, California",06,0685292,86165.0,97201.0,3,1
-"Wildomar city, California",06,0685446,37277.0,103506.0,1,0
-"Williams city, California",06,0685586,5585.0,90761.0,1,0
-"Willowbrook CDP, California",06,0685614,21681.0,62582.0,1,0
-"Willows city, California",06,0685684,6190.0,64068.0,1,0
-"Wilton CDP, California",06,0685880,6433.0,189537.0,0,0
-"Windsor town, California",06,0685922,26081.0,133979.0,1,0
-"Winter Gardens CDP, California",06,0685992,22131.0,97973.0,1,0
-"Winters city, California",06,0686034,7583.0,122951.0,0,0
-"Winton CDP, California",06,0686076,11797.0,57015.0,0,0
-"Woodcrest CDP, California",06,0686244,17368.0,153731.0,0,0
-"Woodlake city, California",06,0686300,7702.0,46266.0,0,0
-"Woodland city, California",06,0686328,61854.0,90180.0,2,0
-"Woodside town, California",06,0686440,5126.0,250001.0,0,0
-"Wrightwood CDP, California",06,0686594,5067.0,74332.0,0,0
-"Yorba Linda city, California",06,0686832,67170.0,157582.0,2,1
-"Yosemite Lakes CDP, California",06,0686878,5288.0,97813.0,0,0
-"Yreka city, California",06,0686944,7820.0,43982.0,1,0
-"Yuba City city, California",06,0686972,69471.0,75477.0,3,1
-"Yucaipa city, California",06,0687042,54421.0,90794.0,1,1
-"Yucca Valley town, California",06,0687056,21770.0,59563.0,2,0
-"Air Force Academy CDP, Colorado",08,0800870,6727.0,69474.0,0,0
-"Alamosa city, Colorado",08,0801090,9879.0,49688.0,1,0
-"Applewood CDP, Colorado",08,0802575,8350.0,130545.0,1,0
-"Arvada city, Colorado",08,0803455,122634.0,117348.0,6,1
-"Aspen city, Colorado",08,0803620,6756.0,74033.0,0,0
-"Aurora city, Colorado",08,0804000,394432.0,88368.0,24,1
-"Avon town, Colorado",08,0804110,5972.0,89027.0,0,0
-"Battlement Mesa CDP, Colorado",08,0805120,5755.0,76152.0,0,0
-"Berkley CDP, Colorado",08,0806172,10789.0,84637.0,0,0
-"Berthoud town, Colorado",08,0806255,12411.0,119385.0,1,0
-"Black Forest CDP, Colorado",08,0806970,15738.0,145460.0,0,0
-"Boulder city, Colorado",08,0807850,106433.0,87493.0,4,0
-"Brighton city, Colorado",08,0808675,42059.0,107679.0,3,1
-"Broomfield city, Colorado",08,0809280,76304.0,123874.0,6,0
-"Brush city, Colorado",08,0809555,5306.0,73382.0,1,0
-"Cañon City city, Colorado",08,0811810,17122.0,64787.0,1,0
-"Carbondale town, Colorado",08,0812045,6637.0,108324.0,0,0
-"Castle Pines city, Colorado",08,0812387,13388.0,191229.0,0,0
-"Castle Rock town, Colorado",08,0812415,79123.0,145197.0,7,1
-"Centennial city, Colorado",08,0812815,108201.0,131928.0,5,0
-"Cherry Creek CDP, Colorado",08,0813590,10721.0,153776.0,0,0
-"Cherry Hills Village city, Colorado",08,0813845,6354.0,250001.0,0,0
-"Cimarron Hills CDP, Colorado",08,0814587,19817.0,80808.0,0,0
-"Clifton CDP, Colorado",08,0815165,19518.0,52100.0,2,0
-"Colorado Springs city, Colorado",08,0816000,487887.0,84818.0,38,1
-"Columbine CDP, Colorado",08,0816110,25478.0,131232.0,1,0
-"Commerce City city, Colorado",08,0816495,66445.0,111972.0,3,0
-"Cortez city, Colorado",08,0817375,8976.0,54247.0,1,0
-"Craig city, Colorado",08,0817760,8991.0,72636.0,1,0
-"Dacono city, Colorado",08,0819080,6530.0,104559.0,0,0
-"Dakota Ridge CDP, Colorado",08,0819150,33753.0,120822.0,1,0
-"Delta city, Colorado",08,0819850,9421.0,45250.0,1,0
-"Denver city, Colorado",08,0820000,718877.0,94718.0,33,1
-"Derby CDP, Colorado",08,0820275,8453.0,82138.0,0,0
-"Durango city, Colorado",08,0822035,19411.0,78602.0,2,0
-"Eagle town, Colorado",08,0822200,7442.0,110398.0,0,0
-"Eaton town, Colorado",08,0822860,5867.0,106294.0,1,0
-"Edwards CDP, Colorado",08,0823300,10785.0,81909.0,0,0
-"Englewood city, Colorado",08,0824785,34129.0,86800.0,2,0
-"Erie town, Colorado",08,0824950,33808.0,173349.0,2,0
-"Estes Park town, Colorado",08,0825115,5844.0,85956.0,1,0
-"Evans city, Colorado",08,0825280,22396.0,75563.0,1,0
-"Evergreen CDP, Colorado",08,0825390,8602.0,150417.0,0,0
-"Fairmount CDP, Colorado",08,0825550,9902.0,163600.0,0,0
-"Federal Heights city, Colorado",08,0826270,14125.0,56597.0,2,0
-"Firestone town, Colorado",08,0826600,18049.0,120150.0,1,0
-"Fort Carson CDP, Colorado",08,0827370,18019.0,66237.0,0,0
-"Fort Collins city, Colorado",08,0827425,170229.0,85070.0,10,0
-"Fort Lupton city, Colorado",08,0827700,8897.0,80889.0,1,0
-"Fort Morgan city, Colorado",08,0827810,11605.0,64158.0,1,0
-"Fountain city, Colorado",08,0827865,29300.0,86242.0,4,0
-"Four Square Mile CDP, Colorado",08,0827950,23024.0,80903.0,0,0
-"Frederick town, Colorado",08,0828360,16651.0,129460.0,1,0
-"Fruita city, Colorado",08,0828745,13691.0,87184.0,1,0
-"Fruitvale CDP, Colorado",08,0828800,8019.0,77887.0,0,0
-"Gleneagle CDP, Colorado",08,0830420,6440.0,139653.0,0,0
-"Glenwood Springs city, Colorado",08,0830780,10241.0,91481.0,2,0
-"Golden city, Colorado",08,0830835,20417.0,98582.0,1,0
-"Grand Junction city, Colorado",08,0831660,68142.0,70080.0,7,0
-"Greeley city, Colorado",08,0832155,110806.0,69881.0,7,0
-"Greenwood Village city, Colorado",08,0833035,15420.0,149029.0,2,0
-"Gunbarrel CDP, Colorado",08,0833502,10051.0,109407.0,0,0
-"Gunnison city, Colorado",08,0833640,6766.0,62189.0,1,0
-"Gypsum town, Colorado",08,0833695,8941.0,115564.0,0,0
-"Highlands Ranch CDP, Colorado",08,0836410,102257.0,159307.0,5,0
-"Johnstown town, Colorado",08,0839855,18883.0,128995.0,3,0
-"Ken Caryl CDP, Colorado",08,0840377,33233.0,118269.0,2,0
-"Lafayette city, Colorado",08,0841835,30602.0,119040.0,1,0
-"La Junta city, Colorado",08,0842110,7140.0,52315.0,1,0
-"Lakewood city, Colorado",08,0843000,156583.0,89792.0,7,1
-"Lamar city, Colorado",08,0843110,7611.0,53188.0,1,0
-"Littleton city, Colorado",08,0845255,44710.0,98839.0,6,0
-"Lochbuie town, Colorado",08,0845530,8609.0,97009.0,0,0
-"Lone Tree city, Colorado",08,0845955,14147.0,123741.0,3,1
-"Longmont city, Colorado",08,0845970,99406.0,90671.0,6,1
-"Louisville city, Colorado",08,0846355,20786.0,147319.0,1,0
-"Loveland city, Colorado",08,0846465,78410.0,84604.0,6,1
-"Mead town, Colorado",08,0849600,5919.0,125357.0,0,0
-"Meridian CDP, Colorado",08,0850012,5634.0,89877.0,0,0
-"Milliken town, Colorado",08,0850480,8871.0,107500.0,0,0
-"Montrose city, Colorado",08,0851745,21044.0,70386.0,4,0
-"Monument town, Colorado",08,0851800,11735.0,128816.0,4,0
-"Northglenn city, Colorado",08,0854330,38014.0,84030.0,1,0
-"Orchard Mesa CDP, Colorado",08,0856035,6945.0,80359.0,0,0
-"Parker town, Colorado",08,0857630,61783.0,133369.0,10,1
-"Pueblo city, Colorado",08,0862000,111561.0,56664.0,7,0
-"Pueblo West CDP, Colorado",08,0862220,35681.0,96810.0,1,0
-"Redlands CDP, Colorado",08,0863375,8868.0,92391.0,0,0
-"Rifle city, Colorado",08,0864255,10570.0,80000.0,2,0
-"Roxborough Park CDP, Colorado",08,0866197,9085.0,173083.0,0,0
-"Salida city, Colorado",08,0867280,5861.0,70045.0,1,0
-"Security-Widefield CDP, Colorado",08,0868847,37345.0,91142.0,0,0
-"Severance town, Colorado",08,0869150,10130.0,124572.0,0,0
-"Shaw Heights CDP, Colorado",08,0869480,5565.0,86250.0,0,0
-"Sheridan city, Colorado",08,0869645,6005.0,60608.0,2,0
-"Sherrelwood CDP, Colorado",08,0869810,18692.0,75327.0,0,0
-"Steamboat Springs city, Colorado",08,0873825,13433.0,104964.0,1,0
-"Sterling city, Colorado",08,0873935,13172.0,43283.0,1,0
-"Stonegate CDP, Colorado",08,0874080,8906.0,159086.0,0,0
-"Stratmoor CDP, Colorado",08,0874430,5412.0,65000.0,0,0
-"Superior town, Colorado",08,0875640,13305.0,159434.0,0,0
-"The Pinery CDP, Colorado",08,0877235,11871.0,194446.0,0,0
-"Thornton city, Colorado",08,0877290,144187.0,103088.0,11,1
-"Timnath town, Colorado",08,0877510,8941.0,178257.0,1,1
-"Todd Creek CDP, Colorado",08,0877757,5379.0,194362.0,0,0
-"Trinidad city, Colorado",08,0878610,8286.0,52273.0,1,0
-"Twin Lakes CDP (Adams County), Colorado",08,0879100,8030.0,95583.0,0,0
-"Welby CDP, Colorado",08,0883120,16197.0,80026.0,0,0
-"Wellington town, Colorado",08,0883230,11798.0,107017.0,1,0
-"Westminster city, Colorado",08,0883835,115484.0,100272.0,7,0
-"West Pleasant View CDP, Colorado",08,0884042,5051.0,95817.0,0,0
-"Wheat Ridge city, Colorado",08,0884440,32070.0,90564.0,2,0
-"Windsor town, Colorado",08,0885485,37914.0,127028.0,2,0
-"Woodland Park city, Colorado",08,0886090,7949.0,99238.0,1,0
-"Woodmoor CDP, Colorado",08,0886117,8934.0,171875.0,0,0
-"Abilene city, Texas",48,4801000,128053.0,62648.0,7,0
-"Addison town, Texas",48,4801240,17290.0,73854.0,2,0
-"Alamo city, Texas",48,4801576,20255.0,57096.0,1,0
-"Alamo Heights city, Texas",48,4801600,7492.0,183088.0,1,0
-"Aldine CDP, Texas",48,4801696,17167.0,44455.0,1,0
-"Aledo city, Texas",48,4801744,5825.0,163231.0,0,0
-"Alice city, Texas",48,4801852,17707.0,48676.0,3,0
-"Allen city, Texas",48,4801924,110265.0,130901.0,4,1
-"Alpine city, Texas",48,4802104,6014.0,60139.0,1,0
-"Alton city, Texas",48,4802212,20214.0,52715.0,0,0
-"Alvarado city, Texas",48,4802260,6307.0,80523.0,2,0
-"Alvin city, Texas",48,4802272,28333.0,71477.0,4,0
-"Amarillo city, Texas",48,4803000,201885.0,65912.0,19,0
-"Andrews city, Texas",48,4803216,13468.0,73690.0,0,0
-"Angleton city, Texas",48,4803264,19972.0,86712.0,2,0
-"Anna city, Texas",48,4803300,24330.0,105593.0,2,0
-"Aransas Pass city, Texas",48,4803600,8972.0,63021.0,2,0
-"Argyle city, Texas",48,4803768,5371.0,181352.0,0,0
-"Arlington city, Texas",48,4804000,397742.0,75171.0,22,1
-"Atascocita CDP, Texas",48,4804462,99354.0,118226.0,3,0
-"Athens city, Texas",48,4804504,13200.0,67984.0,3,0
-"Atlanta city, Texas",48,4804516,5439.0,60259.0,2,0
-"Aubrey city, Texas",48,4804600,7396.0,101574.0,0,0
-"Austin city, Texas",48,4805000,979539.0,93658.0,53,1
-"Azle city, Texas",48,4805168,14126.0,68514.0,2,0
-"Bacliff CDP, Texas",48,4805180,9541.0,51458.0,0,0
-"Balch Springs city, Texas",48,4805372,27255.0,66942.0,3,0
-"Bastrop city, Texas",48,4805864,11156.0,81551.0,2,0
-"Bay City city, Texas",48,4805984,17730.0,53840.0,2,0
-"Baytown city, Texas",48,4806128,85205.0,59910.0,9,0
-"Beaumont city, Texas",48,4807000,113279.0,56997.0,12,0
-"Bedford city, Texas",48,4807132,49085.0,83971.0,2,0
-"Bee Cave city, Texas",48,4807156,8862.0,111172.0,1,0
-"Beeville city, Texas",48,4807192,13412.0,50784.0,2,0
-"Bellaire city, Texas",48,4807300,17206.0,244015.0,0,0
-"Bellmead city, Texas",48,4807408,10566.0,52075.0,1,0
-"Belterra CDP, Texas",48,4807486,6978.0,219727.0,0,0
-"Belton city, Texas",48,4807492,24356.0,59130.0,2,0
-"Benbrook city, Texas",48,4807552,24557.0,86292.0,2,0
-"Big Spring city, Texas",48,4808236,23975.0,67581.0,3,0
-"Boerne city, Texas",48,4809160,20518.0,84541.0,1,0
-"Bonham city, Texas",48,4809328,10697.0,57681.0,1,0
-"Borger city, Texas",48,4809556,12226.0,61583.0,1,0
-"Bowie city, Texas",48,4809640,5770.0,57488.0,1,0
-"Brady city, Texas",48,4809916,5230.0,46250.0,1,0
-"Breckenridge city, Texas",48,4810132,5170.0,48000.0,1,0
-"Brenham city, Texas",48,4810156,18641.0,65112.0,3,0
-"Briar CDP, Texas",48,4810192,7228.0,104238.0,0,0
-"Bridge City city, Texas",48,4810252,9640.0,88958.0,2,0
-"Bridgeport city, Texas",48,4810264,6331.0,96037.0,2,0
-"Brookshire city, Texas",48,4810636,5495.0,65934.0,1,0
-"Brownfield city, Texas",48,4810720,8738.0,42150.0,1,0
-"Brownsville city, Texas",48,4810768,189177.0,52130.0,17,0
-"Brownwood city, Texas",48,4810780,18777.0,48981.0,3,0
-"Brushy Creek CDP, Texas",48,4810897,19576.0,138589.0,0,0
-"Bryan city, Texas",48,4810912,87939.0,59289.0,8,0
-"Buda city, Texas",48,4811080,15859.0,123766.0,5,0
-"Bulverde city, Texas",48,4811224,6486.0,112188.0,2,0
-"Burkburnett city, Texas",48,4811368,11059.0,66308.0,2,0
-"Burleson city, Texas",48,4811428,52918.0,93928.0,4,0
-"Burnet city, Texas",48,4811464,6732.0,87587.0,2,0
-"Cameron city, Texas",48,4812040,5416.0,62443.0,0,0
-"Cameron Park CDP, Texas",48,4812045,5955.0,36089.0,0,0
-"Camp Swift CDP, Texas",48,4812334,8239.0,63944.0,0,0
-"Canutillo CDP, Texas",48,4812508,5962.0,40682.0,0,0
-"Canyon city, Texas",48,4812532,15723.0,69772.0,2,0
-"Canyon Lake CDP, Texas",48,4812580,33883.0,97301.0,1,0
-"Carrollton city, Texas",48,4813024,133740.0,101396.0,9,0
-"Carthage city, Texas",48,4813108,6601.0,51250.0,2,0
-"Cedar Hill city, Texas",48,4813492,48879.0,101909.0,3,0
-"Cedar Park city, Texas",48,4813552,78301.0,129545.0,7,1
-"Celina city, Texas",48,4813684,34268.0,170894.0,3,0
-"Center city, Texas",48,4813732,5271.0,48293.0,2,0
-"Channelview CDP, Texas",48,4814236,43605.0,64422.0,2,0
-"Childress city, Texas",48,4814668,5834.0,57644.0,1,0
-"Cibolo city, Texas",48,4814920,35109.0,122365.0,0,0
-"Cinco Ranch CDP, Texas",48,4814929,18611.0,161972.0,1,0
-"Cleburne city, Texas",48,4815364,34344.0,70656.0,4,0
-"Cleveland city, Texas",48,4815436,8984.0,54519.0,2,0
-"Cloverleaf CDP, Texas",48,4815628,24063.0,54994.0,1,0
-"Clute city, Texas",48,4815652,10715.0,70208.0,2,0
-"College Station city, Texas",48,4815976,124570.0,50900.0,11,0
-"Colleyville city, Texas",48,4815988,26012.0,218328.0,1,0
-"Commerce city, Texas",48,4816240,9383.0,44386.0,2,0
-"Conroe city, Texas",48,4816432,102360.0,76206.0,14,0
-"Converse city, Texas",48,4816468,29607.0,94222.0,2,0
-"Coppell city, Texas",48,4816612,42154.0,146235.0,3,0
-"Copperas Cove city, Texas",48,4816624,37947.0,71225.0,2,0
-"Corinth city, Texas",48,4816696,23385.0,120580.0,0,0
-"Corpus Christi city, Texas",48,4817000,317419.0,67394.0,40,0
-"Corsicana city, Texas",48,4817060,25511.0,57212.0,4,0
-"Crockett city, Texas",48,4817744,6364.0,38869.0,2,0
-"Crowley city, Texas",48,4817960,19532.0,95030.0,1,0
-"Crystal City city, Texas",48,4818020,6159.0,36328.0,0,0
-"Cuero city, Texas",48,4818092,8165.0,56480.0,2,0
-"Dalhart city, Texas",48,4818524,7902.0,71630.0,1,0
-"Dallas city, Texas",48,4819000,1307930.0,70518.0,78,1
-"Dayton city, Texas",48,4819432,9058.0,59691.0,1,0
-"Decatur city, Texas",48,4819528,7426.0,73179.0,2,0
-"Deer Park city, Texas",48,4819624,33967.0,100382.0,6,0
-"Del Rio city, Texas",48,4819792,34668.0,66158.0,3,0
-"Denison city, Texas",48,4819900,25778.0,67365.0,4,0
-"Denton city, Texas",48,4819972,152866.0,76019.0,11,1
-"DeSoto city, Texas",48,4820092,56211.0,82782.0,4,0
-"Dickinson city, Texas",48,4820344,21753.0,91779.0,1,0
-"Doffing CDP, Texas",48,4820734,5004.0,32318.0,0,0
-"Donna city, Texas",48,4820884,16833.0,40438.0,2,0
-"Doolittle CDP, Texas",48,4820926,6203.0,36109.0,0,0
-"Dripping Springs city, Texas",48,4821424,7405.0,109364.0,2,0
-"Dumas city, Texas",48,4821556,14452.0,63788.0,2,0
-"Duncanville city, Texas",48,4821628,39683.0,76457.0,4,0
-"Eagle Pass city, Texas",48,4821892,28339.0,57207.0,4,0
-"Edinburg city, Texas",48,4822660,104550.0,59466.0,6,0
-"Edna city, Texas",48,4822720,6027.0,59600.0,2,0
-"Eidson Road CDP, Texas",48,4822810,9684.0,33839.0,0,0
-"El Campo city, Texas",48,4822864,12202.0,67017.0,2,0
-"Elgin city, Texas",48,4823044,11563.0,91114.0,2,0
-"El Paso city, Texas",48,4824000,680130.0,59745.0,60,0
-"Elsa city, Texas",48,4824036,5697.0,42439.0,2,0
-"Ennis city, Texas",48,4824348,22588.0,75074.0,3,0
-"Euless city, Texas",48,4824768,60421.0,82167.0,6,0
-"Everman city, Texas",48,4824912,6106.0,68311.0,0,0
-"Fair Oaks Ranch city, Texas",48,4825168,10728.0,174327.0,0,0
-"Fairview town, Texas",48,4825224,10783.0,109347.0,0,0
-"Farmers Branch city, Texas",48,4825452,36645.0,91186.0,2,0
-"Fate city, Texas",48,4825572,22884.0,132752.0,2,0
-"Floresville city, Texas",48,4826160,8007.0,65270.0,2,0
-"Flower Mound town, Texas",48,4826232,78389.0,161235.0,4,0
-"Forest Hill city, Texas",48,4826544,14062.0,68457.0,1,0
-"Forney city, Texas",48,4826604,31532.0,104112.0,4,0
-"Fort Bliss CDP, Texas",48,4826664,11460.0,57111.0,0,0
-"Fort Hood CDP, Texas",48,4826736,26814.0,62835.0,0,0
-"Fort Stockton city, Texas",48,4826808,8278.0,84784.0,1,0
-"Fort Worth city, Texas",48,4827000,963194.0,79507.0,70,1
-"Four Corners CDP, Texas",48,4827102,11692.0,76452.0,0,0
-"Fredericksburg city, Texas",48,4827348,11419.0,64534.0,2,0
-"Freeport city, Texas",48,4827420,10621.0,61134.0,1,0
-"Fresno CDP, Texas",48,4827540,24560.0,91264.0,0,0
-"Friendswood city, Texas",48,4827648,41030.0,126508.0,4,0
-"Frisco city, Texas",48,4827684,219304.0,150212.0,15,1
-"Fulshear city, Texas",48,4827876,34868.0,187035.0,2,0
-"Gainesville city, Texas",48,4827984,17883.0,58809.0,3,0
-"Galena Park city, Texas",48,4827996,10487.0,51220.0,1,0
-"Galveston city, Texas",48,4828068,53424.0,55631.0,6,0
-"Garland city, Texas",48,4829000,246844.0,76320.0,13,1
-"Gatesville city, Texas",48,4829168,16228.0,57217.0,1,0
-"Georgetown city, Texas",48,4829336,85999.0,95062.0,8,0
-"Giddings city, Texas",48,4829432,5151.0,72913.0,2,0
-"Gilmer city, Texas",48,4829564,5025.0,44316.0,2,0
-"Gladewater city, Texas",48,4829660,6227.0,58810.0,1,0
-"Glenn Heights city, Texas",48,4829840,18096.0,81718.0,1,0
-"Gonzales city, Texas",48,4830116,7200.0,51929.0,2,0
-"Graham city, Texas",48,4830392,8792.0,63587.0,2,0
-"Granbury city, Texas",48,4830416,12136.0,73516.0,3,0
-"Grand Prairie city, Texas",48,4830464,201883.0,81619.0,12,0
-"Granite Shoals city, Texas",48,4830584,5328.0,78042.0,0,0
-"Grapevine city, Texas",48,4830644,51139.0,111376.0,14,1
-"Greenville city, Texas",48,4830920,31222.0,62781.0,5,0
-"Groves city, Texas",48,4831328,16976.0,73710.0,2,0
-"Gun Barrel City city, Texas",48,4831592,6570.0,71310.0,2,0
-"Haltom City city, Texas",48,4831928,45767.0,59057.0,2,0
-"Harker Heights city, Texas",48,4832312,34128.0,81190.0,6,0
-"Harlingen city, Texas",48,4832372,72087.0,53645.0,7,0
-"Heartland CDP, Texas",48,4832978,10607.0,92996.0,0,0
-"Heath city, Texas",48,4832984,10777.0,220828.0,0,0
-"Helotes city, Texas",48,4833146,9630.0,132675.0,0,0
-"Hempstead city, Texas",48,4833200,6137.0,60041.0,2,0
-"Henderson city, Texas",48,4833212,13385.0,61285.0,2,0
-"Hereford city, Texas",48,4833320,14840.0,56868.0,1,0
-"Hewitt city, Texas",48,4833428,16432.0,83511.0,0,0
-"Hickory Creek town, Texas",48,4833476,5611.0,148852.0,2,0
-"Hidalgo city, Texas",48,4833560,14498.0,59441.0,2,0
-"Highland Park town, Texas",48,4833824,8773.0,250001.0,0,0
-"Highlands CDP, Texas",48,4833836,6335.0,52167.0,0,0
-"Highland Village city, Texas",48,4833848,16101.0,159828.0,3,0
-"Hillsboro city, Texas",48,4834088,8506.0,56083.0,2,0
-"Hitchcock city, Texas",48,4834220,7563.0,74157.0,0,0
-"Homestead Meadows North CDP, Texas",48,4834671,5795.0,63088.0,0,0
-"Homestead Meadows South CDP, Texas",48,4834673,6660.0,49327.0,0,0
-"Hondo city, Texas",48,4834676,8713.0,62032.0,2,0
-"Horizon City city, Texas",48,4834832,23668.0,65737.0,2,0
-"Hornsby Bend CDP, Texas",48,4834856,12367.0,89614.0,0,0
-"Houston city, Texas",48,4835000,2328253.0,64813.0,240,1
-"Hudson city, Texas",48,4835228,5104.0,46406.0,0,0
-"Humble city, Texas",48,4835348,16521.0,57011.0,3,0
-"Huntsville city, Texas",48,4835528,47864.0,47529.0,4,0
-"Hurst city, Texas",48,4835576,39861.0,72210.0,5,1
-"Hutchins city, Texas",48,4835612,7496.0,47829.0,2,0
-"Hutto city, Texas",48,4835624,35483.0,118834.0,1,0
-"Ingleside city, Texas",48,4836008,9997.0,69464.0,1,0
-"Iowa Colony village, Texas",48,4836092,12891.0,144092.0,0,0
-"Iowa Park city, Texas",48,4836104,6578.0,66622.0,1,0
-"Irving city, Texas",48,4837000,256492.0,81830.0,20,1
-"Jacinto City city, Texas",48,4837156,9432.0,47318.0,0,0
-"Jacksonville city, Texas",48,4837216,14325.0,51375.0,2,0
-"Jasper city, Texas",48,4837420,7299.0,45078.0,2,0
-"Jersey Village city, Texas",48,4837612,7817.0,79750.0,1,0
-"Josephine city, Texas",48,4838068,5842.0,91000.0,0,0
-"Joshua city, Texas",48,4838080,8550.0,68117.0,1,0
-"Justin city, Texas",48,4838332,5447.0,114157.0,0,0
-"Katy city, Texas",48,4838476,25184.0,114912.0,3,0
-"Kaufman city, Texas",48,4838488,8538.0,62931.0,2,0
-"Keene city, Texas",48,4838548,6691.0,51695.0,0,0
-"Keller city, Texas",48,4838632,45976.0,174950.0,4,0
-"Kennedale city, Texas",48,4838896,9439.0,118794.0,1,0
-"Kermit city, Texas",48,4839004,5689.0,81170.0,0,0
-"Kerrville city, Texas",48,4839040,24755.0,62102.0,6,0
-"Kilgore city, Texas",48,4839124,13470.0,66295.0,2,0
-"Killeen city, Texas",48,4839148,158159.0,60977.0,9,1
-"Kingsland CDP, Texas",48,4839304,7330.0,57268.0,0,0
-"Kingsville city, Texas",48,4839352,24994.0,58148.0,4,0
-"Kirby city, Texas",48,4839448,8117.0,55532.0,0,0
-"Krum city, Texas",48,4839928,6189.0,124405.0,0,0
-"Kyle city, Texas",48,4839952,56823.0,90323.0,4,0
-"Lackland AFB CDP, Texas",48,4840036,6785.0,73646.0,0,0
-"Lacy-Lakeview city, Texas",48,4840168,7274.0,56924.0,1,0
-"La Feria city, Texas",48,4840204,6891.0,45081.0,2,0
-"Lago Vista city, Texas",48,4840264,9650.0,113457.0,0,0
-"La Homa CDP, Texas",48,4840342,11285.0,36895.0,0,0
-"Lake Dallas city, Texas",48,4840516,7822.0,76879.0,0,0
-"Lakehills CDP, Texas",48,4840576,6130.0,90110.0,0,0
-"Lake Jackson city, Texas",48,4840588,27974.0,90938.0,2,0
-"Lakeway city, Texas",48,4840984,19307.0,190060.0,1,0
-"La Marque city, Texas",48,4841116,19268.0,71102.0,2,0
-"Lamesa city, Texas",48,4841164,8393.0,49007.0,1,0
-"Lampasas city, Texas",48,4841188,7671.0,67229.0,2,0
-"Lancaster city, Texas",48,4841212,40820.0,68302.0,3,1
-"Lantana CDP, Texas",48,4841404,12766.0,199489.0,0,0
-"La Porte city, Texas",48,4841440,36730.0,80753.0,2,0
-"Laredo city, Texas",48,4841464,257619.0,63915.0,26,0
-"Lavon city, Texas",48,4841800,6498.0,131303.0,0,0
-"League City city, Texas",48,4841980,116215.0,121099.0,8,0
-"Leander city, Texas",48,4842016,74067.0,139048.0,5,0
-"Leon Valley city, Texas",48,4842388,11446.0,59481.0,1,0
-"Levelland city, Texas",48,4842448,12466.0,58000.0,2,0
-"Lewisville city, Texas",48,4842508,131080.0,89233.0,11,0
-"Liberty city, Texas",48,4842568,8650.0,53833.0,2,0
-"Liberty Hill city, Texas",48,4842664,8371.0,115096.0,1,0
-"Lindale city, Texas",48,4842820,6644.0,83249.0,2,0
-"Little Elm city, Texas",48,4843012,54820.0,119219.0,2,0
-"Littlefield city, Texas",48,4843024,5822.0,60636.0,1,0
-"Live Oak city, Texas",48,4843096,15984.0,79696.0,2,0
-"Livingston town, Texas",48,4843132,5718.0,48841.0,2,0
-"Lockhart city, Texas",48,4843240,15326.0,68400.0,2,0
-"Longview city, Texas",48,4843888,82923.0,63340.0,10,0
-"Los Fresnos city, Texas",48,4844116,8291.0,61938.0,2,0
-"Lubbock city, Texas",48,4845000,264814.0,60895.0,28,0
-"Lucas city, Texas",48,4845012,8351.0,221364.0,0,0
-"Lufkin city, Texas",48,4845072,34251.0,57048.0,8,0
-"Luling city, Texas",48,4845096,5531.0,54818.0,0,0
-"Lumberton city, Texas",48,4845120,13963.0,107623.0,2,0
-"Mabank town, Texas",48,4845324,5187.0,54889.0,1,0
-"McAllen city, Texas",48,4845384,145385.0,61579.0,14,0
-"McGregor city, Texas",48,4845672,5761.0,72750.0,0,0
-"McKinney city, Texas",48,4845744,210600.0,124215.0,19,0
-"Manor city, Texas",48,4846440,18603.0,84529.0,2,0
-"Mansfield city, Texas",48,4846452,77510.0,121126.0,5,1
-"Manvel city, Texas",48,4846500,14758.0,118808.0,4,0
-"Marble Falls city, Texas",48,4846584,7752.0,57925.0,2,0
-"Marlin city, Texas",48,4846740,5516.0,36426.0,1,0
-"Marshall city, Texas",48,4846776,23825.0,55089.0,4,0
-"Melissa city, Texas",48,4847496,20136.0,138763.0,1,0
-"Mercedes city, Texas",48,4847700,16733.0,46904.0,1,0
-"Mesquite city, Texas",48,4847892,149299.0,72537.0,13,0
-"Mexia city, Texas",48,4847916,6859.0,42222.0,2,0
-"Midland city, Texas",48,4848072,136640.0,89585.0,8,0
-"Midlothian city, Texas",48,4848096,39356.0,126641.0,4,0
-"Mila Doce CDP, Texas",48,4848320,7731.0,50921.0,0,0
-"Mineola city, Texas",48,4848648,5068.0,53000.0,2,0
-"Mineral Wells city, Texas",48,4848684,15244.0,55929.0,2,0
-"Mission city, Texas",48,4848768,87038.0,60767.0,4,0
-"Mission Bend CDP, Texas",48,4848772,36586.0,67282.0,0,0
-"Missouri City city, Texas",48,4848804,76558.0,94390.0,6,0
-"Monahans city, Texas",48,4848936,7452.0,70677.0,1,0
-"Mont Belvieu city, Texas",48,4849068,9020.0,132781.0,2,0
-"Mount Pleasant city, Texas",48,4849800,16136.0,50515.0,3,0
-"Muleshoe city, Texas",48,4849968,5667.0,69097.0,1,0
-"Murillo CDP, Texas",48,4850092,8883.0,70609.0,0,0
-"Murphy city, Texas",48,4850100,21188.0,175699.0,2,0
-"Nacogdoches city, Texas",48,4850256,32197.0,39281.0,4,0
-"Nassau Bay city, Texas",48,4850376,5230.0,71696.0,2,0
-"Navasota city, Texas",48,4850472,8542.0,51276.0,1,0
-"Nederland city, Texas",48,4850580,18381.0,77570.0,2,0
-"New Braunfels city, Texas",48,4850820,104643.0,86021.0,9,1
-"Nolanville city, Texas",48,4851708,6690.0,72480.0,0,0
-"Northlake town, Texas",48,4852212,8283.0,123469.0,0,0
-"North Richland Hills city, Texas",48,4852356,70780.0,97305.0,7,0
-"Oak Point city, Texas",48,4853130,5887.0,126290.0,0,0
-"Odessa city, Texas",48,4853388,115322.0,73472.0,11,0
-"Olivarez CDP, Texas",48,4853934,6326.0,64599.0,0,0
-"Orange city, Texas",48,4854132,19177.0,62891.0,4,0
-"Palestine city, Texas",48,4854708,19136.0,44981.0,2,0
-"Palmview city, Texas",48,4854804,15921.0,43963.0,1,0
-"Paloma Creek South CDP, Texas",48,4854872,8860.0,121747.0,0,0
-"Pampa city, Texas",48,4854912,16659.0,56626.0,1,0
-"Paris city, Texas",48,4855080,24775.0,47239.0,3,0
-"Parker city, Texas",48,4855152,5999.0,229080.0,0,0
-"Pasadena city, Texas",48,4856000,149433.0,64927.0,12,0
-"Pearland city, Texas",48,4856348,127514.0,118842.0,7,0
-"Pearsall city, Texas",48,4856384,9045.0,49198.0,2,0
-"Pecan Grove CDP, Texas",48,4856482,24272.0,131937.0,1,0
-"Pecan Plantation CDP, Texas",48,4856498,6452.0,104993.0,0,0
-"Penitas city, Texas",48,4856696,6444.0,48993.0,0,0
-"Perryton city, Texas",48,4856912,8585.0,69514.0,1,0
-"Pflugerville city, Texas",48,4857176,65971.0,117799.0,4,1
-"Pharr city, Texas",48,4857200,80333.0,52814.0,6,0
-"Pilot Point city, Texas",48,4857476,5332.0,97933.0,1,0
-"Plainview city, Texas",48,4857980,19711.0,44768.0,1,0
-"Plano city, Texas",48,4858016,290594.0,112253.0,25,1
-"Pleasanton city, Texas",48,4858280,11011.0,65034.0,2,0
-"Port Arthur city, Texas",48,4858820,55828.0,46354.0,1,0
-"Port Isabel city, Texas",48,4858892,5111.0,32222.0,1,0
-"Portland city, Texas",48,4858904,20543.0,83865.0,2,0
-"Port Lavaca city, Texas",48,4858916,11358.0,70123.0,2,0
-"Port Neches city, Texas",48,4858940,13664.0,81637.0,0,0
-"Prairie View city, Texas",48,4859336,8431.0,21060.0,0,0
-"Primera town, Texas",48,4859540,5344.0,80116.0,1,0
-"Princeton city, Texas",48,4859576,25229.0,105200.0,2,0
-"Prosper town, Texas",48,4859696,37869.0,195281.0,3,0
-"Providence Village town, Texas",48,4859748,8721.0,110430.0,0,0
-"Raymondville city, Texas",48,4860836,10185.0,51442.0,2,0
-"Red Oak city, Texas",48,4861196,17077.0,104561.0,3,0
-"Rendon CDP, Texas",48,4861568,14632.0,117888.0,0,0
-"Richardson city, Texas",48,4861796,118731.0,98111.0,8,0
-"Richland Hills city, Texas",48,4861844,8493.0,66721.0,1,0
-"Richmond city, Texas",48,4861892,12582.0,50337.0,2,0
-"Rio Grande City city, Texas",48,4862168,15396.0,44577.0,3,0
-"River Oaks city, Texas",48,4862384,7584.0,63500.0,0,0
-"Roanoke city, Texas",48,4862504,10286.0,97295.0,2,0
-"Robinson city, Texas",48,4862588,12800.0,99289.0,2,0
-"Robstown city, Texas",48,4862600,10236.0,34436.0,2,0
-"Rockdale city, Texas",48,4862672,5523.0,60590.0,1,0
-"Rockport city, Texas",48,4862804,10683.0,72174.0,2,0
-"Rockwall city, Texas",48,4862828,51168.0,115580.0,7,1
-"Roma city, Texas",48,4863020,11545.0,24579.0,2,0
-"Rosenberg city, Texas",48,4863284,40646.0,65668.0,4,0
-"Round Rock city, Texas",48,4863500,127786.0,99287.0,11,1
-"Rowlett city, Texas",48,4863572,65463.0,112081.0,5,0
-"Royse City city, Texas",48,4863668,20037.0,116660.0,2,0
-"Rusk city, Texas",48,4863848,5477.0,53438.0,2,0
-"Sachse city, Texas",48,4864064,30491.0,131808.0,2,0
-"Saginaw city, Texas",48,4864112,24970.0,97276.0,4,0
-"Salida del Sol Estates CDP, Texas",48,4864307,7766.0,36097.0,0,0
-"San Angelo city, Texas",48,4864472,99674.0,65864.0,7,0
-"San Antonio city, Texas",48,4865000,1479835.0,65056.0,137,1
-"San Benito city, Texas",48,4865036,24709.0,43639.0,3,0
-"Sandy Oaks city, Texas",48,4865344,5396.0,50806.0,0,0
-"San Elizario city, Texas",48,4865360,10116.0,49977.0,0,0
-"Sanger city, Texas",48,4865408,9641.0,91075.0,1,0
-"San Juan city, Texas",48,4865516,36149.0,56562.0,0,0
-"San Leon CDP, Texas",48,4865564,6458.0,75446.0,0,0
-"San Marcos city, Texas",48,4865600,70897.0,51281.0,8,1
-"Sansom Park city, Texas",48,4865660,5392.0,42257.0,0,0
-"Santa Fe city, Texas",48,4865726,12901.0,99190.0,1,0
-"Santa Rita Ranch CDP, Texas",48,4865762,6586.0,160592.0,0,0
-"Savannah CDP, Texas",48,4866000,6469.0,142868.0,0,0
-"Scenic Oaks CDP, Texas",48,4866089,10569.0,174962.0,0,0
-"Schertz city, Texas",48,4866128,44050.0,99948.0,3,0
-"Seabrook city, Texas",48,4866392,13768.0,102726.0,1,0
-"Seagoville city, Texas",48,4866428,19352.0,66743.0,2,0
-"Sealy city, Texas",48,4866464,7053.0,56514.0,2,0
-"Seguin city, Texas",48,4866644,33754.0,64861.0,4,0
-"Selma city, Texas",48,4866704,11503.0,97066.0,1,0
-"Seminole city, Texas",48,4866764,7184.0,60390.0,1,0
-"Shady Hollow CDP, Texas",48,4867082,5709.0,170217.0,0,0
-"Sherman city, Texas",48,4867496,46397.0,58859.0,4,0
-"Sienna CDP, Texas",48,4867763,24992.0,177837.0,0,0
-"Silsbee city, Texas",48,4867832,6842.0,59907.0,2,0
-"Sinton city, Texas",48,4868036,5584.0,51701.0,2,0
-"Slaton city, Texas",48,4868180,5761.0,56676.0,1,0
-"Snyder city, Texas",48,4868624,11241.0,57902.0,2,0
-"Socorro city, Texas",48,4868636,37123.0,54744.0,3,0
-"Sonterra CDP, Texas",48,4868762,10563.0,92319.0,1,0
-"South Houston city, Texas",48,4869020,16033.0,53497.0,1,0
-"Southlake city, Texas",48,4869032,31137.0,250001.0,2,0
-"Spring CDP, Texas",48,4869596,68580.0,88997.0,1,0
-"Stafford city, Texas",48,4869908,17401.0,87432.0,2,1
-"Steiner Ranch CDP, Texas",48,4870154,18619.0,190523.0,0,0
-"Stephenville city, Texas",48,4870208,21682.0,53015.0,3,0
-"Sugar Land city, Texas",48,4870808,110016.0,136217.0,8,0
-"Sulphur Springs city, Texas",48,4870904,16401.0,62397.0,2,0
-"Sunnyvale town, Texas",48,4871156,8336.0,170348.0,1,0
-"Sweetwater city, Texas",48,4871540,10385.0,44892.0,2,0
-"Taylor city, Texas",48,4871948,17136.0,75508.0,2,0
-"Temple city, Texas",48,4872176,89602.0,68204.0,8,0
-"Terrell city, Texas",48,4872284,20366.0,65842.0,5,0
-"Terrell Hills city, Texas",48,4872296,5070.0,186400.0,0,0
-"Texarkana city, Texas",48,4872368,35992.0,50573.0,6,0
-"Texas City city, Texas",48,4872392,55364.0,68776.0,3,0
-"The Colony city, Texas",48,4872530,45454.0,114511.0,1,1
-"The Woodlands CDP, Texas",48,4872656,121002.0,140701.0,7,1
-"Timberwood Park CDP, Texas",48,4873057,35413.0,157100.0,0,0
-"Tomball city, Texas",48,4873316,13655.0,78562.0,3,0
-"Town of Pecos city, Texas",48,4873493,10926.0,60943.0,1,0
-"Travis Ranch CDP, Texas",48,4873562,9025.0,83801.0,0,0
-"Trophy Club town, Texas",48,4873710,13733.0,201054.0,0,0
-"Tyler city, Texas",48,4874144,109215.0,67486.0,19,0
-"Universal City city, Texas",48,4874408,20189.0,74811.0,2,0
-"University Park city, Texas",48,4874492,25155.0,250001.0,0,0
-"Uvalde city, Texas",48,4874588,15417.0,51141.0,2,0
-"Van Alstyne city, Texas",48,4874924,5952.0,102469.0,1,0
-"Venus town, Texas",48,4875236,6745.0,106023.0,1,0
-"Vernon city, Texas",48,4875308,9848.0,51114.0,1,0
-"Victoria city, Texas",48,4875428,65625.0,67226.0,8,0
-"Vidor city, Texas",48,4875476,9708.0,62192.0,2,0
-"Waco city, Texas",48,4876000,143570.0,54365.0,15,1
-"Wake Village city, Texas",48,4876096,5867.0,71574.0,0,0
-"Watauga city, Texas",48,4876672,23233.0,91171.0,2,0
-"Waxahachie city, Texas",48,4876816,45347.0,85723.0,6,0
-"Weatherford city, Texas",48,4876864,35788.0,81516.0,3,0
-"Webster city, Texas",48,4876948,12366.0,61264.0,1,0
-"Wells Branch CDP, Texas",48,4877196,13523.0,66656.0,1,0
-"Weslaco city, Texas",48,4877272,42229.0,59551.0,5,0
-"West Livingston CDP, Texas",48,4877662,8199.0,61943.0,0,0
-"West Odessa CDP, Texas",48,4877728,32594.0,65234.0,0,0
-"West University Place city, Texas",48,4877956,14982.0,250001.0,0,0
-"Wharton city, Texas",48,4878136,8724.0,58212.0,2,0
-"Whitehouse city, Texas",48,4878388,9122.0,99458.0,1,0
-"White Oak city, Texas",48,4878436,6235.0,101027.0,2,0
-"White Settlement city, Texas",48,4878544,18150.0,56784.0,1,0
-"Wichita Falls city, Texas",48,4879000,102581.0,60177.0,8,0
-"Willis city, Texas",48,4879408,6878.0,68632.0,2,0
-"Willow Park city, Texas",48,4879492,5874.0,132045.0,2,0
-"Wilmer city, Texas",48,4879576,6391.0,59626.0,0,0
-"Windcrest city, Texas",48,4879672,5820.0,89844.0,1,1
-"Wolfforth city, Texas",48,4879972,6701.0,106250.0,0,0
-"Woodway city, Texas",48,4880224,9570.0,115108.0,0,0
-"Wylie city, Texas",48,4880356,60334.0,119522.0,3,0
-"Yoakum city, Texas",48,4880560,5846.0,46810.0,0,0
-"Alpine city, Utah",49,4900540,10392.0,168929.0,0,0
-"American Fork city, Utah",49,4901310,37109.0,98878.0,2,1
-"Bluffdale city, Utah",49,4906810,18797.0,129531.0,0,0
-"Bountiful city, Utah",49,4907690,45023.0,104785.0,3,0
-"Brigham City city, Utah",49,4908460,19992.0,71308.0,1,0
-"Cedar City city, Utah",49,4911320,38524.0,63589.0,3,0
-"Cedar Hills city, Utah",49,4911440,9950.0,139008.0,1,0
-"Centerville city, Utah",49,4911980,16679.0,123130.0,1,1
-"Clearfield city, Utah",49,4913850,33523.0,75495.0,1,0
-"Clinton city, Utah",49,4914290,23612.0,116194.0,1,0
-"Cottonwood Heights city, Utah",49,4916270,32828.0,119422.0,1,0
-"Draper city, Utah",49,4920120,50278.0,128910.0,4,1
-"Eagle Mountain city, Utah",49,4920810,53290.0,113648.0,3,0
-"Enoch city, Utah",49,4923200,8144.0,80750.0,0,0
-"Ephraim city, Utah",49,4923530,5949.0,66541.0,1,0
-"Farmington city, Utah",49,4924740,25389.0,127338.0,1,0
-"Farr West city, Utah",49,4924850,7952.0,127574.0,1,0
-"Fruit Heights city, Utah",49,4927490,6023.0,140679.0,0,0
-"Grantsville city, Utah",49,4931120,14341.0,101349.0,0,0
-"Harrisville city, Utah",49,4933540,6935.0,88750.0,0,0
-"Heber city, Utah",49,4934200,18015.0,110339.0,1,0
-"Herriman city, Utah",49,4934970,59346.0,122650.0,1,0
-"Highland city, Utah",49,4935190,20119.0,186075.0,0,0
-"Holladay city, Utah",49,4936070,31099.0,117043.0,1,0
-"Hooper city, Utah",49,4936400,9338.0,113333.0,0,0
-"Hurricane city, Utah",49,4937170,22771.0,75016.0,1,0
-"Hyde Park city, Utah",49,4937390,5540.0,113102.0,0,0
-"Hyrum city, Utah",49,4937500,10401.0,88725.0,1,0
-"Ivins city, Utah",49,4938710,9998.0,78089.0,0,0
-"Kanab city, Utah",49,4939920,5081.0,85486.0,1,0
-"Kaysville city, Utah",49,4940360,33053.0,133026.0,1,0
-"Kearns metro township, Utah",49,4940470,37696.0,86968.0,0,0
-"Layton city, Utah",49,4943660,83286.0,102480.0,6,1
-"Lehi city, Utah",49,4944320,85173.0,131299.0,5,0
-"Lindon city, Utah",49,4945090,11765.0,120956.0,0,0
-"Logan city, Utah",49,4945860,54907.0,60687.0,4,1
-"Magna metro township, Utah",49,4947290,30031.0,90346.0,1,0
-"Mapleton city, Utah",49,4947950,13114.0,133142.0,0,0
-"Midvale city, Utah",49,4949710,35989.0,75084.0,5,1
-"Midway city, Utah",49,4949820,6171.0,157065.0,0,0
-"Millcreek city, Utah",49,4950150,63648.0,98045.0,3,0
-"Moab city, Utah",49,4950700,5312.0,61667.0,1,0
-"Murray city, Utah",49,4953230,50188.0,90746.0,3,0
-"Nephi city, Utah",49,4954220,6885.0,106108.0,0,0
-"Nibley city, Utah",49,4954660,7952.0,108072.0,0,0
-"North Logan city, Utah",49,4954990,11460.0,89891.0,0,0
-"North Ogden city, Utah",49,4955100,21947.0,113722.0,1,0
-"North Salt Lake city, Utah",49,4955210,23474.0,101447.0,0,0
-"Ogden city, Utah",49,4955980,87413.0,72575.0,3,0
-"Orem city, Utah",49,4957300,97182.0,83342.0,7,1
-"Park City city, Utah",49,4958070,8362.0,133558.0,0,0
-"Payson city, Utah",49,4958730,23039.0,89905.0,2,0
-"Perry city, Utah",49,4959390,5843.0,112639.0,0,0
-"Plain City city, Utah",49,4960710,8396.0,132766.0,0,0
-"Pleasant Grove city, Utah",49,4960930,37852.0,101073.0,1,0
-"Pleasant View city, Utah",49,4961150,11217.0,129462.0,0,0
-"Price city, Utah",49,4962030,8248.0,53203.0,1,0
-"Providence city, Utah",49,4962360,8947.0,118072.0,0,0
-"Provo city, Utah",49,4962470,114766.0,64171.0,3,0
-"Richfield city, Utah",49,4963570,8224.0,74756.0,1,0
-"Riverdale city, Utah",49,4964010,9279.0,67323.0,3,1
-"Riverton city, Utah",49,4964340,45457.0,126910.0,3,1
-"Roosevelt city, Utah",49,4964670,7078.0,76456.0,1,0
-"Roy city, Utah",49,4965110,38993.0,91282.0,2,0
-"St. George city, Utah",49,4965330,101995.0,76508.0,8,1
-"Salem city, Utah",49,4965770,10324.0,111117.0,1,0
-"Salt Lake City city, Utah",49,4967000,208007.0,75090.0,15,0
-"Sandy city, Utah",49,4967440,94291.0,112176.0,6,0
-"Santa Clara city, Utah",49,4967660,8152.0,96475.0,0,0
-"Santaquin city, Utah",49,4967770,16436.0,99837.0,0,0
-"Saratoga Springs city, Utah",49,4967825,48425.0,128802.0,1,0
-"Smithfield city, Utah",49,4969640,14408.0,97537.0,1,0
-"Snyderville CDP, Utah",49,4970190,5948.0,143517.0,2,0
-"South Jordan city, Utah",49,4970850,82686.0,134047.0,4,0
-"South Ogden city, Utah",49,4970960,17650.0,80130.0,2,0
-"South Salt Lake city, Utah",49,4971070,26352.0,72152.0,1,1
-"South Weber city, Utah",49,4971180,8115.0,138600.0,0,0
-"Spanish Fork city, Utah",49,4971290,44946.0,104844.0,3,1
-"Springville city, Utah",49,4972280,35849.0,89816.0,3,0
-"Stansbury Park CDP, Utah",49,4972720,11242.0,126526.0,0,0
-"Summit Park CDP, Utah",49,4974095,8537.0,185900.0,0,0
-"Sunset city, Utah",49,4974480,5587.0,76364.0,0,0
-"Syracuse city, Utah",49,4974810,35488.0,133443.0,1,0
-"Taylorsville city, Utah",49,4975360,58678.0,86413.0,4,0
-"Tooele city, Utah",49,4976680,38405.0,96221.0,2,0
-"Tremonton city, Utah",49,4977120,11477.0,74741.0,1,0
-"Vernal city, Utah",49,4980090,10392.0,64457.0,2,0
-"Vineyard town, Utah",49,4980420,14446.0,103380.0,0,0
-"Washington city, Utah",49,4981960,32348.0,91853.0,3,1
-"Washington Terrace city, Utah",49,4982070,9182.0,80119.0,0,0
-"West Bountiful city, Utah",49,4982840,5915.0,135179.0,0,0
-"West Haven city, Utah",49,4982930,21563.0,101012.0,1,0
-"West Jordan city, Utah",49,4982950,116692.0,108153.0,7,1
-"West Point city, Utah",49,4983390,11929.0,120687.0,1,0
-"West Valley City city, Utah",49,4983470,138437.0,92209.0,6,1
-"White City metro township, Utah",49,4984050,5669.0,106357.0,0,0
-"Woods Cross city, Utah",49,4985370,11531.0,120543.0,1,0
+city_state,state_fips,place_geoid,population,median_household_income,population_density,median_age,median_house_value,competitor_count,has_brand
+"Anthem CDP, Arizona",04,0402430,22584.0,120613.0,2853.02,46.3,569900.0,2,0
+"Apache Junction city, Arizona",04,0402830,41058.0,60975.0,903.36,53.1,211500.0,1,0
+"Arizona City CDP, Arizona",04,0403530,9543.0,66420.0,1555.98,47.9,244100.0,0,0
+"Avondale city, Arizona",04,0404720,92477.0,86123.0,1932.87,33.4,394600.0,7,1
+"Avra Valley CDP, Arizona",04,0404880,6277.0,54132.0,280.54,37.9,158400.0,0,0
+"Benson city, Arizona",04,0405770,5417.0,49346.0,130.1,50.6,148900.0,1,0
+"Buckeye city, Arizona",04,0407940,104923.0,99486.0,265.37,35.7,419800.0,6,1
+"Bullhead City city, Arizona",04,0408220,42496.0,50556.0,715.75,56.0,211500.0,3,0
+"Camp Verde town, Arizona",04,0409690,12521.0,69203.0,295.68,42.7,318100.0,1,0
+"Casa Grande city, Arizona",04,0410530,60905.0,69983.0,534.71,38.6,303900.0,5,1
+"Casas Adobes CDP, Arizona",04,0410670,72059.0,83683.0,2717.22,43.0,343400.0,2,0
+"Catalina CDP, Arizona",04,0411160,6489.0,78207.0,458.88,57.3,276200.0,1,0
+"Catalina Foothills CDP, Arizona",04,0411230,52593.0,115304.0,1257.29,55.3,652000.0,1,0
+"Cave Creek town, Arizona",04,0411300,5091.0,107067.0,134.99,61.2,906100.0,0,0
+"Chandler city, Arizona",04,0412000,280136.0,108095.0,4267.47,37.5,507800.0,17,1
+"Chino Valley town, Arizona",04,0412840,13602.0,61237.0,217.77,51.9,394700.0,1,0
+"Citrus Park CDP, Arizona",04,0413820,5115.0,141026.0,1032.71,47.6,722500.0,0,0
+"Coolidge city, Arizona",04,0415500,16636.0,67023.0,199.3,33.4,255400.0,1,0
+"Corona de Tucson CDP, Arizona",04,0416030,9566.0,132568.0,1245.19,35.7,382700.0,0,0
+"Cottonwood city, Arizona",04,0416410,12580.0,48448.0,446.8,54.7,324100.0,1,0
+"Doney Park CDP, Arizona",04,0419740,6253.0,104967.0,301.51,41.9,613300.0,0,0
+"Douglas city, Arizona",04,0420050,15981.0,42019.0,1601.11,34.4,157700.0,1,0
+"Drexel Heights CDP, Arizona",04,0420540,27675.0,73508.0,1439.08,37.3,250100.0,2,0
+"El Mirage city, Arizona",04,0422220,36088.0,78050.0,3645.02,32.7,321900.0,0,0
+"Eloy city, Arizona",04,0422360,17433.0,55736.0,152.0,40.8,255300.0,1,0
+"Flagstaff city, Arizona",04,0423620,76445.0,71512.0,1157.97,25.9,552900.0,6,1
+"Florence town, Arizona",04,0423760,25570.0,79644.0,407.87,43.1,346300.0,2,0
+"Flowing Wells CDP, Arizona",04,0423960,16559.0,39774.0,4347.04,37.9,41100.0,0,0
+"Fort Mohave CDP, Arizona",04,0424895,15715.0,64815.0,941.1,60.4,294300.0,1,0
+"Fortuna Foothills CDP, Arizona",04,0425030,28896.0,60474.0,721.01,61.1,199200.0,2,0
+"Fountain Hills town, Arizona",04,0425300,23789.0,112654.0,1172.85,61.5,622900.0,1,0
+"Gilbert town, Arizona",04,0427400,280262.0,122551.0,4074.86,36.1,575100.0,19,1
+"Glendale city, Arizona",04,0427820,252833.0,73530.0,3759.79,34.6,387500.0,13,0
+"Globe city, Arizona",04,0428030,7195.0,69170.0,395.31,44.1,206700.0,1,0
+"Gold Canyon CDP, Arizona",04,0428140,13107.0,93377.0,457.15,66.6,508100.0,1,0
+"Golden Valley CDP, Arizona",04,0428195,8567.0,42585.0,108.79,59.2,176000.0,0,0
+"Goodyear city, Arizona",04,0428380,107645.0,103319.0,562.69,42.1,471300.0,13,0
+"Green Valley CDP, Arizona",04,0429710,22114.0,62063.0,1120.86,73.6,293500.0,1,0
+"Guadalupe town, Arizona",04,0430270,5272.0,51354.0,6598.19,32.4,271300.0,0,0
+"Kingman city, Arizona",04,0437620,34375.0,61792.0,915.51,43.0,267700.0,3,1
+"Lake Havasu City city, Arizona",04,0439370,58359.0,70148.0,1259.4,56.1,455400.0,3,1
+"Litchfield Park city, Arizona",04,0441330,6916.0,126250.0,2109.03,45.0,577000.0,1,0
+"Marana town, Arizona",04,0444270,56938.0,112606.0,467.82,40.7,413800.0,8,1
+"Maricopa city, Arizona",04,0444410,67163.0,96391.0,1580.89,36.8,377200.0,4,0
+"Mesa city, Arizona",04,0446000,511764.0,82752.0,3608.67,37.4,408000.0,37,1
+"New Kingman-Butler CDP, Arizona",04,0449270,13993.0,40949.0,2815.21,45.3,118900.0,0,0
+"New River CDP, Arizona",04,0449360,18240.0,134289.0,325.09,50.7,640600.0,0,0
+"Nogales city, Arizona",04,0449640,19841.0,43214.0,952.97,36.4,186300.0,2,0
+"Oro Valley town, Arizona",04,0451600,48162.0,107117.0,1371.22,55.4,475700.0,3,1
+"Page city, Arizona",04,0451810,7345.0,88826.0,192.37,38.4,304300.0,1,0
+"Paradise Valley town, Arizona",04,0452930,12611.0,247159.0,819.98,55.8,2000001.0,0,0
+"Payson town, Arizona",04,0453700,16622.0,67710.0,859.11,60.9,382400.0,2,0
+"Peoria city, Arizona",04,0454050,196906.0,95815.0,1114.18,41.7,463600.0,15,1
+"Phoenix city, Arizona",04,0455000,1642323.0,81332.0,3168.52,34.9,420700.0,93,1
+"Picture Rocks CDP, Arizona",04,0455300,9448.0,61634.0,133.36,52.8,230300.0,0,0
+"Prescott city, Arizona",04,0457380,47400.0,70874.0,962.89,59.7,564100.0,5,1
+"Prescott Valley town, Arizona",04,0457450,49179.0,74569.0,1216.04,49.2,413200.0,3,0
+"Queen Creek town, Arizona",04,0458150,71867.0,141978.0,1706.6,37.0,635400.0,9,1
+"Rincon Valley CDP, Arizona",04,0460120,6512.0,132098.0,255.93,46.1,547300.0,0,0
+"Rio Rico CDP, Arizona",04,0460180,22017.0,61348.0,349.0,34.6,224100.0,0,0
+"Saddlebrooke CDP, Arizona",04,0461940,13085.0,88686.0,273.72,72.4,498700.0,0,0
+"Safford city, Arizona",04,0462000,10239.0,65647.0,1103.45,31.0,199800.0,1,0
+"Sahuarita town, Arizona",04,0462140,35862.0,104680.0,1131.9,37.2,364300.0,2,0
+"San Luis city, Arizona",04,0463470,37337.0,59400.0,1103.92,33.0,224900.0,1,0
+"San Tan Valley CDP, Arizona",04,0464210,109189.0,96713.0,1440.63,34.9,410100.0,4,1
+"Scottsdale city, Arizona",04,0465000,243821.0,110886.0,1325.09,49.0,789800.0,16,1
+"Sedona city, Arizona",04,0465350,9777.0,73738.0,535.39,58.2,786800.0,1,0
+"Show Low city, Arizona",04,0466470,12102.0,60368.0,184.75,45.6,299600.0,2,0
+"Sierra Vista city, Arizona",04,0466820,45155.0,70291.0,296.21,37.9,254200.0,3,0
+"Sierra Vista Southeast CDP, Arizona",04,0466845,14330.0,75417.0,129.44,49.9,258800.0,0,0
+"Snowflake town, Arizona",04,0467800,6444.0,76174.0,190.99,29.8,271800.0,1,0
+"Somerton city, Arizona",04,0468080,14574.0,74015.0,2003.93,31.3,232600.0,1,0
+"Sun City CDP, Arizona",04,0470320,37486.0,54586.0,2600.19,72.7,280900.0,1,0
+"Sun City West CDP, Arizona",04,0470355,27425.0,63685.0,2299.54,74.8,377800.0,0,0
+"Sun Lakes CDP, Arizona",04,0470530,13924.0,67853.0,2590.47,73.5,455200.0,1,0
+"Surprise city, Arizona",04,0471510,154948.0,96711.0,1402.17,41.4,435100.0,17,1
+"Tanque Verde CDP, Arizona",04,0472000,15866.0,121599.0,491.46,57.3,607900.0,0,0
+"Tempe city, Arizona",04,0473000,188065.0,79663.0,4703.9,30.0,455400.0,14,1
+"Thatcher town, Arizona",04,0473420,5439.0,82917.0,816.56,31.0,286300.0,0,0
+"Three Points CDP, Arizona",04,0473700,5254.0,56898.0,112.71,41.1,187700.0,0,0
+"Tolleson city, Arizona",04,0474190,7668.0,59626.0,1337.41,31.9,306400.0,2,0
+"Tuba City CDP, Arizona",04,0476010,7960.0,61338.0,891.8,32.9,65800.0,1,0
+"Tucson city, Arizona",04,0477000,547073.0,57073.0,2258.74,34.6,266200.0,43,1
+"Tucson Estates CDP, Arizona",04,0477035,12136.0,66582.0,953.71,53.9,205400.0,0,0
+"Tucson Mountains CDP, Arizona",04,0477179,11353.0,134474.0,431.32,55.9,473200.0,0,0
+"Vail CDP, Arizona",04,0478540,16315.0,130904.0,719.45,40.7,414600.0,0,0
+"Valencia West CDP, Arizona",04,0478760,14728.0,99884.0,1546.38,34.4,323000.0,0,0
+"Verde Village CDP, Arizona",04,0479830,11930.0,69331.0,1720.65,47.7,354200.0,0,0
+"Village of Oak Creek (Big Park) CDP, Arizona",04,0480095,6356.0,80878.0,1209.12,68.6,741100.0,0,0
+"Wickenburg town, Arizona",04,0482740,8059.0,67600.0,298.82,65.2,470300.0,1,0
+"Williamson CDP, Arizona",04,0483388,6310.0,89398.0,108.52,66.0,732300.0,0,0
+"Winslow city, Arizona",04,0483930,8773.0,58346.0,675.48,34.0,167600.0,1,0
+"Youngtown town, Arizona",04,0485400,7015.0,68321.0,4717.61,41.2,320000.0,0,0
+"Yuma city, Arizona",04,0485540,100139.0,65482.0,827.02,33.1,230000.0,5,1
+"Acton CDP, California",06,0600212,7880.0,113000.0,200.72,45.9,733400.0,1,0
+"Adelanto city, California",06,0600296,37964.0,68685.0,718.11,29.6,349100.0,0,0
+"Agoura Hills city, California",06,0600394,19721.0,171302.0,2529.62,46.8,1098000.0,1,0
+"Alameda city, California",06,0600562,77238.0,137697.0,7427.25,41.0,1235700.0,3,1
+"Alamo CDP, California",06,0600618,14488.0,250001.0,1476.01,49.8,2000001.0,1,0
+"Albany city, California",06,0600674,19414.0,144107.0,10845.91,38.4,1202200.0,0,0
+"Alhambra city, California",06,0600884,81022.0,88024.0,10617.34,41.5,857800.0,3,1
+"Aliso Viejo city, California",06,0600947,51113.0,142439.0,7380.26,39.2,917900.0,0,0
+"Alondra Park CDP, California",06,0601150,8373.0,87169.0,7579.02,38.2,835100.0,0,0
+"Alpine CDP, California",06,0601192,15180.0,108660.0,566.72,42.4,864000.0,1,0
+"Altadena CDP, California",06,0601290,41705.0,128720.0,4926.73,46.4,1120000.0,2,0
+"Alta Sierra CDP (Nevada County), California",06,0601360,7361.0,105603.0,884.63,55.0,563700.0,0,0
+"Alum Rock CDP, California",06,0601458,10440.0,126705.0,12014.69,41.0,909500.0,0,0
+"American Canyon city, California",06,0601640,21691.0,121700.0,3568.02,36.8,692600.0,0,0
+"Anaheim city, California",06,0602000,344521.0,95227.0,6851.65,36.2,831200.0,9,1
+"Anderson city, California",06,0602042,11255.0,47375.0,1600.71,37.9,283000.0,1,0
+"Antelope CDP, California",06,0602210,48301.0,99067.0,7065.46,36.7,489800.0,1,0
+"Antioch city, California",06,0602252,116477.0,97465.0,3992.73,38.4,629700.0,3,0
+"Apple Valley town, California",06,0602364,75473.0,69882.0,980.09,36.5,407400.0,2,0
+"Aptos CDP, California",06,0602378,6404.0,134048.0,973.54,45.7,1093300.0,0,0
+"Arcadia city, California",06,0602462,55170.0,113516.0,5048.99,43.9,1441800.0,2,1
+"Arcata city, California",06,0602476,18607.0,46713.0,1976.01,28.1,484600.0,1,0
+"Arden-Arcade CDP, California",06,0602553,94994.0,77321.0,5976.17,37.2,560200.0,7,1
+"Arroyo Grande city, California",06,0602868,18372.0,102553.0,3093.4,45.8,814200.0,3,1
+"Artesia city, California",06,0602896,15889.0,101004.0,9805.21,40.7,776600.0,1,0
+"Arvin city, California",06,0602924,19539.0,49183.0,4054.28,25.0,262700.0,1,0
+"Ashland CDP, California",06,0602980,22210.0,81702.0,12053.81,35.6,775800.0,1,0
+"Atascadero city, California",06,0603064,29712.0,91429.0,1139.64,40.4,716500.0,1,1
+"Atherton town, California",06,0603092,6993.0,250001.0,1394.1,49.1,2000001.0,0,0
+"Atwater city, California",06,0603162,32162.0,64472.0,4897.48,33.0,363400.0,2,0
+"Auburn city, California",06,0603204,13768.0,82674.0,1918.33,47.5,672500.0,0,1
+"August CDP, California",06,0603209,8825.0,53173.0,7027.25,28.0,296100.0,0,0
+"Avenal city, California",06,0603302,13608.0,54741.0,698.47,32.5,228900.0,0,0
+"Avocado Heights CDP, California",06,0603344,12593.0,92155.0,5595.51,38.8,725000.0,1,0
+"Azusa city, California",06,0603386,49031.0,90721.0,5074.93,34.4,641400.0,2,1
+"Bakersfield city, California",06,0603526,411986.0,80540.0,2741.59,32.1,371700.0,17,1
+"Baldwin Park city, California",06,0603666,70138.0,80663.0,10575.51,38.2,606900.0,3,1
+"Banning city, California",06,0603820,31093.0,61764.0,1338.15,42.1,352100.0,1,0
+"Barstow city, California",06,0604030,25100.0,53380.0,607.76,32.7,245000.0,2,1
+"Bay Point CDP, California",06,0604415,24231.0,82565.0,3770.69,32.5,525000.0,1,0
+"Bear Valley Springs CDP, California",06,0604734,5912.0,120481.0,152.08,53.1,496200.0,0,0
+"Beaumont city, California",06,0604758,56266.0,107118.0,1854.98,35.5,503500.0,2,1
+"Bell city, California",06,0604870,32476.0,61020.0,12946.39,34.3,591600.0,1,1
+"Bellflower city, California",06,0604982,76819.0,78722.0,12557.77,36.0,705700.0,2,1
+"Bell Gardens city, California",06,0604996,38229.0,62298.0,15546.79,32.3,563900.0,1,0
+"Belmont city, California",06,0605108,27337.0,205297.0,5904.86,39.8,2000001.0,1,0
+"Benicia city, California",06,0605290,26749.0,121204.0,2087.65,44.9,810000.0,2,0
+"Ben Lomond CDP, California",06,0605332,6858.0,130041.0,819.48,46.6,960700.0,0,0
+"Benton Park CDP, California",06,0605356,5707.0,49717.0,7609.78,24.6,240600.0,0,0
+"Berkeley city, California",06,0606000,120257.0,108092.0,11527.9,33.2,1413900.0,3,0
+"Bermuda Dunes CDP, California",06,0606028,7971.0,90818.0,2702.26,41.1,596300.0,0,0
+"Beverly Hills city, California",06,0606308,31624.0,132977.0,5540.09,47.9,2000001.0,0,0
+"Big Bear City CDP, California",06,0606406,11431.0,71511.0,357.16,47.2,463500.0,0,0
+"Big Bear Lake city, California",06,0606434,5041.0,76250.0,806.3,46.6,576700.0,1,0
+"Blackhawk CDP, California",06,0606928,10137.0,245208.0,1755.2,50.3,2000001.0,0,0
+"Bloomington CDP, California",06,0607064,25698.0,81640.0,4233.07,32.9,469200.0,0,0
+"Blythe city, California",06,0607218,17396.0,56625.0,656.35,38.3,225000.0,1,0
+"Bonadelle Ranchos CDP, California",06,0607378,5465.0,132723.0,606.34,38.5,486800.0,0,0
+"Bonita CDP, California",06,0607414,12652.0,118674.0,2521.88,44.1,962800.0,0,0
+"Bostonia CDP, California",06,0607624,16765.0,78878.0,8703.07,34.2,487600.0,0,0
+"Boyes Hot Springs CDP, California",06,0607848,7247.0,101288.0,6834.31,40.3,783300.0,0,0
+"Brawley city, California",06,0608058,27283.0,59311.0,3372.9,30.6,290700.0,1,0
+"Brea city, California",06,0608100,47469.0,131129.0,3753.01,39.7,922300.0,3,1
+"Brentwood city, California",06,0608142,65208.0,142494.0,4386.56,40.2,836600.0,3,1
+"Buellton city, California",06,0608758,5074.0,99936.0,3207.03,39.0,837400.0,1,0
+"Buena Park city, California",06,0608786,82871.0,110550.0,7872.28,37.3,838800.0,3,1
+"Burbank city, California",06,0608954,104546.0,97082.0,6037.42,40.1,1089100.0,5,1
+"Burbank CDP, California",06,0608968,5333.0,134518.0,12819.2,35.9,1104600.0,0,0
+"Burlingame city, California",06,0609066,30525.0,174000.0,6948.3,41.2,2000001.0,1,0
+"Calabasas city, California",06,0609598,22669.0,165288.0,1653.71,42.8,1504500.0,1,0
+"Calexico city, California",06,0609710,38585.0,49783.0,4557.47,34.6,313600.0,1,0
+"California City city, California",06,0609780,14414.0,60113.0,70.79,33.5,278000.0,1,0
+"Calimesa city, California",06,0609864,10902.0,87181.0,732.05,40.0,446300.0,1,0
+"Calipatria city, California",06,0609878,6548.0,53299.0,1757.35,35.7,197200.0,0,0
+"Calistoga city, California",06,0609892,5111.0,85446.0,1981.69,49.7,,0,0
+"Camarillo city, California",06,0610046,70186.0,113428.0,3565.29,41.2,827300.0,3,1
+"Cambria CDP, California",06,0610074,5978.0,99147.0,710.11,61.9,930200.0,0,0
+"Cameron Park CDP, California",06,0610256,18315.0,102289.0,1631.29,44.4,667900.0,1,0
+"Camino Tassajara CDP, California",06,0610301,5831.0,250001.0,4569.44,41.2,2000001.0,0,0
+"Campbell city, California",06,0610345,42781.0,145268.0,7035.24,39.9,1617000.0,0,0
+"Camp Pendleton Mainside CDP, California",06,0610554,9501.0,61575.0,884.05,21.6,,1,0
+"Camp Pendleton South CDP, California",06,0610561,15766.0,69853.0,2272.85,23.1,,1,0
+"Canyon Lake city, California",06,0610928,11119.0,126926.0,2859.73,47.0,699600.0,0,0
+"Capitola city, California",06,0611040,9689.0,102976.0,6076.75,47.6,783000.0,1,0
+"Carlsbad city, California",06,0611194,114373.0,142748.0,3024.79,42.5,1257000.0,2,1
+"Carmichael CDP, California",06,0611390,76948.0,85914.0,5018.18,40.1,579500.0,2,0
+"Carpinteria city, California",06,0611446,13036.0,100658.0,5036.24,44.8,1043100.0,1,0
+"Carson city, California",06,0611530,92871.0,108703.0,4958.15,41.7,704400.0,5,1
+"Casa de Oro-Mount Helix CDP, California",06,0611691,19765.0,125107.0,2885.11,43.4,952400.0,1,0
+"Castaic CDP, California",06,0611796,17999.0,129863.0,2478.6,37.9,792000.0,1,0
+"Castro Valley CDP, California",06,0611964,65001.0,142779.0,3857.99,42.9,1104600.0,2,0
+"Castroville CDP, California",06,0611978,6720.0,89354.0,6578.69,30.4,617100.0,0,0
+"Cathedral City city, California",06,0612048,52267.0,73572.0,2325.46,41.1,453100.0,3,0
+"Ceres city, California",06,0612524,49342.0,79025.0,5194.53,32.8,424800.0,3,1
+"Cerritos city, California",06,0612552,47867.0,135439.0,5484.95,47.7,935300.0,0,1
+"Charter Oak CDP, California",06,0612734,9442.0,88393.0,10177.06,39.6,606200.0,0,0
+"Cherryland CDP, California",06,0612902,14143.0,86418.0,11851.31,38.9,668800.0,0,0
+"Cherry Valley CDP, California",06,0612916,6668.0,76895.0,832.37,51.1,408000.0,0,0
+"Chico city, California",06,0613014,102188.0,66977.0,2973.08,31.1,468100.0,4,1
+"Chino city, California",06,0613210,92652.0,104682.0,3132.88,36.2,683400.0,3,1
+"Chino Hills city, California",06,0613214,77927.0,126334.0,1745.3,40.5,874900.0,2,0
+"Chowchilla city, California",06,0613294,19020.0,66514.0,1647.85,34.2,364000.0,1,0
+"Chula Vista city, California",06,0613392,276375.0,108032.0,5567.86,37.1,758700.0,11,1
+"Citrus CDP, California",06,0613560,10904.0,103465.0,12446.78,35.9,632000.0,0,0
+"Citrus Heights city, California",06,0613588,86995.0,82314.0,6119.32,38.7,454600.0,5,0
+"Claremont city, California",06,0613756,36595.0,125647.0,2744.32,39.0,897000.0,1,0
+"Clayton city, California",06,0613882,10937.0,175707.0,2848.26,43.8,1055200.0,0,0
+"Clearlake city, California",06,0613945,16659.0,41867.0,1644.61,38.8,214200.0,1,0
+"Cloverdale city, California",06,0614190,8886.0,117177.0,2642.25,45.2,619400.0,1,0
+"Clovis city, California",06,0614218,124725.0,99241.0,4750.35,36.0,482700.0,6,1
+"Coachella city, California",06,0614260,43307.0,68596.0,1447.58,33.4,367600.0,2,0
+"Coalinga city, California",06,0614274,17203.0,75451.0,2561.29,36.5,262400.0,1,0
+"Colton city, California",06,0614890,53772.0,71208.0,3440.73,33.9,443800.0,2,0
+"Colusa city, California",06,0614946,6505.0,71250.0,1491.51,38.1,375000.0,0,0
+"Commerce city, California",06,0614974,11993.0,77064.0,1835.37,35.6,598700.0,1,0
+"Compton city, California",06,0615044,92698.0,78465.0,9245.16,33.3,580200.0,4,1
+"Concord city, California",06,0616000,124035.0,108709.0,4057.7,39.1,797600.0,3,0
+"Contra Costa Centre CDP, California",06,0616090,6893.0,121313.0,10826.12,33.6,733300.0,0,0
+"Corcoran city, California",06,0616224,22491.0,59905.0,3015.83,35.6,236100.0,1,0
+"Corning city, California",06,0616322,8155.0,56627.0,2299.07,31.3,313100.0,1,0
+"Corona city, California",06,0616350,159670.0,109242.0,4002.52,37.5,700700.0,4,1
+"Coronado city, California",06,0616378,19015.0,134534.0,2436.14,42.0,2000001.0,2,0
+"Corte Madera town, California",06,0616462,10077.0,232763.0,3188.72,45.9,1755200.0,0,0
+"Costa Mesa city, California",06,0616532,110330.0,111505.0,6980.32,36.7,1115100.0,5,1
+"Cotati city, California",06,0616560,7489.0,110750.0,3995.46,38.5,746800.0,0,0
+"Coto de Caza CDP, California",06,0616580,15190.0,243816.0,1947.99,45.7,1535600.0,0,0
+"Cottonwood CDP (Shasta County), California",06,0616630,7408.0,95577.0,560.17,38.8,363000.0,0,0
+"Country Club CDP, California",06,0616651,10161.0,81464.0,5300.74,38.0,382500.0,0,0
+"Covina city, California",06,0616742,49888.0,98671.0,7091.32,38.2,718900.0,2,1
+"Crescent City city, California",06,0617022,6046.0,35540.0,3079.8,38.4,306500.0,1,0
+"Crestline CDP, California",06,0617162,9835.0,77786.0,707.33,44.1,394400.0,1,0
+"Cudahy city, California",06,0617498,22087.0,56615.0,18777.62,30.7,494100.0,1,0
+"Culver City city, California",06,0617568,39931.0,117389.0,7811.66,40.8,1142900.0,3,1
+"Cupertino city, California",06,0617610,58566.0,234707.0,5164.63,41.7,2000001.0,1,0
+"Cypress city, California",06,0617750,49498.0,130215.0,7483.75,41.4,913900.0,2,0
+"Daly City city, California",06,0617918,101964.0,123547.0,13329.33,42.6,1115000.0,3,1
+"Dana Point city, California",06,0617946,32790.0,141520.0,5055.73,47.4,1320300.0,1,0
+"Danville town, California",06,0617988,43401.0,232216.0,2400.79,45.4,1681700.0,2,0
+"Davis city, California",06,0618100,66978.0,90045.0,6716.88,26.4,866100.0,1,1
+"Del Aire CDP, California",06,0618352,11115.0,141533.0,11023.34,36.5,928600.0,0,0
+"Delano city, California",06,0618394,51679.0,67010.0,3511.71,33.9,301900.0,2,1
+"Delhi CDP, California",06,0618464,11009.0,67500.0,3136.04,30.0,349700.0,0,0
+"Desert Hot Springs city, California",06,0618996,33200.0,52761.0,1102.03,34.5,354800.0,1,0
+"Desert Palms CDP, California",06,0619022,6579.0,79792.0,2459.82,77.1,567400.0,1,0
+"Diamond Bar city, California",06,0619192,53355.0,108281.0,3586.19,45.7,902200.0,2,1
+"Diamond Springs CDP, California",06,0619220,10927.0,77219.0,656.67,47.6,423400.0,1,0
+"Dinuba city, California",06,0619318,25475.0,59484.0,3798.03,29.5,275000.0,1,0
+"Discovery Bay CDP, California",06,0619339,14911.0,147117.0,2666.67,45.6,832000.0,1,0
+"Dixon city, California",06,0619402,19683.0,102878.0,2772.12,34.9,604800.0,1,0
+"Dos Palos city, California",06,0619612,5765.0,42367.0,4272.93,37.0,299500.0,0,0
+"Downey city, California",06,0619766,110939.0,90699.0,8940.03,37.7,796600.0,7,1
+"Duarte city, California",06,0619990,22184.0,105483.0,3306.61,44.9,779400.0,2,0
+"Dublin city, California",06,0620018,70803.0,214385.0,4649.24,37.4,1317100.0,2,0
+"Durham CDP, California",06,0620270,5340.0,95417.0,65.37,50.8,700100.0,0,0
+"Earlimart CDP, California",06,0620438,7214.0,52881.0,2484.8,26.8,264200.0,1,0
+"East Bakersfield CDP, California",06,0620515,11062.0,38644.0,14053.83,26.6,208700.0,0,0
+"Eastern Goleta Valley CDP, California",06,0620574,28295.0,146284.0,1706.06,45.7,1361700.0,0,1
+"East Foothills CDP, California",06,0620598,7139.0,199375.0,3356.56,43.8,1346100.0,0,0
+"East Hemet CDP, California",06,0620697,20257.0,82096.0,3896.43,32.5,419700.0,0,0
+"East Los Angeles CDP, California",06,0620802,111647.0,68741.0,14979.85,34.7,643100.0,5,0
+"East Niles CDP, California",06,0620903,28532.0,55124.0,5228.0,30.6,251500.0,1,0
+"East Palo Alto city, California",06,0620956,29069.0,113493.0,11499.05,36.3,1102600.0,2,0
+"East Pasadena CDP, California",06,0620984,5479.0,109136.0,4159.21,45.0,1069200.0,0,0
+"East Porterville CDP, California",06,0621012,5066.0,41061.0,2387.21,27.4,257700.0,0,0
+"East Rancho Dominguez CDP, California",06,0621034,14603.0,72895.0,17780.6,35.2,573600.0,0,0
+"East San Gabriel CDP, California",06,0621096,23410.0,108677.0,10751.22,41.5,962200.0,1,0
+"Eastvale city, California",06,0621230,70633.0,160069.0,5571.06,36.8,831900.0,1,1
+"East Whittier CDP, California",06,0621292,9990.0,113750.0,9165.33,41.0,834100.0,1,0
+"El Cajon city, California",06,0621712,104449.0,67511.0,7198.62,36.1,681700.0,5,1
+"El Centro city, California",06,0621782,44240.0,53082.0,3651.02,31.0,323100.0,2,1
+"El Cerrito city, California",06,0621796,25994.0,127876.0,7079.37,41.8,1124400.0,1,0
+"El Cerrito CDP, California",06,0621810,5325.0,108882.0,2046.67,35.7,627400.0,0,0
+"El Dorado Hills CDP, California",06,0621880,51026.0,165349.0,1052.9,45.7,909500.0,1,0
+"El Granada CDP, California",06,0621936,5232.0,213347.0,1065.42,53.7,1424700.0,0,0
+"Elk Grove city, California",06,0622020,179155.0,125924.0,4205.42,39.4,630100.0,8,1
+"El Monte city, California",06,0622230,106109.0,68030.0,11102.58,37.8,644000.0,3,0
+"El Paso de Robles (Paso Robles) city, California",06,0622300,31446.0,92228.0,1579.02,38.7,687200.0,3,0
+"El Rio CDP, California",06,0622370,6368.0,72598.0,3159.68,33.9,638300.0,0,0
+"El Segundo city, California",06,0622412,16769.0,150737.0,3077.4,39.3,1587500.0,3,1
+"El Sobrante CDP (Contra Costa County), California",06,0622454,16294.0,114853.0,5262.64,39.3,758800.0,0,0
+"El Sobrante CDP (Riverside County), California",06,0622457,13129.0,165682.0,1815.16,40.4,836300.0,0,0
+"Emeryville city, California",06,0622594,13081.0,117092.0,10274.07,34.5,604800.0,2,0
+"Encinitas city, California",06,0622678,61480.0,162229.0,3226.36,43.1,1646800.0,3,1
+"Escalon city, California",06,0622790,7451.0,81467.0,3271.25,35.7,471200.0,1,0
+"Escondido city, California",06,0622804,149668.0,91967.0,4006.89,36.9,714500.0,6,1
+"Eucalyptus Hills CDP, California",06,0623000,5840.0,144140.0,1227.29,40.2,857200.0,0,0
+"Eureka city, California",06,0623042,26010.0,57662.0,2718.77,39.1,404500.0,2,1
+"Exeter city, California",06,0623126,10258.0,75769.0,4140.06,34.8,307600.0,1,0
+"Fairfax town, California",06,0623168,7516.0,141653.0,3373.27,48.7,1163600.0,0,0
+"Fairfield city, California",06,0623182,120785.0,101895.0,2904.45,36.9,624300.0,7,1
+"Fair Oaks CDP, California",06,0623294,32799.0,116975.0,3015.6,45.9,683000.0,1,0
+"Fairview CDP, California",06,0623350,10745.0,148667.0,3612.77,40.9,963300.0,0,0
+"Fallbrook CDP, California",06,0623462,32112.0,96394.0,1830.73,35.0,784100.0,2,0
+"Farmersville city, California",06,0623616,10397.0,60804.0,4595.18,28.1,248500.0,1,0
+"Fillmore city, California",06,0624092,16816.0,92931.0,5091.7,35.5,602500.0,1,0
+"Firebaugh city, California",06,0624134,8392.0,47734.0,2255.17,31.4,242400.0,0,0
+"Florence-Graham CDP, California",06,0624477,60690.0,65132.0,17293.81,31.7,545200.0,2,0
+"Florin CDP, California",06,0624498,50211.0,71111.0,5779.69,35.4,386900.0,3,0
+"Folsom city, California",06,0624638,83916.0,139804.0,3009.82,41.0,755200.0,4,1
+"Fontana city, California",06,0624680,214169.0,102821.0,4947.88,33.8,586800.0,10,1
+"Foothill Farms CDP, California",06,0624722,36435.0,68260.0,8674.11,33.6,414000.0,1,0
+"Fort Bragg city, California",06,0625058,7032.0,56481.0,2434.92,49.0,535400.0,1,0
+"Fort Irwin CDP, California",06,0625114,8419.0,76107.0,1208.68,23.6,,0,0
+"Fortuna city, California",06,0625296,12326.0,62289.0,2346.95,37.4,379700.0,1,0
+"Foster City city, California",06,0625338,32792.0,199143.0,8658.67,39.5,1838200.0,2,0
+"Fountain Valley city, California",06,0625380,56258.0,115237.0,6201.94,44.4,1072300.0,2,0
+"Fowler city, California",06,0625436,7094.0,66983.0,2690.05,33.5,379800.0,1,0
+"Franklin CDP (Merced County), California",06,0625488,7392.0,58295.0,3649.96,35.4,308200.0,0,0
+"Fremont city, California",06,0626000,228295.0,181506.0,2923.0,39.1,1403800.0,7,1
+"French Valley CDP, California",06,0626067,45269.0,148520.0,4164.12,33.7,679800.0,1,0
+"Fresno city, California",06,0627000,545970.0,70991.0,4710.34,32.8,374800.0,25,1
+"Fruitridge Pocket CDP, California",06,0627130,6095.0,62528.0,10302.78,36.3,362200.0,0,0
+"Fullerton city, California",06,0628000,140968.0,104286.0,6287.56,36.9,902600.0,5,1
+"Galt city, California",06,0628112,25962.0,94393.0,3317.57,38.3,487500.0,2,0
+"Gardena city, California",06,0628168,59422.0,84803.0,10193.93,39.6,700600.0,4,1
+"Garden Acres CDP, California",06,0628182,10667.0,66474.0,4127.33,31.6,336000.0,0,0
+"Garden Grove city, California",06,0629000,170964.0,92174.0,9522.69,40.2,814100.0,7,1
+"Garnet CDP, California",06,0629112,7382.0,72694.0,937.34,38.1,267900.0,0,0
+"Gilroy city, California",06,0629504,59004.0,133107.0,3568.32,37.0,1027400.0,4,1
+"Glendale city, California",06,0630000,190748.0,88393.0,6258.41,41.4,1102300.0,6,1
+"Glendora city, California",06,0630014,50926.0,113569.0,2610.2,40.6,862700.0,3,1
+"Golden Hills CDP, California",06,0630282,9891.0,95669.0,906.27,37.3,410300.0,0,0
+"Gold River CDP, California",06,0630345,7924.0,175120.0,2981.06,53.9,724400.0,1,0
+"Goleta city, California",06,0630378,32685.0,122370.0,4162.42,36.9,1062100.0,2,0
+"Gonzales city, California",06,0630392,8492.0,77672.0,4438.28,28.2,618800.0,1,0
+"Good Hope CDP, California",06,0630410,8816.0,56981.0,785.36,31.9,391700.0,0,0
+"Goshen CDP, California",06,0630476,5136.0,73125.0,1824.04,30.7,289300.0,0,0
+"Grand Terrace city, California",06,0630658,13078.0,83628.0,3711.81,37.7,517600.0,1,0
+"Granite Bay CDP, California",06,0630693,21673.0,184606.0,1005.78,47.2,1135900.0,0,0
+"Grass Valley city, California",06,0630798,14113.0,51764.0,2353.73,49.6,482200.0,1,0
+"Greenfield city, California",06,0630994,20232.0,84740.0,6806.28,28.8,531400.0,1,0
+"Gridley city, California",06,0631260,7330.0,57974.0,3302.7,34.1,312800.0,1,0
+"Grover Beach city, California",06,0631393,12604.0,86458.0,5451.48,40.5,727500.0,1,0
+"Guadalupe city, California",06,0631414,8566.0,66930.0,6533.34,28.2,495600.0,0,0
+"Gustine city, California",06,0631568,6133.0,59532.0,3262.5,44.1,441700.0,1,0
+"Hacienda Heights CDP, California",06,0631596,54291.0,109193.0,4868.06,44.4,820800.0,2,1
+"Half Moon Bay city, California",06,0631708,11391.0,157884.0,1824.89,47.4,1549500.0,1,0
+"Hanford city, California",06,0631960,59754.0,76461.0,3333.16,32.5,349400.0,5,1
+"Happy Valley CDP, California",06,0632036,5944.0,92222.0,351.91,42.5,334100.0,0,0
+"Hawaiian Gardens city, California",06,0632506,13691.0,76341.0,14485.27,34.8,554100.0,1,0
+"Hawthorne city, California",06,0632548,85191.0,75848.0,13994.48,33.9,863400.0,4,0
+"Hayward city, California",06,0633000,158801.0,113318.0,3465.88,38.6,854400.0,6,1
+"Healdsburg city, California",06,0633056,11243.0,103554.0,2543.45,44.6,950100.0,1,0
+"Heber CDP, California",06,0633084,7312.0,72028.0,5093.27,32.0,335600.0,0,0
+"Hemet city, California",06,0633182,91326.0,57719.0,3121.01,39.8,352200.0,3,1
+"Hercules city, California",06,0633308,26302.0,129397.0,4101.57,43.9,769400.0,1,0
+"Hermosa Beach city, California",06,0633364,19063.0,166442.0,13370.28,42.7,2000001.0,0,0
+"Hesperia city, California",06,0633434,100775.0,72160.0,1386.55,32.7,409000.0,4,1
+"Hidden Valley Lake CDP, California",06,0633549,5872.0,84152.0,597.96,52.6,394800.0,0,0
+"Highgrove CDP, California",06,0633574,8366.0,114125.0,2600.33,30.9,625800.0,0,0
+"Highland city, California",06,0633588,56675.0,77120.0,3051.72,33.5,485600.0,1,1
+"Hillcrest CDP, California",06,0633689,10511.0,46285.0,7625.62,30.2,272700.0,1,0
+"Hillsborough town, California",06,0633798,11099.0,250001.0,1799.94,47.0,2000001.0,0,0
+"Hilmar-Irwin CDP, California",06,0633861,6132.0,79948.0,1561.48,37.0,449600.0,1,0
+"Hollister city, California",06,0634120,43811.0,111834.0,5502.29,34.1,717500.0,2,0
+"Holtville city, California",06,0634246,5617.0,65039.0,4915.6,34.0,310100.0,0,0
+"Home Gardens CDP, California",06,0634302,10506.0,96342.0,6863.42,37.7,538700.0,0,0
+"Homeland CDP, California",06,0634316,7584.0,60404.0,1775.84,32.9,238200.0,0,0
+"Hughson city, California",06,0634904,7648.0,91557.0,4011.87,39.3,511200.0,0,0
+"Huntington Beach city, California",06,0636000,195240.0,120919.0,7235.97,44.0,1100000.0,5,1
+"Huntington Park city, California",06,0636056,53108.0,59996.0,17657.2,34.6,572700.0,3,1
+"Huron city, California",06,0636084,6519.0,52500.0,3868.83,26.8,251700.0,0,0
+"Imperial city, California",06,0636280,21430.0,90195.0,3398.17,31.3,360900.0,1,0
+"Imperial Beach city, California",06,0636294,25764.0,86111.0,6004.94,35.1,857000.0,2,0
+"Indio city, California",06,0636448,91950.0,77167.0,2770.96,38.6,458400.0,3,1
+"Inglewood city, California",06,0636546,104569.0,72750.0,11532.54,38.6,792800.0,4,1
+"Interlaken CDP, California",06,0636613,8068.0,109150.0,822.97,34.3,831000.0,0,0
+"Ione city, California",06,0636672,9156.0,91495.0,1998.64,41.5,474900.0,0,0
+"Irvine city, California",06,0636770,311690.0,136719.0,4750.42,34.0,1191500.0,8,1
+"Isla Vista CDP, California",06,0636868,13920.0,25972.0,25252.67,21.2,1218800.0,0,0
+"Jackson city, California",06,0636980,5048.0,70239.0,1409.01,50.2,442700.0,0,0
+"Jamul CDP, California",06,0637120,6574.0,152748.0,390.54,46.1,1047300.0,0,0
+"Joshua Tree CDP, California",06,0637554,6234.0,66291.0,172.75,41.2,334200.0,0,0
+"Jurupa Valley city, California",06,0637692,107011.0,97550.0,2492.09,34.5,574600.0,2,1
+"Kensington CDP, California",06,0638086,5179.0,237130.0,5374.06,46.6,1539000.0,0,0
+"Kentfield CDP, California",06,0638114,6900.0,249896.0,2279.74,48.8,2000001.0,0,0
+"Kerman city, California",06,0638226,16815.0,59799.0,5023.78,31.4,370900.0,1,0
+"Keyes CDP, California",06,0638422,5577.0,64524.0,3557.21,32.7,344100.0,0,0
+"King City city, California",06,0638520,13604.0,66761.0,3582.94,29.7,449900.0,1,0
+"Kingsburg city, California",06,0638562,12755.0,76913.0,3407.45,38.6,373800.0,1,0
+"La Cañada Flintridge city, California",06,0639003,19935.0,241875.0,2309.69,44.6,2000001.0,1,0
+"La Crescenta-Montrose CDP, California",06,0639045,19660.0,130000.0,5734.8,42.2,1207100.0,0,0
+"La Cresta CDP, California",06,0639052,8389.0,49605.0,8016.94,29.1,262000.0,0,0
+"Ladera Heights CDP, California",06,0639108,7334.0,167065.0,2473.31,39.7,1661600.0,1,0
+"Ladera Ranch CDP, California",06,0639114,23793.0,184458.0,4811.36,35.1,1151000.0,1,0
+"Lafayette city, California",06,0639122,25285.0,228250.0,1682.94,45.7,2000001.0,1,0
+"Laguna Beach city, California",06,0639178,22710.0,143843.0,2553.16,53.9,2000001.0,0,0
+"Laguna Hills city, California",06,0639220,30740.0,128851.0,4694.21,41.7,1012300.0,1,1
+"Laguna Niguel city, California",06,0639248,64139.0,140452.0,4352.58,47.6,1190900.0,3,1
+"Laguna Woods city, California",06,0639259,17289.0,59269.0,5173.48,74.9,394600.0,0,0
+"La Habra city, California",06,0639290,61970.0,100106.0,8192.55,38.3,781600.0,2,1
+"La Habra Heights city, California",06,0639304,5478.0,179583.0,889.46,46.9,1201000.0,0,0
+"Lake Arrowhead CDP, California",06,0639444,10639.0,95236.0,601.81,49.5,596500.0,1,0
+"Lake Elsinore city, California",06,0639486,72461.0,101888.0,1893.48,33.7,566000.0,2,1
+"Lake Forest city, California",06,0639496,86281.0,135175.0,5162.22,40.2,937000.0,4,1
+"Lakeland Village CDP, California",06,0639598,12236.0,85748.0,1395.06,30.8,463500.0,0,0
+"Lake Los Angeles CDP, California",06,0639612,13051.0,61467.0,1339.79,31.9,322300.0,0,0
+"Lake Mathews CDP, California",06,0639645,6527.0,94444.0,409.8,40.3,760900.0,0,0
+"Lake of the Pines CDP, California",06,0639690,5461.0,121682.0,2161.16,53.1,664300.0,0,0
+"Lakeport city, California",06,0639710,5113.0,68518.0,1671.94,42.1,333800.0,1,0
+"Lakeside CDP (San Diego County), California",06,0639766,22447.0,96447.0,3239.8,38.7,634400.0,0,0
+"Lakewood city, California",06,0639892,79850.0,119177.0,8499.96,39.4,827200.0,5,1
+"La Mesa city, California",06,0640004,60797.0,95028.0,6687.06,37.4,812000.0,2,0
+"La Mirada city, California",06,0640032,47180.0,109288.0,6030.54,42.9,825900.0,1,1
+"Lamont CDP, California",06,0640088,13164.0,37217.0,2744.47,31.6,220700.0,1,0
+"Lancaster city, California",06,0640130,169169.0,81511.0,1794.29,34.5,446600.0,6,1
+"La Palma city, California",06,0640256,15272.0,117989.0,8577.15,45.1,973600.0,1,0
+"La Presa CDP, California",06,0640326,34962.0,93479.0,6359.64,36.3,629700.0,1,0
+"La Puente city, California",06,0640340,37142.0,86602.0,10677.62,37.9,617700.0,1,1
+"La Quinta city, California",06,0640354,38707.0,99250.0,1096.72,53.3,661600.0,1,1
+"La Riviera CDP, California",06,0640410,11492.0,97975.0,6049.14,33.7,459200.0,0,0
+"Larkfield-Wikiup CDP, California",06,0640426,8765.0,97071.0,1651.33,39.2,704700.0,0,0
+"Larkspur city, California",06,0640438,12854.0,140417.0,4285.86,51.2,1996600.0,1,0
+"Las Flores CDP (Orange County), California",06,0640526,5513.0,211782.0,2189.04,33.2,1119100.0,0,0
+"Lathrop city, California",06,0640704,35052.0,126421.0,1767.96,33.9,643600.0,1,1
+"La Verne city, California",06,0640830,30600.0,103761.0,3633.24,46.4,817000.0,1,1
+"Lawndale city, California",06,0640886,30781.0,85441.0,15607.75,36.9,781900.0,1,0
+"Lemon Grove city, California",06,0641124,27686.0,88009.0,7138.0,37.1,705400.0,1,1
+"Lemon Hill CDP, California",06,0641142,15312.0,48762.0,9336.72,28.7,349900.0,0,0
+"Lemoore city, California",06,0641152,27102.0,83724.0,2767.98,31.0,328300.0,1,0
+"Lemoore Station CDP, California",06,0641166,6175.0,69243.0,1458.56,24.0,,1,0
+"Lennox CDP, California",06,0641180,19449.0,57759.0,17787.33,35.8,708000.0,0,0
+"Lincoln city, California",06,0641474,52956.0,111990.0,2158.56,43.2,651000.0,2,1
+"Linda CDP, California",06,0641572,23871.0,72776.0,2780.36,30.4,371700.0,0,0
+"Lindsay city, California",06,0641712,12643.0,53201.0,4340.04,31.0,286400.0,1,0
+"Live Oak CDP, California",06,0641922,16911.0,103674.0,5215.19,41.8,1015200.0,0,0
+"Live Oak city, California",06,0641936,9347.0,73571.0,2994.89,35.4,350700.0,0,0
+"Livermore city, California",06,0641992,85522.0,160775.0,3218.71,40.7,1105600.0,3,1
+"Livingston city, California",06,0642006,14606.0,74494.0,3974.46,33.0,372700.0,1,0
+"Lodi city, California",06,0642202,67607.0,88530.0,4941.8,36.4,492500.0,5,1
+"Loma Linda city, California",06,0642370,25122.0,82353.0,2804.1,35.5,596900.0,1,0
+"Lomita city, California",06,0642468,20225.0,93810.0,10576.5,39.5,831500.0,0,0
+"Lompoc city, California",06,0642524,43646.0,72004.0,3755.09,35.1,472900.0,1,0
+"Long Beach city, California",06,0643000,455548.0,87430.0,8990.1,37.1,806600.0,14,1
+"Loomis town, California",06,0643140,6853.0,81487.0,947.97,45.5,634500.0,1,0
+"Los Alamitos city, California",06,0643224,11794.0,97155.0,2942.57,37.2,1061900.0,1,0
+"Los Altos city, California",06,0643280,30698.0,250001.0,4694.02,45.9,2000001.0,0,0
+"Los Altos Hills town, California",06,0643294,8377.0,250001.0,923.91,53.6,2000001.0,0,0
+"Los Angeles city, California",06,0644000,3857263.0,81939.0,8197.87,37.2,921200.0,129,1
+"Los Banos city, California",06,0644028,47593.0,68171.0,4760.79,30.3,440900.0,1,0
+"Los Gatos town, California",06,0644112,32786.0,217554.0,2837.69,44.7,2000001.0,1,0
+"Los Osos CDP, California",06,0644182,14166.0,108932.0,1109.89,48.6,805800.0,0,0
+"Lucas Valley-Marinwood CDP, California",06,0644399,6473.0,200761.0,1129.46,49.8,1445600.0,0,0
+"Lucerne Valley CDP, California",06,0644420,5957.0,54788.0,56.4,45.5,269100.0,0,0
+"Lynwood city, California",06,0644574,64578.0,74844.0,13340.73,33.6,597600.0,2,0
+"McFarland city, California",06,0644826,14222.0,54608.0,2243.02,26.3,272700.0,1,0
+"McKinleyville CDP, California",06,0644910,17113.0,73327.0,819.52,41.1,457600.0,1,0
+"McSwain CDP, California",06,0645006,5783.0,139131.0,959.57,33.8,690100.0,0,0
+"Madera city, California",06,0645022,67831.0,63933.0,3442.02,30.4,359900.0,3,1
+"Madera Acres CDP, California",06,0645050,9846.0,78457.0,1374.85,35.5,346800.0,0,0
+"Magalia CDP, California",06,0645120,7389.0,56920.0,526.78,47.8,280600.0,0,0
+"Malibu city, California",06,0645246,10421.0,194421.0,525.07,53.9,2000001.0,1,0
+"Mammoth Lakes town, California",06,0645358,7214.0,98056.0,290.12,41.3,866700.0,0,0
+"Manhattan Beach city, California",06,0645400,34210.0,204306.0,8695.57,42.8,2000001.0,2,0
+"Manteca city, California",06,0645484,89043.0,97055.0,4090.89,36.8,589900.0,4,1
+"Marina city, California",06,0645778,22563.0,95955.0,2532.39,36.9,818700.0,1,0
+"Marina del Rey CDP, California",06,0645806,9176.0,146623.0,10698.85,37.1,458800.0,1,0
+"Martinez city, California",06,0646114,36903.0,127355.0,2918.88,42.6,859800.0,1,0
+"Marysville city, California",06,0646170,12726.0,56430.0,3674.0,33.7,292300.0,1,0
+"Mayfair CDP, California",06,0646400,5044.0,62191.0,9731.55,31.5,283300.0,0,0
+"Maywood city, California",06,0646492,24317.0,60943.0,20753.23,33.4,634400.0,1,0
+"Mead Valley CDP, California",06,0646646,19286.0,86795.0,1010.48,31.2,446200.0,0,0
+"Mecca CDP, California",06,0646660,7184.0,48312.0,1038.69,32.3,224300.0,0,0
+"Mendota city, California",06,0646828,12577.0,50342.0,3816.21,26.6,281000.0,1,0
+"Menifee city, California",06,0646842,110305.0,93454.0,2374.02,38.1,537300.0,3,1
+"Menlo Park city, California",06,0646870,32727.0,210025.0,3275.98,39.5,2000001.0,1,0
+"Mentone CDP, California",06,0646884,9514.0,74708.0,1556.52,37.7,436700.0,0,0
+"Merced city, California",06,0646898,91953.0,63122.0,3955.57,30.0,372600.0,4,1
+"Midway City CDP, California",06,0647430,7999.0,66635.0,13124.27,42.5,788600.0,0,0
+"Millbrae city, California",06,0647486,22689.0,163476.0,6941.3,43.7,1934900.0,1,1
+"Mill Valley city, California",06,0647710,14012.0,206212.0,2930.0,48.7,2000001.0,0,0
+"Milpitas city, California",06,0647766,78578.0,178798.0,5828.83,36.8,1251700.0,5,1
+"Mira Monte CDP, California",06,0648046,6888.0,72879.0,1430.55,54.3,812200.0,1,0
+"Mission Viejo city, California",06,0648256,92151.0,136123.0,5218.18,45.5,1009600.0,3,0
+"Modesto city, California",06,0648354,219215.0,79891.0,5055.96,35.1,442700.0,11,1
+"Mojave CDP, California",06,0648452,5173.0,55660.0,88.62,31.1,213600.0,1,0
+"Monrovia city, California",06,0648648,37571.0,96021.0,2756.08,38.3,909400.0,1,1
+"Montclair city, California",06,0648788,37810.0,77659.0,6836.07,33.7,569100.0,2,0
+"Montebello city, California",06,0648816,61045.0,79971.0,7330.13,40.1,697900.0,1,0
+"Montecito CDP, California",06,0648844,9031.0,231005.0,983.46,50.0,2000001.0,0,0
+"Monterey city, California",06,0648872,29613.0,102846.0,3425.45,37.5,1076300.0,1,0
+"Monterey Park city, California",06,0648914,59132.0,81855.0,7707.4,45.5,863000.0,1,1
+"Moorpark city, California",06,0649138,35854.0,148480.0,2920.52,38.7,894300.0,1,1
+"Moraga town, California",06,0649187,16769.0,216193.0,1772.42,40.1,1663200.0,0,0
+"Moreno Valley city, California",06,0649270,211666.0,93222.0,4125.26,32.5,503700.0,5,1
+"Morgan Hill city, California",06,0649278,45425.0,163920.0,3510.99,39.0,1210200.0,4,1
+"Morro Bay city, California",06,0649362,10692.0,95843.0,2002.83,54.3,918200.0,1,0
+"Mountain House CDP, California",06,0649582,25513.0,177163.0,5597.71,35.0,946900.0,0,0
+"Mountain View city, California",06,0649670,83732.0,189917.0,7002.08,35.5,1927000.0,4,1
+"Murrieta city, California",06,0650076,112064.0,114081.0,3165.8,36.6,639800.0,3,1
+"Muscoy CDP, California",06,0650132,12025.0,71458.0,3954.13,31.4,422600.0,0,0
+"Myrtletown CDP, California",06,0650188,5322.0,60457.0,2537.41,41.6,453400.0,0,0
+"Napa city, California",06,0650258,78239.0,105963.0,4333.57,41.5,856400.0,2,1
+"National City city, California",06,0650398,58893.0,66841.0,8015.02,36.1,612200.0,5,1
+"Newark city, California",06,0650916,46903.0,169064.0,3369.62,37.9,1142800.0,2,0
+"Newman city, California",06,0651140,12316.0,78906.0,5744.26,35.0,412700.0,0,0
+"Newport Beach city, California",06,0651182,83845.0,156867.0,3523.28,45.9,2000001.0,3,0
+"Nipomo CDP, California",06,0651476,17516.0,110022.0,1161.92,37.8,723700.0,1,0
+"Norco city, California",06,0651560,25054.0,127566.0,1807.85,40.3,782400.0,2,1
+"North Auburn CDP, California",06,0651637,13480.0,71056.0,1730.79,45.5,530400.0,2,0
+"North Fair Oaks CDP, California",06,0651840,13100.0,104884.0,10953.13,32.7,1276900.0,0,0
+"North Highlands CDP, California",06,0651924,47957.0,65495.0,5444.79,34.2,367600.0,3,1
+"North Tustin CDP, California",06,0652379,25807.0,177351.0,3921.41,47.7,1347800.0,0,0
+"Norwalk city, California",06,0652526,99789.0,100085.0,10279.72,37.3,644700.0,4,1
+"Novato city, California",06,0652582,52546.0,115736.0,1919.93,47.5,1032500.0,2,1
+"Nuevo CDP, California",06,0652624,6803.0,112857.0,1005.03,32.6,535900.0,0,0
+"Oakdale city, California",06,0652694,23194.0,83091.0,3726.24,35.1,457900.0,1,0
+"Oak Hills CDP, California",06,0652760,9013.0,101323.0,367.63,40.0,527500.0,0,0
+"Oakhurst CDP, California",06,0652764,6091.0,82056.0,182.09,45.5,392600.0,1,0
+"Oakland city, California",06,0653000,439418.0,101600.0,7851.87,37.9,929900.0,9,0
+"Oakley city, California",06,0653070,45183.0,137677.0,2847.86,36.6,660200.0,2,0
+"Oak Park CDP, California",06,0653116,13757.0,163085.0,2598.22,43.0,1036900.0,0,0
+"Oak View CDP, California",06,0653182,6141.0,110440.0,1802.73,45.9,819100.0,0,0
+"Oceano CDP, California",06,0653294,7128.0,71598.0,4639.22,46.4,556100.0,0,0
+"Oceanside city, California",06,0653322,172242.0,97737.0,4173.75,38.9,770300.0,10,1
+"Oildale CDP, California",06,0653448,34687.0,51298.0,4385.69,35.9,238800.0,1,0
+"Ojai city, California",06,0653476,7577.0,82656.0,1739.49,47.3,1016200.0,0,0
+"Old Fig Garden CDP, California",06,0653505,5503.0,105781.0,3302.31,42.2,512700.0,0,0
+"Olivehurst CDP, California",06,0653714,18444.0,83214.0,2192.12,32.8,384500.0,0,0
+"Ontario city, California",06,0653896,180547.0,88941.0,3612.06,33.5,607600.0,6,1
+"Orange city, California",06,0653980,138266.0,117113.0,5386.85,37.2,945800.0,6,1
+"Orange Cove city, California",06,0654008,9695.0,46629.0,5274.16,26.0,254000.0,0,0
+"Orangevale CDP, California",06,0654092,35958.0,99832.0,3140.16,41.3,565100.0,1,0
+"Orcutt CDP, California",06,0654120,31454.0,111416.0,2906.36,39.9,624500.0,1,0
+"Orinda city, California",06,0654232,19514.0,250001.0,1518.41,47.5,1863200.0,0,0
+"Orland city, California",06,0654274,8357.0,64945.0,2743.58,33.3,342200.0,1,0
+"Orosi CDP, California",06,0654372,8966.0,54604.0,3480.47,30.5,227100.0,1,0
+"Oroville city, California",06,0654386,19752.0,52270.0,1421.09,35.8,311600.0,1,0
+"Oroville East CDP, California",06,0654388,7504.0,94512.0,347.49,42.5,405400.0,0,0
+"Oxnard city, California",06,0654652,200928.0,96212.0,7569.43,34.4,652700.0,9,1
+"Pacifica city, California",06,0654806,37261.0,160523.0,2961.25,44.6,1249800.0,2,0
+"Pacific Grove city, California",06,0654848,14951.0,106065.0,5217.27,51.2,1190400.0,0,0
+"Palermo CDP, California",06,0655086,5266.0,50588.0,180.58,47.0,283000.0,0,0
+"Palmdale city, California",06,0655156,164634.0,81770.0,1552.21,33.0,471000.0,7,1
+"Palm Desert city, California",06,0655184,51990.0,77513.0,1941.59,57.5,542000.0,3,0
+"Palm Springs city, California",06,0655254,45070.0,73119.0,476.73,58.5,604000.0,3,0
+"Palo Alto city, California",06,0655282,67237.0,231101.0,2795.59,43.6,2000001.0,2,0
+"Palos Verdes Estates city, California",06,0655380,12925.0,242014.0,2706.38,52.4,2000001.0,0,0
+"Paradise town, California",06,0655520,7392.0,67687.0,403.57,57.4,416000.0,0,0
+"Paramount city, California",06,0655618,52050.0,75250.0,11013.13,33.4,533700.0,1,0
+"Parkway CDP, California",06,0655800,15397.0,64375.0,6390.65,33.6,374700.0,1,0
+"Parlier city, California",06,0655856,14507.0,52357.0,5752.46,26.6,256400.0,0,0
+"Pasadena city, California",06,0656000,136969.0,105192.0,5965.6,40.1,1093300.0,5,1
+"Patterson city, California",06,0656112,24693.0,93650.0,3171.19,30.9,450200.0,1,0
+"Perris city, California",06,0656700,80511.0,88911.0,2550.78,31.3,474700.0,2,1
+"Petaluma city, California",06,0656784,59247.0,115430.0,4110.17,45.3,878600.0,3,1
+"Phelan CDP, California",06,0656826,18496.0,79914.0,307.79,33.4,386800.0,1,0
+"Pico Rivera city, California",06,0656924,60272.0,88201.0,7248.21,40.4,648600.0,4,1
+"Piedmont city, California",06,0656938,10945.0,250001.0,6439.09,43.6,2000001.0,0,0
+"Pinole city, California",06,0657288,18761.0,127717.0,3676.0,44.7,718600.0,2,1
+"Piñon Hills CDP, California",06,0657302,7065.0,68289.0,219.99,38.7,440600.0,0,0
+"Pismo Beach city, California",06,0657414,8014.0,118072.0,2291.58,55.1,1021300.0,1,0
+"Pittsburg city, California",06,0657456,76257.0,99861.0,4314.19,36.6,597900.0,2,1
+"Placentia city, California",06,0657526,52826.0,115929.0,7846.64,39.1,921000.0,2,1
+"Placerville city, California",06,0657540,10762.0,67274.0,1842.74,46.8,473100.0,1,1
+"Pleasant Hill city, California",06,0657764,34235.0,145029.0,4838.77,42.0,1077100.0,3,1
+"Pleasanton city, California",06,0657792,76960.0,190124.0,3187.88,43.1,1537100.0,2,1
+"Pleasure Point CDP, California",06,0657825,5489.0,119821.0,7323.07,47.2,1183600.0,0,0
+"Plumas Lake CDP, California",06,0657829,9418.0,120408.0,795.61,34.8,555300.0,0,0
+"Pollock Pines CDP, California",06,0658030,6212.0,74924.0,720.35,40.8,394000.0,0,0
+"Pomona city, California",06,0658072,147943.0,79479.0,6436.76,36.0,593800.0,4,1
+"Porterville city, California",06,0658240,63157.0,60461.0,3355.63,30.9,285700.0,2,0
+"Port Hueneme city, California",06,0658296,21582.0,92660.0,4888.49,37.8,587000.0,1,0
+"Potomac Park CDP, California",06,0658471,10138.0,51166.0,7109.82,25.4,219600.0,0,0
+"Poway city, California",06,0658520,48713.0,148359.0,1246.57,41.2,1034800.0,2,1
+"Prunedale CDP, California",06,0658870,19723.0,103819.0,428.18,37.8,833400.0,1,0
+"Quartz Hill CDP, California",06,0659052,11510.0,105443.0,3059.66,37.5,485300.0,1,0
+"Ramona CDP, California",06,0659346,22634.0,107427.0,588.88,39.2,766400.0,1,0
+"Rancho Calaveras CDP, California",06,0659426,7131.0,88779.0,714.66,44.6,443900.0,0,0
+"Rancho Cordova city, California",06,0659444,81849.0,89585.0,2367.68,36.0,477600.0,6,1
+"Rancho Cucamonga city, California",06,0659451,175411.0,111895.0,3771.49,38.6,740200.0,6,1
+"Rancho Mirage city, California",06,0659500,17563.0,107364.0,694.28,66.1,807200.0,1,1
+"Rancho Mission Viejo CDP, California",06,0659503,11971.0,192813.0,316.62,37.4,1110100.0,0,1
+"Rancho Murieta CDP, California",06,0659506,5875.0,140061.0,494.4,58.3,715700.0,0,0
+"Rancho Palos Verdes city, California",06,0659514,40864.0,179623.0,3033.11,49.1,1609400.0,0,0
+"Rancho San Diego CDP, California",06,0659550,21272.0,118682.0,2446.06,44.2,905300.0,1,0
+"Rancho Santa Margarita city, California",06,0659587,46990.0,152560.0,3634.75,40.9,971200.0,1,1
+"Red Bluff city, California",06,0659892,14549.0,51529.0,1924.29,34.2,299900.0,1,0
+"Redding city, California",06,0659920,93409.0,70466.0,1570.72,38.8,382300.0,5,1
+"Redlands city, California",06,0659962,73375.0,105041.0,2038.17,34.6,618900.0,4,0
+"Redondo Beach city, California",06,0660018,69291.0,150245.0,11180.1,41.1,1279200.0,1,1
+"Redwood City city, California",06,0660102,82447.0,157814.0,4263.89,37.5,1801700.0,3,1
+"Reedley city, California",06,0660242,25609.0,63307.0,4561.61,32.3,334800.0,1,0
+"Rialto city, California",06,0660466,104143.0,88857.0,4322.78,32.6,487900.0,4,1
+"Richmond city, California",06,0660620,115505.0,95391.0,3844.73,37.9,668200.0,2,0
+"Ridgecrest city, California",06,0660704,28225.0,89250.0,1353.02,33.4,253900.0,1,0
+"Rio del Mar CDP, California",06,0660928,9201.0,159929.0,3066.93,51.4,1338100.0,0,0
+"Rio Linda CDP, California",06,0660942,16335.0,96364.0,1645.54,39.7,458300.0,1,0
+"Rio Vista city, California",06,0660984,10102.0,89306.0,1530.57,63.8,489700.0,1,0
+"Ripon city, California",06,0661026,16201.0,133380.0,3030.33,40.1,704800.0,1,0
+"Riverbank city, California",06,0661068,25166.0,87966.0,5343.42,34.4,463200.0,1,0
+"Riverside city, California",06,0662000,319069.0,91045.0,3931.9,33.6,584800.0,11,1
+"Rocklin city, California",06,0662364,73327.0,124168.0,3695.54,38.4,703400.0,1,1
+"Rodeo CDP, California",06,0662490,8976.0,91484.0,2395.73,41.8,663200.0,0,0
+"Rohnert Park city, California",06,0662546,44575.0,99273.0,6118.03,35.3,666300.0,3,1
+"Rolling Hills Estates city, California",06,0662644,8131.0,191895.0,2273.27,48.3,1692600.0,0,0
+"Rosamond CDP, California",06,0662826,21473.0,79386.0,411.97,31.3,352600.0,1,0
+"Rosedale CDP, California",06,0662854,18877.0,135966.0,644.89,37.6,608900.0,1,0
+"Rosemead city, California",06,0662896,50013.0,73566.0,9689.38,44.6,807200.0,3,1
+"Rosemont CDP, California",06,0662910,23766.0,90046.0,5417.89,35.6,460700.0,2,0
+"Roseville city, California",06,0662938,155955.0,119288.0,3537.43,40.2,661400.0,9,1
+"Rossmoor CDP, California",06,0663050,11532.0,211597.0,7395.05,47.5,1406900.0,0,0
+"Rowland Heights CDP, California",06,0663218,45911.0,85617.0,3510.86,46.9,851300.0,1,0
+"Sacramento city, California",06,0664000,528706.0,87321.0,5359.63,36.0,506300.0,19,1
+"St. Helena city, California",06,0664140,5318.0,148750.0,1071.99,48.9,1647700.0,0,0
+"Salida CDP, California",06,0664210,13900.0,94935.0,6270.73,35.3,461100.0,1,0
+"Salinas city, California",06,0664224,161761.0,91908.0,6879.09,32.4,654100.0,7,1
+"Salton City CDP, California",06,0664294,5988.0,47827.0,279.33,35.8,200600.0,0,0
+"San Anselmo town, California",06,0664434,12679.0,173641.0,4739.4,45.6,1576700.0,0,0
+"San Bernardino city, California",06,0665000,222724.0,67415.0,3585.92,32.2,422300.0,8,1
+"San Bruno city, California",06,0665028,42307.0,141272.0,7708.25,39.8,1207500.0,1,0
+"San Buenaventura (Ventura) city, California",06,0665042,109857.0,103069.0,5022.39,41.3,827300.0,3,1
+"San Carlos city, California",06,0665070,29614.0,237470.0,5471.82,41.7,2000001.0,1,1
+"San Clemente city, California",06,0665084,63273.0,140062.0,3446.92,45.6,1398400.0,1,1
+"San Diego city, California",06,0666000,1389526.0,108077.0,4261.18,36.2,906700.0,50,1
+"San Diego Country Estates CDP, California",06,0666004,10223.0,145479.0,609.08,44.0,810300.0,0,0
+"San Dimas city, California",06,0666070,33789.0,105321.0,2247.53,43.3,801800.0,2,0
+"San Fernando city, California",06,0666140,23632.0,83024.0,9952.93,37.5,674700.0,3,0
+"San Francisco city, California",06,0667000,830235.0,140970.0,17783.77,40.0,1394500.0,11,1
+"San Gabriel city, California",06,0667042,38392.0,90488.0,9264.93,45.5,945700.0,0,0
+"Sanger city, California",06,0667056,26699.0,77500.0,4292.11,30.9,364800.0,1,0
+"San Jacinto city, California",06,0667112,55180.0,80647.0,2132.7,31.9,433700.0,2,0
+"San Jose city, California",06,0668000,990138.0,146427.0,5564.45,38.2,1233200.0,36,1
+"San Juan Capistrano city, California",06,0668028,35095.0,129457.0,2432.01,46.2,993800.0,1,1
+"San Leandro city, California",06,0668084,87826.0,101420.0,6591.85,41.9,844200.0,3,1
+"San Lorenzo CDP, California",06,0668112,29171.0,112660.0,9577.9,41.7,847100.0,2,0
+"San Luis Obispo city, California",06,0668154,48491.0,73685.0,3555.03,26.3,935100.0,2,0
+"San Marcos city, California",06,0668196,94882.0,109377.0,3861.65,36.8,868000.0,6,1
+"San Marino city, California",06,0668224,12216.0,214167.0,3243.97,45.7,2000001.0,0,0
+"San Martin CDP, California",06,0668238,6954.0,158250.0,599.48,46.8,1430600.0,0,0
+"San Mateo city, California",06,0668252,103105.0,153504.0,8497.13,38.3,1618700.0,3,0
+"San Pablo city, California",06,0668294,31720.0,79478.0,12086.58,34.6,551700.0,2,0
+"San Rafael city, California",06,0668364,60433.0,119435.0,3643.39,43.2,1355600.0,2,0
+"San Ramon city, California",06,0668378,85993.0,196161.0,4286.95,41.6,1509500.0,2,1
+"Santa Ana city, California",06,0669000,312534.0,93999.0,11416.18,34.7,713000.0,10,1
+"Santa Barbara city, California",06,0669070,87779.0,106182.0,4504.04,39.7,1570800.0,3,0
+"Santa Clara city, California",06,0669084,130256.0,178958.0,7126.94,34.6,1582600.0,5,1
+"Santa Clarita city, California",06,0669088,230221.0,123062.0,3127.23,38.4,784700.0,6,1
+"Santa Cruz city, California",06,0669112,61607.0,115475.0,4835.71,31.1,1209000.0,3,0
+"Santa Fe Springs city, California",06,0669154,18871.0,88238.0,2130.4,39.2,659900.0,3,1
+"Santa Maria city, California",06,0669196,110462.0,84746.0,4842.63,29.3,531700.0,4,1
+"Santa Monica city, California",06,0670000,91169.0,114885.0,10841.86,42.7,1755500.0,5,0
+"Santa Paula city, California",06,0670042,31376.0,79294.0,5673.63,35.7,611200.0,1,0
+"Santa Rosa city, California",06,0670098,177090.0,99060.0,4162.52,41.2,713900.0,6,1
+"Santee city, California",06,0670224,59332.0,113394.0,3587.75,40.3,727200.0,1,1
+"Saranap CDP, California",06,0670266,5662.0,157347.0,4988.72,41.5,1453300.0,0,0
+"Saratoga city, California",06,0670280,30319.0,250001.0,2372.57,51.7,2000001.0,1,0
+"Sausalito city, California",06,0670364,7141.0,182357.0,4048.16,55.6,1894600.0,0,0
+"Scotts Valley city, California",06,0670588,12044.0,143750.0,2607.8,47.3,1105700.0,1,0
+"Seal Beach city, California",06,0670686,24722.0,85964.0,2186.89,61.5,486800.0,1,1
+"Seaside city, California",06,0670742,31814.0,85311.0,3565.25,34.0,787100.0,1,1
+"Sebastopol city, California",06,0670770,7445.0,87684.0,3955.46,49.1,845700.0,0,0
+"Selma city, California",06,0670882,24659.0,60241.0,4150.27,32.9,315300.0,1,0
+"Shafter city, California",06,0671106,21193.0,71215.0,547.68,28.1,335800.0,1,0
+"Shasta Lake city, California",06,0671225,10311.0,67401.0,946.01,41.8,294400.0,1,0
+"Sierra Madre city, California",06,0671806,10940.0,143547.0,3707.12,44.8,1226800.0,0,0
+"Signal Hill city, California",06,0671876,11468.0,113298.0,5238.26,41.9,783300.0,1,1
+"Silver Lakes CDP, California",06,0671964,6977.0,115829.0,1333.33,36.1,383600.0,0,0
+"Simi Valley city, California",06,0672016,125634.0,122081.0,3023.94,41.9,823800.0,4,1
+"Solana Beach city, California",06,0672506,12823.0,152167.0,3756.25,50.1,2000001.0,0,0
+"Soledad city, California",06,0672520,26365.0,96862.0,5911.15,35.8,595900.0,1,0
+"Solvang city, California",06,0672576,6034.0,109091.0,2488.02,54.2,949600.0,0,0
+"Sonoma city, California",06,0672646,10670.0,98527.0,3889.07,57.3,970500.0,0,0
+"Soquel CDP, California",06,0672688,10679.0,118777.0,2323.2,42.7,957300.0,0,0
+"South El Monte city, California",06,0672996,19287.0,72990.0,6782.56,37.2,601000.0,2,0
+"South Gate city, California",06,0673080,91483.0,74571.0,12640.56,36.3,636300.0,3,1
+"South Lake Tahoe city, California",06,0673108,21269.0,82002.0,2112.57,41.1,682400.0,3,0
+"South Monrovia Island CDP, California",06,0673167,6830.0,104444.0,12461.77,33.8,680900.0,0,0
+"South Pasadena city, California",06,0673220,26068.0,127175.0,7647.13,40.5,1640000.0,1,0
+"South San Francisco city, California",06,0673262,64305.0,136578.0,6986.54,43.2,1188800.0,4,0
+"South San Gabriel CDP, California",06,0673276,7923.0,76806.0,9498.76,43.8,690400.0,0,0
+"South San Jose Hills CDP, California",06,0673290,16911.0,94806.0,11291.78,36.9,544400.0,0,0
+"South Whittier CDP, California",06,0673430,55650.0,100800.0,10425.73,36.3,708300.0,0,0
+"Spring Valley CDP (San Diego County), California",06,0673696,31969.0,109110.0,4354.21,37.9,714700.0,0,0
+"Spring Valley Lake CDP, California",06,0673700,9483.0,82625.0,3135.53,35.7,463000.0,0,0
+"Stanford CDP, California",06,0673906,18662.0,75208.0,6785.02,22.0,2000001.0,0,0
+"Stanton city, California",06,0673962,39402.0,84707.0,12699.53,39.8,579300.0,1,1
+"Stevenson Ranch CDP, California",06,0674130,20990.0,158434.0,3288.04,41.1,1085500.0,1,1
+"Stockton city, California",06,0675000,322326.0,79907.0,5092.34,33.9,440900.0,15,1
+"Strawberry CDP (Marin County), California",06,0675315,5830.0,157661.0,4382.27,43.9,2000001.0,1,1
+"Suisun City city, California",06,0675630,29286.0,94787.0,7311.68,35.7,579500.0,1,0
+"Sunnyvale city, California",06,0677000,154236.0,186170.0,6991.59,35.2,1801800.0,5,1
+"Sun Village CDP, California",06,0677308,11036.0,72173.0,1021.48,37.0,384700.0,0,0
+"Susanville city, California",06,0677364,14177.0,61641.0,1790.45,36.8,235500.0,1,0
+"Taft city, California",06,0677574,7125.0,72772.0,466.57,37.1,252600.0,1,0
+"Tamalpais-Homestead Valley CDP, California",06,0677805,12085.0,243227.0,2579.26,44.5,1863900.0,0,0
+"Tehachapi city, California",06,0678092,11946.0,72957.0,1162.79,39.1,355500.0,2,0
+"Temecula city, California",06,0678120,111167.0,121063.0,2990.2,36.7,679700.0,8,1
+"Temescal Valley CDP, California",06,0678138,30069.0,122051.0,1555.05,40.1,710400.0,0,0
+"Temple City city, California",06,0678148,35430.0,104425.0,8846.58,43.4,961800.0,1,1
+"Templeton CDP, California",06,0678162,9580.0,117063.0,1211.26,39.7,810400.0,0,0
+"Thermalito CDP, California",06,0678470,6720.0,54865.0,529.71,37.0,254900.0,0,0
+"Thousand Oaks city, California",06,0678582,125205.0,135603.0,2265.85,44.9,991600.0,5,1
+"Thousand Palms CDP, California",06,0678596,7720.0,77000.0,326.84,36.8,268700.0,0,1
+"Tiburon town, California",06,0678666,9012.0,232969.0,2007.35,51.6,2000001.0,0,0
+"Topanga CDP, California",06,0678960,8885.0,157045.0,464.52,46.5,1777800.0,0,0
+"Torrance city, California",06,0680000,142130.0,116217.0,6927.72,43.2,1074700.0,8,1
+"Tracy city, California",06,0680238,96966.0,121119.0,3681.72,35.6,699000.0,5,1
+"Truckee town, California",06,0680588,17066.0,130462.0,527.83,42.0,947900.0,1,0
+"Tulare city, California",06,0680644,70945.0,72410.0,3420.54,29.5,329800.0,4,1
+"Turlock city, California",06,0680812,72502.0,82995.0,4316.44,34.9,460600.0,3,1
+"Tustin city, California",06,0680854,78981.0,112503.0,7100.46,37.5,950400.0,4,1
+"Twentynine Palms city, California",06,0680994,27355.0,62554.0,465.63,24.8,268200.0,1,0
+"Twin Lakes CDP (Santa Cruz County), California",06,0681050,5073.0,90087.0,7341.77,37.7,959100.0,0,0
+"Ukiah city, California",06,0681134,16304.0,66160.0,2971.23,39.2,458400.0,2,0
+"Union City city, California",06,0681204,67464.0,133715.0,3477.88,43.0,1104900.0,2,1
+"University of California-Davis CDP, California",06,0681302,8696.0,18631.0,5034.67,19.3,,0,0
+"University of California-Santa Barbara CDP, California",06,0681316,12121.0,69327.0,9325.56,20.0,452900.0,0,0
+"Upland city, California",06,0681344,79257.0,105830.0,5085.66,37.7,739400.0,1,1
+"Vacaville city, California",06,0681554,102596.0,111126.0,3434.74,38.2,620900.0,6,1
+"Valinda CDP, California",06,0681638,20962.0,100165.0,10414.47,40.2,636700.0,1,0
+"Vallejo city, California",06,0681666,124268.0,90171.0,4083.04,40.6,589500.0,6,1
+"Valle Vista CDP, California",06,0681708,18602.0,66825.0,2697.52,35.1,336200.0,0,0
+"Valley Center CDP, California",06,0681736,11119.0,132361.0,405.13,42.1,883700.0,1,0
+"Vandenberg Village CDP, California",06,0682086,6776.0,110904.0,1285.71,41.2,637100.0,0,0
+"Victorville city, California",06,0682590,137627.0,74410.0,1867.14,32.3,385600.0,8,1
+"View Park-Windsor Hills CDP, California",06,0682667,11230.0,130504.0,6099.33,50.0,1141500.0,0,0
+"Villa Park city, California",06,0682744,5748.0,202245.0,2766.95,53.6,1871700.0,0,0
+"Vincent CDP, California",06,0682815,15340.0,100443.0,10415.39,37.5,634700.0,0,1
+"Vineyard CDP, California",06,0682852,43751.0,105313.0,2333.58,37.4,596000.0,1,0
+"Visalia city, California",06,0682954,143939.0,81989.0,3738.53,33.9,371500.0,7,1
+"Vista city, California",06,0682996,99114.0,94975.0,5224.62,35.9,762400.0,3,1
+"Walnut city, California",06,0683332,27611.0,129449.0,3071.58,46.8,1014000.0,1,0
+"Walnut Creek city, California",06,0683346,70088.0,130432.0,3546.9,46.8,1057300.0,1,0
+"Walnut Park CDP, California",06,0683402,14958.0,80331.0,19959.67,36.7,589000.0,0,0
+"Wasco city, California",06,0683542,26558.0,51727.0,2829.1,30.6,273600.0,1,0
+"Waterford city, California",06,0683612,9204.0,74343.0,3902.75,31.7,402200.0,1,0
+"Watsonville city, California",06,0683668,51712.0,78393.0,7620.04,33.8,686000.0,3,0
+"West Athens CDP, California",06,0684116,8726.0,67201.0,6526.89,34.9,718100.0,1,0
+"West Carson CDP, California",06,0684144,22143.0,92775.0,9772.47,45.2,689700.0,1,1
+"West Covina city, California",06,0684200,107037.0,101065.0,6674.61,40.5,779800.0,7,1
+"West Hollywood city, California",06,0684410,34884.0,96995.0,18480.84,40.0,924800.0,3,0
+"Westlake Village city, California",06,0684438,7743.0,179954.0,1492.7,49.0,1331400.0,0,1
+"Westminster city, California",06,0684550,89860.0,85541.0,8950.92,43.2,858300.0,1,1
+"West Modesto CDP, California",06,0684578,5978.0,61440.0,4329.72,31.2,304700.0,0,0
+"Westmont CDP, California",06,0684592,34123.0,50509.0,18473.48,32.7,653800.0,0,0
+"West Puente Valley CDP, California",06,0684774,22495.0,88279.0,12032.58,40.1,632300.0,0,0
+"West Rancho Dominguez CDP, California",06,0684780,23300.0,86834.0,5867.59,35.9,612900.0,1,0
+"West Sacramento city, California",06,0684816,54927.0,93188.0,2558.33,34.6,525800.0,5,1
+"West Whittier-Los Nietos CDP, California",06,0684921,25615.0,111699.0,10163.17,37.6,638900.0,1,0
+"Whittier city, California",06,0685292,86165.0,97201.0,5882.02,38.4,822600.0,3,1
+"Wildomar city, California",06,0685446,37277.0,103506.0,1569.97,37.7,552400.0,1,0
+"Williams city, California",06,0685586,5585.0,90761.0,1129.15,30.4,370000.0,1,0
+"Willowbrook CDP, California",06,0685614,21681.0,62582.0,12926.24,33.5,559200.0,1,0
+"Willows city, California",06,0685684,6190.0,64068.0,2182.89,38.6,281700.0,1,0
+"Wilton CDP, California",06,0685880,6433.0,189537.0,221.81,49.2,926200.0,0,0
+"Windsor town, California",06,0685922,26081.0,133979.0,3507.23,42.7,801100.0,1,0
+"Winter Gardens CDP, California",06,0685992,22131.0,97973.0,5007.1,38.1,608600.0,1,0
+"Winters city, California",06,0686034,7583.0,122951.0,2583.8,36.2,633900.0,0,0
+"Winton CDP, California",06,0686076,11797.0,57015.0,3879.53,29.7,339400.0,0,0
+"Woodcrest CDP, California",06,0686244,17368.0,153731.0,1522.82,38.6,786300.0,0,0
+"Woodlake city, California",06,0686300,7702.0,46266.0,2703.16,32.2,300200.0,0,0
+"Woodland city, California",06,0686328,61854.0,90180.0,4038.85,36.6,548200.0,2,0
+"Woodside town, California",06,0686440,5126.0,250001.0,447.05,46.4,2000001.0,0,0
+"Wrightwood CDP, California",06,0686594,5067.0,74332.0,851.39,44.2,470700.0,0,0
+"Yorba Linda city, California",06,0686832,67170.0,157582.0,3366.5,44.9,1147100.0,2,1
+"Yosemite Lakes CDP, California",06,0686878,5288.0,97813.0,252.99,35.9,374000.0,0,0
+"Yreka city, California",06,0686944,7820.0,43982.0,783.32,39.6,263200.0,1,0
+"Yuba City city, California",06,0686972,69471.0,75477.0,4192.59,36.0,434600.0,3,1
+"Yucaipa city, California",06,0687042,54421.0,90794.0,1925.85,36.3,502100.0,1,1
+"Yucca Valley town, California",06,0687056,21770.0,59563.0,546.56,39.1,363400.0,2,0
+"Air Force Academy CDP, Colorado",08,0800870,6727.0,69474.0,673.41,21.0,,0,0
+"Alamosa city, Colorado",08,0801090,9879.0,49688.0,1240.35,31.2,225200.0,1,0
+"Applewood CDP, Colorado",08,0802575,8350.0,130545.0,2053.58,43.1,785900.0,1,0
+"Arvada city, Colorado",08,0803455,122634.0,117348.0,3145.31,40.0,632600.0,6,1
+"Aspen city, Colorado",08,0803620,6756.0,74033.0,1748.96,43.7,819900.0,0,0
+"Aurora city, Colorado",08,0804000,394432.0,88368.0,2404.21,35.3,469100.0,24,1
+"Avon town, Colorado",08,0804110,5972.0,89027.0,717.91,35.6,548900.0,0,0
+"Battlement Mesa CDP, Colorado",08,0805120,5755.0,76152.0,516.06,33.6,312700.0,0,0
+"Berkley CDP, Colorado",08,0806172,10789.0,84637.0,2999.59,36.0,468100.0,0,0
+"Berthoud town, Colorado",08,0806255,12411.0,119385.0,955.01,39.3,533500.0,1,0
+"Black Forest CDP, Colorado",08,0806970,15738.0,145460.0,156.38,48.4,856200.0,0,0
+"Boulder city, Colorado",08,0807850,106433.0,87493.0,3959.89,28.8,1039500.0,4,0
+"Brighton city, Colorado",08,0808675,42059.0,107679.0,1936.09,34.0,499500.0,3,1
+"Broomfield city, Colorado",08,0809280,76304.0,123874.0,2314.48,38.6,664500.0,6,0
+"Brush city, Colorado",08,0809555,5306.0,73382.0,1874.46,38.6,273000.0,1,0
+"Cañon City city, Colorado",08,0811810,17122.0,64787.0,1379.4,46.2,316100.0,1,0
+"Carbondale town, Colorado",08,0812045,6637.0,108324.0,3196.44,43.7,900600.0,0,0
+"Castle Pines city, Colorado",08,0812387,13388.0,191229.0,1395.54,43.6,895500.0,0,0
+"Castle Rock town, Colorado",08,0812415,79123.0,145197.0,2277.45,36.5,652900.0,7,1
+"Centennial city, Colorado",08,0812815,108201.0,131928.0,3588.0,42.0,658100.0,5,0
+"Cherry Creek CDP, Colorado",08,0813590,10721.0,153776.0,6419.51,44.1,888900.0,0,0
+"Cherry Hills Village city, Colorado",08,0813845,6354.0,250001.0,1023.92,47.4,2000001.0,0,0
+"Cimarron Hills CDP, Colorado",08,0814587,19817.0,80808.0,3363.7,31.7,368000.0,0,0
+"Clifton CDP, Colorado",08,0815165,19518.0,52100.0,3263.73,36.3,250500.0,2,0
+"Colorado Springs city, Colorado",08,0816000,487887.0,84818.0,2414.21,35.7,452600.0,38,1
+"Columbine CDP, Colorado",08,0816110,25478.0,131232.0,3840.71,40.6,617200.0,1,0
+"Commerce City city, Colorado",08,0816495,66445.0,111972.0,1817.8,35.0,499700.0,3,0
+"Cortez city, Colorado",08,0817375,8976.0,54247.0,1440.78,36.4,272900.0,1,0
+"Craig city, Colorado",08,0817760,8991.0,72636.0,1772.48,40.2,278500.0,1,0
+"Dacono city, Colorado",08,0819080,6530.0,104559.0,703.77,33.8,482800.0,0,0
+"Dakota Ridge CDP, Colorado",08,0819150,33753.0,120822.0,3594.01,41.1,604600.0,1,0
+"Delta city, Colorado",08,0819850,9421.0,45250.0,709.76,40.3,283300.0,1,0
+"Denver city, Colorado",08,0820000,718877.0,94718.0,4696.27,35.3,616000.0,33,1
+"Derby CDP, Colorado",08,0820275,8453.0,82138.0,4830.46,33.1,353000.0,0,0
+"Durango city, Colorado",08,0822035,19411.0,78602.0,1098.2,38.3,668400.0,2,0
+"Eagle town, Colorado",08,0822200,7442.0,110398.0,1273.61,40.8,695100.0,0,0
+"Eaton town, Colorado",08,0822860,5867.0,106294.0,1856.5,34.9,475900.0,1,0
+"Edwards CDP, Colorado",08,0823300,10785.0,81909.0,404.9,39.8,937300.0,0,0
+"Englewood city, Colorado",08,0824785,34129.0,86800.0,5201.91,37.4,572900.0,2,0
+"Erie town, Colorado",08,0824950,33808.0,173349.0,1581.74,37.6,736500.0,2,0
+"Estes Park town, Colorado",08,0825115,5844.0,85956.0,872.89,55.6,664200.0,1,0
+"Evans city, Colorado",08,0825280,22396.0,75563.0,2103.71,30.8,351000.0,1,0
+"Evergreen CDP, Colorado",08,0825390,8602.0,150417.0,746.54,45.6,829400.0,0,0
+"Fairmount CDP, Colorado",08,0825550,9902.0,163600.0,1628.45,43.5,827600.0,0,0
+"Federal Heights city, Colorado",08,0826270,14125.0,56597.0,7959.68,32.8,95300.0,2,0
+"Firestone town, Colorado",08,0826600,18049.0,120150.0,1298.01,35.9,560100.0,1,0
+"Fort Carson CDP, Colorado",08,0827370,18019.0,66237.0,644.25,22.3,,0,0
+"Fort Collins city, Colorado",08,0827425,170229.0,85070.0,2973.94,30.9,577900.0,10,0
+"Fort Lupton city, Colorado",08,0827700,8897.0,80889.0,671.73,32.9,416000.0,1,0
+"Fort Morgan city, Colorado",08,0827810,11605.0,64158.0,2169.75,33.5,313400.0,1,0
+"Fountain city, Colorado",08,0827865,29300.0,86242.0,1311.44,30.0,398000.0,4,0
+"Four Square Mile CDP, Colorado",08,0827950,23024.0,80903.0,8522.52,31.2,474200.0,0,0
+"Frederick town, Colorado",08,0828360,16651.0,129460.0,1094.85,36.4,568300.0,1,0
+"Fruita city, Colorado",08,0828745,13691.0,87184.0,1709.37,41.5,398200.0,1,0
+"Fruitvale CDP, Colorado",08,0828800,8019.0,77887.0,2832.65,43.1,333100.0,0,0
+"Gleneagle CDP, Colorado",08,0830420,6440.0,139653.0,2764.59,43.7,605400.0,0,0
+"Glenwood Springs city, Colorado",08,0830780,10241.0,91481.0,1755.11,36.3,619000.0,2,0
+"Golden city, Colorado",08,0830835,20417.0,98582.0,2117.58,34.6,837700.0,1,0
+"Grand Junction city, Colorado",08,0831660,68142.0,70080.0,1671.94,40.4,389800.0,7,0
+"Greeley city, Colorado",08,0832155,110806.0,69881.0,2209.89,32.5,402500.0,7,0
+"Greenwood Village city, Colorado",08,0833035,15420.0,149029.0,1865.86,45.6,1237800.0,2,0
+"Gunbarrel CDP, Colorado",08,0833502,10051.0,109407.0,1609.14,43.3,821000.0,0,0
+"Gunnison city, Colorado",08,0833640,6766.0,62189.0,1395.47,25.2,461000.0,1,0
+"Gypsum town, Colorado",08,0833695,8941.0,115564.0,1011.38,33.7,633000.0,0,0
+"Highlands Ranch CDP, Colorado",08,0836410,102257.0,159307.0,4213.57,41.5,712700.0,5,0
+"Johnstown town, Colorado",08,0839855,18883.0,128995.0,1211.9,34.9,540300.0,3,0
+"Ken Caryl CDP, Colorado",08,0840377,33233.0,118269.0,3379.83,41.8,600300.0,2,0
+"Lafayette city, Colorado",08,0841835,30602.0,119040.0,3306.59,39.1,686500.0,1,0
+"La Junta city, Colorado",08,0842110,7140.0,52315.0,2233.97,38.2,194800.0,1,0
+"Lakewood city, Colorado",08,0843000,156583.0,89792.0,3601.31,38.2,574400.0,7,1
+"Lamar city, Colorado",08,0843110,7611.0,53188.0,1458.81,33.4,152900.0,1,0
+"Littleton city, Colorado",08,0845255,44710.0,98839.0,3543.04,40.8,630600.0,6,0
+"Lochbuie town, Colorado",08,0845530,8609.0,97009.0,2336.53,34.9,423000.0,0,0
+"Lone Tree city, Colorado",08,0845955,14147.0,123741.0,1442.17,41.5,874100.0,3,1
+"Longmont city, Colorado",08,0845970,99406.0,90671.0,3396.94,40.3,572800.0,6,1
+"Louisville city, Colorado",08,0846355,20786.0,147319.0,2607.84,42.6,883900.0,1,0
+"Loveland city, Colorado",08,0846465,78410.0,84604.0,2187.86,40.7,479000.0,6,1
+"Mead town, Colorado",08,0849600,5919.0,125357.0,382.59,36.8,585100.0,0,0
+"Meridian CDP, Colorado",08,0850012,5634.0,89877.0,2198.75,32.0,581100.0,0,0
+"Milliken town, Colorado",08,0850480,8871.0,107500.0,680.03,32.4,406700.0,0,0
+"Montrose city, Colorado",08,0851745,21044.0,70386.0,1113.83,47.0,387900.0,4,0
+"Monument town, Colorado",08,0851800,11735.0,128816.0,1683.31,38.3,636700.0,4,0
+"Northglenn city, Colorado",08,0854330,38014.0,84030.0,5164.63,34.8,462100.0,1,0
+"Orchard Mesa CDP, Colorado",08,0856035,6945.0,80359.0,1909.34,41.2,332600.0,0,0
+"Parker town, Colorado",08,0857630,61783.0,133369.0,2752.12,36.2,646300.0,10,1
+"Pueblo city, Colorado",08,0862000,111561.0,56664.0,1970.5,38.4,247200.0,7,0
+"Pueblo West CDP, Colorado",08,0862220,35681.0,96810.0,719.22,40.9,397000.0,1,0
+"Redlands CDP, Colorado",08,0863375,8868.0,92391.0,687.83,46.1,487500.0,0,0
+"Rifle city, Colorado",08,0864255,10570.0,80000.0,1508.54,32.4,413500.0,2,0
+"Roxborough Park CDP, Colorado",08,0866197,9085.0,173083.0,984.05,41.3,678800.0,0,0
+"Salida city, Colorado",08,0867280,5861.0,70045.0,2082.44,44.1,648500.0,1,0
+"Security-Widefield CDP, Colorado",08,0868847,37345.0,91142.0,2906.15,35.9,387500.0,0,0
+"Severance town, Colorado",08,0869150,10130.0,124572.0,785.79,32.4,528500.0,0,0
+"Shaw Heights CDP, Colorado",08,0869480,5565.0,86250.0,8226.26,33.9,482800.0,0,0
+"Sheridan city, Colorado",08,0869645,6005.0,60608.0,2698.36,36.4,380600.0,2,0
+"Sherrelwood CDP, Colorado",08,0869810,18692.0,75327.0,7620.61,32.4,432200.0,0,0
+"Steamboat Springs city, Colorado",08,0873825,13433.0,104964.0,1358.16,43.9,981800.0,1,0
+"Sterling city, Colorado",08,0873935,13172.0,43283.0,1728.93,37.7,217400.0,1,0
+"Stonegate CDP, Colorado",08,0874080,8906.0,159086.0,4868.5,39.1,641600.0,0,0
+"Stratmoor CDP, Colorado",08,0874430,5412.0,65000.0,2045.61,31.1,310000.0,0,0
+"Superior town, Colorado",08,0875640,13305.0,159434.0,3382.65,36.9,903900.0,0,0
+"The Pinery CDP, Colorado",08,0877235,11871.0,194446.0,1143.75,43.5,791100.0,0,0
+"Thornton city, Colorado",08,0877290,144187.0,103088.0,3947.78,34.7,517500.0,11,1
+"Timnath town, Colorado",08,0877510,8941.0,178257.0,1222.75,35.9,730100.0,1,1
+"Todd Creek CDP, Colorado",08,0877757,5379.0,194362.0,544.02,45.3,897200.0,0,0
+"Trinidad city, Colorado",08,0878610,8286.0,52273.0,882.94,41.9,226800.0,1,0
+"Twin Lakes CDP (Adams County), Colorado",08,0879100,8030.0,95583.0,4890.64,36.7,587500.0,0,0
+"Welby CDP, Colorado",08,0883120,16197.0,80026.0,4383.64,35.0,385000.0,0,0
+"Wellington town, Colorado",08,0883230,11798.0,107017.0,3073.64,35.0,464200.0,1,0
+"Westminster city, Colorado",08,0883835,115484.0,100272.0,3652.33,37.4,532400.0,7,0
+"West Pleasant View CDP, Colorado",08,0884042,5051.0,95817.0,3289.92,34.7,489400.0,0,0
+"Wheat Ridge city, Colorado",08,0884440,32070.0,90564.0,3431.75,41.9,623000.0,2,0
+"Windsor town, Colorado",08,0885485,37914.0,127028.0,1441.5,40.9,604000.0,2,0
+"Woodland Park city, Colorado",08,0886090,7949.0,99238.0,1202.28,40.1,549200.0,1,0
+"Woodmoor CDP, Colorado",08,0886117,8934.0,171875.0,1467.77,49.5,771900.0,0,0
+"Abilene city, Texas",48,4801000,128053.0,62648.0,1200.47,32.8,183700.0,7,0
+"Addison town, Texas",48,4801240,17290.0,73854.0,3972.24,35.0,482000.0,2,0
+"Alamo city, Texas",48,4801576,20255.0,57096.0,2646.71,29.2,145100.0,1,0
+"Alamo Heights city, Texas",48,4801600,7492.0,183088.0,4069.95,40.0,779400.0,1,0
+"Aldine CDP, Texas",48,4801696,17167.0,44455.0,2180.85,32.1,103200.0,1,0
+"Aledo city, Texas",48,4801744,5825.0,163231.0,2029.37,34.6,465100.0,0,0
+"Alice city, Texas",48,4801852,17707.0,48676.0,1476.52,35.4,131100.0,3,0
+"Allen city, Texas",48,4801924,110265.0,130901.0,4176.4,38.4,464100.0,4,1
+"Alpine city, Texas",48,4802104,6014.0,60139.0,1246.01,39.5,219800.0,1,0
+"Alton city, Texas",48,4802212,20214.0,52715.0,2660.77,26.1,156300.0,0,0
+"Alvarado city, Texas",48,4802260,6307.0,80523.0,931.04,31.3,249000.0,2,0
+"Alvin city, Texas",48,4802272,28333.0,71477.0,1236.83,33.7,228700.0,4,0
+"Amarillo city, Texas",48,4803000,201885.0,65912.0,1948.36,35.1,196900.0,19,0
+"Andrews city, Texas",48,4803216,13468.0,73690.0,1937.84,33.4,196300.0,0,0
+"Angleton city, Texas",48,4803264,19972.0,86712.0,1702.84,37.3,212900.0,2,0
+"Anna city, Texas",48,4803300,24330.0,105593.0,1357.71,32.1,351700.0,2,0
+"Aransas Pass city, Texas",48,4803600,8972.0,63021.0,680.2,42.7,235500.0,2,0
+"Argyle city, Texas",48,4803768,5371.0,181352.0,464.48,44.9,695300.0,0,0
+"Arlington city, Texas",48,4804000,397742.0,75171.0,4149.74,33.7,304700.0,22,1
+"Atascocita CDP, Texas",48,4804462,99354.0,118226.0,4160.18,35.1,307400.0,3,0
+"Athens city, Texas",48,4804504,13200.0,67984.0,739.65,34.2,210800.0,3,0
+"Atlanta city, Texas",48,4804516,5439.0,60259.0,435.12,43.4,160100.0,2,0
+"Aubrey city, Texas",48,4804600,7396.0,101574.0,1995.67,33.3,345000.0,0,0
+"Austin city, Texas",48,4805000,979539.0,93658.0,3001.17,34.7,555300.0,53,1
+"Azle city, Texas",48,4805168,14126.0,68514.0,1604.66,35.6,287100.0,2,0
+"Bacliff CDP, Texas",48,4805180,9541.0,51458.0,3754.03,32.4,201500.0,0,0
+"Balch Springs city, Texas",48,4805372,27255.0,66942.0,3002.05,32.2,224400.0,3,0
+"Bastrop city, Texas",48,4805864,11156.0,81551.0,1209.49,40.2,339600.0,2,0
+"Bay City city, Texas",48,4805984,17730.0,53840.0,1913.08,31.6,160800.0,2,0
+"Baytown city, Texas",48,4806128,85205.0,59910.0,2103.77,34.0,197300.0,9,0
+"Beaumont city, Texas",48,4807000,113279.0,56997.0,1379.1,35.3,166400.0,12,0
+"Bedford city, Texas",48,4807132,49085.0,83971.0,4893.75,39.5,350700.0,2,0
+"Bee Cave city, Texas",48,4807156,8862.0,111172.0,1016.57,41.7,776400.0,1,0
+"Beeville city, Texas",48,4807192,13412.0,50784.0,2102.17,31.9,94700.0,2,0
+"Bellaire city, Texas",48,4807300,17206.0,244015.0,4783.64,43.1,1037500.0,0,0
+"Bellmead city, Texas",48,4807408,10566.0,52075.0,1530.59,36.1,155100.0,1,0
+"Belterra CDP, Texas",48,4807486,6978.0,219727.0,2975.78,37.9,773400.0,0,0
+"Belton city, Texas",48,4807492,24356.0,59130.0,1203.06,32.4,258700.0,2,0
+"Benbrook city, Texas",48,4807552,24557.0,86292.0,2281.81,39.4,296400.0,2,0
+"Big Spring city, Texas",48,4808236,23975.0,67581.0,1252.31,36.4,140200.0,3,0
+"Boerne city, Texas",48,4809160,20518.0,84541.0,1745.59,38.7,457900.0,1,0
+"Bonham city, Texas",48,4809328,10697.0,57681.0,1087.86,36.7,201800.0,1,0
+"Borger city, Texas",48,4809556,12226.0,61583.0,1353.59,38.6,103400.0,1,0
+"Bowie city, Texas",48,4809640,5770.0,57488.0,1045.55,34.4,174300.0,1,0
+"Brady city, Texas",48,4809916,5230.0,46250.0,584.84,39.6,138800.0,1,0
+"Breckenridge city, Texas",48,4810132,5170.0,48000.0,1231.85,34.3,75900.0,1,0
+"Brenham city, Texas",48,4810156,18641.0,65112.0,1427.93,33.8,241100.0,3,0
+"Briar CDP, Texas",48,4810192,7228.0,104238.0,355.53,38.3,405900.0,0,0
+"Bridge City city, Texas",48,4810252,9640.0,88958.0,1497.75,35.2,202800.0,2,0
+"Bridgeport city, Texas",48,4810264,6331.0,96037.0,805.44,33.6,253500.0,2,0
+"Brookshire city, Texas",48,4810636,5495.0,65934.0,1269.19,29.0,159300.0,1,0
+"Brownfield city, Texas",48,4810720,8738.0,42150.0,1341.79,37.9,100600.0,1,0
+"Brownsville city, Texas",48,4810768,189177.0,52130.0,1418.2,31.2,139900.0,17,0
+"Brownwood city, Texas",48,4810780,18777.0,48981.0,1258.46,37.6,144400.0,3,0
+"Brushy Creek CDP, Texas",48,4810897,19576.0,138589.0,3037.41,39.5,499300.0,0,0
+"Bryan city, Texas",48,4810912,87939.0,59289.0,1588.79,32.0,227800.0,8,0
+"Buda city, Texas",48,4811080,15859.0,123766.0,1649.4,37.2,446600.0,5,0
+"Bulverde city, Texas",48,4811224,6486.0,112188.0,410.22,50.2,420200.0,2,0
+"Burkburnett city, Texas",48,4811368,11059.0,66308.0,973.08,40.9,151900.0,2,0
+"Burleson city, Texas",48,4811428,52918.0,93928.0,1813.46,35.2,308200.0,4,0
+"Burnet city, Texas",48,4811464,6732.0,87587.0,641.46,40.4,277400.0,2,0
+"Cameron city, Texas",48,4812040,5416.0,62443.0,1033.87,34.9,125000.0,0,0
+"Cameron Park CDP, Texas",48,4812045,5955.0,36089.0,10917.96,28.2,74800.0,0,0
+"Camp Swift CDP, Texas",48,4812334,8239.0,63944.0,682.01,31.6,208500.0,0,0
+"Canutillo CDP, Texas",48,4812508,5962.0,40682.0,2171.1,30.9,106600.0,0,0
+"Canyon city, Texas",48,4812532,15723.0,69772.0,1946.98,28.7,240300.0,2,0
+"Canyon Lake CDP, Texas",48,4812580,33883.0,97301.0,237.42,48.2,389300.0,1,0
+"Carrollton city, Texas",48,4813024,133740.0,101396.0,3648.46,39.2,381000.0,9,0
+"Carthage city, Texas",48,4813108,6601.0,51250.0,619.21,39.9,164200.0,2,0
+"Cedar Hill city, Texas",48,4813492,48879.0,101909.0,1365.78,35.7,302700.0,3,0
+"Cedar Park city, Texas",48,4813552,78301.0,129545.0,3061.88,37.7,513600.0,7,1
+"Celina city, Texas",48,4813684,34268.0,170894.0,709.06,34.7,509600.0,3,0
+"Center city, Texas",48,4813732,5271.0,48293.0,659.94,33.3,83300.0,2,0
+"Channelview CDP, Texas",48,4814236,43605.0,64422.0,3026.13,30.9,195900.0,2,0
+"Childress city, Texas",48,4814668,5834.0,57644.0,706.31,35.6,85900.0,1,0
+"Cibolo city, Texas",48,4814920,35109.0,122365.0,1664.75,36.0,351900.0,0,0
+"Cinco Ranch CDP, Texas",48,4814929,18611.0,161972.0,4126.13,40.3,475600.0,1,0
+"Cleburne city, Texas",48,4815364,34344.0,70656.0,1034.58,35.0,221100.0,4,0
+"Cleveland city, Texas",48,4815436,8984.0,54519.0,477.9,33.7,174400.0,2,0
+"Cloverleaf CDP, Texas",48,4815628,24063.0,54994.0,7794.15,30.3,169600.0,1,0
+"Clute city, Texas",48,4815652,10715.0,70208.0,2014.5,30.0,271700.0,2,0
+"College Station city, Texas",48,4815976,124570.0,50900.0,2434.93,22.9,346700.0,11,0
+"Colleyville city, Texas",48,4815988,26012.0,218328.0,1982.82,46.4,784900.0,1,0
+"Commerce city, Texas",48,4816240,9383.0,44386.0,1127.63,26.1,161600.0,2,0
+"Conroe city, Texas",48,4816432,102360.0,76206.0,1349.39,33.7,309600.0,14,0
+"Converse city, Texas",48,4816468,29607.0,94222.0,3134.72,33.8,248400.0,2,0
+"Coppell city, Texas",48,4816612,42154.0,146235.0,2922.42,41.1,560500.0,3,0
+"Copperas Cove city, Texas",48,4816624,37947.0,71225.0,2104.91,34.1,180500.0,2,0
+"Corinth city, Texas",48,4816696,23385.0,120580.0,3010.25,40.2,375600.0,0,0
+"Corpus Christi city, Texas",48,4817000,317419.0,67394.0,1907.22,36.9,210400.0,40,0
+"Corsicana city, Texas",48,4817060,25511.0,57212.0,1109.9,33.3,168900.0,4,0
+"Crockett city, Texas",48,4817744,6364.0,38869.0,719.06,42.7,121100.0,2,0
+"Crowley city, Texas",48,4817960,19532.0,95030.0,2592.29,35.8,269100.0,1,0
+"Crystal City city, Texas",48,4818020,6159.0,36328.0,1678.99,31.3,109100.0,0,0
+"Cuero city, Texas",48,4818092,8165.0,56480.0,1243.89,39.4,176900.0,2,0
+"Dalhart city, Texas",48,4818524,7902.0,71630.0,1652.42,30.9,161600.0,1,0
+"Dallas city, Texas",48,4819000,1307930.0,70518.0,3850.42,33.4,320700.0,78,1
+"Dayton city, Texas",48,4819432,9058.0,59691.0,295.43,31.4,227600.0,1,0
+"Decatur city, Texas",48,4819528,7426.0,73179.0,797.86,40.5,284500.0,2,0
+"Deer Park city, Texas",48,4819624,33967.0,100382.0,3233.21,38.0,264600.0,6,0
+"Del Rio city, Texas",48,4819792,34668.0,66158.0,1694.43,32.8,160400.0,3,0
+"Denison city, Texas",48,4819900,25778.0,67365.0,888.33,40.4,180900.0,4,0
+"Denton city, Texas",48,4819972,152866.0,76019.0,1576.78,31.4,348200.0,11,1
+"DeSoto city, Texas",48,4820092,56211.0,82782.0,2597.97,41.9,319400.0,4,0
+"Dickinson city, Texas",48,4820344,21753.0,91779.0,2182.92,33.4,278000.0,1,0
+"Doffing CDP, Texas",48,4820734,5004.0,32318.0,1155.22,26.7,101700.0,0,0
+"Donna city, Texas",48,4820884,16833.0,40438.0,2029.98,28.2,86100.0,2,0
+"Doolittle CDP, Texas",48,4820926,6203.0,36109.0,1488.08,23.4,78200.0,0,0
+"Dripping Springs city, Texas",48,4821424,7405.0,109364.0,840.03,38.5,635600.0,2,0
+"Dumas city, Texas",48,4821556,14452.0,63788.0,2615.52,30.6,156300.0,2,0
+"Duncanville city, Texas",48,4821628,39683.0,76457.0,3542.38,36.2,255500.0,4,0
+"Eagle Pass city, Texas",48,4821892,28339.0,57207.0,2999.48,30.0,188000.0,4,0
+"Edinburg city, Texas",48,4822660,104550.0,59466.0,2244.01,30.2,189600.0,6,0
+"Edna city, Texas",48,4822720,6027.0,59600.0,1457.91,39.5,117800.0,2,0
+"Eidson Road CDP, Texas",48,4822810,9684.0,33839.0,1375.42,27.3,100900.0,0,0
+"El Campo city, Texas",48,4822864,12202.0,67017.0,1323.29,33.7,201400.0,2,0
+"Elgin city, Texas",48,4823044,11563.0,91114.0,1609.57,36.6,326400.0,2,0
+"El Paso city, Texas",48,4824000,680130.0,59745.0,2627.78,34.5,184500.0,60,0
+"Elsa city, Texas",48,4824036,5697.0,42439.0,2729.16,34.0,81600.0,2,0
+"Ennis city, Texas",48,4824348,22588.0,75074.0,694.59,34.4,260100.0,3,0
+"Euless city, Texas",48,4824768,60421.0,82167.0,3751.51,34.8,318800.0,6,0
+"Everman city, Texas",48,4824912,6106.0,68311.0,3467.57,34.5,177700.0,0,0
+"Fair Oaks Ranch city, Texas",48,4825168,10728.0,174327.0,874.95,46.1,657600.0,0,0
+"Fairview town, Texas",48,4825224,10783.0,109347.0,1214.38,49.1,597300.0,0,0
+"Farmers Branch city, Texas",48,4825452,36645.0,91186.0,3084.35,33.4,364600.0,2,0
+"Fate city, Texas",48,4825572,22884.0,132752.0,1880.22,31.6,384300.0,2,0
+"Floresville city, Texas",48,4826160,8007.0,65270.0,1041.13,39.9,241000.0,2,0
+"Flower Mound town, Texas",48,4826232,78389.0,161235.0,1869.03,43.5,560200.0,4,0
+"Forest Hill city, Texas",48,4826544,14062.0,68457.0,3371.04,37.2,187400.0,1,0
+"Forney city, Texas",48,4826604,31532.0,104112.0,1985.29,31.4,346400.0,4,0
+"Fort Bliss CDP, Texas",48,4826664,11460.0,57111.0,640.28,21.8,,0,0
+"Fort Hood CDP, Texas",48,4826736,26814.0,62835.0,1384.82,22.0,,0,0
+"Fort Stockton city, Texas",48,4826808,8278.0,84784.0,1491.86,34.4,199600.0,1,0
+"Fort Worth city, Texas",48,4827000,963194.0,79507.0,2736.93,33.6,303000.0,70,1
+"Four Corners CDP, Texas",48,4827102,11692.0,76452.0,4844.88,35.5,277000.0,0,0
+"Fredericksburg city, Texas",48,4827348,11419.0,64534.0,1194.97,48.5,460300.0,2,0
+"Freeport city, Texas",48,4827420,10621.0,61134.0,689.76,34.5,135900.0,1,0
+"Fresno CDP, Texas",48,4827540,24560.0,91264.0,2879.51,37.0,243500.0,0,0
+"Friendswood city, Texas",48,4827648,41030.0,126508.0,1990.54,41.3,420100.0,4,0
+"Frisco city, Texas",48,4827684,219304.0,150212.0,3197.44,38.3,642100.0,15,1
+"Fulshear city, Texas",48,4827876,34868.0,187035.0,2697.86,36.3,572700.0,2,0
+"Gainesville city, Texas",48,4827984,17883.0,58809.0,926.42,36.5,177000.0,3,0
+"Galena Park city, Texas",48,4827996,10487.0,51220.0,2183.05,33.0,117700.0,1,0
+"Galveston city, Texas",48,4828068,53424.0,55631.0,1301.87,41.5,326000.0,6,0
+"Garland city, Texas",48,4829000,246844.0,76320.0,4341.47,35.0,270800.0,13,1
+"Gatesville city, Texas",48,4829168,16228.0,57217.0,1522.97,39.4,207300.0,1,0
+"Georgetown city, Texas",48,4829336,85999.0,95062.0,1479.0,42.6,429100.0,8,0
+"Giddings city, Texas",48,4829432,5151.0,72913.0,976.19,43.9,252300.0,2,0
+"Gilmer city, Texas",48,4829564,5025.0,44316.0,1325.77,36.1,166700.0,2,0
+"Gladewater city, Texas",48,4829660,6227.0,58810.0,538.36,33.2,174000.0,1,0
+"Glenn Heights city, Texas",48,4829840,18096.0,81718.0,2488.49,33.8,309600.0,1,0
+"Gonzales city, Texas",48,4830116,7200.0,51929.0,1184.12,36.2,208500.0,2,0
+"Graham city, Texas",48,4830392,8792.0,63587.0,1570.84,37.9,183800.0,2,0
+"Granbury city, Texas",48,4830416,12136.0,73516.0,704.4,51.0,315800.0,3,0
+"Grand Prairie city, Texas",48,4830464,201883.0,81619.0,2787.59,34.4,295500.0,12,0
+"Granite Shoals city, Texas",48,4830584,5328.0,78042.0,754.16,41.9,259800.0,0,0
+"Grapevine city, Texas",48,4830644,51139.0,111376.0,1590.04,39.7,493100.0,14,1
+"Greenville city, Texas",48,4830920,31222.0,62781.0,967.02,35.9,219400.0,5,0
+"Groves city, Texas",48,4831328,16976.0,73710.0,3256.27,38.9,163600.0,2,0
+"Gun Barrel City city, Texas",48,4831592,6570.0,71310.0,1050.59,50.8,237300.0,2,0
+"Haltom City city, Texas",48,4831928,45767.0,59057.0,3705.59,35.7,218800.0,2,0
+"Harker Heights city, Texas",48,4832312,34128.0,81190.0,2184.32,33.0,287800.0,6,0
+"Harlingen city, Texas",48,4832372,72087.0,53645.0,1790.17,33.4,140600.0,7,0
+"Heartland CDP, Texas",48,4832978,10607.0,92996.0,3184.67,29.7,322000.0,0,0
+"Heath city, Texas",48,4832984,10777.0,220828.0,871.95,43.5,766900.0,0,0
+"Helotes city, Texas",48,4833146,9630.0,132675.0,1389.76,42.8,399000.0,0,0
+"Hempstead city, Texas",48,4833200,6137.0,60041.0,935.16,26.3,160700.0,2,0
+"Henderson city, Texas",48,4833212,13385.0,61285.0,1116.01,37.1,173700.0,2,0
+"Hereford city, Texas",48,4833320,14840.0,56868.0,2346.65,29.4,109700.0,1,0
+"Hewitt city, Texas",48,4833428,16432.0,83511.0,2385.81,38.0,273300.0,0,0
+"Hickory Creek town, Texas",48,4833476,5611.0,148852.0,1146.11,39.5,507200.0,2,0
+"Hidalgo city, Texas",48,4833560,14498.0,59441.0,1736.81,31.5,163600.0,2,0
+"Highland Park town, Texas",48,4833824,8773.0,250001.0,3911.11,44.9,1989900.0,0,0
+"Highlands CDP, Texas",48,4833836,6335.0,52167.0,1297.79,40.6,214400.0,0,0
+"Highland Village city, Texas",48,4833848,16101.0,159828.0,2910.71,43.8,550000.0,3,0
+"Hillsboro city, Texas",48,4834088,8506.0,56083.0,774.46,35.1,157900.0,2,0
+"Hitchcock city, Texas",48,4834220,7563.0,74157.0,125.15,34.2,188300.0,0,0
+"Homestead Meadows North CDP, Texas",48,4834671,5795.0,63088.0,371.76,37.4,192800.0,0,0
+"Homestead Meadows South CDP, Texas",48,4834673,6660.0,49327.0,1817.3,29.7,173500.0,0,0
+"Hondo city, Texas",48,4834676,8713.0,62032.0,867.09,33.4,228400.0,2,0
+"Horizon City city, Texas",48,4834832,23668.0,65737.0,2716.06,29.5,170200.0,2,0
+"Hornsby Bend CDP, Texas",48,4834856,12367.0,89614.0,1315.73,34.5,314900.0,0,0
+"Houston city, Texas",48,4835000,2328253.0,64813.0,3633.62,34.4,277800.0,240,1
+"Hudson city, Texas",48,4835228,5104.0,46406.0,1006.78,30.1,171700.0,0,0
+"Humble city, Texas",48,4835348,16521.0,57011.0,1666.72,32.1,216400.0,3,0
+"Huntsville city, Texas",48,4835528,47864.0,47529.0,1145.66,31.3,236600.0,4,0
+"Hurst city, Texas",48,4835576,39861.0,72210.0,4000.53,37.8,315200.0,5,1
+"Hutchins city, Texas",48,4835612,7496.0,47829.0,823.1,33.2,235200.0,2,0
+"Hutto city, Texas",48,4835624,35483.0,118834.0,2399.35,34.6,365700.0,1,0
+"Ingleside city, Texas",48,4836008,9997.0,69464.0,591.6,37.4,189200.0,1,0
+"Iowa Colony village, Texas",48,4836092,12891.0,144092.0,1164.45,34.7,405700.0,0,0
+"Iowa Park city, Texas",48,4836104,6578.0,66622.0,1542.13,38.4,132800.0,1,0
+"Irving city, Texas",48,4837000,256492.0,81830.0,3829.42,32.8,315600.0,20,1
+"Jacinto City city, Texas",48,4837156,9432.0,47318.0,5088.76,36.0,156200.0,0,0
+"Jacksonville city, Texas",48,4837216,14325.0,51375.0,945.72,32.1,119800.0,2,0
+"Jasper city, Texas",48,4837420,7299.0,45078.0,698.71,38.3,130100.0,2,0
+"Jersey Village city, Texas",48,4837612,7817.0,79750.0,2248.99,36.3,346900.0,1,0
+"Josephine city, Texas",48,4838068,5842.0,91000.0,2917.97,33.8,320200.0,0,0
+"Joshua city, Texas",48,4838080,8550.0,68117.0,956.89,36.7,338100.0,1,0
+"Justin city, Texas",48,4838332,5447.0,114157.0,1198.32,35.2,406800.0,0,0
+"Katy city, Texas",48,4838476,25184.0,114912.0,1646.7,37.6,401700.0,3,0
+"Kaufman city, Texas",48,4838488,8538.0,62931.0,876.27,34.0,221800.0,2,0
+"Keene city, Texas",48,4838548,6691.0,51695.0,1282.88,33.7,225300.0,0,0
+"Keller city, Texas",48,4838632,45976.0,174950.0,2504.85,45.1,594300.0,4,0
+"Kennedale city, Texas",48,4838896,9439.0,118794.0,1428.18,38.6,380100.0,1,0
+"Kermit city, Texas",48,4839004,5689.0,81170.0,2246.01,35.3,151600.0,0,0
+"Kerrville city, Texas",48,4839040,24755.0,62102.0,1079.83,41.7,303400.0,6,0
+"Kilgore city, Texas",48,4839124,13470.0,66295.0,723.7,35.3,171600.0,2,0
+"Killeen city, Texas",48,4839148,158159.0,60977.0,2895.2,30.3,215400.0,9,1
+"Kingsland CDP, Texas",48,4839304,7330.0,57268.0,810.35,48.6,230700.0,0,0
+"Kingsville city, Texas",48,4839352,24994.0,58148.0,1800.33,26.3,149400.0,4,0
+"Kirby city, Texas",48,4839448,8117.0,55532.0,4058.29,38.1,165500.0,0,0
+"Krum city, Texas",48,4839928,6189.0,124405.0,2063.02,35.9,336500.0,0,0
+"Kyle city, Texas",48,4839952,56823.0,90323.0,1747.59,34.1,334600.0,4,0
+"Lackland AFB CDP, Texas",48,4840036,6785.0,73646.0,1602.17,21.2,,0,0
+"Lacy-Lakeview city, Texas",48,4840168,7274.0,56924.0,1670.89,32.9,160600.0,1,0
+"La Feria city, Texas",48,4840204,6891.0,45081.0,1569.12,40.7,106900.0,2,0
+"Lago Vista city, Texas",48,4840264,9650.0,113457.0,668.26,54.1,420000.0,0,0
+"La Homa CDP, Texas",48,4840342,11285.0,36895.0,1787.62,27.3,109200.0,0,0
+"Lake Dallas city, Texas",48,4840516,7822.0,76879.0,3222.03,40.2,269000.0,0,0
+"Lakehills CDP, Texas",48,4840576,6130.0,90110.0,202.24,49.4,259000.0,0,0
+"Lake Jackson city, Texas",48,4840588,27974.0,90938.0,1417.47,35.7,250100.0,2,0
+"Lakeway city, Texas",48,4840984,19307.0,190060.0,1499.91,49.8,841300.0,1,0
+"La Marque city, Texas",48,4841116,19268.0,71102.0,1400.14,39.0,206900.0,2,0
+"Lamesa city, Texas",48,4841164,8393.0,49007.0,1643.29,34.2,95000.0,1,0
+"Lampasas city, Texas",48,4841188,7671.0,67229.0,1037.97,39.5,198800.0,2,0
+"Lancaster city, Texas",48,4841212,40820.0,68302.0,1234.52,35.7,246300.0,3,1
+"Lantana CDP, Texas",48,4841404,12766.0,199489.0,5488.48,39.1,587500.0,0,0
+"La Porte city, Texas",48,4841440,36730.0,80753.0,1974.36,37.2,234600.0,2,0
+"Laredo city, Texas",48,4841464,257619.0,63915.0,2361.47,29.9,193500.0,26,0
+"Lavon city, Texas",48,4841800,6498.0,131303.0,1515.61,33.9,394300.0,0,0
+"League City city, Texas",48,4841980,116215.0,121099.0,2262.75,37.7,360000.0,8,0
+"Leander city, Texas",48,4842016,74067.0,139048.0,1908.85,36.3,506200.0,5,0
+"Leon Valley city, Texas",48,4842388,11446.0,59481.0,3300.91,39.0,253200.0,1,0
+"Levelland city, Texas",48,4842448,12466.0,58000.0,1221.3,35.1,140400.0,2,0
+"Lewisville city, Texas",48,4842508,131080.0,89233.0,3224.08,35.0,378500.0,11,0
+"Liberty city, Texas",48,4842568,8650.0,53833.0,194.29,36.5,175300.0,2,0
+"Liberty Hill city, Texas",48,4842664,8371.0,115096.0,1806.57,32.1,403200.0,1,0
+"Lindale city, Texas",48,4842820,6644.0,83249.0,1074.34,39.1,272800.0,2,0
+"Little Elm city, Texas",48,4843012,54820.0,119219.0,2960.34,35.4,420700.0,2,0
+"Littlefield city, Texas",48,4843024,5822.0,60636.0,926.63,35.3,79400.0,1,0
+"Live Oak city, Texas",48,4843096,15984.0,79696.0,3360.32,35.7,246300.0,2,0
+"Livingston town, Texas",48,4843132,5718.0,48841.0,655.02,35.9,200100.0,2,0
+"Lockhart city, Texas",48,4843240,15326.0,68400.0,944.65,39.0,251600.0,2,0
+"Longview city, Texas",48,4843888,82923.0,63340.0,1474.78,35.3,202600.0,10,0
+"Los Fresnos city, Texas",48,4844116,8291.0,61938.0,1888.1,27.6,152200.0,2,0
+"Lubbock city, Texas",48,4845000,264814.0,60895.0,1849.4,30.5,212400.0,28,0
+"Lucas city, Texas",48,4845012,8351.0,221364.0,535.29,45.7,941900.0,0,0
+"Lufkin city, Texas",48,4845072,34251.0,57048.0,1001.26,34.6,179600.0,8,0
+"Luling city, Texas",48,4845096,5531.0,54818.0,1003.73,48.7,210300.0,0,0
+"Lumberton city, Texas",48,4845120,13963.0,107623.0,1041.23,42.8,291900.0,2,0
+"Mabank town, Texas",48,4845324,5187.0,54889.0,594.06,33.1,254900.0,1,0
+"McAllen city, Texas",48,4845384,145385.0,61579.0,2331.05,33.5,190400.0,14,0
+"McGregor city, Texas",48,4845672,5761.0,72750.0,254.6,31.1,221700.0,0,0
+"McKinney city, Texas",48,4845744,210600.0,124215.0,3080.64,36.9,471800.0,19,0
+"Manor city, Texas",48,4846440,18603.0,84529.0,1897.33,29.3,347900.0,2,0
+"Mansfield city, Texas",48,4846452,77510.0,121126.0,2106.75,36.4,410700.0,5,1
+"Manvel city, Texas",48,4846500,14758.0,118808.0,540.17,36.5,338700.0,4,0
+"Marble Falls city, Texas",48,4846584,7752.0,57925.0,470.13,35.5,338800.0,2,0
+"Marlin city, Texas",48,4846740,5516.0,36426.0,1221.2,35.0,66000.0,1,0
+"Marshall city, Texas",48,4846776,23825.0,55089.0,800.64,32.5,141400.0,4,0
+"Melissa city, Texas",48,4847496,20136.0,138763.0,1757.04,36.3,454000.0,1,0
+"Mercedes city, Texas",48,4847700,16733.0,46904.0,1418.17,33.2,111800.0,1,0
+"Mesquite city, Texas",48,4847892,149299.0,72537.0,3040.46,32.9,245700.0,13,0
+"Mexia city, Texas",48,4847916,6859.0,42222.0,952.95,40.1,109900.0,2,0
+"Midland city, Texas",48,4848072,136640.0,89585.0,1794.15,31.5,319200.0,8,0
+"Midlothian city, Texas",48,4848096,39356.0,126641.0,617.59,36.7,411800.0,4,0
+"Mila Doce CDP, Texas",48,4848320,7731.0,50921.0,2352.81,22.6,67700.0,0,0
+"Mineola city, Texas",48,4848648,5068.0,53000.0,491.62,41.3,215700.0,2,0
+"Mineral Wells city, Texas",48,4848684,15244.0,55929.0,747.3,38.0,161300.0,2,0
+"Mission city, Texas",48,4848768,87038.0,60767.0,2395.66,34.9,175700.0,4,0
+"Mission Bend CDP, Texas",48,4848772,36586.0,67282.0,7675.72,35.3,233800.0,0,0
+"Missouri City city, Texas",48,4848804,76558.0,94390.0,2638.08,40.5,311400.0,6,0
+"Monahans city, Texas",48,4848936,7452.0,70677.0,257.68,33.3,160800.0,1,0
+"Mont Belvieu city, Texas",48,4849068,9020.0,132781.0,507.01,33.6,411000.0,2,0
+"Mount Pleasant city, Texas",48,4849800,16136.0,50515.0,793.61,30.1,170700.0,3,0
+"Muleshoe city, Texas",48,4849968,5667.0,69097.0,1651.72,33.1,98600.0,1,0
+"Murillo CDP, Texas",48,4850092,8883.0,70609.0,1619.29,26.2,164100.0,0,0
+"Murphy city, Texas",48,4850100,21188.0,175699.0,3719.18,41.7,555500.0,2,0
+"Nacogdoches city, Texas",48,4850256,32197.0,39281.0,1166.19,25.6,186000.0,4,0
+"Nassau Bay city, Texas",48,4850376,5230.0,71696.0,4305.6,44.0,374600.0,2,0
+"Navasota city, Texas",48,4850472,8542.0,51276.0,1023.02,32.3,208100.0,1,0
+"Nederland city, Texas",48,4850580,18381.0,77570.0,3243.75,36.2,208300.0,2,0
+"New Braunfels city, Texas",48,4850820,104643.0,86021.0,2324.11,37.1,339400.0,9,1
+"Nolanville city, Texas",48,4851708,6690.0,72480.0,1370.71,31.8,244900.0,0,0
+"Northlake town, Texas",48,4852212,8283.0,123469.0,421.06,32.6,565600.0,0,0
+"North Richland Hills city, Texas",48,4852356,70780.0,97305.0,3896.96,39.6,360700.0,7,0
+"Oak Point city, Texas",48,4853130,5887.0,126290.0,1005.43,34.5,395900.0,0,0
+"Odessa city, Texas",48,4853388,115322.0,73472.0,2215.83,31.1,223100.0,11,0
+"Olivarez CDP, Texas",48,4853934,6326.0,64599.0,1716.59,19.2,79300.0,0,0
+"Orange city, Texas",48,4854132,19177.0,62891.0,898.98,35.3,164900.0,4,0
+"Palestine city, Texas",48,4854708,19136.0,44981.0,983.53,35.7,166000.0,2,0
+"Palmview city, Texas",48,4854804,15921.0,43963.0,2100.71,38.8,113600.0,1,0
+"Paloma Creek South CDP, Texas",48,4854872,8860.0,121747.0,7040.12,32.8,364900.0,0,0
+"Pampa city, Texas",48,4854912,16659.0,56626.0,1846.88,35.3,100700.0,1,0
+"Paris city, Texas",48,4855080,24775.0,47239.0,704.03,35.8,150000.0,3,0
+"Parker city, Texas",48,4855152,5999.0,229080.0,705.51,44.1,859600.0,0,0
+"Pasadena city, Texas",48,4856000,149433.0,64927.0,3420.28,33.0,209600.0,12,0
+"Pearland city, Texas",48,4856348,127514.0,118842.0,2616.55,37.1,356300.0,7,0
+"Pearsall city, Texas",48,4856384,9045.0,49198.0,1381.32,31.4,106700.0,2,0
+"Pecan Grove CDP, Texas",48,4856482,24272.0,131937.0,2928.04,38.2,383500.0,1,0
+"Pecan Plantation CDP, Texas",48,4856498,6452.0,104993.0,869.01,65.2,418100.0,0,0
+"Penitas city, Texas",48,4856696,6444.0,48993.0,688.1,32.6,167000.0,0,0
+"Perryton city, Texas",48,4856912,8585.0,69514.0,1789.47,32.8,126500.0,1,0
+"Pflugerville city, Texas",48,4857176,65971.0,117799.0,2539.0,37.3,402400.0,4,1
+"Pharr city, Texas",48,4857200,80333.0,52814.0,3323.62,29.7,121900.0,6,0
+"Pilot Point city, Texas",48,4857476,5332.0,97933.0,676.06,35.7,292500.0,1,0
+"Plainview city, Texas",48,4857980,19711.0,44768.0,1418.57,32.7,113000.0,1,0
+"Plano city, Texas",48,4858016,290594.0,112253.0,4052.92,39.6,465900.0,25,1
+"Pleasanton city, Texas",48,4858280,11011.0,65034.0,1226.13,31.7,204300.0,2,0
+"Port Arthur city, Texas",48,4858820,55828.0,46354.0,738.94,35.5,107400.0,1,0
+"Port Isabel city, Texas",48,4858892,5111.0,32222.0,753.09,37.8,182600.0,1,0
+"Portland city, Texas",48,4858904,20543.0,83865.0,1694.02,34.7,234800.0,2,0
+"Port Lavaca city, Texas",48,4858916,11358.0,70123.0,1118.96,35.5,128200.0,2,0
+"Port Neches city, Texas",48,4858940,13664.0,81637.0,1589.91,41.1,253200.0,0,0
+"Prairie View city, Texas",48,4859336,8431.0,21060.0,1138.65,21.0,167600.0,0,0
+"Primera town, Texas",48,4859540,5344.0,80116.0,1924.69,30.9,160900.0,1,0
+"Princeton city, Texas",48,4859576,25229.0,105200.0,1787.05,32.4,331000.0,2,0
+"Prosper town, Texas",48,4859696,37869.0,195281.0,1502.76,37.6,823700.0,3,0
+"Providence Village town, Texas",48,4859748,8721.0,110430.0,3154.45,32.9,351000.0,0,0
+"Raymondville city, Texas",48,4860836,10185.0,51442.0,2475.37,32.6,52200.0,2,0
+"Red Oak city, Texas",48,4861196,17077.0,104561.0,1051.79,34.0,366100.0,3,0
+"Rendon CDP, Texas",48,4861568,14632.0,117888.0,594.79,39.4,362600.0,0,0
+"Richardson city, Texas",48,4861796,118731.0,98111.0,4156.94,33.9,431400.0,8,0
+"Richland Hills city, Texas",48,4861844,8493.0,66721.0,2708.99,41.5,248100.0,1,0
+"Richmond city, Texas",48,4861892,12582.0,50337.0,2922.86,36.6,231500.0,2,0
+"Rio Grande City city, Texas",48,4862168,15396.0,44577.0,1356.37,29.9,113200.0,3,0
+"River Oaks city, Texas",48,4862384,7584.0,63500.0,3738.02,36.0,223800.0,0,0
+"Roanoke city, Texas",48,4862504,10286.0,97295.0,1493.38,41.5,466900.0,2,0
+"Robinson city, Texas",48,4862588,12800.0,99289.0,417.9,35.1,302200.0,2,0
+"Robstown city, Texas",48,4862600,10236.0,34436.0,788.2,42.2,103000.0,2,0
+"Rockdale city, Texas",48,4862672,5523.0,60590.0,1288.79,39.1,230900.0,1,0
+"Rockport city, Texas",48,4862804,10683.0,72174.0,645.68,51.2,320500.0,2,0
+"Rockwall city, Texas",48,4862828,51168.0,115580.0,1729.42,39.5,411700.0,7,1
+"Roma city, Texas",48,4863020,11545.0,24579.0,1969.75,28.0,94400.0,2,0
+"Rosenberg city, Texas",48,4863284,40646.0,65668.0,1079.96,32.8,219100.0,4,0
+"Round Rock city, Texas",48,4863500,127786.0,99287.0,3350.61,36.2,418600.0,11,1
+"Rowlett city, Texas",48,4863572,65463.0,112081.0,3155.2,39.9,368800.0,5,0
+"Royse City city, Texas",48,4863668,20037.0,116660.0,992.88,32.8,322500.0,2,0
+"Rusk city, Texas",48,4863848,5477.0,53438.0,757.31,39.0,157400.0,2,0
+"Sachse city, Texas",48,4864064,30491.0,131808.0,3132.65,39.9,406200.0,2,0
+"Saginaw city, Texas",48,4864112,24970.0,97276.0,3263.38,37.2,298500.0,4,0
+"Salida del Sol Estates CDP, Texas",48,4864307,7766.0,36097.0,3302.43,18.3,96800.0,0,0
+"San Angelo city, Texas",48,4864472,99674.0,65864.0,1659.54,35.5,187600.0,7,0
+"San Antonio city, Texas",48,4865000,1479835.0,65056.0,2965.9,34.9,235700.0,137,1
+"San Benito city, Texas",48,4865036,24709.0,43639.0,1563.56,33.8,85300.0,3,0
+"Sandy Oaks city, Texas",48,4865344,5396.0,50806.0,2262.38,48.1,120300.0,0,0
+"San Elizario city, Texas",48,4865360,10116.0,49977.0,1466.08,31.1,110400.0,0,0
+"Sanger city, Texas",48,4865408,9641.0,91075.0,819.87,32.4,295400.0,1,0
+"San Juan city, Texas",48,4865516,36149.0,56562.0,2983.78,30.7,126700.0,0,0
+"San Leon CDP, Texas",48,4865564,6458.0,75446.0,1359.03,44.7,183100.0,0,0
+"San Marcos city, Texas",48,4865600,70897.0,51281.0,1775.58,25.5,310400.0,8,1
+"Sansom Park city, Texas",48,4865660,5392.0,42257.0,4350.0,33.1,158200.0,0,0
+"Santa Fe city, Texas",48,4865726,12901.0,99190.0,759.56,43.0,325800.0,1,0
+"Santa Rita Ranch CDP, Texas",48,4865762,6586.0,160592.0,1665.65,33.6,515700.0,0,0
+"Savannah CDP, Texas",48,4866000,6469.0,142868.0,6668.61,36.6,400000.0,0,0
+"Scenic Oaks CDP, Texas",48,4866089,10569.0,174962.0,1339.53,38.6,563100.0,0,0
+"Schertz city, Texas",48,4866128,44050.0,99948.0,1329.52,38.6,317100.0,3,0
+"Seabrook city, Texas",48,4866392,13768.0,102726.0,2806.46,42.2,350000.0,1,0
+"Seagoville city, Texas",48,4866428,19352.0,66743.0,1028.68,33.2,230400.0,2,0
+"Sealy city, Texas",48,4866464,7053.0,56514.0,601.69,35.4,261100.0,2,0
+"Seguin city, Texas",48,4866644,33754.0,64861.0,843.31,37.1,249400.0,4,0
+"Selma city, Texas",48,4866704,11503.0,97066.0,2296.3,34.9,313900.0,1,0
+"Seminole city, Texas",48,4866764,7184.0,60390.0,1728.4,35.9,177000.0,1,0
+"Shady Hollow CDP, Texas",48,4867082,5709.0,170217.0,2636.28,45.3,755900.0,0,0
+"Sherman city, Texas",48,4867496,46397.0,58859.0,998.95,35.3,243500.0,4,0
+"Sienna CDP, Texas",48,4867763,24992.0,177837.0,1986.3,35.9,470100.0,0,0
+"Silsbee city, Texas",48,4867832,6842.0,59907.0,890.52,40.3,148400.0,2,0
+"Sinton city, Texas",48,4868036,5584.0,51701.0,1092.04,31.5,142000.0,2,0
+"Slaton city, Texas",48,4868180,5761.0,56676.0,1066.92,35.9,84600.0,1,0
+"Snyder city, Texas",48,4868624,11241.0,57902.0,1258.08,32.4,104000.0,2,0
+"Socorro city, Texas",48,4868636,37123.0,54744.0,1683.97,32.4,144500.0,3,0
+"Sonterra CDP, Texas",48,4868762,10563.0,92319.0,4465.21,29.2,273600.0,1,0
+"South Houston city, Texas",48,4869020,16033.0,53497.0,5263.18,31.2,189300.0,1,0
+"Southlake city, Texas",48,4869032,31137.0,250001.0,1425.98,43.1,1014500.0,2,0
+"Spring CDP, Texas",48,4869596,68580.0,88997.0,3049.33,32.7,231500.0,1,0
+"Stafford city, Texas",48,4869908,17401.0,87432.0,2481.79,32.3,257700.0,2,1
+"Steiner Ranch CDP, Texas",48,4870154,18619.0,190523.0,2804.87,37.2,826500.0,0,0
+"Stephenville city, Texas",48,4870208,21682.0,53015.0,1812.11,25.1,241300.0,3,0
+"Sugar Land city, Texas",48,4870808,110016.0,136217.0,2718.6,42.8,430200.0,8,0
+"Sulphur Springs city, Texas",48,4870904,16401.0,62397.0,798.49,36.5,217800.0,2,0
+"Sunnyvale town, Texas",48,4871156,8336.0,170348.0,504.19,43.3,565300.0,1,0
+"Sweetwater city, Texas",48,4871540,10385.0,44892.0,938.49,37.1,80800.0,2,0
+"Taylor city, Texas",48,4871948,17136.0,75508.0,756.92,41.1,285800.0,2,0
+"Temple city, Texas",48,4872176,89602.0,68204.0,1226.73,33.8,239000.0,8,0
+"Terrell city, Texas",48,4872284,20366.0,65842.0,613.41,32.6,218500.0,5,0
+"Terrell Hills city, Texas",48,4872296,5070.0,186400.0,3144.99,42.7,838400.0,0,0
+"Texarkana city, Texas",48,4872368,35992.0,50573.0,1125.08,37.2,171500.0,6,0
+"Texas City city, Texas",48,4872392,55364.0,68776.0,835.5,36.6,217300.0,3,0
+"The Colony city, Texas",48,4872530,45454.0,114511.0,3245.41,37.8,383900.0,1,1
+"The Woodlands CDP, Texas",48,4872656,121002.0,140701.0,2796.14,40.6,511700.0,7,1
+"Timberwood Park CDP, Texas",48,4873057,35413.0,157100.0,1737.94,39.0,510600.0,0,0
+"Tomball city, Texas",48,4873316,13655.0,78562.0,1046.52,37.7,364300.0,3,0
+"Town of Pecos city, Texas",48,4873493,10926.0,60943.0,361.18,33.4,117300.0,1,0
+"Travis Ranch CDP, Texas",48,4873562,9025.0,83801.0,7494.39,31.0,345400.0,0,0
+"Trophy Club town, Texas",48,4873710,13733.0,201054.0,3447.92,43.1,675100.0,0,0
+"Tyler city, Texas",48,4874144,109215.0,67486.0,1889.85,35.0,235300.0,19,0
+"Universal City city, Texas",48,4874408,20189.0,74811.0,3579.02,37.1,269600.0,2,0
+"University Park city, Texas",48,4874492,25155.0,250001.0,6818.7,29.4,1861800.0,0,0
+"Uvalde city, Texas",48,4874588,15417.0,51141.0,2005.77,34.3,136800.0,2,0
+"Van Alstyne city, Texas",48,4874924,5952.0,102469.0,1071.87,36.4,342700.0,1,0
+"Venus town, Texas",48,4875236,6745.0,106023.0,1385.71,30.8,270500.0,1,0
+"Vernon city, Texas",48,4875308,9848.0,51114.0,1248.16,37.6,87000.0,1,0
+"Victoria city, Texas",48,4875428,65625.0,67226.0,1765.09,35.1,207100.0,8,0
+"Vidor city, Texas",48,4875476,9708.0,62192.0,807.97,40.4,131400.0,2,0
+"Waco city, Texas",48,4876000,143570.0,54365.0,1577.6,29.7,221700.0,15,1
+"Wake Village city, Texas",48,4876096,5867.0,71574.0,1965.37,38.3,186000.0,0,0
+"Watauga city, Texas",48,4876672,23233.0,91171.0,5586.05,36.2,250500.0,2,0
+"Waxahachie city, Texas",48,4876816,45347.0,85723.0,911.38,33.3,336500.0,6,0
+"Weatherford city, Texas",48,4876864,35788.0,81516.0,1287.65,38.0,312100.0,3,0
+"Webster city, Texas",48,4876948,12366.0,61264.0,1947.94,33.3,281400.0,1,0
+"Wells Branch CDP, Texas",48,4877196,13523.0,66656.0,5564.42,33.9,401100.0,1,0
+"Weslaco city, Texas",48,4877272,42229.0,59551.0,2496.3,31.1,140000.0,5,0
+"West Livingston CDP, Texas",48,4877662,8199.0,61943.0,344.99,38.7,153600.0,0,0
+"West Odessa CDP, Texas",48,4877728,32594.0,65234.0,524.53,33.7,126300.0,0,0
+"West University Place city, Texas",48,4877956,14982.0,250001.0,7475.77,41.2,1472000.0,0,0
+"Wharton city, Texas",48,4878136,8724.0,58212.0,1050.01,35.8,149400.0,2,0
+"Whitehouse city, Texas",48,4878388,9122.0,99458.0,1659.73,32.4,253800.0,1,0
+"White Oak city, Texas",48,4878436,6235.0,101027.0,685.95,32.5,235000.0,2,0
+"White Settlement city, Texas",48,4878544,18150.0,56784.0,3603.39,35.1,187100.0,1,0
+"Wichita Falls city, Texas",48,4879000,102581.0,60177.0,1420.83,33.8,156800.0,8,0
+"Willis city, Texas",48,4879408,6878.0,68632.0,1453.34,35.4,124300.0,2,0
+"Willow Park city, Texas",48,4879492,5874.0,132045.0,913.12,45.8,374200.0,2,0
+"Wilmer city, Texas",48,4879576,6391.0,59626.0,526.26,27.8,157200.0,0,0
+"Windcrest city, Texas",48,4879672,5820.0,89844.0,2707.35,45.2,302000.0,1,1
+"Wolfforth city, Texas",48,4879972,6701.0,106250.0,1378.24,31.0,260200.0,0,0
+"Woodway city, Texas",48,4880224,9570.0,115108.0,1453.14,43.6,370500.0,0,0
+"Wylie city, Texas",48,4880356,60334.0,119522.0,2850.77,35.3,387000.0,3,0
+"Yoakum city, Texas",48,4880560,5846.0,46810.0,1276.4,30.3,151100.0,0,0
+"Alpine city, Utah",49,4900540,10392.0,168929.0,1307.34,38.7,977500.0,0,0
+"American Fork city, Utah",49,4901310,37109.0,98878.0,3257.91,28.0,496700.0,2,1
+"Bluffdale city, Utah",49,4906810,18797.0,129531.0,1691.57,30.6,685500.0,0,0
+"Bountiful city, Utah",49,4907690,45023.0,104785.0,3411.91,32.7,532200.0,3,0
+"Brigham City city, Utah",49,4908460,19992.0,71308.0,811.59,34.1,369300.0,1,0
+"Cedar City city, Utah",49,4911320,38524.0,63589.0,1063.82,26.8,377000.0,3,0
+"Cedar Hills city, Utah",49,4911440,9950.0,139008.0,3649.98,28.2,645600.0,1,0
+"Centerville city, Utah",49,4911980,16679.0,123130.0,2814.54,39.5,531200.0,1,1
+"Clearfield city, Utah",49,4913850,33523.0,75495.0,4355.95,30.3,373900.0,1,0
+"Clinton city, Utah",49,4914290,23612.0,116194.0,3979.34,33.0,449100.0,1,0
+"Cottonwood Heights city, Utah",49,4916270,32828.0,119422.0,3559.63,40.0,694100.0,1,0
+"Draper city, Utah",49,4920120,50278.0,128910.0,1773.62,34.3,784800.0,4,1
+"Eagle Mountain city, Utah",49,4920810,53290.0,113648.0,1044.63,23.0,518100.0,3,0
+"Enoch city, Utah",49,4923200,8144.0,80750.0,1017.32,30.2,386200.0,0,0
+"Ephraim city, Utah",49,4923530,5949.0,66541.0,1161.69,22.1,423700.0,1,0
+"Farmington city, Utah",49,4924740,25389.0,127338.0,2551.49,32.6,650700.0,1,0
+"Farr West city, Utah",49,4924850,7952.0,127574.0,1344.26,37.9,563000.0,1,0
+"Fruit Heights city, Utah",49,4927490,6023.0,140679.0,2609.04,41.5,667700.0,0,0
+"Grantsville city, Utah",49,4931120,14341.0,101349.0,359.6,30.6,488200.0,0,0
+"Harrisville city, Utah",49,4933540,6935.0,88750.0,2313.64,31.1,397600.0,0,0
+"Heber city, Utah",49,4934200,18015.0,110339.0,746.64,28.7,654200.0,1,0
+"Herriman city, Utah",49,4934970,59346.0,122650.0,2562.88,29.8,590700.0,1,0
+"Highland city, Utah",49,4935190,20119.0,186075.0,2316.02,28.0,928300.0,0,0
+"Holladay city, Utah",49,4936070,31099.0,117043.0,3656.02,40.6,763400.0,1,0
+"Hooper city, Utah",49,4936400,9338.0,113333.0,197.32,36.0,628500.0,0,0
+"Hurricane city, Utah",49,4937170,22771.0,75016.0,431.73,42.7,456000.0,1,0
+"Hyde Park city, Utah",49,4937390,5540.0,113102.0,1157.12,30.5,573900.0,0,0
+"Hyrum city, Utah",49,4937500,10401.0,88725.0,1670.45,29.2,422600.0,1,0
+"Ivins city, Utah",49,4938710,9998.0,78089.0,1057.95,52.1,594000.0,0,0
+"Kanab city, Utah",49,4939920,5081.0,85486.0,327.94,42.6,456800.0,1,0
+"Kaysville city, Utah",49,4940360,33053.0,133026.0,3145.25,32.4,623700.0,1,0
+"Kearns metro township, Utah",49,4940470,37696.0,86968.0,8137.73,32.2,373700.0,0,0
+"Layton city, Utah",49,4943660,83286.0,102480.0,3691.41,32.3,477700.0,6,1
+"Lehi city, Utah",49,4944320,85173.0,131299.0,2807.16,26.9,612100.0,5,0
+"Lindon city, Utah",49,4945090,11765.0,120956.0,1408.72,29.7,675500.0,0,0
+"Logan city, Utah",49,4945860,54907.0,60687.0,3036.45,23.8,383600.0,4,1
+"Magna metro township, Utah",49,4947290,30031.0,90346.0,1508.15,33.4,376200.0,1,0
+"Mapleton city, Utah",49,4947950,13114.0,133142.0,982.92,30.8,745200.0,0,0
+"Midvale city, Utah",49,4949710,35989.0,75084.0,6105.49,32.7,436600.0,5,1
+"Midway city, Utah",49,4949820,6171.0,157065.0,1000.63,40.5,892800.0,0,0
+"Millcreek city, Utah",49,4950150,63648.0,98045.0,4935.9,37.2,627200.0,3,0
+"Moab city, Utah",49,4950700,5312.0,61667.0,1105.29,35.8,518900.0,1,0
+"Murray city, Utah",49,4953230,50188.0,90746.0,4081.55,38.7,507500.0,3,0
+"Nephi city, Utah",49,4954220,6885.0,106108.0,1257.58,32.5,416000.0,0,0
+"Nibley city, Utah",49,4954660,7952.0,108072.0,1750.82,28.2,461100.0,0,0
+"North Logan city, Utah",49,4954990,11460.0,89891.0,1609.96,30.3,492600.0,0,0
+"North Ogden city, Utah",49,4955100,21947.0,113722.0,2889.43,33.1,476600.0,1,0
+"North Salt Lake city, Utah",49,4955210,23474.0,101447.0,2717.76,32.7,497700.0,0,0
+"Ogden city, Utah",49,4955980,87413.0,72575.0,3175.08,33.6,355600.0,3,0
+"Orem city, Utah",49,4957300,97182.0,83342.0,5220.08,27.0,472300.0,7,1
+"Park City city, Utah",49,4958070,8362.0,133558.0,375.61,48.2,1757800.0,0,0
+"Payson city, Utah",49,4958730,23039.0,89905.0,1750.58,29.5,429600.0,2,0
+"Perry city, Utah",49,4959390,5843.0,112639.0,729.79,33.5,465100.0,0,0
+"Plain City city, Utah",49,4960710,8396.0,132766.0,693.62,38.3,579600.0,0,0
+"Pleasant Grove city, Utah",49,4960930,37852.0,101073.0,4118.72,27.8,491000.0,1,0
+"Pleasant View city, Utah",49,4961150,11217.0,129462.0,1606.87,37.5,593400.0,0,0
+"Price city, Utah",49,4962030,8248.0,53203.0,1638.5,36.7,225600.0,1,0
+"Providence city, Utah",49,4962360,8947.0,118072.0,2154.51,32.3,515900.0,0,0
+"Provo city, Utah",49,4962470,114766.0,64171.0,2740.22,23.6,467200.0,3,0
+"Richfield city, Utah",49,4963570,8224.0,74756.0,1330.38,31.9,332500.0,1,0
+"Riverdale city, Utah",49,4964010,9279.0,67323.0,2016.63,31.1,395200.0,3,1
+"Riverton city, Utah",49,4964340,45457.0,126910.0,3606.4,34.4,592700.0,3,1
+"Roosevelt city, Utah",49,4964670,7078.0,76456.0,1005.67,28.0,282500.0,1,0
+"Roy city, Utah",49,4965110,38993.0,91282.0,4785.12,33.0,383000.0,2,0
+"St. George city, Utah",49,4965330,101995.0,76508.0,1317.71,38.3,496100.0,8,1
+"Salem city, Utah",49,4965770,10324.0,111117.0,853.62,29.3,605700.0,1,0
+"Salt Lake City city, Utah",49,4967000,208007.0,75090.0,1875.78,32.9,539500.0,15,0
+"Sandy city, Utah",49,4967440,94291.0,112176.0,3887.09,37.6,614100.0,6,0
+"Santa Clara city, Utah",49,4967660,8152.0,96475.0,1344.45,33.0,558100.0,0,0
+"Santaquin city, Utah",49,4967770,16436.0,99837.0,1558.22,28.1,465100.0,0,0
+"Saratoga Springs city, Utah",49,4967825,48425.0,128802.0,2074.7,24.0,605500.0,1,0
+"Smithfield city, Utah",49,4969640,14408.0,97537.0,2398.44,28.7,450200.0,1,0
+"Snyderville CDP, Utah",49,4970190,5948.0,143517.0,547.33,43.9,1104200.0,2,0
+"South Jordan city, Utah",49,4970850,82686.0,134047.0,3209.78,36.2,650500.0,4,0
+"South Ogden city, Utah",49,4970960,17650.0,80130.0,4524.7,32.7,407800.0,2,0
+"South Salt Lake city, Utah",49,4971070,26352.0,72152.0,3796.61,31.4,410200.0,1,1
+"South Weber city, Utah",49,4971180,8115.0,138600.0,1732.66,34.4,549200.0,0,0
+"Spanish Fork city, Utah",49,4971290,44946.0,104844.0,2528.44,28.3,481500.0,3,1
+"Springville city, Utah",49,4972280,35849.0,89816.0,2476.56,28.7,454400.0,3,0
+"Stansbury Park CDP, Utah",49,4972720,11242.0,126526.0,4123.8,31.7,481900.0,0,0
+"Summit Park CDP, Utah",49,4974095,8537.0,185900.0,631.76,41.1,1146800.0,0,0
+"Sunset city, Utah",49,4974480,5587.0,76364.0,3823.35,30.4,332500.0,0,0
+"Syracuse city, Utah",49,4974810,35488.0,133443.0,3482.72,28.7,573300.0,1,0
+"Taylorsville city, Utah",49,4975360,58678.0,86413.0,5410.35,34.5,433800.0,4,0
+"Tooele city, Utah",49,4976680,38405.0,96221.0,1592.64,32.7,381400.0,2,0
+"Tremonton city, Utah",49,4977120,11477.0,74741.0,1378.86,29.4,364900.0,1,0
+"Vernal city, Utah",49,4980090,10392.0,64457.0,2248.02,29.6,252700.0,2,0
+"Vineyard town, Utah",49,4980420,14446.0,103380.0,2989.51,25.2,574500.0,0,0
+"Washington city, Utah",49,4981960,32348.0,91853.0,895.45,38.5,570400.0,3,1
+"Washington Terrace city, Utah",49,4982070,9182.0,80119.0,4528.92,33.3,353900.0,0,0
+"West Bountiful city, Utah",49,4982840,5915.0,135179.0,1786.5,42.3,579400.0,0,0
+"West Haven city, Utah",49,4982930,21563.0,101012.0,2000.16,29.0,564300.0,1,0
+"West Jordan city, Utah",49,4982950,116692.0,108153.0,3581.07,33.3,492500.0,7,1
+"West Point city, Utah",49,4983390,11929.0,120687.0,1663.78,33.9,491100.0,1,0
+"West Valley City city, Utah",49,4983470,138437.0,92209.0,3864.02,31.2,419100.0,6,1
+"White City metro township, Utah",49,4984050,5669.0,106357.0,6485.8,34.9,466600.0,0,0
+"Woods Cross city, Utah",49,4985370,11531.0,120543.0,3007.56,32.1,497400.0,1,0

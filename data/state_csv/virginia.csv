@@ -1,0 +1,502 @@
+osm_type,osm_id,name,brand,state_query,latitude,longitude,city,street,postcode
+node,480498987,Five Guys,Five Guys,Virginia,37.3478772,-79.1905012,Lynchburg,Wards Road,24502
+node,501537778,Five Guys,Five Guys,Virginia,38.7142224,-77.2623523,Lorton,Ox Road,22079
+node,568942924,Five Guys,Five Guys,Virginia,38.890678,-77.0874363,Arlington,Wilson Boulevard,22201
+node,598053200,Five Guys,Five Guys,Virginia,38.8668242,-77.3679221,Fairfax,Fairfax Towne Center,22033
+node,770777391,McDonald's,McDonald's,Virginia,38.8345264,-77.4328248,Centreville,Fort Drive,20120
+node,834852315,Z Burger,McDonald's,Virginia,38.853195,-77.4500916,,,
+node,922361144,Five Guys,Five Guys,Virginia,38.9522124,-77.3491828,Reston,Plaza America Drive,20190
+node,941676869,Five Guys,Five Guys,Virginia,38.8560151,-77.0429707,Arlington,South Smith Boulevard,22202
+node,1220309867,McDonald's,McDonald's,Virginia,38.1238485,-79.0648381,Staunton,Lee Jackson Highway,24401
+node,1471429736,Five Guys,Five Guys,Virginia,38.1283217,-78.443401,Charlottesville,Connor Drive,22911
+node,1476630119,McDonald's,McDonald's,Virginia,38.9271503,-77.2388096,Vienna,Leesburg Pike,22182
+node,1523327398,Five Guys,Five Guys,Virginia,38.8668333,-77.2269617,Falls Church,Arlington Boulevard,22042
+node,1550981369,Five Guys,Five Guys,Virginia,38.8537395,-77.3218249,Fairfax,Fairfax Boulevard,22030
+node,1553091972,Five Guys,Five Guys,Virginia,37.1271851,-76.5117628,Newport News,Jefferson Avenue,23602
+node,1603803953,McDonald's,McDonald's,Virginia,38.7816445,-77.2342044,West Springfield,Rolling Road,22152
+node,1634301430,McDonald's,McDonald's,Virginia,38.3800014,-78.2525109,,Washington Street,22727
+node,2012977353,McDonald's,McDonald's,Virginia,38.8290713,-77.0910683,Alexandria,King Street,22302
+node,2047273227,McDonald's,McDonald's,Virginia,37.3600069,-79.956933,Roanoke,Plantation Road,24019
+node,2126992969,McDonald's,McDonald's,Virginia,36.5875316,-79.4229362,Danville,Old Riverside Drive,24541
+node,2167940060,McDonald's,McDonald's,Virginia,36.7014655,-81.9750633,Abingdon,Cummings Street,24210
+node,2203930031,Five Guys,Five Guys,Virginia,38.894224,-77.4475356,Chantilly,Chantilly Crossing Lane,20151
+node,2238552466,Five Guys,Five Guys,Virginia,39.1135084,-77.5329162,Leesburg,Edwards Ferry Road Northeast,20176
+node,2242677517,McDonald's,McDonald's,Virginia,38.75333,-77.1411817,Alexandria,Telegraph Road,22315
+node,2247650607,McDonald's,McDonald's,Virginia,38.6213028,-77.8013634,,,
+node,2398802767,McDonald's,McDonald's,Virginia,38.8678036,-77.1464976,Falls Church,Arlington Boulevard,22043
+node,2402015680,Five Guys,Five Guys,Virginia,38.7741175,-77.5026438,Manassas,Sudley Road,20109
+node,2406620440,Five Guys,Five Guys,Virginia,38.750483,-77.0835407,Alexandria,Richmond Highway,22306
+node,2570514494,McDonald's,McDonald's,Virginia,38.719975,-77.1247793,Alexandria,Richmond Highway,22309
+node,2688630866,Five Guys,Five Guys,Virginia,37.2295038,-79.9790925,Roanoke,Electric Road,24018
+node,2720391244,Five Guys,Five Guys,Virginia,37.5503904,-77.4502611,Richmond,West Broad Street,23220
+node,2842199561,Five Guys,Five Guys,Virginia,37.5276201,-77.3572949,Richmond,South Laburnum Avenue,23231
+node,3023733932,Five Guys,Five Guys,Virginia,37.5818654,-77.4958644,Richmond,Willow Lawn Drive,23230
+node,3066140986,Five Guys,Five Guys,Virginia,36.7042495,-77.552116,Emporia,West Atlantic Street,23847
+node,3075917447,McDonald's,McDonald's,Virginia,37.2726935,-79.8889994,Vinton,Hardy Road,24179
+node,3085419184,Five Guys,Five Guys,Virginia,37.353268,-77.4151185,,,
+node,3085753727,Five Guys,Five Guys,Virginia,37.5133695,-77.6939229,Midlothian,WC Commons Way,23113
+node,3093103004,Five Guys,Five Guys,Virginia,38.0522833,-78.5020095,Charlottesville,Emmet Street,22905
+node,3095003255,Five Guys,Five Guys,Virginia,36.6294879,-82.1307041,,,
+node,3104897994,McDonald's,McDonald's,Virginia,38.2471442,-78.1116427,,,
+node,3128700608,McDonald's,McDonald's,Virginia,37.0076236,-79.8752991,,,
+node,3137343322,McDonald's,McDonald's,Virginia,37.5418763,-78.4749432,,,
+node,3140881672,McDonald's,McDonald's,Virginia,36.7171916,-78.1174787,South Hill,East Atlantic Street,23970
+node,3140910761,Five Guys,Five Guys,Virginia,36.7103306,-78.1084648,South Hill,East Atlantic Street,23970
+node,3146505801,McDonald's,McDonald's,Virginia,36.7815083,-76.1902478,Virginia Beach,Kempsville Road,23464
+node,3157366460,Five Guys,Five Guys,Virginia,36.7627044,-76.2504542,Chesapeake,Battlefield Boulevard North,23320
+node,3159573394,McDonald's,McDonald's,Virginia,36.6330428,-79.3947546,Danville,Piney Forest Road,24540
+node,3179956141,McDonald's,McDonald's,Virginia,36.9031068,-82.0594499,Lebanon,East Main Street,24266
+node,3223475977,Five Guys,Five Guys,Virginia,38.6740876,-77.3328069,Woodbridge,Merchant Plaza,22192
+node,3232178364,McDonald's,McDonald's,Virginia,38.6480118,-78.6745235,,West Old Crossroad,
+node,3310860767,Five Guys,Five Guys,Virginia,37.0436198,-76.3928509,Hampton,East Claiborne Square,23666
+node,3670876152,McDonald's,McDonald's,Virginia,37.0943737,-81.8118908,Richlands,West Front Street,24641
+node,3785584963,Five Guys,Five Guys,Virginia,38.6518102,-77.2958835,Woodbridge,Prince William Parkway,22192
+node,3825745775,McDonald's,McDonald's,Virginia,36.6055341,-77.5605694,,,
+node,3833711411,McDonald's,McDonald's,Virginia,38.8256361,-77.3149096,Fairfax,Braddock Road,22032
+node,3922926434,Five Guys,Five Guys,Virginia,37.665279,-77.4594289,Glen Allen,Virginia Center Parkway,23059
+node,3959993079,McDonald's,McDonald's,Virginia,37.4641934,-77.4284609,Richmond,Commerce Road,23234
+node,4069950723,McDonald's,McDonald's,Virginia,37.3272432,-80.7069364,Pearisburg,Wenonah Avenue,24134
+node,4230660680,Five Guys,Five Guys,Virginia,39.0135369,-77.4602104,Ashburn,Waxpool Road,20147
+node,4286834395,McDonald's,McDonald's,Virginia,36.9172026,-76.230126,Norfolk,East Little Creek Road,23518
+node,4538374261,Five Guys,Five Guys,Virginia,36.7621831,-76.0104001,Virginia Beach,Nimmo Parkway,23454
+node,4588406592,Shake Shack,Shake Shack,Virginia,37.5872116,-77.4996983,Richmond,West Broad Street,23230
+node,4588406690,Shake Shack,Shake Shack,Virginia,37.5871562,-77.499765,,,
+node,4683639039,Shake Shack,Shake Shack,Virginia,38.8530495,-77.3257352,,Main Street,
+node,4729773368,McDonald's,McDonald's,Virginia,37.1291848,-81.5270171,,,
+node,4746407320,McDonald's,McDonald's,Virginia,38.4286093,-78.8405836,Harrisonburg,East Market Street,22801
+node,5047164684,McDonald's,McDonald's,Virginia,36.7380242,-78.9207955,South Boston,Halifax Road,24592
+node,5057223924,McDonald's,McDonald's,Virginia,37.1508266,-82.4740689,Clintwood,Colley Shopping Center,24228
+node,5108771379,McDonald's,McDonald's,Virginia,37.7536936,-78.8767762,,Calohill Drive,
+node,5178212152,Five Guys,Five Guys,Virginia,38.8227596,-77.1609776,Annandale,Little River Turnpike,22312
+node,5248156025,McDonald's,McDonald's,Virginia,38.8621105,-77.8481848,Marshall,Winchester Road,20115
+node,5290469166,Five Guys,Five Guys,Virginia,38.7964168,-77.6081176,Gainesville,Atlas Walk Way,20155
+node,5339411724,McDonald's,McDonald's,Virginia,38.1327551,-77.5140705,,,
+node,5469863147,Shake Shack,Shake Shack,Virginia,38.863135,-77.06005,Arlington,South Hayes Street,22202-4907
+node,5497869357,McDonald's,McDonald's,Virginia,36.6875813,-78.9012685,,Philpott Road,24592
+node,5512941402,McDonald's,McDonald's,Virginia,37.2464547,-79.9605882,Roanoke,Franklin Road Southwest,24014
+node,5705928220,Five Guys,Five Guys,Virginia,38.7332499,-77.7715157,Warrenton,Lee Highway,20187
+node,5747105869,Five Guys,Five Guys,Virginia,39.0277789,-77.4004431,Sterling,Potomac Run Plaza,20164
+node,5754374277,Five Guys,Five Guys,Virginia,38.597147,-77.3327055,Dumfries,Fortuna Center Plaza,22025
+node,5769023987,Five Guys,Five Guys,Virginia,38.836796,-77.4341049,Centreville,Centreville Crest Lane,20121
+node,5774237956,Five Guys,Five Guys,Virginia,38.8687705,-77.1454102,Falls Church,Arlington Boulevard,22044
+node,5785412943,Shake Shack,Shake Shack,Virginia,37.1053357,-76.4948262,,Jefferson Ave,
+node,5933269846,Five Guys,Five Guys,Virginia,37.1584311,-80.4211696,Christiansburg,Spradlin Farm Drive,24073
+node,6010861855,McDonald's,McDonald's,Virginia,38.8561536,-77.11306,Arlington,Columbia Pike,22204-2906
+node,6051754817,McDonald's,McDonald's,Virginia,38.8962839,-77.0712911,Arlington,North Lynn Street,22209
+node,6129585088,McDonald's,McDonald's,Virginia,38.8632091,-77.0608992,Arlington,South Hayes Street,22202
+node,6152700241,Five Guys,Five Guys,Virginia,37.2887223,-76.7248485,Williamsburg,Richmond Road,23185
+node,6170229992,Five Guys,Five Guys,Virginia,38.9488748,-77.4497246,Sterling,Delta Road,20166
+node,6204137727,McDonald's,McDonald's,Virginia,36.7474245,-79.9383822,Bassett Forks,Virginia Avenue,24055
+node,6204271183,McDonald's,McDonald's,Virginia,36.71772,-79.911949,,,
+node,6212684536,McDonald's,McDonald's,Virginia,36.6790907,-80.8964744,Galax,East Stuart Drive,24333
+node,6226599113,McDonald's,McDonald's,Virginia,36.9145584,-81.2729502,Rural Retreat,Black Lick Road,24368
+node,6247241310,Shake Shack,Shake Shack,Virginia,38.88024,-77.11074,Arlington,Wilson Boulevard,22203-1859
+node,6257314280,McDonald's,McDonald's,Virginia,36.7898713,-79.3945657,,,
+node,6302420222,McDonald's,McDonald's,Virginia,36.7558347,-81.8560888,,,
+node,6515249619,McDonald's,McDonald's,Virginia,36.5720647,-79.419993,Danville,West Main Street,24541
+node,6522361116,Five Guys,Five Guys,Virginia,37.427983,-77.6255215,Midlothian,Tennessee Plaza,23112
+node,6525634205,Five Guys,Five Guys,Virginia,37.6609972,-77.6385726,Henrico,West Broad Street,23233
+node,6531578969,Five Guys,Five Guys,Virginia,37.6120124,-77.3362741,Mechanicsville,Mechanicsville Turnpike,23111
+node,6535436237,Five Guys,Five Guys,Virginia,37.6452851,-77.5832276,Glen Allen,West Broad Street,23060
+node,6585408566,Five Guys,Five Guys,Virginia,39.1563404,-78.1695388,Winchester,Adams Drive,22601
+node,6594802096,McDonald's,McDonald's,Virginia,36.7481262,-78.0989072,,,
+node,6652188596,Freddy's,Freddy's,Virginia,38.3432509,-77.4944459,,,
+node,6662813887,Five Guys,Five Guys,Virginia,36.8265273,-76.4102122,Chesapeake,Chesapeake Square Boulevard,23321
+node,6781268040,McDonald's,McDonald's,Virginia,36.6667279,-76.9575441,,,
+node,6981924707,Five Guys,Five Guys,Virginia,38.065181,-78.9389304,Waynesboro,Lew Dewitt Boulevard,22980
+node,6997908139,Five Guys,Five Guys,Virginia,38.3496905,-77.0557887,King George,Consumer Row,22485
+node,7214290739,McDonald's,McDonald's,Virginia,39.0294027,-78.2704864,Middletown,Valley Pike,22645
+node,7473934390,McDonald's,McDonald's,Virginia,36.6372515,-82.5659063,Gate City,Gateway Plaza,24251
+node,7482068811,McDonald's,McDonald's,Virginia,36.7117606,-82.7914579,Duffield,US Highway 23 North,24244
+node,7656784933,McDonald's,McDonald's,Virginia,38.3876416,-78.9689782,Bridgewater,North Main Street,22812
+node,7946465898,Five Guys,Five Guys,Virginia,36.8216552,-76.0675237,Virginia Beach,Lynnhaven Parkway,23452
+node,7961357186,McDonald's,McDonald's,Virginia,38.7818777,-77.077363,Alexandria,Richmond Highway,22303
+node,8203001369,Five Guys,Five Guys,Virginia,36.7618834,-76.0098687,,,
+node,8868238570,McDonald's,McDonald's,Virginia,37.2805881,-79.1673305,Rustburg,Wards Road,24588
+node,8977405034,Five Guys,Five Guys,Virginia,38.9179744,-77.2187044,McLean,East Tysons Corner Center,22102
+node,9311198925,Five Guys,Five Guys,Virginia,38.846819,-77.1177363,Falls Church,South Jefferson Street,22041
+node,9359317822,McDonald's,McDonald's,Virginia,37.4707994,-77.5300584,Richmond,Hull Street Road,23235
+node,9374669720,McDonald's,McDonald's,Virginia,37.8841791,-79.2831716,Fairfield,Sterrett Road,24435
+node,9374710317,McDonald's,McDonald's,Virginia,38.0198825,-79.1414064,,,
+node,9414056813,McDonald's,McDonald's,Virginia,37.064212,-81.7464686,Pounding Mill,Gov G C Peery Hwy,24637
+node,9594473164,Five Guys,Five Guys,Virginia,37.5373966,-77.5253142,Richmond,Forest Hill Avenue,23225
+node,9655030672,Five Guys,Five Guys,Virginia,38.8052949,-77.0479522,Alexandria,King Street,22314
+node,9749868768,McDonald's,McDonald's,Virginia,37.7944534,-79.8848702,Low Moor,Winterberry Avenue,24457
+node,9821370994,Shake Shack,Shake Shack,Virginia,38.8716187,-77.2298699,Fairfax,District Avenue,22031
+node,10563479984,Five Guys,Five Guys,Virginia,38.8366688,-77.0511371,Alexandria,Richmond Highway,22305
+node,10754844835,McDonald's,McDonald's,Virginia,38.8191945,-77.1442182,Alexandria,Little River Turnpike,22312
+node,11076076280,Five Guys,Five Guys,Virginia,39.0887232,-77.5579066,Leesburg,Kellys Ford Plaza Southeast,20175
+node,11339599559,McDonald's,McDonald's,Virginia,37.7193972,-76.3837307,Kilmarnock,North Main Street,22482
+node,11375411162,McDonald's,McDonald's,Virginia,38.0218183,-79.1422475,Staunton,Lee Jackson Highway,24401
+node,11599389106,McDonald's,McDonald's,Virginia,37.7757818,-79.4336589,Lexington,East Midland Trail,24450
+node,11647557685,Steak 'n Shake,Steak 'n Shake,Virginia,38.43751,-78.8720255,,,
+node,11730854900,Five Guys,Five Guys,Virginia,38.9651031,-78.1892556,Front Royal,Riverton Commons Plaza,22630
+node,11788845225,McDonald's,McDonald's,Virginia,39.0058466,-78.3391187,,,
+node,11905088638,Five Guys,Five Guys,Virginia,37.7578128,-77.4702614,Ashland,England Street,23005
+node,11905088644,Five Guys,Five Guys,Virginia,37.5025839,-77.6289663,Midlothian,Stone Village Way,23113
+node,11905088652,Five Guys,Five Guys,Virginia,38.4305591,-78.8432528,Harrisonburg,University Boulevard,22801
+node,11909614150,McDonald's,McDonald's,Virginia,38.743724,-77.087481,Alexandria,Richmond Highway,22306
+node,11909614154,McDonald's,McDonald's,Virginia,38.9179,-77.221634,Tysons Corner,Chain Bridge Road,22102
+node,11909614162,Five Guys,Five Guys,Virginia,39.001343,-77.34464,Great Falls,Seneca Road,22066
+node,11909614163,Five Guys,Five Guys,Virginia,39.0522592,-77.4502273,Ashburn,Dulles Overlook Drive,20147
+node,11909614168,McDonald's,McDonald's,Virginia,39.022768,-77.428776,Sterling,Dulles Crossing Plaza,20166
+node,11909616073,McDonald's,McDonald's,Virginia,38.7525312,-77.4487577,Manassas,Liberia Avenue,20110
+node,11944729415,McDonald's,McDonald's,Virginia,37.245095,-80.031757,Roanoke,Electric Road,24018
+node,11954795953,Five Guys,Five Guys,Virginia,36.868072,-76.2881673,Norfolk,21st Street,23517
+node,11954811683,Five Guys,Five Guys,Virginia,36.851538,-76.020548,Virginia Beach,Laskin Road,23451
+node,11954811687,Five Guys,Five Guys,Virginia,36.864103,-76.1309697,Virginia Beach,Independence Boulevard,23455
+node,11980023906,Five Guys,Five Guys,Virginia,36.5929944,-82.2603863,Bristol,Pinnacle Parkway North,37620
+node,12290497246,McDonald's,McDonald's,Virginia,36.5794396,-80.7404183,,Old Pipers Gap Road,24351
+node,12384559625,Five Guys,Five Guys,Virginia,37.4043735,-77.676957,,,
+node,12472002048,McDonald's,McDonald's,Virginia,38.8720463,-77.0556866,,,
+node,13048526528,Shake Shack,Shake Shack,Virginia,37.5107948,-77.6128124,,Huguenot Road,23113
+node,13124865690,Shake Shack,Shake Shack,Virginia,38.9581247,-77.35916,Reston,Democracy Drive,20190
+node,13697034353,Shake Shack,Shake Shack,Virginia,37.6597358,-77.634606,Henrico,West Broad Street,23233
+node,13983704560,Shake Shack,Shake Shack,Virginia,36.8622363,-76.285822,,,
+way,38884412,McDonald's,McDonald's,Virginia,38.233063207692304,-77.50270597692307,Fredericksburg,Patriot Highway,22407
+way,39256822,McDonald's,McDonald's,Virginia,38.25017749999999,-77.49812642,Fredericksburg,Patriot Highway,22408
+way,39356422,McDonald's,McDonald's,Virginia,38.305850071428566,-77.5092966,Fredericksburg,Carl D Silver Parkway,22401
+way,45065795,McDonald's,McDonald's,Virginia,39.03808723636364,-77.41402084545454,Sterling,Pidgeon Hill Drive,20165
+way,45831943,McDonald's,McDonald's,Virginia,38.777659719999996,-77.50568317999999,Manassas,Sudley Road,20109
+way,48234473,McDonald's,McDonald's,Virginia,39.024969911111114,-77.4244671,Sterling,Dulles Eastern Plaza,20166
+way,50250624,McDonald's,McDonald's,Virginia,38.29456292,-77.51594928,Fredericksburg,Plank Road,22407
+way,50252070,McDonald's,McDonald's,Virginia,38.28944352222223,-77.53512414444445,Fredericksburg,Plank Road,22407
+way,51857096,McDonald's,McDonald's,Virginia,38.24559588260869,-77.5256366782609,Fredericksburg,Hilltop Plaza Way,22407
+way,54788971,McDonald's,McDonald's,Virginia,37.232766133333335,-80.41889386666668,Blacksburg,Turner Street Northwest,24060
+way,59762572,McDonald's,McDonald's,Virginia,39.013969239999994,-77.37180222,Sterling,Towncenter Plaza,20164
+way,68854131,McDonald's,McDonald's,Virginia,38.86264618,-77.088541,Arlington,Columbia Pike,22204
+way,72646675,McDonald's,McDonald's,Virginia,38.847952185714284,-77.12496122857144,Falls Church,Leesburg Pike,22041
+way,79087477,McDonald's,McDonald's,Virginia,38.937271842857136,-77.3627500857143,Reston,Hunters Woods Plaza,20191
+way,79158355,McDonald's,McDonald's,Virginia,38.951093639999996,-77.3348829,Reston,Roger Bacon Drive,20190-5201
+way,82005253,McDonald's,McDonald's,Virginia,37.40342332142857,-79.16791513571427,Lynchburg,Memorial Avenue,24501
+way,93849468,McDonald's,McDonald's,Virginia,38.63536538,-77.26974238666665,Woodbridge,Jefferson Davis Highway,22191
+way,94027246,McDonald's,McDonald's,Virginia,38.626906,-77.30240208571429,Woodbridge,Dale Boulevard,22193
+way,94030473,McDonald's,McDonald's,Virginia,38.64022328,-77.29514309999999,Woodbridge,Gideon Drive,22192
+way,94231988,McDonald's,McDonald's,Virginia,38.6525666,-77.31520546,Woodbridge,Noblewood Plaza,22193
+way,94494482,McDonald's,McDonald's,Virginia,38.67338638,-77.26138710000001,Woodbridge,Old Bridge Road,22192
+way,94497792,McDonald's,McDonald's,Virginia,38.67695878181817,-77.27947858181818,Woodbridge,Harbor Drive,22192
+way,94671211,McDonald's,McDonald's,Virginia,38.67340016470589,-77.33557334705881,Woodbridge,Merchant Plaza,22192
+way,95048281,McDonald's,McDonald's,Virginia,38.64468004,-77.33763805999999,Dale City,Dale Boulevard,22193
+way,95530713,McDonald's,McDonald's,Virginia,38.57614245384615,-77.31672070769231,Dumfries,Dumfries Road,22026
+way,97517141,McDonald's,McDonald's,Virginia,38.5606006,-77.33111046,Dumfries,Triangle Plaza,22026
+way,100055024,McDonald's,McDonald's,Virginia,36.76229828571429,-83.01756522857143,Pennington Gap,East Morgan Avenue,24277
+way,110295263,McDonald's,McDonald's,Virginia,38.80861986,-77.25482436000001,Springfield,Burke Lake Road,22151
+way,116552688,Five Guys,Five Guys,Virginia,38.7989346,-77.31929984,Burke,Burke Centre Parkway,22015
+way,138604855,McDonald's,McDonald's,Virginia,37.08342384000001,-80.6908268,,,
+way,145420942,McDonald's,McDonald's,Virginia,38.799764700000004,-77.32331854,Burke,Burke Centre Parkway,22015
+way,150107966,McDonald's,McDonald's,Virginia,37.973645399999995,-78.21554524000001,,James Madison Highway,22942
+way,150660977,McDonald's,McDonald's,Virginia,38.73935413846154,-77.19254139230769,Springfield,Alban Road,22150
+way,152426434,McDonald's,McDonald's,Virginia,38.854795369230764,-77.31565023076924,Fairfax,Fairfax Boulevard,22030
+way,152582120,Freddy's,Freddy's,Virginia,38.86323592,-77.29126358,,Fairfax Boulevard,20030
+way,152763378,McDonald's,McDonald's,Virginia,38.96601582,-77.39615268,Herndon,Elden Street,20170
+way,153510962,McDonald's,McDonald's,Virginia,38.863761839999995,-77.27536610000001,Fairfax,Blenheim Boulevard,22030
+way,154253085,McDonald's,McDonald's,Virginia,37.65049905714285,-77.60459332857143,Glen Allen,West Broad Street,23060
+way,156468477,McDonald's,McDonald's,Virginia,38.9143452,-77.22557365999998,Vienna,Leesburg Pike,22182
+way,156468479,McDonald's,McDonald's,Virginia,38.91569346,-77.23791522,Vienna,Chain Bridge Road,22182
+way,157376002,McDonald's,McDonald's,Virginia,38.777232420000004,-77.27472904,Burke,Old Keene Mill Road,22015
+way,158309571,McDonald's,McDonald's,Virginia,38.886105561904756,-77.44431037619047,Chantilly,Brookfield Corporate Drive,20151
+way,167016777,McDonald's,McDonald's,Virginia,39.11315133333333,-77.53881683333333,Leesburg,Edwards Ferry Road Northeast,20176
+way,167027238,McDonald's,McDonald's,Virginia,39.11119766,-77.55753442,Leesburg,East Market Street,20176
+way,168861611,McDonald's,McDonald's,Virginia,36.74395912000001,-80.77596935999999,Hillsville,Carrollton Pike,24343
+way,169515617,McDonald's,McDonald's,Virginia,37.29861186,-78.39347798,,,
+way,171166682,McDonald's,McDonald's,Virginia,37.14227272000001,-80.5799408,Radford,Lee Highway,24141
+way,179148663,McDonald's,McDonald's,Virginia,38.78594152631579,-77.12174487894735,Alexandria,Rose Hill Drive,22310
+way,180642719,McDonald's,McDonald's,Virginia,38.869069960000004,-77.22674386,Falls Church,Gallows Road,22042
+way,192165703,McDonald's,McDonald's,Virginia,37.92344271428571,-75.35372854285716,,Maddox Boulevard,23336
+way,196392339,McDonald's,McDonald's,Virginia,38.86144026,-77.38712014000001,Fairfax,Shops Lane,22033
+way,202997073,McDonald's,McDonald's,Virginia,37.6718968,-77.46153807857145,Glen Allen,Brook Road,23059
+way,202997074,McDonald's,McDonald's,Virginia,37.20450723846154,-77.46081233846154,Petersburg,Boydton Plank Road,23803
+way,203392496,McDonald's,McDonald's,Virginia,38.74274716666666,-77.21128576666666,Springfield,Rolling Road,22153
+way,207124527,Five Guys,Five Guys,Virginia,38.8895108,-77.18285138,Falls Church,West Broad Street,22046
+way,207779309,McDonald's,McDonald's,Virginia,38.8946608111111,-77.19101754444445,Falls Church,Leesburg Pike,22043
+way,208057211,McDonald's,McDonald's,Virginia,38.89631110588236,-77.12623246470588,Arlington,Langston Boulevard,22207
+way,208489301,Five Guys,Five Guys,Virginia,38.78370741111111,-77.07349428888887,Alexandria,Quander Road,22307
+way,210676424,McDonald's,McDonald's,Virginia,39.18554692,-78.14122097999999,Winchester,Berryville Avenue,22601
+way,210676465,Five Guys,Five Guys,Virginia,39.1843688,-78.13843921999998,Winchester,Berryville Avenue,22601
+way,210888449,McDonald's,McDonald's,Virginia,39.16741058,-78.12005486000001,Winchester,Grocery Avenue,22602
+way,211230026,McDonald's,McDonald's,Virginia,39.21981951428571,-78.13386682857143,Winchester,Merchant Street,22603
+way,212507297,McDonald's,McDonald's,Virginia,39.16545955714286,-78.16561078571429,Winchester,Pleasant Valley Road,22601
+way,213846924,McDonald's,McDonald's,Virginia,38.871001025000005,-77.10168704166666,Arlington,North Glebe Road,22203
+way,217609247,McDonald's,McDonald's,Virginia,38.80856332307693,-77.09074946923077,Alexandria,Duke Street,22304
+way,218964746,McDonald's,McDonald's,Virginia,38.8369101,-77.06081623333334,Alexandria,West Reed Avenue,22305
+way,219062557,McDonald's,McDonald's,Virginia,38.8162287,-77.04972476666667,Alexandria,North Henry Street,22314
+way,220298606,McDonald's,McDonald's,Virginia,38.80688877777777,-77.13398632222223,Alexandria,South Van Dorn Street,22304
+way,220416413,McDonald's,McDonald's,Virginia,38.81231976666666,-77.18506832222221,Annandale,Braddock Road,22003
+way,221551177,McDonald's,McDonald's,Virginia,38.79896748,-77.51769152,Manassas,Balls Ford Road,20109
+way,222437743,McDonald's,McDonald's,Virginia,38.73954364,-77.52491172,Manassas,Pennsylvania Avenue,20110
+way,222628030,McDonald's,McDonald's,Virginia,38.814573100000004,-77.64189201111111,Haymarket,Lea Berry Way,20168
+way,222636726,McDonald's,McDonald's,Virginia,37.297727511111106,-80.02760052222222,Salem,Electric Road,24153
+way,223006438,McDonald's,McDonald's,Virginia,38.74257521428571,-77.4512559,Manassas,Liberia Avenue,20110-5836
+way,223305595,McDonald's,McDonald's,Virginia,38.84345424,-77.11207021999999,Alexandria,Leesburg Pike,22302
+way,223892344,McDonald's,McDonald's,Virginia,38.854272300000005,-77.33314164,Fairfax,Jermantown Road,22030
+way,224017570,McDonald's,McDonald's,Virginia,38.782489899999995,-77.1860269,Springfield,Backlick Road,22150
+way,224017738,Five Guys,Five Guys,Virginia,38.77749476,-77.18365028,Springfield,Backlick Road,22150
+way,224190936,McDonald's,McDonald's,Virginia,38.7952825,-77.6180449,Gainesville,Hillwood Drive,20155
+way,225859141,McDonald's,McDonald's,Virginia,38.732764960000004,-77.47464923999999,Manassas,Dumfries Road,20111
+way,226099558,McDonald's,McDonald's,Virginia,37.53689675333333,-77.56464494000001,Richmond,West Huguenot Road,23235
+way,227757293,McDonald's,McDonald's,Virginia,36.8363801,-76.30759842,Portsmouth,London Boulevard,23704
+way,228469904,McDonald's,McDonald's,Virginia,38.784432023529405,-77.13156557058822,Alexandria,Franconia Road,22310
+way,228641821,McDonald's,McDonald's,Virginia,38.879908375,-77.3960966,Fairfax,Route 50,22033
+way,230329648,McDonald's,McDonald's,Virginia,38.47185354,-77.41422906,Stafford,Garrisonville Road,
+way,230727297,McDonald's,McDonald's,Virginia,38.776382059999996,-77.45201318,Manassas,Shoppers Square,20111
+way,235825236,McDonald's,McDonald's,Virginia,37.42081032307693,-77.63570423076922,,Hull Street Road,23112
+way,235965814,McDonald's,McDonald's,Virginia,37.44181918695653,-77.58506206956523,Midlothian,Hull Street Road,23112
+way,235998654,McDonald's,McDonald's,Virginia,37.55513883333334,-77.4855867,Richmond,West Cary Street,23221
+way,238689239,McDonald's,McDonald's,Virginia,38.8656786,-77.19670258000001,Falls Church,Arlington Boulevard,22042
+way,239272496,McDonald's,McDonald's,Virginia,38.936753579999994,-77.18379134,McLean,Old Dominion Drive,22101
+way,241312932,McDonald's,McDonald's,Virginia,38.83303013333333,-77.20774263333332,Annandale,Little River Turnpike,22003
+way,241803160,McDonald's,McDonald's,Virginia,38.81329369333333,-77.12340646000001,Alexandria,Duke Street,22304
+way,244193992,McDonald's,McDonald's,Virginia,38.85006053333334,-77.05322456666666,Arlington,South Richmond Highway,22202
+way,244543248,McDonald's,McDonald's,Virginia,39.13713021428571,-77.70553471428572,Purcellville,North Maple Avenue,20132
+way,247327474,McDonald's,McDonald's,Virginia,38.800829879999995,-77.18535385999999,Springfield,Backlick Road,22151
+way,247602351,McDonald's,McDonald's,Virginia,37.51164815,-77.19284318,Quinton,Pocahontas Trail,23141
+way,248051950,McDonald's,McDonald's,Virginia,37.10541240555555,-76.49542251666666,Newport News,Jefferson Avenue,23602
+way,251038746,McDonald's,McDonald's,Virginia,38.99960413529411,-77.40507456470586,Sterling,South Sterling Boulevard,20164
+way,252837452,McDonald's,McDonald's,Virginia,37.53559562,-77.42479362,Richmond,East Broad Street,23223
+way,253134356,McDonald's,McDonald's,Virginia,37.63919327142857,-77.51318081428573,Richmond,Staples Mill Road,23228
+way,253239145,McDonald's,McDonald's,Virginia,37.50296426,-77.64123156666666,Midlothian,Midlothian Turnpike,23113
+way,253555348,McDonald's,McDonald's,Virginia,37.52905751428572,-77.35714732857143,Richmond,South Laburnum Avenue,23231
+way,254093112,McDonald's,McDonald's,Virginia,38.03291045882352,-78.48501671176471,Charlottesville,Ridge McIntire Road,22903
+way,256727326,McDonald's,McDonald's,Virginia,39.176550000000006,-78.16955047142858,Winchester,Valley Avenue,22601
+way,256727342,McDonald's,McDonald's,Virginia,39.190455959999994,-78.19712842,Winchester,Amherst Street,22601
+way,256727348,McDonald's,McDonald's,Virginia,39.119648757142855,-78.19634668571429,Winchester,Kernstown Commons Boulevard,22602
+way,256790780,McDonald's,McDonald's,Virginia,37.39370617894737,-76.52718160526314,,,
+way,256796315,McDonald's,McDonald's,Virginia,37.75645646666666,-77.47094675555556,Hanover County,South Washington Highway,23005
+way,258512867,McDonald's,McDonald's,Virginia,38.72677086363637,-77.80276073636362,,,
+way,262631151,McDonald's,McDonald's,Virginia,38.30517302,-77.47988272,Fredericksburg,Emancipation Highway,22401
+way,263148710,McDonald's,McDonald's,Virginia,37.641782580000005,-77.56435084,Glen Allen,West Broad Street,23060
+way,263455310,McDonald's,McDonald's,Virginia,37.758219842857144,-77.46202532857141,Hanover County,South Carter Road,23005
+way,266153336,McDonald's,McDonald's,Virginia,38.9504894,-77.41061282,Herndon,Centreville Road,20171
+way,296919232,McDonald's,McDonald's,Virginia,37.2730242,-76.68314951538461,Williamsburg,2nd Street,23185
+way,296935635,McDonald's,McDonald's,Virginia,37.29282508461539,-76.72484637692308,Williamsburg,Richmond Road,23185
+way,296935641,Freddy's,Freddy's,Virginia,37.29291241600001,-76.72400960800002,Williamsburg,Richmond Road,23185
+way,300963205,McDonald's,McDonald's,Virginia,39.00844032857143,-77.50712812857144,Ashburn,Southern Walk Plaza,20148
+way,301011871,McDonald's,McDonald's,Virginia,39.035688935294104,-77.50203145882354,Ashburn,Junction Plaza,20147
+way,301430217,McDonald's,McDonald's,Virginia,37.68313395555556,-77.58987867777779,Glen Allen,Nuckols Road,23059
+way,302297820,McDonald's,McDonald's,Virginia,37.63593319473684,-77.45994096842105,Richmond,Brook Road,23228
+way,302351191,McDonald's,McDonald's,Virginia,37.61132893636364,-77.3401034909091,Mechanicsville,Mechanicsville Turnpike,23111
+way,304024583,McDonald's,McDonald's,Virginia,37.35361595,-77.4132627875,Chester,Route 1,23831
+way,304128633,McDonald's,McDonald's,Virginia,37.517975709999995,-77.35137830000001,Richmond,Williamsburg Road,23231
+way,304719147,McDonald's,McDonald's,Virginia,38.04857871428572,-78.50433651428571,Charlottesville,Emmet Street North,22902
+way,305642461,McDonald's,McDonald's,Virginia,37.36041858,-77.95427732,,Patrick Henry Highway,23002
+way,305805633,McDonald's,McDonald's,Virginia,38.01994776666667,-77.99479365555557,,,
+way,306477788,Shake Shack,Shake Shack,Virginia,37.58748862,-77.50006848000001,,West Broad Street,23230
+way,308160726,McDonald's,McDonald's,Virginia,37.618483114285716,-77.49888567142855,Richmond,Staples Mill Road,23228
+way,310600471,McDonald's,McDonald's,Virginia,36.700576819999995,-77.54434072,Emporia,Market Drive,23847
+way,312160562,McDonald's,McDonald's,Virginia,36.903145844444445,-82.05944276666668,Lebanon,East Main Street,24266
+way,312165371,McDonald's,McDonald's,Virginia,36.86415083846154,-76.40502920769231,Chesapeake,Western Branch Boulevard,23321
+way,312291911,McDonald's,McDonald's,Virginia,36.77194292,-76.33919402666668,Chesapeake,South Military Highway,23323
+way,312358653,McDonald's,McDonald's,Virginia,36.71818806666667,-76.28480658333332,Chesapeake,Cedar Road,23322
+way,312462129,McDonald's,McDonald's,Virginia,36.82029474782609,-76.27355602608695,Chesapeake,22nd Street,23324
+way,312598101,McDonald's,McDonald's,Virginia,36.79995833529412,-76.23020429411766,Chesapeake,South Military Highway,23320
+way,312648864,McDonald's,McDonald's,Virginia,36.74167283870968,-76.24246575161293,Chesapeake,Battlefield Boulevard North,23320
+way,312669199,McDonald's,McDonald's,Virginia,36.76808779090909,-76.23016466363639,Chesapeake,Volvo Parkway,23320
+way,312701418,McDonald's,McDonald's,Virginia,36.7100794,-76.23773806,Chesapeake,Battlefield Boulevard South,23322
+way,312708872,McDonald's,McDonald's,Virginia,36.71416951538461,-76.18469581538463,Chesapeake,Centerville Turnpike South,23322
+way,312783995,McDonald's,McDonald's,Virginia,36.65531000666667,-76.23158414000001,Chesapeake,Hillcrest Parkway,23322
+way,313962296,McDonald's,McDonald's,Virginia,38.86879870769231,-77.17683677692307,Falls Church,Arlington Boulevard,22042
+way,315554122,McDonald's,McDonald's,Virginia,37.27899095714286,-79.9338576,Roanoke,Williamson Road,24016
+way,316300241,McDonald's,McDonald's,Virginia,37.08350921428571,-77.99642872857143,,North Main Street,
+way,316300310,McDonald's,McDonald's,Virginia,37.3158765111111,-79.95790114444443,Roanoke,Hershburger Road,24012
+way,326961985,McDonald's,McDonald's,Virginia,38.326575119999994,-77.73004892000002,,Germanna Highway,
+way,332973529,McDonald's,McDonald's,Virginia,37.075526700000005,-76.49513918571428,Newport News,Warwick Boulevard,23606
+way,332982306,McDonald's,McDonald's,Virginia,37.075294481818176,-76.47014250000001,Newport News,J. Clyde Morris Boulevard,23601
+way,333084387,McDonald's,McDonald's,Virginia,36.98220578823529,-76.42213816470587,Newport News,Jefferson Avenue,23607
+way,333196169,McDonald's,McDonald's,Virginia,37.13016114736841,-76.53594490526315,Newport News,Denbigh Boulevard,23608
+way,333274218,McDonald's,McDonald's,Virginia,37.02047962941177,-76.44419871176468,Newport News,Jefferson Avenue,23605
+way,333284484,McDonald's,McDonald's,Virginia,37.13496400909091,-76.51802087272726,Newport News,Jefferson Avenue,23602
+way,333936401,McDonald's,McDonald's,Virginia,38.87847999090909,-77.12149690909092,Arlington,Wilson Boulevard,22203
+way,334124805,McDonald's,McDonald's,Virginia,37.5620364,-77.46879224,Richmond,West Broad Street,23220
+way,344391273,McDonald's,McDonald's,Virginia,37.648695342105256,-77.40640062631577,Mechanicsville,Chamberlayne Road,23116
+way,360956952,McDonald's,McDonald's,Virginia,37.25655126666667,-77.39433207777778,Colonial Heights,Southpark Circle,23834
+way,363207483,McDonald's,McDonald's,Virginia,38.34286101,-77.49330423999999,Falmouth,Stanstead Road,22403
+way,365801800,McDonald's,McDonald's,Virginia,37.54692617272727,-77.36410751818181,Richmond,Nine Mile Road,23223
+way,365934532,McDonald's,McDonald's,Virginia,37.58875766923076,-77.50157993076924,Richmond,West Broad Street,23230
+way,366207766,McDonald's,McDonald's,Virginia,37.505541400000006,-77.60301293076921,Richmond,Midlothian Turnpike,23235
+way,369017704,McDonald's,McDonald's,Virginia,37.34663274444445,-77.34213863333333,Chester,Kingston Avenue,23836
+way,369177617,McDonald's,McDonald's,Virginia,37.5852176875,-77.42304561249999,Richmond,East Laburnum Avenue,23222
+way,369196093,McDonald's,McDonald's,Virginia,37.5384207,-77.5211008,Richmond,Forest Hill Avenue,23225
+way,370091992,McDonald's,McDonald's,Virginia,37.24771685555555,-76.65835513333334,York County,Pocahontas Trail,23185
+way,370120412,McDonald's,McDonald's,Virginia,37.1901681888889,-76.48845816666666,York County,George Washington Memorial Highway,23692
+way,370124779,McDonald's,McDonald's,Virginia,37.121530959999994,-76.45794923999999,York County,Geo Wash Mem Highway,23693
+way,370420381,McDonald's,McDonald's,Virginia,37.25235888333333,-76.76419030833334,Williamsburg,John Tyler Highway,23185
+way,370434008,McDonald's,McDonald's,Virginia,37.416366054545456,-76.82081746363637,James City County,Barhamsville Road,23168
+way,370437214,McDonald's,McDonald's,Virginia,37.34037167272727,-76.7553935181818,James City County,Richmond Road,23188
+way,375743492,McDonald's,McDonald's,Virginia,37.520529357142856,-75.8311006142857,Exmore,Lankford Highway,23350
+way,383920605,McDonald's,McDonald's,Virginia,36.877948860000004,-76.42451644,Suffolk,College Drive,23435
+way,384047312,McDonald's,McDonald's,Virginia,36.738039590909096,-76.58314542727274,Suffolk,Main Street,23434
+way,384092869,McDonald's,McDonald's,Virginia,36.7250431,-76.63367627333335,Suffolk,Holland Road,23434
+way,384265181,McDonald's,McDonald's,Virginia,36.824548747368425,-76.4046439368421,Chesapeake,Portsmouth Boulevard,23321
+way,384458691,McDonald's,McDonald's,Virginia,38.65107818,-77.29778452000001,Woodbridge,Shoppers Best Way,22193
+way,386506677,McDonald's,McDonald's,Virginia,37.12348726363636,-76.3924764181818,Poquoson,Wythe Creek Road,23662
+way,388350370,McDonald's,McDonald's,Virginia,37.05658911666667,-76.32829582499998,Hampton,Fox Hill Road,23669
+way,388354158,McDonald's,McDonald's,Virginia,37.037418120000005,-76.31444459333333,Hampton,East Pembroke Avenue,23663
+way,388359365,McDonald's,McDonald's,Virginia,37.01697779090909,-76.32553347272727,Hampton,South Mallory Street,23663
+way,388498646,McDonald's,McDonald's,Virginia,37.01243865555555,-76.40369272222222,Hampton,Aberdeen Road,23661
+way,388515885,McDonald's,McDonald's,Virginia,37.02554685,-76.363732575,Hampton,West Queen Street,23669
+way,388520221,McDonald's,McDonald's,Virginia,37.0284454,-76.42515092857143,Hampton,West Mercury Boulevard,23666
+way,388539774,McDonald's,McDonald's,Virginia,37.09308346086957,-76.39458903478261,Hampton,Commander Shepard Boulevard,23666
+way,388573692,McDonald's,McDonald's,Virginia,37.058768842105266,-76.42686540526316,Hampton,Big Bethel Road,23666
+way,388598389,McDonald's,McDonald's,Virginia,37.04139212857143,-76.38725127142858,Hampton,West Mercury Boulevard,23666
+way,389125316,McDonald's,McDonald's,Virginia,38.959313300000005,-78.19530384285714,,,
+way,391993106,McDonald's,McDonald's,Virginia,38.35678086,-78.923485,Mount Crawford,Freidens Church Road,22841
+way,393073366,McDonald's,McDonald's,Virginia,38.0766528125,-78.47928445,Charlottesville,Twentyninth Place,22901
+way,396485930,McDonald's,McDonald's,Virginia,36.79557912,-76.32785418,Portsmouth,Victory Boulevard,23702
+way,401800862,McDonald's,McDonald's,Virginia,38.658922800000006,-77.36962846,Woodbridge,Mapledale Avenue,22193
+way,402285620,McDonald's,McDonald's,Virginia,36.840423011111106,-76.10303003333333,Virginia Beach,Virginia Beach Boulevard,23452
+way,402382027,McDonald's,McDonald's,Virginia,36.84888060000001,-76.02235728571429,Virginia Beach,First Colonial Road,23451
+way,402393736,McDonald's,McDonald's,Virginia,36.844701873333335,-75.99499376,Virginia Beach,Birdneck Road,23451
+way,402431317,Shake Shack,Shake Shack,Virginia,36.84298509999999,-76.13068384444443,Virginia Beach,Constitution Drive,23462
+way,402431953,McDonald's,McDonald's,Virginia,36.837724344444446,-76.13616404444444,Virginia Beach,Bonney Road,23462
+way,402458658,McDonald's,McDonald's,Virginia,36.81399409230769,-76.10249713846154,Virginia Beach,Chimney Hill Parkway,23462
+way,402493487,McDonald's,McDonald's,Virginia,36.75335250666667,-76.05573041999999,Virginia Beach,Princess Anne Road,23456
+way,402515121,Freddy's,Freddy's,Virginia,36.81316848,-76.06760836,Virginia Beach,Lynnhaven Parkway,23452
+way,402557000,McDonald's,McDonald's,Virginia,36.768988988888886,-76.01333955555555,Virginia Beach,General Booth Boulevard,23454
+way,402661387,McDonald's,McDonald's,Virginia,36.82014782,-76.2227599,Virginia Beach,Indian River Road,23464
+way,402673968,McDonald's,McDonald's,Virginia,36.81429655454545,-76.16793580909092,Virginia Beach,Providence Road,23464
+way,402682870,McDonald's,McDonald's,Virginia,36.79836506666667,-76.17795422222223,Virginia Beach,Indian River Road,23464
+way,402720764,McDonald's,McDonald's,Virginia,36.79154143333333,-76.12121155833334,Virginia Beach,Lynnhaven Parkway,23456
+way,406964880,McDonald's,McDonald's,Virginia,36.830969046153854,-76.26097443846153,Norfolk,Campostella Road,23523
+way,406974433,McDonald's,McDonald's,Virginia,36.8509657,-76.17939362,Norfolk,North Newtown Road,23502
+way,406984437,McDonald's,McDonald's,Virginia,36.85500455882354,-76.2071016470588,Norfolk,East Virginia Beach Boulevard,23502
+way,407011076,McDonald's,McDonald's,Virginia,36.95352778750001,-76.2523309625,Norfolk,Duffys Lane,23503
+way,407029733,McDonald's,McDonald's,Virginia,36.925799649999995,-76.252115125,Norfolk,Tidewater Drive,23518
+way,407101140,McDonald's,McDonald's,Virginia,36.915159623076924,-76.26918437692308,Norfolk,East Little Creek Road,23505
+way,407119099,McDonald's,McDonald's,Virginia,36.88908724,-76.23879181999999,Norfolk,Sewells Point Road,23513
+way,407265876,McDonald's,McDonald's,Virginia,36.88492251333333,-76.28193762,Norfolk,Granby Street,23504
+way,407321541,McDonald's,McDonald's,Virginia,36.928702525000006,-76.31728888750001,Norfolk,Hampton Boulevard,23505
+way,407394853,McDonald's,McDonald's,Virginia,36.882345684210534,-76.30191885789473,Norfolk,Hampton Boulevard,23508
+way,407411889,McDonald's,McDonald's,Virginia,36.88087754,-76.18632864,Virginia Beach,Northampton Boulevard,23455
+way,409161868,McDonald's,McDonald's,Virginia,39.04290811250001,-77.47408272916667,Ashburn,Ashburn Shopping Plaza,20147
+way,420304095,McDonald's,McDonald's,Virginia,38.31352774,-77.4520598,,Chatham Heights Road,22405
+way,423453564,McDonald's,McDonald's,Virginia,38.84359323333334,-77.27234865555555,Fairfax,Pickett Road,22030
+way,429123956,McDonald's,McDonald's,Virginia,37.25984136666668,-77.3261329111111,Hopewell,Oaklawn Boulevard,23860
+way,436038976,McDonald's,McDonald's,Virginia,38.04842436,-77.3574857,,West Broaddus Avenue,22427
+way,442075290,McDonald's,McDonald's,Virginia,38.911887572727274,-78.18841050909091,Front Royal,South Street,22630
+way,445520313,McDonald's,McDonald's,Virginia,38.057710639999996,-78.94493557999999,Waynesboro,Town Center Drive,22980
+way,452768371,McDonald's,McDonald's,Virginia,38.340303660000004,-77.07310428,King George,James Madison Parkway,22485
+way,457502952,McDonald's,McDonald's,Virginia,38.29068616,-77.56617312,Fredericksburg,Plank Road,22407
+way,462802411,McDonald's,McDonald's,Virginia,36.96866508571428,-82.59410824285715,Wise,Woodland Drive Southwest,24293
+way,468463310,McDonald's,McDonald's,Virginia,38.92279446,-77.50664572000001,South Riding,Defender Drive,20152
+way,470662433,McDonald's,McDonald's,Virginia,37.4361024,-79.12234876,Madison Heights,South Amherst Highway,24572
+way,476941743,McDonald's,McDonald's,Virginia,38.29655122,-77.44701797999998,Fredericksburg,Kings Highway,22405
+way,502496945,McDonald's,McDonald's,Virginia,38.89304974545455,-77.27495387272728,Vienna,Maple Avenue West,22180
+way,505669540,McDonald's,McDonald's,Virginia,36.95523284285714,-76.32441947142856,Norfolk,,23511
+way,525206268,McDonald's,McDonald's,Virginia,37.29044006,-80.07638602,Salem,West Main Street,24153
+way,533267471,McDonald's,McDonald's,Virginia,37.372513325,-79.184760425,Lynchburg,Wards Road,24502
+way,537846492,McDonald's,McDonald's,Virginia,38.46142862307692,-77.4057411153846,Stafford,Town Center Boulevard,22554
+way,544602772,McDonald's,McDonald's,Virginia,37.37639585714286,-79.24842979999998,Forest,Forest Road,24551
+way,544615037,McDonald's,McDonald's,Virginia,37.36564498,-79.29543518,Forest,Forest Road,24551
+way,547829716,McDonald's,McDonald's,Virginia,37.669703719999994,-77.67921452,Manakin Sabot,Broad Street Road,23103
+way,549408915,McDonald's,McDonald's,Virginia,38.70459326666667,-77.20735075333333,Lorton,Richmond Highway,22079
+way,553137268,McDonald's,McDonald's,Virginia,38.8706246,-78.52548978,Woodstock,West Reservoir Road,22664
+way,553186921,McDonald's,McDonald's,Virginia,39.082612123529415,-78.08257426470588,,,
+way,557729603,McDonald's,McDonald's,Virginia,38.66160654,-78.49033091999999,,,
+way,598366589,McDonald's,McDonald's,Virginia,37.96448933846154,-76.78631200769232,Warsaw,Richmond Road,22572
+way,604325115,McDonald's,McDonald's,Virginia,36.624719971428576,-82.15933864285714,Bristol,Lee Highway,24201
+way,605109513,McDonald's,McDonald's,Virginia,36.59486556,-82.21422396,Bristol,West State,37620
+way,605294434,McDonald's,McDonald's,Virginia,36.7124003,-81.93031446,Abingdon,Lee Highway,24211
+way,638535370,McDonald's,McDonald's,Virginia,37.90337053333332,-76.86755568888888,,,
+way,643120125,McDonald's,McDonald's,Virginia,36.86126399090909,-82.75583025454544,Big Stone Gap,Neely Road,24219
+way,643346363,McDonald's,McDonald's,Virginia,36.65255906,-79.874487,,,
+way,645322181,McDonald's,McDonald's,Virginia,37.323893777777776,-79.49621387777778,Bedford,East Lynchburg Salem Turnpike,24523
+way,658320150,McDonald's,McDonald's,Virginia,38.419004060000006,-78.86968622,Harrisonburg,Port Republic Road,22801
+way,661060291,McDonald's,McDonald's,Virginia,37.136122472000004,-80.36090196,Christiansburg,Roanoke Street,24073
+way,663330937,McDonald's,McDonald's,Virginia,37.27634152857143,-76.49922467142856,Hayes,George Washington Memorial Highway,23072
+way,673023273,McDonald's,McDonald's,Virginia,38.40742208,-78.62123418,,,
+way,701437101,McDonald's,McDonald's,Virginia,36.811320939999995,-76.36389802,Portsmouth,Airline Boulevard,23701
+way,705650741,McDonald's,McDonald's,Virginia,36.94771388,-79.3632683,Gretna,Vaden Drive,24557-4160
+way,707187834,McDonald's,McDonald's,Virginia,37.558283846153856,-77.40908455384614,Richmond,Mechanicsville Turnpike,23223
+way,707496073,McDonald's,McDonald's,Virginia,37.59801892,-77.62127382000001,Richmond,Patterson Avenue,23238
+way,708037669,McDonald's,McDonald's,Virginia,38.75131390555556,-77.08376155833331,,Richmond Highway,22306
+way,708257626,McDonald's,McDonald's,Virginia,37.610142385714276,-77.56441514285714,Richmond,North Parham Road,23229
+way,710604824,McDonald's,McDonald's,Virginia,37.61182947647059,-77.51958285882353,Richmond,West Broad Street,23228
+way,710610145,McDonald's,McDonald's,Virginia,37.627681828571426,-77.53242988571428,Richmond,West Broad Street,23294
+way,719068754,McDonald's,McDonald's,Virginia,37.49835036470588,-77.5680518882353,Richmond,Midlothian Turnpike,23235
+way,719580089,McDonald's,McDonald's,Virginia,37.437813919999996,-77.47238688000002,Richmond,Hopkins Road,23234
+way,720523505,McDonald's,McDonald's,Virginia,37.40168635384615,-77.4256979846154,Richmond,Willis Road,23237
+way,720936372,McDonald's,McDonald's,Virginia,37.4031988,-77.67340833076923,,Hancock Village Street,23832
+way,721214914,McDonald's,McDonald's,Virginia,37.30922002,-77.40047297999999,Colonial Heights,Woods Edge Road,23834
+way,722738055,McDonald's,McDonald's,Virginia,37.692093914285714,-77.43866258571428,Ashland,Sliding Hill Road,23005
+way,724472670,Freddy's,Freddy's,Virginia,36.872381000000004,-76.42281517142858,Suffolk,University Boulevard,23435
+way,728916107,McDonald's,McDonald's,Virginia,38.42047506,-78.89434243999999,Harrisonburg,South Main Street,22801
+way,745410745,McDonald's,McDonald's,Virginia,37.26918596,-75.973873,Cape Charles,Lankford Highway,23310
+way,746221609,McDonald's,McDonald's,Virginia,38.77321522000001,-77.50565314,Manassas,Sudley Road,20109
+way,747368191,Five Guys,Five Guys,Virginia,36.81516387777777,-76.16710557777778,Virginia Beach,,23464
+way,747477144,McDonald's,McDonald's,Virginia,38.582014407692306,-77.76689131538461,,Marsh Road,22712
+way,750598790,McDonald's,McDonald's,Virginia,38.234016100000005,-78.37075498,Ruckersville,Stoneridge Drive North,22968
+way,753711513,McDonald's,McDonald's,Virginia,39.20956694,-78.17562190000001,Winchester,Rivendell Court,22603
+way,755389457,McDonald's,McDonald's,Virginia,37.56215480000001,-77.44263505714287,Richmond,Chamberlayne Parkway,23222
+way,755838922,McDonald's,McDonald's,Virginia,37.50116884285715,-77.47619622857142,Richmond,Hull Street Road,23224
+way,762180153,McDonald's,McDonald's,Virginia,37.502760880000004,-77.52055394,Richmond,Midlothian Turnpike,23225
+way,765574051,McDonald's,McDonald's,Virginia,37.41480463846154,-79.2085390846154,Lynchburg,Old Forest Road,24501
+way,771104676,McDonald's,McDonald's,Virginia,39.08188824,-78.21317087999999,Stephens City,Aylor Road,22655
+way,775738863,McDonald's,McDonald's,Virginia,37.37295472857143,-77.50278284285714,Chester,Iron Bridge Road,23832
+way,780047748,McDonald's,McDonald's,Virginia,37.20274943636363,-77.37948756363636,Petersburg,South Crater Road,23805
+way,781067025,McDonald's,McDonald's,Virginia,37.9391514,-77.46403308000001,Ruther Glen,Rogers Clark Boulevard,22546
+way,781940048,McDonald's,McDonald's,Virginia,37.20062115454546,-77.33266849999998,Petersburg,Courthouse Road,23803
+way,796311211,McDonald's,McDonald's,Virginia,36.947398199999995,-80.94876316,Max Meadows,East Lee Highway,24360
+way,796311232,McDonald's,McDonald's,Virginia,36.9571396,-81.09526431428571,Wytheville,North 4th Street,24382
+way,814665463,McDonald's,McDonald's,Virginia,37.7735815,-79.96731452,Covington,Mall Road,24426
+way,822389336,McDonald's,McDonald's,Virginia,37.52301403636364,-77.44049334545454,Richmond,Hull Street,23224
+way,824136672,Freddy Donuts,Freddy's,Virginia,38.30076844615384,-77.46783285384615,,William Street,22401
+way,843620840,McDonald's,McDonald's,Virginia,38.48101315555556,-77.99248243333334,Culpeper,James Madison Highway,22701
+way,846573253,McDonald's,McDonald's,Virginia,38.01914486,-77.50145972,Ruther Glen,Ladysmith Road,22546
+way,851976105,McDonald's,McDonald's,Virginia,36.8154262,-76.0675427,Virginia Beach,Lynnhaven Parkway,23452
+way,856878110,McDonald's,McDonald's,Virginia,37.27834577777778,-77.30927655555556,Hopewell City,Oaklawn Boulevard,23860
+way,876597795,McDonald's,McDonald's,Virginia,38.519138100000006,-77.34738741999999,Quantico,A Russell Road,22134-2200
+way,881188969,McDonald's,McDonald's,Virginia,37.25026104,-77.41042142,Colonial Heights,Boulevard,23834
+way,885325688,McDonald's,McDonald's,Virginia,36.8755528888889,-76.13550698888886,Virginia Beach,Haygood Road,23455
+way,886803131,McDonald's,McDonald's,Virginia,37.24002534,-81.25014812,,,
+way,899058963,McDonald's,McDonald's,Virginia,37.5210503,-77.82002148,Powhatan,Anderson Highway,23139
+way,901758053,McDonald's,McDonald's,Virginia,36.84373413076923,-81.50123218461538,,North Main Street,
+way,905634275,Five Guys,Five Guys,Virginia,37.24779522,-77.38821872000001,Colonial Heights,Southpark Boulevard,23834
+way,914296544,McDonald's,McDonald's,Virginia,37.2353975,-82.104123,,,
+way,923982817,McDonald's,McDonald's,Virginia,36.96416112,-76.60574758,Smithfield,South Church Street,23430
+way,931553412,Five Guys,Five Guys,Virginia,38.42532458,-77.43198386,Stafford,Publix Way,22554
+way,943262319,McDonald's,McDonald's,Virginia,37.34597032222222,-79.1884911888889,Lynchburg,Wards Road,24502
+way,954924054,McDonald's,McDonald's,Virginia,37.69580982,-75.71817358000001,Onley,Lankford Highway,23418
+way,962740243,McDonald's,McDonald's,Virginia,38.759881342857135,-77.46148322857142,Manassas,Centreville Road,20110
+way,965048275,McDonald's,McDonald's,Virginia,36.62637045,-78.55457034999999,Clarksville,Virginia Avenue,23927
+way,988425713,McDonald's,McDonald's,Virginia,38.96262794,-77.4957481,Sterling,Overland Drive,20166
+way,988878134,McDonald's,McDonald's,Virginia,37.33439535714285,-79.24302682857144,Lynchburg,Timberlake Road,24502
+way,993477952,McDonald's,McDonald's,Virginia,38.44319732,-78.85777372,Harrisonburg,South Carlton Street,22801
+way,1016456460,McDonald's,McDonald's,Virginia,36.69626432,-82.00931122,Abingdon,Ole Berry Drive,24210
+way,1026227254,McDonald's,McDonald's,Virginia,37.15068022857143,-80.41407565714285,Christiansburg,North Franklin Plaza,24073
+way,1028539566,McDonald's,McDonald's,Virginia,38.19517758571429,-79.00204505714287,Verona,Laurel Hill Road,24482
+way,1077842638,McDonald's,McDonald's,Virginia,38.468361509090904,-77.4600479909091,,Garrisonville Road,22554
+way,1107553613,McDonald's,McDonald's,Virginia,36.58147882,-79.33755546,Danville,South Boston Road,24540
+way,1118479267,McDonald's,McDonald's,Virginia,39.15852266666667,-77.97917915000001,,,
+way,1123945184,McDonald's,McDonald's,Virginia,37.03657495833333,-77.09319352499999,Waverly,North County Drive,23890
+way,1128738056,McDonald's,McDonald's,Virginia,37.26494728571429,-80.02343464285715,Salem,Apperson Drive,24153
+way,1133334647,McDonald's,McDonald's,Virginia,38.03464007777777,-78.45534255555556,Charlottesville,Stoney Point Road,22911
+way,1134638788,McDonald's,McDonald's,Virginia,36.90513632,-82.31825244,St. Paul,Bush Place,24283
+way,1152250068,Shake Shack,Shake Shack,Virginia,38.91081315454546,-77.44360500909092,,,
+way,1158435562,McDonald's,McDonald's,Virginia,38.13297128,-79.04256308000001,Staunton,George Moffett Cochran Parkway,24401
+way,1159068427,McDonald's,McDonald's,Virginia,38.08175817142857,-78.99150344285714,Fishersville,Tinkling Spring Road,22939
+way,1167802033,McDonald's,McDonald's,Virginia,38.65266334,-77.25447652,Woodbridge,Richmond Highway,22191
+way,1181061637,McDonald's,McDonald's,Virginia,38.127847759999995,-78.43934076,Charlottesville,Worth Crossing,22911
+way,1211602545,McDonald's,McDonald's,Virginia,36.797621371428576,-81.68091301428572,,Whitetop Road,
+way,1218854588,McDonald's,McDonald's,Virginia,37.10834065555555,-79.29163647777779,Altavista,Main Street,24517
+way,1228081877,McDonald's,McDonald's,Virginia,36.6963059,-79.87544668000001,,,
+way,1249296036,McDonald's,McDonald's,Virginia,37.15625478,-76.55534075999999,Newport News,Warwick Boulevard,23602
+way,1249296640,McDonald's,McDonald's,Virginia,38.29579403333333,-77.49790105555556,Fredericksburg,Plank Road,22401
+way,1249296903,McDonald's,McDonald's,Virginia,38.37000324,-77.52692778000001,Fredericksburg,Warrenton Road,22406
+way,1264381314,Freddy's,Freddy's,Virginia,38.298704719999996,-77.48375174,Fredericksburg,Emancipation Highway,22401
+way,1294652879,McDonald's,McDonald's,Virginia,37.58698154,-79.04849344,Amherst,Richmond Highway,24521
+way,1302768887,McDonald's,McDonald's,Virginia,37.3847848,-79.90353222857142,Troutville,Lee Highway South,24175
+way,1302872349,McDonald's,McDonald's,Virginia,37.30181106,-79.89408662000001,Roanoke,Orange Avenue,24012
+way,1307531490,Freddy's,Freddy's,Virginia,38.784961620000004,-77.52106698,Manassas,Ashton Avenue,20109
+way,1346233788,Five Guys,Five Guys,Virginia,38.30393355,-77.50783890000001,Fredericksburg,Garl D. Silver Parkway,22401
+way,1346298577,Five Guys,Five Guys,Virginia,38.471226900000005,-77.41020446666666,Stafford,Stafford Market Place,22556
+way,1346341743,Five Guys,Five Guys,Virginia,38.35879115714285,-77.52274854285714,,Celebrate Va Parkway,
+way,1348027793,McDonald's,McDonald's,Virginia,38.0733107368421,-78.90225679473684,Waynesboro,West Main Street,22980
+way,1356447004,Five Guys,Five Guys,Virginia,38.227664633333326,-77.50342478333333,Fredericksburg,Patriot Highway,22407
+way,1391377293,Shake Shack,Shake Shack,Virginia,38.921467622222224,-77.23502391111111,Vienna,Leesburg Pike,22182-2402
+way,1396606777,McDonald's,McDonald's,Virginia,38.387636840000006,-78.96897948,,,
+way,1420018077,McDonald's,McDonald's,Virginia,37.04886461428571,-80.7628059857143,,,
+way,1433888719,McDonald's,McDonald's,Virginia,37.5369236,-76.79787942,,,
+way,1442118957,Freddy's,Freddy's,Virginia,36.745390146666665,-76.24396038,Chesapeake,North Battlefield Boulevard,23320
+way,1474258332,McDonald's,McDonald's,Virginia,38.25449516,-76.97516758,Colonial Beach,McKinney Boulevard,22443
+way,1513534158,Shake Shack,Shake Shack,Virginia,38.78949576666666,-77.60605597777779,Gainesville,Gateway Promenade Place,20155
+way,1518803902,McDonald's,McDonald's,Virginia,37.3618136,-78.83317511999999,,,

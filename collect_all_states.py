@@ -54,6 +54,18 @@ STATES = {
 
     "New York": "new-york",
     "Pennsylvania": "pennsylvania",
+
+    # Additional regions for Top 100 cities
+    "Alaska": "alaska",
+    "District of Columbia": "district-of-columbia",
+    "Hawaii": "hawaii",
+    "Idaho": "idaho",
+    "Maryland": "maryland",
+    "Massachusetts": "massachusetts",
+    "Nebraska": "nebraska",
+    "New Jersey": "new-jersey",
+    "Virginia": "virginia",
+    "Puerto Rico": "puerto-rico",
 }
 BRANDS = {
     "In-N-Out": r"in[\s\-']*n[\s\-']*out",
