@@ -25,7 +25,18 @@ CULVERS_STATES = {
     "17", "39", "18", "21"
 }
 
-# Same columns for all four datasets
+# All 41 states and regions with collected restaurant data
+COLLECTED_STATES = {
+    "01", "02", "04", "05", "06", "08",
+    "11", "12", "13", "15", "16", "17",
+    "18", "19", "20", "21", "22", "24",
+    "25", "26", "27", "28", "29", "31",
+    "32", "34", "35", "36", "37", "39",
+    "40", "41", "42", "45", "47", "48",
+    "49", "51", "53", "55", "72"
+}
+
+# Same columns for all five datasets
 COLUMNS = [
     "city_state",
     "state_fips",
@@ -110,6 +121,11 @@ prepare_dataset(
     "culvers_model.csv"
 )
 
+
+# ==========================================
+# Top 100 Cities
+# ==========================================
+
 # Select the 100 largest Census places by population
 top100 = cities.nlargest(100, "population").copy()
 
@@ -121,8 +137,50 @@ top100 = save_dataset(
 )
 
 print("\n=== TOP 100 CITIES ===")
-
 print(top100.to_string(index=False))
 
-print("\nAll four datasets have the same columns.")
+
+# Select cities from regions with collected restaurant data
+eligible_cities = cities[
+    cities["state_fips"].isin(COLLECTED_STATES)
+    & (cities["population"] > 5000)
+    & (cities["median_household_income"] > 0)
+].copy()
+
+# Remove cities with missing demographic values
+eligible_cities = eligible_cities.dropna(
+    subset=[
+        "population",
+        "median_household_income",
+        "population_density",
+        "median_age",
+        "median_house_value"
+    ]
+)
+
+# Randomly select 100 different cities
+
+random100 = eligible_cities.sample(
+    n=100,
+    replace=False,
+    random_state=42
+)
+
+# Use In-N-Out as the target brand
+random100 = save_dataset(
+    random100,
+    "restaurants_in_n_out",
+    "random_100_cities.csv"
+)
+
+print("\n=== RANDOM 100 CITIES ===")
+print(random100.to_string(index=False))
+
+# Verify the random dataset
+assert len(random100) == 100
+assert random100["place_geoid"].is_unique
+assert random100.isna().sum().sum() == 0
+assert list(random100.columns) == COLUMNS
+
+print("\nAll five datasets have the same columns.")
 print("Data preparation completed!")
