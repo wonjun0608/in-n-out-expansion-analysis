@@ -182,5 +182,31 @@ assert random100["place_geoid"].is_unique
 assert random100.isna().sum().sum() == 0
 assert list(random100.columns) == COLUMNS
 
-print("\nAll five datasets have the same columns.")
+
+
+# 100 Least Populated Cities
+
+# Select the 100 smallest eligible cities by population
+least100 = eligible_cities.nsmallest(
+    100,
+    "population"
+).copy()
+
+# Use In-N-Out as the target brand
+least100 = save_dataset(
+    least100,
+    "restaurants_in_n_out",
+    "least_100_cities.csv"
+)
+
+print("\n=== 100 LEAST POPULATED CITIES ===")
+print(least100.to_string(index=False))
+
+# Verify the dataset
+assert len(least100) == 100
+assert least100["place_geoid"].is_unique
+assert least100.isna().sum().sum() == 0
+assert list(least100.columns) == COLUMNS
+
+print("\nAll six datasets have the same columns.")
 print("Data preparation completed!")

@@ -21,3 +21,6 @@ data/*.db
 
 # Downloaded Census boundary files
 data/boundaries/*.zip
+
+# Incomplete downloads
+*.part
